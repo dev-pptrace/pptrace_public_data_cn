@@ -1,0 +1,90 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1964-04-26T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361271731_7864.jpg",
+            "nativeName": "朱军",
+            "descJa": "中華人民共和国のテレビ司会者 (1964-)",
+            "descZhhans": "中国电视主持人",
+            "gender": "male",
+            "nameZh": "朱军",
+            "nameZhhans": "朱军",
+            "nameFr": "Zhu Jun",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhu Jun",
+            "oid": "Q9191429",
+            "source": "https://www.wikidata.org/wiki/Q9191429",
+            "descAr": "مقدم تلفزيوني صيني",
+            "protectedLevel": "1",
+            "uid": "7f2991ae4362455fa24b96d33824c9a3",
+            "descEn": "Chinese television presenter",
+            "nationality": "People's Republic of China",
+            "descFr": "animateur de télévision chinois",
+            "descZh": "中国电视主持人",
+            "modified": "2025-10-01T23:27:53.305Z",
+            "relationCount": 2,
+            "nameJa": "朱軍"
+        },
+        {
+            "birthday": "1970-11-11",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361284755_2195.jpg",
+            "nativeName": "Mei Tan[8]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员、舞蹈家、舞蹈教育者",
+            "gender": "",
+            "nameZhhans": "谭梅",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%B0%AD%E6%A2%85/6234",
+            "nameEn": "Tan Mei",
+            "protectedLevel": 1,
+            "uid": "993fce3151cc4146a95c6e30cf24185b",
+            "descEn": "Mainland Chinese actress, dancer, and dance educator",
+            "createDateUTC": "2025-10-01T23:28:05.730Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:31.287Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2002-06-26，6斤6两，母子住的也是166号病房",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361278559_2043.jpg",
+            "nativeName": "朱思潭",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "朱军与谭梅之子，2002年出生",
+            "gender": "",
+            "nameZhhans": "朱思潭",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhu Sitan",
+            "source": "https://baike.baidu.com/item/%E6%9C%B1%E6%80%9D%E6%BD%AD/2430546",
+            "protectedLevel": 1,
+            "uid": "bd16fdb732194b638100b207cf011a6e",
+            "descEn": "Zhu Jun and Tan Mei's son, born in 2002",
+            "createDateUTC": "2025-10-01T23:28:01.453Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:32.103Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "7f2991ae4362455fa24b96d33824c9a3",
+            "target": "993fce3151cc4146a95c6e30cf24185b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7f2991ae4362455fa24b96d33824c9a3",
+            "target": "bd16fdb732194b638100b207cf011a6e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "993fce3151cc4146a95c6e30cf24185b",
+            "target": "bd16fdb732194b638100b207cf011a6e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "993fce3151cc4146a95c6e30cf24185b",
+            "target": "7f2991ae4362455fa24b96d33824c9a3",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

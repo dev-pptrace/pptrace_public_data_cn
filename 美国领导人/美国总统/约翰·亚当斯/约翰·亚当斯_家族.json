@@ -1,0 +1,2789 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1735-10-30T00:00:00Z",
+            "nativeName": "John Adams",
+            "descJa": "アメリカ合衆国の第2代大統領",
+            "descZhhans": "第2任美国总统",
+            "gender": "male",
+            "nameFr": "John Adams",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q11806",
+            "source": "https://www.wikidata.org/wiki/Q11806",
+            "descAr": "الرئيس الثاني للولايات المتحدة الأمريكية",
+            "uid": "32163be705d14765ac86bdd6c594c491",
+            "nameRu": "Джон Адамс",
+            "descFr": "président des États-Unis de 1797 à 1801",
+            "modified": "2025-11-17T06:36:57.419Z",
+            "nameJa": "ジョン・アダムズ",
+            "descRu": "американский политик, видный деятель Войны за независимость США, первый вице-президент и второй президент США",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/32163be705d14765ac86bdd6c594c491.webp",
+            "nameAr": "جون آدامز",
+            "nameZh": "約翰·亞當斯",
+            "nameZhhans": "约翰·亚当斯",
+            "nameEn": "John Adams",
+            "protectedLevel": 99,
+            "nameKo": "존 애덤스",
+            "descEn": "president of the United States from 1797 to 1801",
+            "nationality": "United States of America",
+            "descZh": "第2任美國總統",
+            "relationCount": 8,
+            "descKo": "미국의 제2대 대통령 (1735–1826)"
+        },
+        {
+            "birthday": "+1691-02-08T00:00:00Z",
+            "nameAr": "جون آدامز سينيور",
+            "descZhhans": "英国殖民地农民、部长、美国总统约翰·亚当斯（1690-1761）的父亲",
+            "gender": "male",
+            "nameZhhans": "约翰·亚当斯 Sr.",
+            "nameFr": "John Adams",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Adams, Sr.",
+            "oid": "Q6218165",
+            "source": "https://www.wikidata.org/wiki/Q6218165",
+            "protectedLevel": 99,
+            "uid": "5aab951f1317456591aeb4aa0d5df0a7",
+            "nameRu": "Джон Адамс-старший",
+            "descEn": "British colonial farmer, minister, father of the U.S. President, John Adams (1690-1761)",
+            "nationality": "Q258532",
+            "modified": "2025-11-16T10:00:39.331Z",
+            "relationCount": 6,
+            "nameJa": "ジョン・アダムズ・シニア",
+            "descRu": "колониальный фермер",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1770-05-29T00:00:00Z",
+            "nativeName": "Charles Adams",
+            "descZhhans": "约翰·亚当斯的儿子（1770-1800）",
+            "gender": "male",
+            "nameFr": "Charles Adams",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q5074968",
+            "source": "https://www.wikidata.org/wiki/Q5074968",
+            "uid": "c2aa295653d34608b05841e43d6d6742",
+            "nameRu": "Чарльз Адамс",
+            "descFr": "avocat américain",
+            "modified": "2025-11-17T06:36:58.288Z",
+            "nameJa": "チャールズ・アダムズ (1770–1800)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c2aa295653d34608b05841e43d6d6742.webp",
+            "nameAr": "تشارلز آدامز",
+            "nameZh": "查尔斯·亚当斯",
+            "nameZhhans": "查尔斯·亚当斯",
+            "nameEn": "Charles Adams",
+            "protectedLevel": 99,
+            "nameKo": "찰스 애덤스",
+            "descEn": "son of John Adams (1770-1800)",
+            "nationality": "United States of America",
+            "relationCount": 5,
+            "descKo": "존 애덤스의 아들"
+        },
+        {
+            "birthday": "+1768-12-28T00:00:00Z",
+            "nameAr": "سوسانا آدامز",
+            "descZhhans": "美国总统约翰·亚当斯的女儿",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·亚当斯",
+            "nameFr": "Susanna Adams",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susanna Adams",
+            "source": "https://www.wikidata.org/wiki/Q7648638",
+            "oid": "Q7648638",
+            "protectedLevel": 99,
+            "nameKo": "수재나 애덤스",
+            "uid": "50dea1c6a29e411bbae254fa4bf38b42",
+            "nameRu": "Сюзанна Адамс",
+            "descEn": "daughter of U.S. president John Adams",
+            "nationality": "Q258532",
+            "modified": "2025-11-16T10:00:41.019Z",
+            "relationCount": 2,
+            "descKo": "존 애덤스의 딸",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1708-03-05T00:00:00Z",
+            "nativeName": "Susanna Boylston",
+            "descZhhans": "美国名媛",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·博伊尔斯顿",
+            "nameFr": "Susanna Boylston",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susanna Boylston",
+            "oid": "Q7648645",
+            "source": "https://www.wikidata.org/wiki/Q7648645",
+            "protectedLevel": 99,
+            "uid": "8e7b9400662c4df687a3e0344a2c57f6",
+            "nameRu": "Сюзанна Бойлстон",
+            "descEn": "American socialite",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:00:41.818Z",
+            "relationCount": 7,
+            "nameJa": "スザンナ・ボイルストン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1765-07-14T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/29d59a757f794bcb80e24441fa3f45be.webp",
+            "nativeName": "Abigail Adams Smith",
+            "descZhhans": "约翰·亚当斯（1765-1813）的女儿",
+            "nameAr": "أبيغيل آدامز سميث",
+            "gender": "female",
+            "nameZh": "阿比盖尔·亚当斯·史密斯",
+            "nameZhhans": "阿比盖尔·亚当斯·史密斯",
+            "nameFr": "Abigail Adams Smith",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abigail Adams Smith",
+            "oid": "Q4667661",
+            "source": "https://www.wikidata.org/wiki/Q4667661",
+            "protectedLevel": 99,
+            "nameKo": "애비게일 애덤스 스미스",
+            "uid": "29d59a757f794bcb80e24441fa3f45be",
+            "nameRu": "Эбигейл Адамс Смит",
+            "descEn": "daughter of John Adams (1765-1813)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:36:59.119Z",
+            "relationCount": 4,
+            "descKo": "존 애덤스의 딸",
+            "nameJa": "アビゲイル・アダムズ・スミス"
+        },
+        {
+            "birthday": "+1772-09-15T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/b2515792a7724e688b1b1a195129e2bc.webp",
+            "nativeName": "Thomas Boylston Adams",
+            "nameAr": "توماس آدامز",
+            "descZhhans": "约翰·亚当斯的儿子（1772-1832）",
+            "gender": "male",
+            "nameZh": "托马斯·波伊斯顿·亚当斯",
+            "nameZhhans": "托马斯·波伊斯顿·亚当斯",
+            "nameFr": "Thomas Boylston Adams",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Boylston Adams",
+            "oid": "Q7787805",
+            "source": "https://www.wikidata.org/wiki/Q7787805",
+            "protectedLevel": 99,
+            "nameKo": "토머스 보일스턴 애덤스",
+            "uid": "b2515792a7724e688b1b1a195129e2bc",
+            "nameRu": "Томас Бойлстон Адамс",
+            "descEn": "son of John Adams (1772-1832)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:36:59.885Z",
+            "relationCount": 5,
+            "descKo": "존 애덤스의 아들",
+            "nameJa": "トーマス・ボイルストン・アダムズ (1772–1832)"
+        },
+        {
+            "birthday": "+1767-07-11T00:00:00Z",
+            "nativeName": "John Quincy Adams",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "第6任美国总统",
+            "gender": "male",
+            "nameFr": "John Quincy Adams",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q11816",
+            "oid": "Q11816",
+            "descAr": "الرئيس السادس للولايات المتحدة الأمريكية",
+            "uid": "fdafa68c7218450c929a958ce2a824f9",
+            "nameRu": "Джон Куинси Адамс",
+            "descFr": "président des États-Unis de 1825 à 1829 (1767-1848)",
+            "modified": "2025-11-17T06:37:00.664Z",
+            "descRu": "6-й Президент США",
+            "nameJa": "ジョン・クィンシー・アダムズ",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/fdafa68c7218450c929a958ce2a824f9.webp",
+            "nameAr": "جون كوينسي آدامز",
+            "nameZh": "约翰·昆西·亚当斯",
+            "nameZhhans": "约翰·昆西·亚当斯",
+            "nameEn": "John Quincy Adams",
+            "protectedLevel": 99,
+            "nameKo": "존 퀸시 애덤스",
+            "descEn": "president of the United States from 1825 to 1829",
+            "nationality": "United States of America",
+            "descZh": "第6任美国总统",
+            "relationCount": 7,
+            "descKo": "미국의 제6대 대통령 (1767–1848)"
+        },
+        {
+            "birthday": "+1744-11-22T00:00:00Z",
+            "descJa": "アメリカのファーストレディ (1744-1818)",
+            "nativeName": "Abigail Adams",
+            "descZhhans": "美国第一夫人（1797—1801）",
+            "gender": "female",
+            "nameFr": "Abigail Adams",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q206191",
+            "source": "https://www.wikidata.org/wiki/Q206191",
+            "uid": "f5e29900284b487c835db2783e2721f6",
+            "nameRu": "Эбигейл Адамс",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:37:01.498Z",
+            "descRu": "2-я первая леди США, первая американская феминистка",
+            "nameJa": "アビゲイル・アダムズ",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f5e29900284b487c835db2783e2721f6.webp",
+            "nameAr": "أبيجيل آدامز",
+            "nameZh": "艾碧該·亞當斯",
+            "nameZhhans": "艾碧该·亚当斯",
+            "nameEn": "Abigail Adams",
+            "protectedLevel": 99,
+            "nameKo": "애비게일 애덤스",
+            "descEn": "First Lady of the United States from 1797 to 1801",
+            "nationality": "United States of America",
+            "descZh": "美国第一夫人（1797—1801）",
+            "relationCount": 8,
+            "descKo": "미국 제2대 영부인"
+        },
+        {
+            "birthday": "+1738-01-01T00:00:00Z",
+            "descZhhans": "1738-1823",
+            "gender": "male",
+            "nameZhhans": "彼得·博伊尔斯顿·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Peter Boylston Adams",
+            "source": "https://www.wikidata.org/wiki/Q75766868",
+            "oid": "Q75766868",
+            "protectedLevel": 99,
+            "uid": "d1d2d337c3a643b39fffa491e427c7d7",
+            "nameRu": "Питер Бойлстон Адамс",
+            "descEn": "(1738-1823)",
+            "modified": "2025-11-16T10:00:44.313Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1667-06-22T00:00:00Z",
+            "nativeName": "Hannah Bass",
+            "descZhhans": "1667-1705",
+            "gender": "female",
+            "nameZhhans": "汉娜·贝斯",
+            "nameFr": "Hannah Bass",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Bass",
+            "oid": "Q47087535",
+            "source": "https://www.wikidata.org/wiki/Q47087535",
+            "protectedLevel": 99,
+            "uid": "fcbbecaab0894d01b0dde7ee536fd408",
+            "nameRu": "Ханна Басс",
+            "descEn": "(1667-1705)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:00:45.179Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1741-05-29T00:00:00Z",
+            "nativeName": "Elihu Adams",
+            "descZhhans": "约翰·亚当斯（1741-1776）美国总统约翰·亚当斯的兄弟",
+            "gender": "male",
+            "nameZhhans": "伊莱胡·亚当斯",
+            "nameFr": "Elihu Adams",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elihu Adams",
+            "oid": "Q5360840",
+            "source": "https://www.wikidata.org/wiki/Q5360840",
+            "protectedLevel": 99,
+            "uid": "40790645f14844548d13bdcbeb774adf",
+            "nameRu": "Элиху Адамс",
+            "descEn": "brother of United States President John Adams (1741-1776)",
+            "nationality": "Great Britain",
+            "modified": "2025-11-16T10:00:45.967Z",
+            "relationCount": 3,
+            "nameJa": "エリフ・アダムズ",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1654-01-01T00:00:00Z",
+            "descZhhans": "(1654-1737)",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·亚当斯二世",
+            "nameFr": "Joseph Adams",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Adams Jr.",
+            "oid": "Q83802965",
+            "source": "https://www.wikidata.org/wiki/Q83802965",
+            "protectedLevel": 99,
+            "uid": "e6d028d7d74a4cbf986267a908511f28",
+            "nameRu": "Джозеф Адамс",
+            "descEn": "(1654-1737)",
+            "modified": "2025-11-16T10:00:46.791Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1798-00-00T00:00:00Z",
+            "nativeName": "Abigail Louisa Smith Adams",
+            "descZhhans": "美国总统约翰·亚当斯的孙女",
+            "gender": "female",
+            "nameZhhans": "亚比盖尔·路易莎·史密斯·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abigail Louisa Smith Adams",
+            "oid": "Q94534993",
+            "source": "https://www.wikidata.org/wiki/Q94534993",
+            "protectedLevel": 99,
+            "uid": "9364ffb57d2540a9b94d9730e36de88d",
+            "nameRu": "Эбигейл Луиза Смит Адамс",
+            "descEn": "granddaughter of U.S. president John Adams",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:00:47.678Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1796-00-00T00:00:00Z",
+            "nativeName": "Susanna Boylston Adams",
+            "descZhhans": "美国总统约翰·亚当斯的孙女",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·博尔斯顿·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susanna Boylston Adams",
+            "oid": "Q100147583",
+            "source": "https://www.wikidata.org/wiki/Q100147583",
+            "protectedLevel": 99,
+            "uid": "70a18fbb8a7e4127a7e842403dea06e5",
+            "nameRu": "Сюзанна Бойлстон Адамс",
+            "descEn": "granddaughter of U.S. president John Adams",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:00:48.516Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1769-11-06T00:00:00Z",
+            "descZhhans": "1769-1828",
+            "gender": "female",
+            "nameZhhans": "莎拉·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Smith",
+            "oid": "Q75766846",
+            "source": "https://www.wikidata.org/wiki/Q75766846",
+            "protectedLevel": 99,
+            "nameKo": "세라 스미스",
+            "uid": "27def8ff4ab04232b55c066cc0c9f2c7",
+            "nameRu": "Сара Смит",
+            "descEn": "(1769-1828)",
+            "modified": "2025-11-16T10:00:49.351Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1673-01-01T00:00:00Z",
+            "descZhhans": "1673-1743",
+            "gender": "male",
+            "nameZhhans": "彼得·博伊尔斯顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Peter Boylston",
+            "source": "https://www.wikidata.org/wiki/Q75766856",
+            "oid": "Q75766856",
+            "protectedLevel": 99,
+            "uid": "e94a6c2276d14dbdbed4a9618e625c89",
+            "nameRu": "Питер Бойлстон",
+            "descEn": "(1673-1743)",
+            "modified": "2025-11-16T10:00:50.231Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1685-01-01T00:00:00Z",
+            "descZhhans": "（1685-1772）",
+            "gender": "female",
+            "nameZhhans": "安白",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ann White",
+            "source": "https://www.wikidata.org/wiki/Q75766858",
+            "oid": "Q75766858",
+            "protectedLevel": 99,
+            "uid": "80e15b6b74f64b7caea36f2498f427d1",
+            "nameRu": "Энн Уайт",
+            "descEn": "(1685-1772)",
+            "modified": "2025-11-16T10:00:51.014Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1698-03-27T00:00:00Z",
+            "descZhhans": "(1698-1780)",
+            "gender": "male",
+            "nameZhhans": "约翰·霍尔中尉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lieut. John Hall",
+            "source": "https://www.wikidata.org/wiki/Q96078293",
+            "oid": "Q96078293",
+            "protectedLevel": 99,
+            "uid": "0c0b2f550ead4ab49b3f2e8d5956799f",
+            "descEn": "(1698-1780)",
+            "modified": "2025-11-16T10:00:51.791Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1795-01-27T00:00:00Z",
+            "nativeName": "Caroline Amelia Smith De Windt",
+            "descZhhans": "美国总统约翰·亚当斯（1795-1852）的孙女",
+            "gender": "female",
+            "nameZhhans": "卡罗琳·阿米莉亚·史密斯·德温特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Caroline Amelia Smith De Windt",
+            "oid": "Q100152293",
+            "source": "https://www.wikidata.org/wiki/Q100152293",
+            "protectedLevel": 99,
+            "uid": "687a0cda71d043418977a2b2721c620f",
+            "nameRu": "Кэролайн Смит ДеВиндт",
+            "descEn": "granddaughter of U.S. president John Adams (1795-1852)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:00:52.539Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1755-01-01T00:00:00Z",
+            "nativeName": "William Stephens Smith",
+            "descZhhans": "美国政治人物",
+            "gender": "male",
+            "nameFr": "William Stephens Smith",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q8018789",
+            "source": "https://www.wikidata.org/wiki/Q8018789",
+            "uid": "362f4a43f61448fa847bb0312c861978",
+            "nameRu": "Уильям Стивенс Смит",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:37:02.459Z",
+            "nameJa": "ウィリアム・スティーヴンス・スミス",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/362f4a43f61448fa847bb0312c861978.webp",
+            "nameAr": "وليام سميث ستيفنس",
+            "nameZhhans": "斯蒂芬斯·史密斯",
+            "nameEn": "William Stephens Smith",
+            "protectedLevel": 99,
+            "nameKo": "윌리엄 스티븐스 스미스",
+            "descEn": "American politician",
+            "nationality": "United States of America",
+            "descZh": "美國政治人物",
+            "relationCount": 5,
+            "descKo": "미국 정치인"
+        },
+        {
+            "birthday": "+1806-07-27T00:00:00Z",
+            "nativeName": "Abigail Adams Angier",
+            "descZhhans": "美国总统约翰·亚当斯的孙女",
+            "gender": "female",
+            "nameZhhans": "艾比盖尔·亚当斯·安杰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abigail Adams Angier",
+            "oid": "Q100147886",
+            "source": "https://www.wikidata.org/wiki/Q100147886",
+            "protectedLevel": 99,
+            "uid": "5b232d03d5e34671a0e499456cb7baa4",
+            "nameRu": "Эбигейл Адамс Энджер",
+            "descEn": "granddaughter of U.S. president John Adams",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:00:53.294Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1808-02-03T00:00:00Z",
+            "nativeName": "Elizabeth Coombs Adams",
+            "descZhhans": "美国总统约翰·亚当斯（180?-1903）的孙女",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·库姆斯·阿姆斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Coombs Adams",
+            "oid": "Q105134965",
+            "source": "https://www.wikidata.org/wiki/Q105134965",
+            "protectedLevel": 99,
+            "uid": "f2f83ba22c5641b4bac8f4b08761ea09",
+            "nameRu": "Элизабет Кумбс Адамс",
+            "descEn": "granddaughter of U.S. president John Adams (180?-1903)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:00:54.051Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1774-01-01T00:00:00Z",
+            "descZhhans": "(1774-1846)",
+            "gender": "female",
+            "nameZhhans": "安·哈罗德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ann Harrod",
+            "oid": "Q75766848",
+            "source": "https://www.wikidata.org/wiki/Q75766848",
+            "protectedLevel": 99,
+            "uid": "420ac23049394b46a2ffcc035a67766b",
+            "nameRu": "Энн Харрод",
+            "descEn": "(1774-1846)",
+            "modified": "2025-11-16T10:00:54.819Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1803-07-04T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/66c7a53b93bc4d0dbaab4171b014bdbe.webp",
+            "descZhhans": "美国总统约翰·昆西·亚当斯（1803-1834）的儿子",
+            "nameAr": "جون آدامز الثاني",
+            "gender": "male",
+            "nameZh": "約翰·亞當斯二世",
+            "nameZhhans": "约翰·亚当斯二世",
+            "nameFr": "John Adams II",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Adams II",
+            "oid": "Q6218218",
+            "source": "https://www.wikidata.org/wiki/Q6218218",
+            "protectedLevel": 99,
+            "nameKo": "존 애덤스 2세",
+            "uid": "66c7a53b93bc4d0dbaab4171b014bdbe",
+            "nameRu": "Джон Адамс II",
+            "descEn": "son of U.S. President John Quincy Adams (1803-1834)",
+            "modified": "2025-11-17T06:37:03.299Z",
+            "relationCount": 5,
+            "descKo": "존 퀸시 애덤스의 아들",
+            "descRu": "американский политик",
+            "nameJa": "ジョン・アダムズ2世"
+        },
+        {
+            "birthday": "+1807-08-18T00:00:00Z",
+            "nativeName": "Charles Francis Adams, Sr.",
+            "descZhhans": "来自马萨诸塞州的美国历史编辑、政治家和外交家（1807-1886）",
+            "gender": "male",
+            "nameFr": "Charles Francis Adams",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q75174",
+            "oid": "Q75174",
+            "uid": "1dd910d36ba94670a881b73dd043e035",
+            "nameRu": "Чарльз Фрэнсис Адамс-старший",
+            "descFr": "politicien américain",
+            "modified": "2025-11-17T06:37:04.179Z",
+            "nameJa": "チャールズ・フランシス・アダムズ",
+            "descRu": "американский политик",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1dd910d36ba94670a881b73dd043e035.webp",
+            "nameAr": "تشارلز فرانسيس آدمز، الأب",
+            "nameZh": "老查理斯·弗朗西斯·亚当斯",
+            "nameZhhans": "老查理斯·弗朗西斯·亚当斯",
+            "nameEn": "Charles Francis Adams, Sr.",
+            "protectedLevel": 99,
+            "nameKo": "찰스 프랜시스 애덤스 시니어",
+            "descEn": "American historical editor, politician and diplomat from Massachusetts (1807-1886)",
+            "nationality": "United States of America",
+            "relationCount": 10,
+            "descKo": "미국 정치인, 외교관, 작가"
+        },
+        {
+            "birthday": "+1811-08-12T00:00:00Z",
+            "descZhhans": "美国总统约翰·昆西·亚当斯（1811-1812）的女儿",
+            "gender": "female",
+            "nameZhhans": "路易莎·凯瑟琳·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Louisa Catherine Adams",
+            "oid": "Q75766871",
+            "source": "https://www.wikidata.org/wiki/Q75766871",
+            "protectedLevel": 99,
+            "uid": "671e692fad444a418480f15396334fde",
+            "descEn": "daughter of U.S. president John Quincy Adams (1811-1812)",
+            "modified": "2025-11-16T10:00:57.219Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1801-04-12T00:00:00Z",
+            "nativeName": "George Washington Adams",
+            "descZhhans": "美国政治家（1801-1829）",
+            "gender": "male",
+            "nameFr": "George Washington Adams",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q5545922",
+            "source": "https://www.wikidata.org/wiki/Q5545922",
+            "uid": "037781fd08e3468b8d85bed428d7517b",
+            "nameRu": "Джордж Вашингтон Адамс",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:37:05.057Z",
+            "descRu": "американский политик",
+            "nameJa": "ジョージ・ワシントン・アダムズ",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/037781fd08e3468b8d85bed428d7517b.webp",
+            "nameAr": "جورج واشنطن آدامز",
+            "nameZh": "喬治·華盛頓·亞當斯",
+            "nameZhhans": "乔治·华盛顿·亚当斯",
+            "nameEn": "George Washington Adams",
+            "protectedLevel": 99,
+            "nameKo": "조지 워싱턴 애덤스",
+            "descEn": "American politician (1801-1829)",
+            "nationality": "United States of America",
+            "relationCount": 2,
+            "descKo": "미국 정치인"
+        },
+        {
+            "birthday": "+1775-02-12T00:00:00Z",
+            "nativeName": "Louisa Adams",
+            "descZhhans": "1825年至1829年的美国第一夫人",
+            "gender": "female",
+            "nameFr": "Louisa Adams",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q233660",
+            "source": "https://www.wikidata.org/wiki/Q233660",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "uid": "f256593e7b854b2f962d3c1687cc71a0",
+            "nameRu": "Луиза Адамс",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:37:05.920Z",
+            "nameJa": "ルイーザ・アダムズ",
+            "descRu": "супруга президента Джона Куинси Адамса и Первая леди США",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f256593e7b854b2f962d3c1687cc71a0.webp",
+            "nameAr": "لويزا آدامز",
+            "nameZh": "路易莎·亞當斯",
+            "nameZhhans": "路易莎·亚当斯",
+            "nameEn": "Louisa Adams",
+            "protectedLevel": 99,
+            "nameKo": "루이자 애덤스",
+            "descEn": "First Lady of the United States from 1825 to 1829",
+            "nationality": "United States of America",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1707-01-29T00:00:00Z",
+            "descZhhans": "第一夫人阿比盖尔·亚当斯的父亲",
+            "gender": "male",
+            "nameZhhans": "威廉·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96076033",
+            "nameEn": "William Smith",
+            "source": "https://www.wikidata.org/wiki/Q96076033",
+            "protectedLevel": 99,
+            "uid": "ebe69ddb0ee148a8b9e418c7673410c9",
+            "nameRu": "Уильям Смит",
+            "descEn": "father of First Lady Abigail Adams",
+            "modified": "2025-11-16T10:00:59.771Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1721-12-17T00:00:00Z",
+            "descZhhans": "(1721-1775); 第一夫人阿比盖尔·亚当斯的母亲",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·昆西",
+            "nameFr": "Elizabeth Quincy",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Quincy",
+            "oid": "Q84527864",
+            "source": "https://www.wikidata.org/wiki/Q84527864",
+            "protectedLevel": 99,
+            "nameKo": "엘리자베스 퀸시",
+            "uid": "5231dd63cd0b4a52bb057cf11c8375a0",
+            "nameRu": "Элизабет Куинси",
+            "descEn": "(1721-1775); mother of First Lady Abigail Adams",
+            "modified": "2025-11-16T10:01:00.591Z",
+            "relationCount": 7,
+            "descKo": "애비게일 애덤스의 어머니",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1817-07-30T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/92be8f5900b04717b65c6c517f9d2d9e.webp",
+            "nativeName": "Alexander S. Johnson",
+            "descZhhans": "美国法官",
+            "nameAr": "الكسندر إس. جونسون",
+            "gender": "male",
+            "nameZhhans": "亚历山大·S·约翰逊",
+            "nameFr": "Alexander S. Johnson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alexander S. Johnson",
+            "descAr": "قاضي أمريكي",
+            "oid": "Q4720006",
+            "source": "https://www.wikidata.org/wiki/Q4720006",
+            "protectedLevel": 99,
+            "uid": "92be8f5900b04717b65c6c517f9d2d9e",
+            "descEn": "American judge",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:06.738Z",
+            "relationCount": 2,
+            "nameJa": "アレクサンダー・S・ジョンソン"
+        },
+        {
+            "birthday": "+1786-05-29T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0a959eb8952944948fe0e3571aa68d96.webp",
+            "nativeName": "Alexander Bryan Johnson",
+            "descJa": "アメリカ合衆国の哲学者",
+            "descZhhans": "美国哲学家和银行家",
+            "nameAr": "ألكسندر جونسون",
+            "gender": "male",
+            "nameZhhans": "亚历山大·布赖恩·约翰逊",
+            "nameFr": "Alexander Bryan Johnson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alexander Bryan Johnson",
+            "source": "https://www.wikidata.org/wiki/Q4718454",
+            "oid": "Q4718454",
+            "protectedLevel": 99,
+            "uid": "0a959eb8952944948fe0e3571aa68d96",
+            "descEn": "United States philosopher and banker",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:07.520Z",
+            "relationCount": 2,
+            "nameJa": "アレクサンダー・ブライアン・ジョンソン"
+        },
+        {
+            "descZhhans": "( - 1785) 威廉·斯蒂芬斯·史密斯的父亲",
+            "gender": "male",
+            "nameZhhans": "约翰·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Smith",
+            "source": "https://www.wikidata.org/wiki/Q124672144",
+            "oid": "Q124672144",
+            "protectedLevel": 99,
+            "uid": "8091d013a1ec45f9af2d7540ee87e73a",
+            "descEn": "( - 1785) father of William Stephens Smith",
+            "modified": "2025-11-16T10:36:31.600Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1734-00-00T00:00:00Z",
+            "descZhhans": "威廉·斯蒂芬斯·史密斯的母亲",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Smith",
+            "oid": "Q124672216",
+            "source": "https://www.wikidata.org/wiki/Q124672216",
+            "protectedLevel": 99,
+            "uid": "ce7ff462997c4b3aa31e70695f56ac93",
+            "descEn": "(1734-1812) mother of William Stephens Smith",
+            "modified": "2025-11-16T10:01:03.151Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1648-01-01T00:00:00Z",
+            "descZhhans": "(1648-1722)",
+            "gender": "female",
+            "nameZhhans": "玛丽·加德纳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Gardner",
+            "oid": "Q75766862",
+            "source": "https://www.wikidata.org/wiki/Q75766862",
+            "protectedLevel": 99,
+            "uid": "3edf77f8c0de49d19ffc9c4546f2ebf5",
+            "nameRu": "Мэри Гарднер",
+            "descEn": "(1648-1722)",
+            "modified": "2025-11-16T10:01:03.991Z",
+            "relationCount": 10,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1717-06-29T00:00:00Z",
+            "descZhhans": "1717年6月29日 - 1769年6月25日",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·坎宁安",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Cunningham",
+            "oid": "Q116856249",
+            "source": "https://www.wikidata.org/wiki/Q116856249",
+            "protectedLevel": 99,
+            "uid": "275c7290dbd542a3b4424ad4832eaeec",
+            "descEn": "29 Jun 1717 - 25 Jun 1769",
+            "modified": "2025-11-16T10:01:04.872Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1644-01-26T00:00:00Z",
+            "descZhhans": "美国殖民地医生",
+            "gender": "male",
+            "nameZhhans": "托马斯·博伊尔斯顿",
+            "nameFr": "Thomas Boylston",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Boylston",
+            "source": "https://www.wikidata.org/wiki/Q7787803",
+            "oid": "Q7787803",
+            "protectedLevel": 99,
+            "uid": "7b6c1650ada04a2593143b77d3f93e91",
+            "nameRu": "Томас Бойлстон",
+            "descEn": "American colonist doctor",
+            "modified": "2025-11-16T10:01:05.631Z",
+            "relationCount": 10,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "安白的女儿和苏珊娜·博伊尔斯顿的姐妹，与美国历史上的开国人物有关联。",
+            "gender": "female",
+            "nameZhhans": "安妮·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Adams",
+            "source": "https://www.wikidata.org/wiki/Q118153840",
+            "oid": "Q118153840",
+            "protectedLevel": 99,
+            "uid": "cbd6cd4f88674a7ca39e889e7adda3a0",
+            "descEn": "Daughter of Ann White and sister of Susanna Boylston, related to founding U.S. historical figures.",
+            "modified": "2025-11-27T11:16:22.467Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1749-01-01T00:00:00Z",
+            "descZhhans": "1749-1823",
+            "gender": "female",
+            "nameZhhans": "玛丽·克罗斯比",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96078289",
+            "nameEn": "Mary Crosby",
+            "source": "https://www.wikidata.org/wiki/Q96078289",
+            "protectedLevel": 99,
+            "uid": "d1ce1e46c3a842e19c0c317fc2a5da7e",
+            "descEn": "(1749-1823)",
+            "modified": "2025-11-16T10:01:06.391Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1747-05-25T00:00:00Z",
+            "descZhhans": "1747-",
+            "gender": "female",
+            "nameZhhans": "感恩白",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thankful White",
+            "oid": "Q96078292",
+            "source": "https://www.wikidata.org/wiki/Q96078292",
+            "protectedLevel": 99,
+            "uid": "f0088f2b21cd4299b465205d1c9678db",
+            "descEn": "1747-",
+            "modified": "2025-11-16T10:01:07.259Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1657-00-00T00:00:00Z",
+            "descZhhans": "1657年1月5日 - 1701年11月4日之后",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·考斯韦尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susanna Cogswell",
+            "source": "https://www.wikidata.org/wiki/Q96197582",
+            "oid": "Q96197582",
+            "protectedLevel": 99,
+            "uid": "f0535a49352c413591000207be709776",
+            "nameRu": "Сюзанна Когсвелл",
+            "descEn": "(5 Jan 1657 - after 4 Nov 1701)",
+            "modified": "2025-11-16T10:01:08.012Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1646-00-00T00:00:00Z",
+            "descZhhans": "(1656-1723)",
+            "gender": "male",
+            "nameZhhans": "本杰明·怀特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin White",
+            "source": "https://www.wikidata.org/wiki/Q96197580",
+            "oid": "Q96197580",
+            "protectedLevel": 99,
+            "uid": "a7a20edcf61043a2a17502effe9a917b",
+            "nameRu": "Бенджамин Уайт",
+            "descEn": "(1656-1723)",
+            "modified": "2025-11-16T10:01:08.951Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "威廉·斯蒂芬斯·史密斯的商人和父亲",
+            "gender": "male",
+            "nameZhhans": "约翰·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Smith",
+            "source": "https://www.wikidata.org/wiki/Q124439773",
+            "oid": "Q124439773",
+            "protectedLevel": 99,
+            "uid": "cb1478d84e3c4027a136e379ad92089f",
+            "descEn": "merchant and father of William Stephens Smith",
+            "modified": "2025-11-16T10:36:32.501Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1667-01-01T00:00:00Z",
+            "descZhhans": "(1667-1730)",
+            "gender": "male",
+            "nameZhhans": "威廉·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Smith",
+            "source": "https://www.wikidata.org/wiki/Q75766850",
+            "oid": "Q75766850",
+            "protectedLevel": 99,
+            "uid": "6efa46954bed4ec4b4f9e8d1bc0e5367",
+            "nameRu": "Уильям Смит",
+            "descEn": "(1667-1730)",
+            "modified": "2025-11-16T10:01:09.746Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "著名美国历史人物的后裔，与阿比盖尔·亚当斯及亚当斯总统家族有关联。",
+            "gender": "female",
+            "nameZhhans": "莉迪亚·范·埃蒙斯 爱尔兰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lydia [Van Emmons] Ireland",
+            "source": "https://www.wikidata.org/wiki/Q124364365",
+            "oid": "Q124364365",
+            "protectedLevel": 99,
+            "uid": "408658ddb99a4bcf84879eef4a9db9f5",
+            "descEn": "Descendant of prominent American historical figures, connected to Abigail Adams and the Adams presidential family.",
+            "modified": "2025-11-27T11:16:23.236Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1740-04-17T00:00:00Z",
+            "descZhhans": "第一夫人阿比盖尔·亚当斯（1740-1811）的妹妹",
+            "gender": "female",
+            "nameZhhans": "玛丽·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Smith",
+            "oid": "Q87837422",
+            "source": "https://www.wikidata.org/wiki/Q87837422",
+            "protectedLevel": 99,
+            "uid": "8111036297414d5ebf60fd314b5f82db",
+            "descEn": "sister of First Lady Abigail Adams (1740-1811)",
+            "modified": "2025-11-16T10:01:10.791Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1679-08-07T00:00:00Z",
+            "descZhhans": "1679年8月7日 - 1760年",
+            "gender": "female",
+            "nameZhhans": "阿比盖尔·福尔",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96199868",
+            "nameEn": "Abigail Fowle",
+            "source": "https://www.wikidata.org/wiki/Q96199868",
+            "protectedLevel": 99,
+            "uid": "d59d18a43c9e4bd2bcbb62264b92fbb7",
+            "nameRu": "Эбигейл Фаул",
+            "descEn": "7 Aug 1679 - 1760",
+            "modified": "2025-11-16T10:01:11.878Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1750-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/eab68f7db1534b47bd7fa4fb6aaaaa16.webp",
+            "descZhhans": "1750年5月8日 - 1815年4月9日",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·史密斯·肖·皮博迪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Smith Shaw Peabody",
+            "oid": "Q94490282",
+            "source": "https://www.wikidata.org/wiki/Q94490282",
+            "protectedLevel": 99,
+            "uid": "eab68f7db1534b47bd7fa4fb6aaaaa16",
+            "descEn": "8 May 1750 - 9 Apr 1815",
+            "modified": "2025-11-17T06:37:08.279Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1689-07-21T00:00:00Z",
+            "nativeName": "John Quincy",
+            "descZhhans": "美国士兵和政治家",
+            "gender": "male",
+            "nameFr": "John Quincy",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "oid": "Q6253686",
+            "source": "https://www.wikidata.org/wiki/Q6253686",
+            "uid": "b66a4201c0494bf6bb376f69a7c24b32",
+            "nameRu": "Джон Куинси",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-16T10:01:13.617Z",
+            "nameJa": "ジョン・クインシー",
+            "descRu": "американский колониальный политик",
+            "nameAr": "جون كوينسي",
+            "nameZh": "约翰·昆西",
+            "nameZhhans": "约翰·昆西",
+            "nameEn": "John Quincy",
+            "protectedLevel": 99,
+            "nameKo": "존 퀸시",
+            "descEn": "American soldier and politician",
+            "nationality": "United States of America",
+            "relationCount": 4,
+            "descKo": "미국 군인, 정치인",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1695-01-01T00:00:00Z",
+            "descZhhans": "1695-",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·诺顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Norton",
+            "source": "https://www.wikidata.org/wiki/Q96077370",
+            "oid": "Q96077370",
+            "protectedLevel": 99,
+            "nameKo": "엘리자베스 노턴",
+            "uid": "ba43131e42c8490a801d7b1b05afb81e",
+            "nameRu": "Элизабет Нортон",
+            "descEn": "1695-",
+            "modified": "2025-11-16T10:01:14.436Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1828-12-02T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/96075f7da03b4ade98240194215e02c6.webp",
+            "nativeName": "Mary Louisa Adams",
+            "descZhhans": "美国总统约翰·昆西·亚当斯的孙女",
+            "gender": "female",
+            "nameZhhans": "玛丽·路易莎·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Louisa Adams",
+            "oid": "Q100152618",
+            "source": "https://www.wikidata.org/wiki/Q100152618",
+            "protectedLevel": 99,
+            "uid": "96075f7da03b4ade98240194215e02c6",
+            "nameRu": "Мэри Луиза Адамс",
+            "descEn": "granddaughter of U.S. president John Quincy Adams",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:09.079Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1830-09-10T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f1fc1dd07ce6408a922f59380cbe71f0.webp",
+            "descZhhans": "美国总统约翰·昆西亚当斯的孙女",
+            "gender": "female",
+            "nameZhhans": "乔治安娜·弗朗西丝·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Georgianna Frances Adams",
+            "source": "https://www.wikidata.org/wiki/Q100152676",
+            "oid": "Q100152676",
+            "protectedLevel": 99,
+            "uid": "f1fc1dd07ce6408a922f59380cbe71f0",
+            "nameRu": "Джорджианна Фрэнсис Адамс",
+            "descEn": "granddaughter of U.S. president John Quincy Adams",
+            "modified": "2025-11-17T06:37:09.846Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1806-00-00T00:00:00Z",
+            "descZhhans": "（死于1870年）",
+            "gender": "female",
+            "nameZhhans": "玛丽·凯瑟琳·海伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Catherine Hellen",
+            "oid": "Q75766873",
+            "source": "https://www.wikidata.org/wiki/Q75766873",
+            "protectedLevel": 99,
+            "uid": "e2d9f8b901114292a27e964f35e42cc5",
+            "nameRu": "Мэри Кэтрин Хеллен",
+            "descEn": "(died 1870)",
+            "modified": "2025-11-16T10:01:16.791Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1841-00-00T00:00:00Z",
+            "descZhhans": "美国第六任总统约翰·昆西·亚当斯（1841-1846）的孙子",
+            "gender": "male",
+            "nameZhhans": "亚瑟·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q105149477",
+            "nameEn": "Arthur Adams",
+            "source": "https://www.wikidata.org/wiki/Q105149477",
+            "protectedLevel": 99,
+            "uid": "9a04d548f108404dbf646642543aa8bc",
+            "nameRu": "Артур Адамс",
+            "descEn": "grandson of U.S. president John Quincy Adams (1841-1846)",
+            "modified": "2025-11-16T10:01:17.564Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1838-02-16T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9e71edadb739439ebfe2456cc471ea11.webp",
+            "nativeName": "Henry Brooks Adams",
+            "nameAr": "هنري بروكس آدمز",
+            "descZhhans": "美国记者、历史学家、学者、小说家（1838-1918）",
+            "gender": "male",
+            "nameZh": "亨利·亞當斯",
+            "nameZhhans": "亨利·亚当斯",
+            "nameFr": "Henry Adams",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Henry Brooks Adams",
+            "oid": "Q458390",
+            "source": "https://www.wikidata.org/wiki/Q458390",
+            "protectedLevel": 99,
+            "nameKo": "헨리 애덤스",
+            "uid": "9e71edadb739439ebfe2456cc471ea11",
+            "nameRu": "Генри Брукс Адамс",
+            "descEn": "American journalist, historian, academic, novelist (1838-1918)",
+            "nationality": "United States of America",
+            "descFr": "historien américain",
+            "modified": "2025-11-17T06:37:10.592Z",
+            "relationCount": 3,
+            "nameJa": "ヘンリー・アダムズ"
+        },
+        {
+            "birthday": "+1845-00-00T00:00:00Z",
+            "nativeName": "Mary Gardner Adams Quincy",
+            "descZhhans": "美国总统约翰·昆西·亚当斯（1845-1928）的孙女",
+            "gender": "female",
+            "nameZhhans": "玛丽·加德纳·亚当斯·昆西",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Gardner Adams Quincy",
+            "oid": "Q105149750",
+            "source": "https://www.wikidata.org/wiki/Q105149750",
+            "protectedLevel": 99,
+            "uid": "6d5ef518908d486a92905fca2af7397b",
+            "nameRu": "Мэри Гарднер Адамс Куинси",
+            "descEn": "granddaughter of U.S. president John Quincy Adams (1845-1928)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:01:19.111Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1835-05-27T00:00:00Z",
+            "nativeName": "Charles Francis Adams Jr.",
+            "descZhhans": "美国作家和历史学家（1835-1915）",
+            "gender": "male",
+            "nameFr": "Charles Francis Adams, Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q1064413",
+            "oid": "Q1064413",
+            "uid": "86bd5000778c49219168d259499f0115",
+            "nameRu": "Чарльз Фрэнсис Адамс-младший",
+            "descFr": "général américain",
+            "modified": "2025-11-17T06:37:11.362Z",
+            "descRu": "Американский писатель и историк (1835-1915)",
+            "nameJa": "チャールズ・フランシス・アダムズ (2世)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/86bd5000778c49219168d259499f0115.webp",
+            "nameAr": "تشارلز فرانسيس آدمز، الابن",
+            "nameZhhans": "查尔斯·弗朗西斯·亚当斯 Jr.",
+            "nameEn": "Charles Francis Adams Jr.",
+            "protectedLevel": 99,
+            "nameKo": "찰스 프랜시스 애덤스 주니어",
+            "descEn": "American author and historian (1835–1915)",
+            "nationality": "United States of America",
+            "relationCount": 4,
+            "descKo": "미국 작가, 역사학자"
+        },
+        {
+            "birthday": "+1833-09-22T00:00:00Z",
+            "nativeName": "John Quincy Adams II",
+            "descZhhans": "美国政治家（1833-1894）",
+            "gender": "male",
+            "nameFr": "John Quincy Adams II",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q6253695",
+            "descAr": "سياسي من الولايات المتحدة",
+            "source": "https://www.wikidata.org/wiki/Q6253695",
+            "uid": "2ad93399ada04b72b0d4ab0c423091bd",
+            "nameRu": "Джон Куинси Адамс II",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:37:12.226Z",
+            "nameJa": "ジョン・クィンシー・アダムズ2世",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2ad93399ada04b72b0d4ab0c423091bd.webp",
+            "nameAr": "جون كوينسي آدامز الثاني",
+            "nameZhhans": "约翰·昆西·亚当斯二世",
+            "nameEn": "John Quincy Adams II",
+            "protectedLevel": 99,
+            "nameKo": "존 퀸시 애덤스 2세",
+            "descEn": "American politician (1833-1894)",
+            "nationality": "United States of America",
+            "relationCount": 6,
+            "descKo": "미국 정치인"
+        },
+        {
+            "birthday": "+1831-08-13T00:00:00Z",
+            "descZhhans": "美国总统约翰·昆西亚当斯（1831-1870）的孙女",
+            "gender": "female",
+            "nameZhhans": "路易莎·凯瑟琳·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Louisa Catherine Adams",
+            "source": "https://www.wikidata.org/wiki/Q105107087",
+            "oid": "Q105107087",
+            "protectedLevel": 99,
+            "uid": "94cda2f1da324c4d907baf26d59417bc",
+            "nameRu": "Луиза Кэтрин Адамс",
+            "descEn": "granddaughter of U.S. president John Quincy Adams (1831-1870)",
+            "modified": "2025-11-16T10:01:21.637Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1848-06-24T00:00:00Z",
+            "nativeName": "Brooks Adams",
+            "descZhhans": "美国政治作家（1848-1927）",
+            "gender": "male",
+            "nameFr": "Brooks Adams",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "مؤرخ امريكي",
+            "oid": "Q929695",
+            "source": "https://www.wikidata.org/wiki/Q929695",
+            "uid": "4fcf56dee5dc4913981831f56b28c32c",
+            "nameRu": "Брукс Адамс",
+            "descFr": "géopolitologue, historien, auteur, professeur et écrivain",
+            "modified": "2025-11-17T06:37:13.099Z",
+            "nameJa": "ブルックス・アダムズ",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4fcf56dee5dc4913981831f56b28c32c.webp",
+            "nameAr": "بروكس آدامز",
+            "nameZh": "布鲁克斯·亚当斯",
+            "nameZhhans": "布鲁克斯·亚当斯",
+            "nameEn": "Brooks Adams",
+            "protectedLevel": 99,
+            "nameKo": "브룩스 애덤스",
+            "descEn": "American political writer (1848-1927)",
+            "nationality": "United States of America",
+            "relationCount": 2,
+            "descKo": "미국 작가"
+        },
+        {
+            "birthday": "+1808-04-25T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/aa95481c16eb4eaea04182214896b207.webp",
+            "descZhhans": "(1808-1889)",
+            "gender": "female",
+            "nameZhhans": "阿比盖尔·布朗·布鲁克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abigail Brown Brooks",
+            "oid": "Q75766874",
+            "source": "https://www.wikidata.org/wiki/Q75766874",
+            "protectedLevel": 99,
+            "nameKo": "애비게일 브라운 브룩스",
+            "uid": "aa95481c16eb4eaea04182214896b207",
+            "nameRu": "Эбигейл Браун Брукс",
+            "descEn": "(1808-1889)",
+            "modified": "2025-11-17T06:37:13.966Z",
+            "relationCount": 10
+        },
+        {
+            "birthday": "+1757-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a627b07d56b242c19620bf9dc5e3706e.webp",
+            "descZhhans": "(1757-1811)",
+            "gender": "female",
+            "nameZhhans": "凯瑟琳 娜斯",
+            "nameFr": "Catherine Nuth",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Catherine Nuth",
+            "oid": "Q88801551",
+            "source": "https://www.wikidata.org/wiki/Q88801551",
+            "protectedLevel": 99,
+            "uid": "a627b07d56b242c19620bf9dc5e3706e",
+            "nameRu": "Кэтрин Нут",
+            "descEn": "(1757-1811)",
+            "modified": "2025-11-17T06:37:14.838Z",
+            "relationCount": 8
+        },
+        {
+            "birthday": "+1742-06-25T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/afb527f094f54d62ba69bf4672e0e5a9.webp",
+            "descZhhans": "约翰逊，约书亚（1742–1802），商人",
+            "nameAr": "جوشوا جونسون",
+            "gender": "male",
+            "nameZhhans": "约书亚·约翰逊",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q19325890",
+            "nameEn": "Joshua Johnson",
+            "source": "https://www.wikidata.org/wiki/Q19325890",
+            "protectedLevel": 99,
+            "uid": "afb527f094f54d62ba69bf4672e0e5a9",
+            "nameRu": "Джошуа Джонсон",
+            "descEn": "Johnson, Joshua (1742–1802), merchant",
+            "modified": "2025-11-17T06:37:15.682Z",
+            "relationCount": 10
+        },
+        {
+            "birthday": "+1702-06-13T00:00:00Z",
+            "descZhhans": "1702年6月13日 - 1796年2月3日",
+            "gender": "female",
+            "nameZhhans": "贝西亚·亨特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Bethia Hunt",
+            "source": "https://www.wikidata.org/wiki/Q113342233",
+            "oid": "Q113342233",
+            "protectedLevel": 99,
+            "uid": "7b36dcff247147aca98d76f14a460305",
+            "descEn": "13 Jun 1702 - 3 Feb 1796",
+            "modified": "2025-11-16T10:01:25.616Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1637-06-22T00:00:00Z",
+            "nativeName": "Ruth Alden",
+            "descZhhans": "（1637-1674）",
+            "gender": "female",
+            "nameZhhans": "鲁思·奥尔登",
+            "nameFr": "Ruth Alden",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ruth Alden",
+            "oid": "Q47087538",
+            "source": "https://www.wikidata.org/wiki/Q47087538",
+            "protectedLevel": 99,
+            "uid": "d49b4e9c40764bbe9468ad32d90f05fa",
+            "nameRu": "Рут Олден",
+            "descEn": "(1637-1674)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:01:26.422Z",
+            "relationCount": 9,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "一位具有重要家庭关系且以其血统和血脉而著名的殖民地美国人物，曾与多位美国著名总统有密切联系。",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Adams",
+            "source": "https://www.wikidata.org/wiki/Q100944941",
+            "oid": "Q100944941",
+            "protectedLevel": 99,
+            "uid": "15beeb5599c743d6bfe863a11e19e58a",
+            "descEn": "A colonial American figure with significant familial ties to prominent U.S. presidents, notable for his heritage and lineage.",
+            "modified": "2025-11-27T11:16:24.115Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1630-00-00T00:00:00Z",
+            "descZhhans": "(1630-1716)",
+            "gender": "male",
+            "nameZhhans": "约翰·贝斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96197561",
+            "nameEn": "John Bass",
+            "source": "https://www.wikidata.org/wiki/Q96197561",
+            "protectedLevel": 99,
+            "uid": "f5599cb2fe2a41b69cbeb9aad33ad03c",
+            "nameRu": "Джон Басс",
+            "descEn": "(1630-1716)",
+            "modified": "2025-11-16T10:01:27.311Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1704-1769",
+            "gender": "male",
+            "nameZhhans": "以百年泽·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ebenezer Adams",
+            "source": "https://www.wikidata.org/wiki/Q117845621",
+            "oid": "Q117845621",
+            "protectedLevel": 99,
+            "uid": "8afb93321d0e4ed2bceebb0433a9b737",
+            "descEn": "1704-1769",
+            "modified": "2025-11-16T10:36:33.301Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1634-01-01T00:00:00Z",
+            "descZhhans": "(1634-1692)",
+            "gender": "female",
+            "nameZhhans": "阿比盖尔·巴克斯特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abigail Baxter",
+            "oid": "Q96197558",
+            "source": "https://www.wikidata.org/wiki/Q96197558",
+            "protectedLevel": 99,
+            "uid": "225f24cb8b074256a4edf48cb12ecc39",
+            "nameRu": "Эбигейл Бакстер",
+            "descEn": "(1634-1692)",
+            "modified": "2025-11-16T10:01:28.172Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1626-01-01T00:00:00Z",
+            "descZhhans": "（1626-1694）",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·亚当斯",
+            "nameFr": "Joseph Adams",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Adams Sr.",
+            "oid": "Q83802966",
+            "source": "https://www.wikidata.org/wiki/Q83802966",
+            "protectedLevel": 99,
+            "uid": "e270a434b54e4feeab7f1309f8fe9c01",
+            "nameRu": "Джозеф Адамс",
+            "descEn": "(1626-1694)",
+            "modified": "2025-11-16T10:01:29.011Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1658-11-26T00:00:00Z",
+            "descZhhans": "(1658-1724)",
+            "gender": "male",
+            "nameZhhans": "约翰·贝斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Bass",
+            "source": "https://www.wikidata.org/wiki/Q108185882",
+            "oid": "Q108185882",
+            "protectedLevel": 99,
+            "uid": "b6225b6fb3644f65891bde85d313634c",
+            "descEn": "(1658-1724)",
+            "modified": "2025-11-28T20:10:33.619Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1672-03-29T00:00:00Z",
+            "descZhhans": "1672-1751",
+            "gender": "female",
+            "nameZhhans": "莎拉·巴斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96203428",
+            "nameEn": "Sarah Bass",
+            "source": "https://www.wikidata.org/wiki/Q96203428",
+            "protectedLevel": 99,
+            "uid": "6583c4b1d5ee430a81b8b17de6b0ea0d",
+            "descEn": "(1672-1751)",
+            "modified": "2025-11-28T20:10:34.541Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1660-03-25T00:00:00Z",
+            "descZhhans": "（1660-1751）",
+            "gender": "male",
+            "nameZhhans": "德高·塞缪尔·巴斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Deacon Samuel Bass",
+            "oid": "Q104413681",
+            "source": "https://www.wikidata.org/wiki/Q104413681",
+            "protectedLevel": 99,
+            "uid": "ed5995226d6a4fd4b9bef2670c7e4b4e",
+            "descEn": "(1660-1751)",
+            "modified": "2025-11-16T10:01:30.699Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1599-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c606eece7b9d4d82ae4e39fe26531865.webp",
+            "nativeName": "John Alden",
+            "descZhhans": "五月花号乘客和新世界殖民者（1599-1687）",
+            "gender": "male",
+            "nameZh": "約翰·奧爾登",
+            "nameZhhans": "约翰·奥尔登",
+            "nameFr": "John Alden",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Alden",
+            "oid": "Q6218491",
+            "source": "https://www.wikidata.org/wiki/Q6218491",
+            "protectedLevel": 99,
+            "uid": "c606eece7b9d4d82ae4e39fe26531865",
+            "nameRu": "Джон Олден",
+            "descEn": "Mayflower passenger and New World colonist (1599-1687)",
+            "nationality": "Kingdom of England",
+            "descFr": "passager du Mayflower",
+            "modified": "2025-11-29T00:59:56.380Z",
+            "relationCount": 9,
+            "nameJa": "ジョン・オールデン"
+        },
+        {
+            "descZhhans": "(1669 - 1725)",
+            "gender": "female",
+            "nameZhhans": "玛丽·斯皮尔",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q98407542",
+            "nameEn": "Mary Spear",
+            "source": "https://www.wikidata.org/wiki/Q98407542",
+            "protectedLevel": 99,
+            "uid": "d197a405582c489790a49d381746decc",
+            "descEn": "(1669 - 1725)",
+            "modified": "2025-11-28T20:17:19.222Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "(1665年12月5日 - 1733年11月22日)",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·贝斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q100433224",
+            "nameEn": "Joseph Bass",
+            "source": "https://www.wikidata.org/wiki/Q100433224",
+            "protectedLevel": 99,
+            "uid": "41324b12eae0497f87d842f845a57568",
+            "descEn": "(5 Dec 1665 - 22 Nov 1733)",
+            "modified": "2025-11-16T10:36:34.297Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1601年至1693年",
+            "gender": "female",
+            "nameZhhans": "安妮·萨维尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Savell",
+            "oid": "Q96197563",
+            "source": "https://www.wikidata.org/wiki/Q96197563",
+            "protectedLevel": 99,
+            "uid": "324bb292ebd44bd593e87de5e5cf9111",
+            "nameRu": "Энн Сэвелл",
+            "descEn": "(1601-1693)",
+            "modified": "2025-11-28T20:17:20.026Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1739-11-05T00:00:00Z",
+            "descZhhans": "马萨诸塞州卢嫩堡的部长，1739年至1801年",
+            "gender": "male",
+            "nameZhhans": "扎布迪尔·亚当斯",
+            "nameFr": "Zabdiel Adams",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q8063461",
+            "nameEn": "Zabdiel Adams",
+            "source": "https://www.wikidata.org/wiki/Q8063461",
+            "protectedLevel": 99,
+            "uid": "d78f73cf749f4fcba8e654a42aee14d0",
+            "descEn": "minister of Lunenburg, Massachusetts, United States (1739-1801)",
+            "modified": "2025-11-28T20:10:36.274Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1661-12-20T00:00:00Z",
+            "descZhhans": "1661年12月20日 - 1702年11月2日",
+            "gender": "male",
+            "nameZhhans": "约翰·亚当斯上尉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Capt. John Adams",
+            "oid": "Q114783958",
+            "source": "https://www.wikidata.org/wiki/Q114783958",
+            "protectedLevel": 99,
+            "uid": "d36f9dcc344c42b5b07f63e2a631ad57",
+            "descEn": "20 Dec 1661 - 2 Nov 1702",
+            "modified": "2025-11-16T10:01:35.792Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1583-01-01T00:00:00Z",
+            "descZhhans": "马萨诸塞州殖民者",
+            "nameAr": "هنري آدامز",
+            "gender": "male",
+            "nameZhhans": "亨利·亚当斯",
+            "nameFr": "Henry Adams",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q5717096",
+            "nameEn": "Henry Adams",
+            "source": "https://www.wikidata.org/wiki/Q5717096",
+            "protectedLevel": 99,
+            "uid": "7d3a5b36613648b09642490f55d6ee79",
+            "nameRu": "Генри Адамс",
+            "descEn": "Massachusetts colonist",
+            "descFr": "premier colon du Massachusetts",
+            "modified": "2025-11-16T10:01:36.591Z",
+            "relationCount": 11,
+            "nameJa": "ヘンリー・アダムズ",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1633-01-01T00:00:00Z",
+            "descZhhans": "1633年",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·霍克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susanna Hawkes",
+            "source": "https://www.wikidata.org/wiki/Q96197596",
+            "oid": "Q96197596",
+            "protectedLevel": 99,
+            "uid": "699468b6aeb944bebf6cc584edbd93e9",
+            "nameRu": "Сюзанна Хоукс",
+            "descEn": "1633-",
+            "modified": "2025-11-28T20:10:37.210Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1688-08-27T00:00:00Z",
+            "descZhhans": "(1688-1749)",
+            "gender": "female",
+            "nameZhhans": "玛丽·鲁格尔斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q98400089",
+            "nameEn": "Mary Ruggles",
+            "source": "https://www.wikidata.org/wiki/Q98400089",
+            "protectedLevel": 99,
+            "uid": "1cc067e720e04d99ab3beb9f82c5a842",
+            "descEn": "(1688-1749)",
+            "modified": "2025-11-16T10:01:37.371Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1696-01-08T00:00:00Z",
+            "descZhhans": "1696年1月8日 - 1769年8月5日",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·费尔菲尔德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Fairfield",
+            "oid": "Q114246628",
+            "source": "https://www.wikidata.org/wiki/Q114246628",
+            "protectedLevel": 99,
+            "uid": "ae9b89185aa54d50837c31bd683198c6",
+            "descEn": "8 Jan 1696 - 5 Aug 1769",
+            "modified": "2025-11-16T10:01:38.133Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1651-02-07T00:00:00Z",
+            "descZhhans": "(1650-1690)",
+            "gender": "male",
+            "nameZhhans": "丹尼尔·昆西",
+            "nameFr": "Daniel Quincy",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q84527865",
+            "nameEn": "Daniel Quincy",
+            "source": "https://www.wikidata.org/wiki/Q84527865",
+            "protectedLevel": 99,
+            "uid": "32b6a355172f45b59ceea68f2a9b0457",
+            "nameRu": "Даниэль Куинси",
+            "descEn": "(1650-1690)",
+            "modified": "2025-11-28T20:10:38.082Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1651-00-00T00:00:00Z",
+            "descZhhans": "新英格兰的部长（1651–1716）",
+            "gender": "male",
+            "nameZhhans": "约翰·诺顿",
+            "nameFr": "John Norton",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Norton",
+            "oid": "Q19325599",
+            "source": "https://www.wikidata.org/wiki/Q19325599",
+            "protectedLevel": 99,
+            "nameKo": "존 노턴",
+            "uid": "e807e32469124cda8c066cb24fc32040",
+            "nameRu": "Джон Нортон",
+            "descEn": "Minister in New England (1651–1716)",
+            "modified": "2025-11-28T20:10:38.913Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1719-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/47848fb9a43c447c8bcb77571abd8b8a.webp",
+            "descZhhans": "美国殖民时期商人（1719-1787）",
+            "gender": "male",
+            "nameZhhans": "艾萨克·史密斯，Sr.",
+            "nameFr": "Isaac Smith, Sr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isaac Smith, Sr.",
+            "source": "https://www.wikidata.org/wiki/Q60872106",
+            "oid": "Q60872106",
+            "protectedLevel": 99,
+            "uid": "47848fb9a43c447c8bcb77571abd8b8a",
+            "descEn": "American colonial merchant (1719-1787)",
+            "modified": "2025-11-17T06:38:19.318Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1645-00-00T00:00:00Z",
+            "descZhhans": "逝于1690年",
+            "gender": "male",
+            "nameZhhans": "托马斯·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Smith",
+            "source": "https://www.wikidata.org/wiki/Q75766852",
+            "oid": "Q75766852",
+            "protectedLevel": 99,
+            "uid": "3548596b140944c782cb2672c33d1718",
+            "nameRu": "Томас Смит",
+            "descEn": "(died 1690)",
+            "modified": "2025-11-16T10:05:25.971Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1700-00-00T00:00:00Z",
+            "descZhhans": "1651年9月22日 - 1734年10月7日",
+            "gender": "female",
+            "nameZhhans": "贝里亚·福尔",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q117450499",
+            "nameEn": "Beriah Fowle",
+            "source": "https://www.wikidata.org/wiki/Q117450499",
+            "protectedLevel": 99,
+            "uid": "e3b85b055386430494b32262c6ff3987",
+            "nameRu": "Берия Фаул",
+            "descEn": "22 Sep 1651 - 7 Oct 1734",
+            "modified": "2025-11-16T10:01:41.191Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1680-03-06T00:00:00Z",
+            "nativeName": "Zabdiel Boylston",
+            "descZhhans": "美国医生及美国第一位天花疫苗接种者（1679-1766）",
+            "gender": "male",
+            "nameZh": "扎布迪埃爾·博伊爾斯頓",
+            "nameZhhans": "扎伯迪尔·博伊尔斯顿",
+            "nameFr": "Zabdiel Boylston",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zabdiel Boylston",
+            "descAr": "طبيب أمريكي",
+            "oid": "Q8063463",
+            "source": "https://www.wikidata.org/wiki/Q8063463",
+            "protectedLevel": 99,
+            "uid": "adbb17f9f9e24875af71ceacdbb2b62c",
+            "descEn": "American physician and the first inoculator for smallpox in the United States (1679-1766)",
+            "nationality": "United States of America",
+            "descFr": "médecin américain",
+            "modified": "2025-11-16T10:01:42.802Z",
+            "relationCount": 3,
+            "nameJa": "ザブディール・ボイルストン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1685-09-15T00:00:00Z",
+            "descZhhans": "1685年9月15日 - 1762年9月7日",
+            "gender": "female",
+            "nameZhhans": "丽贝卡·艾博特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Rebecca Abbott",
+            "source": "https://www.wikidata.org/wiki/Q112809516",
+            "oid": "Q112809516",
+            "protectedLevel": 99,
+            "uid": "760db5a6fa9f4c1eb355140c1e59caca",
+            "descEn": "15 Sep 1685 - 7 Sep 1762",
+            "modified": "2025-11-28T20:10:39.837Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1691-01-01T00:00:00Z",
+            "descZhhans": "(1691-1739)",
+            "gender": "male",
+            "nameZhhans": "托马斯·博伊尔斯顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Boylston",
+            "source": "https://www.wikidata.org/wiki/Q96085384",
+            "oid": "Q96085384",
+            "protectedLevel": 99,
+            "uid": "e6d83693b4d2476eb2c4b7be9a5d1e6f",
+            "descEn": "(1691-1739)",
+            "modified": "2025-11-28T20:10:40.733Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "去世于1704年",
+            "gender": "female",
+            "nameZhhans": "莎拉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah (?)",
+            "oid": "Q75766866",
+            "source": "https://www.wikidata.org/wiki/Q75766866",
+            "protectedLevel": 99,
+            "uid": "d47c5ea4f2a14ab38899684fe7f48ad5",
+            "nameRu": "Сара",
+            "descEn": "(died 1704)",
+            "modified": "2025-11-28T20:17:20.938Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1843-02-23T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7a6b2b53c5da48179f78461f2a330f9f.webp",
+            "descZhhans": "（1843-1935）",
+            "gender": "female",
+            "nameZhhans": "玛丽·奥格登·亚当斯",
+            "nameFr": "Mary Ogden Adams",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Ogden Adams",
+            "oid": "Q104907573",
+            "source": "https://www.wikidata.org/wiki/Q104907573",
+            "protectedLevel": 99,
+            "uid": "7a6b2b53c5da48179f78461f2a330f9f",
+            "descEn": "(1843-1935)",
+            "modified": "2025-11-17T06:38:09.317Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1879-09-16T00:00:00Z",
+            "descZhhans": "(1879-1974)",
+            "gender": "female",
+            "nameZhhans": "艾比盖尔·亚当斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abigail Adams",
+            "oid": "Q94316635",
+            "source": "https://www.wikidata.org/wiki/Q94316635",
+            "protectedLevel": 99,
+            "uid": "9ead9154d42d44d397f35928fb079fa9",
+            "nameRu": "Эбигейл Адамс",
+            "descEn": "(1879-1974)",
+            "modified": "2025-11-16T10:01:46.938Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1781-06-18T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/e06a03efb61b4c7a882bd84ce7789cb1.webp",
+            "descZhhans": "1781年至1850年",
+            "gender": "female",
+            "nameZhhans": "哈丽雅特·约翰逊·博伊德",
+            "nameFr": "Harriet Johnson Boyd",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Harriet Johnson Boyd",
+            "oid": "Q110664700",
+            "source": "https://www.wikidata.org/wiki/Q110664700",
+            "protectedLevel": 99,
+            "uid": "e06a03efb61b4c7a882bd84ce7789cb1",
+            "descEn": "(1781-1850)",
+            "modified": "2025-11-17T06:37:21.325Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1788-04-08T00:00:00Z",
+            "descZhhans": "(1788-1877)",
+            "gender": "female",
+            "nameZhhans": "艾德莱德·约翰逊·赫伦",
+            "nameFr": "Adelaide Johnson Hellen",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Adelaide Johnson Hellen",
+            "oid": "Q110664730",
+            "source": "https://www.wikidata.org/wiki/Q110664730",
+            "protectedLevel": 99,
+            "uid": "4ee2d02cd99c4c5f8574b0fbf37f80a1",
+            "descEn": "(1788-1877)",
+            "modified": "2025-11-16T10:01:50.051Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1776-10-05T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/14b3a5a57fa3455285a4e42a5abaab24.webp",
+            "descZhhans": "1776年-1862年",
+            "gender": "female",
+            "nameZhhans": "卡罗琳·弗吉尼亚·马里兰·约翰逊·弗莱",
+            "nameFr": "Carolina Virginia Marylanda Johnson Frye",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Carolina Virginia Marylanda Johnson Frye",
+            "source": "https://www.wikidata.org/wiki/Q110664662",
+            "oid": "Q110664662",
+            "protectedLevel": 99,
+            "uid": "14b3a5a57fa3455285a4e42a5abaab24",
+            "descEn": "1776-1862",
+            "modified": "2025-11-17T06:38:11.818Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1705-11-02T00:00:00Z",
+            "descZhhans": "约1705年至1770年",
+            "gender": "female",
+            "nameZhhans": "多尔卡斯·塞奇威克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dorcas Sedgwick",
+            "oid": "Q120908069",
+            "source": "https://www.wikidata.org/wiki/Q120908069",
+            "protectedLevel": 99,
+            "uid": "5e9fae113b7f4609920487d6738d5487",
+            "nameRu": "Доркас Седжвик",
+            "descEn": "1705 - abt. 1770",
+            "modified": "2025-11-16T10:05:15.577Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1856-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/06856c6793544ee69592ca57a99bd960.webp",
+            "descZhhans": "（1856-1948）",
+            "gender": "female",
+            "nameZhhans": "路易莎·凯瑟琳·亚当斯·约翰逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Louisa Catherine Adams Johnson",
+            "oid": "Q102412277",
+            "source": "https://www.wikidata.org/wiki/Q102412277",
+            "protectedLevel": 99,
+            "uid": "06856c6793544ee69592ca57a99bd960",
+            "descEn": "(1856-1948)",
+            "modified": "2025-11-17T06:38:14.345Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "5aab951f1317456591aeb4aa0d5df0a7",
+            "target": "32163be705d14765ac86bdd6c594c491",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32163be705d14765ac86bdd6c594c491",
+            "target": "c2aa295653d34608b05841e43d6d6742",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32163be705d14765ac86bdd6c594c491",
+            "target": "50dea1c6a29e411bbae254fa4bf38b42",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e7b9400662c4df687a3e0344a2c57f6",
+            "target": "32163be705d14765ac86bdd6c594c491",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32163be705d14765ac86bdd6c594c491",
+            "target": "29d59a757f794bcb80e24441fa3f45be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32163be705d14765ac86bdd6c594c491",
+            "target": "b2515792a7724e688b1b1a195129e2bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32163be705d14765ac86bdd6c594c491",
+            "target": "fdafa68c7218450c929a958ce2a824f9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32163be705d14765ac86bdd6c594c491",
+            "target": "f5e29900284b487c835db2783e2721f6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5aab951f1317456591aeb4aa0d5df0a7",
+            "target": "d1d2d337c3a643b39fffa491e427c7d7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fcbbecaab0894d01b0dde7ee536fd408",
+            "target": "5aab951f1317456591aeb4aa0d5df0a7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5aab951f1317456591aeb4aa0d5df0a7",
+            "target": "40790645f14844548d13bdcbeb774adf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e6d028d7d74a4cbf986267a908511f28",
+            "target": "5aab951f1317456591aeb4aa0d5df0a7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5aab951f1317456591aeb4aa0d5df0a7",
+            "target": "8e7b9400662c4df687a3e0344a2c57f6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f5e29900284b487c835db2783e2721f6",
+            "target": "c2aa295653d34608b05841e43d6d6742",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c2aa295653d34608b05841e43d6d6742",
+            "target": "9364ffb57d2540a9b94d9730e36de88d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c2aa295653d34608b05841e43d6d6742",
+            "target": "70a18fbb8a7e4127a7e842403dea06e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c2aa295653d34608b05841e43d6d6742",
+            "target": "27def8ff4ab04232b55c066cc0c9f2c7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f5e29900284b487c835db2783e2721f6",
+            "target": "50dea1c6a29e411bbae254fa4bf38b42",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e94a6c2276d14dbdbed4a9618e625c89",
+            "target": "8e7b9400662c4df687a3e0344a2c57f6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e7b9400662c4df687a3e0344a2c57f6",
+            "target": "d1d2d337c3a643b39fffa491e427c7d7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e7b9400662c4df687a3e0344a2c57f6",
+            "target": "40790645f14844548d13bdcbeb774adf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "80e15b6b74f64b7caea36f2498f427d1",
+            "target": "8e7b9400662c4df687a3e0344a2c57f6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e7b9400662c4df687a3e0344a2c57f6",
+            "target": "5aab951f1317456591aeb4aa0d5df0a7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8e7b9400662c4df687a3e0344a2c57f6",
+            "target": "0c0b2f550ead4ab49b3f2e8d5956799f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f5e29900284b487c835db2783e2721f6",
+            "target": "29d59a757f794bcb80e24441fa3f45be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "29d59a757f794bcb80e24441fa3f45be",
+            "target": "687a0cda71d043418977a2b2721c620f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "29d59a757f794bcb80e24441fa3f45be",
+            "target": "362f4a43f61448fa847bb0312c861978",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f5e29900284b487c835db2783e2721f6",
+            "target": "b2515792a7724e688b1b1a195129e2bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2515792a7724e688b1b1a195129e2bc",
+            "target": "5b232d03d5e34671a0e499456cb7baa4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2515792a7724e688b1b1a195129e2bc",
+            "target": "f2f83ba22c5641b4bac8f4b08761ea09",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2515792a7724e688b1b1a195129e2bc",
+            "target": "420ac23049394b46a2ffcc035a67766b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fdafa68c7218450c929a958ce2a824f9",
+            "target": "66c7a53b93bc4d0dbaab4171b014bdbe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fdafa68c7218450c929a958ce2a824f9",
+            "target": "1dd910d36ba94670a881b73dd043e035",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fdafa68c7218450c929a958ce2a824f9",
+            "target": "671e692fad444a418480f15396334fde",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f5e29900284b487c835db2783e2721f6",
+            "target": "fdafa68c7218450c929a958ce2a824f9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fdafa68c7218450c929a958ce2a824f9",
+            "target": "037781fd08e3468b8d85bed428d7517b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fdafa68c7218450c929a958ce2a824f9",
+            "target": "f256593e7b854b2f962d3c1687cc71a0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ebe69ddb0ee148a8b9e418c7673410c9",
+            "target": "f5e29900284b487c835db2783e2721f6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5231dd63cd0b4a52bb057cf11c8375a0",
+            "target": "f5e29900284b487c835db2783e2721f6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f5e29900284b487c835db2783e2721f6",
+            "target": "32163be705d14765ac86bdd6c594c491",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "420ac23049394b46a2ffcc035a67766b",
+            "target": "5b232d03d5e34671a0e499456cb7baa4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "420ac23049394b46a2ffcc035a67766b",
+            "target": "f2f83ba22c5641b4bac8f4b08761ea09",
+            "relation": "CHILD"
+        },
+        {
+            "source": "420ac23049394b46a2ffcc035a67766b",
+            "target": "b2515792a7724e688b1b1a195129e2bc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9364ffb57d2540a9b94d9730e36de88d",
+            "target": "92be8f5900b04717b65c6c517f9d2d9e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "27def8ff4ab04232b55c066cc0c9f2c7",
+            "target": "9364ffb57d2540a9b94d9730e36de88d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9364ffb57d2540a9b94d9730e36de88d",
+            "target": "0a959eb8952944948fe0e3571aa68d96",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "27def8ff4ab04232b55c066cc0c9f2c7",
+            "target": "70a18fbb8a7e4127a7e842403dea06e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8091d013a1ec45f9af2d7540ee87e73a",
+            "target": "27def8ff4ab04232b55c066cc0c9f2c7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ce7ff462997c4b3aa31e70695f56ac93",
+            "target": "27def8ff4ab04232b55c066cc0c9f2c7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "27def8ff4ab04232b55c066cc0c9f2c7",
+            "target": "c2aa295653d34608b05841e43d6d6742",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3edf77f8c0de49d19ffc9c4546f2ebf5",
+            "target": "e94a6c2276d14dbdbed4a9618e625c89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e94a6c2276d14dbdbed4a9618e625c89",
+            "target": "275c7290dbd542a3b4424ad4832eaeec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b6c1650ada04a2593143b77d3f93e91",
+            "target": "e94a6c2276d14dbdbed4a9618e625c89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e94a6c2276d14dbdbed4a9618e625c89",
+            "target": "cbd6cd4f88674a7ca39e889e7adda3a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e94a6c2276d14dbdbed4a9618e625c89",
+            "target": "80e15b6b74f64b7caea36f2498f427d1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d1d2d337c3a643b39fffa491e427c7d7",
+            "target": "d1ce1e46c3a842e19c0c317fc2a5da7e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "40790645f14844548d13bdcbeb774adf",
+            "target": "f0088f2b21cd4299b465205d1c9678db",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f0535a49352c413591000207be709776",
+            "target": "80e15b6b74f64b7caea36f2498f427d1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "80e15b6b74f64b7caea36f2498f427d1",
+            "target": "275c7290dbd542a3b4424ad4832eaeec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "80e15b6b74f64b7caea36f2498f427d1",
+            "target": "cbd6cd4f88674a7ca39e889e7adda3a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7a20edcf61043a2a17502effe9a917b",
+            "target": "80e15b6b74f64b7caea36f2498f427d1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "80e15b6b74f64b7caea36f2498f427d1",
+            "target": "e94a6c2276d14dbdbed4a9618e625c89",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0c0b2f550ead4ab49b3f2e8d5956799f",
+            "target": "8e7b9400662c4df687a3e0344a2c57f6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "362f4a43f61448fa847bb0312c861978",
+            "target": "687a0cda71d043418977a2b2721c620f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb1478d84e3c4027a136e379ad92089f",
+            "target": "362f4a43f61448fa847bb0312c861978",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ce7ff462997c4b3aa31e70695f56ac93",
+            "target": "362f4a43f61448fa847bb0312c861978",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8091d013a1ec45f9af2d7540ee87e73a",
+            "target": "362f4a43f61448fa847bb0312c861978",
+            "relation": "CHILD"
+        },
+        {
+            "source": "362f4a43f61448fa847bb0312c861978",
+            "target": "29d59a757f794bcb80e24441fa3f45be",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6efa46954bed4ec4b4f9e8d1bc0e5367",
+            "target": "ebe69ddb0ee148a8b9e418c7673410c9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ebe69ddb0ee148a8b9e418c7673410c9",
+            "target": "408658ddb99a4bcf84879eef4a9db9f5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ebe69ddb0ee148a8b9e418c7673410c9",
+            "target": "8111036297414d5ebf60fd314b5f82db",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d59d18a43c9e4bd2bcbb62264b92fbb7",
+            "target": "ebe69ddb0ee148a8b9e418c7673410c9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ebe69ddb0ee148a8b9e418c7673410c9",
+            "target": "eab68f7db1534b47bd7fa4fb6aaaaa16",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ebe69ddb0ee148a8b9e418c7673410c9",
+            "target": "5231dd63cd0b4a52bb057cf11c8375a0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5231dd63cd0b4a52bb057cf11c8375a0",
+            "target": "408658ddb99a4bcf84879eef4a9db9f5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5231dd63cd0b4a52bb057cf11c8375a0",
+            "target": "8111036297414d5ebf60fd314b5f82db",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b66a4201c0494bf6bb376f69a7c24b32",
+            "target": "5231dd63cd0b4a52bb057cf11c8375a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5231dd63cd0b4a52bb057cf11c8375a0",
+            "target": "eab68f7db1534b47bd7fa4fb6aaaaa16",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ba43131e42c8490a801d7b1b05afb81e",
+            "target": "5231dd63cd0b4a52bb057cf11c8375a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5231dd63cd0b4a52bb057cf11c8375a0",
+            "target": "ebe69ddb0ee148a8b9e418c7673410c9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f256593e7b854b2f962d3c1687cc71a0",
+            "target": "66c7a53b93bc4d0dbaab4171b014bdbe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "66c7a53b93bc4d0dbaab4171b014bdbe",
+            "target": "96075f7da03b4ade98240194215e02c6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "66c7a53b93bc4d0dbaab4171b014bdbe",
+            "target": "f1fc1dd07ce6408a922f59380cbe71f0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "66c7a53b93bc4d0dbaab4171b014bdbe",
+            "target": "e2d9f8b901114292a27e964f35e42cc5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1dd910d36ba94670a881b73dd043e035",
+            "target": "9a04d548f108404dbf646642543aa8bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1dd910d36ba94670a881b73dd043e035",
+            "target": "9e71edadb739439ebfe2456cc471ea11",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1dd910d36ba94670a881b73dd043e035",
+            "target": "6d5ef518908d486a92905fca2af7397b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1dd910d36ba94670a881b73dd043e035",
+            "target": "86bd5000778c49219168d259499f0115",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1dd910d36ba94670a881b73dd043e035",
+            "target": "2ad93399ada04b72b0d4ab0c423091bd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f256593e7b854b2f962d3c1687cc71a0",
+            "target": "1dd910d36ba94670a881b73dd043e035",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1dd910d36ba94670a881b73dd043e035",
+            "target": "94cda2f1da324c4d907baf26d59417bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1dd910d36ba94670a881b73dd043e035",
+            "target": "4fcf56dee5dc4913981831f56b28c32c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1dd910d36ba94670a881b73dd043e035",
+            "target": "aa95481c16eb4eaea04182214896b207",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f256593e7b854b2f962d3c1687cc71a0",
+            "target": "671e692fad444a418480f15396334fde",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f256593e7b854b2f962d3c1687cc71a0",
+            "target": "037781fd08e3468b8d85bed428d7517b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a627b07d56b242c19620bf9dc5e3706e",
+            "target": "f256593e7b854b2f962d3c1687cc71a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "afb527f094f54d62ba69bf4672e0e5a9",
+            "target": "f256593e7b854b2f962d3c1687cc71a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f256593e7b854b2f962d3c1687cc71a0",
+            "target": "fdafa68c7218450c929a958ce2a824f9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fcbbecaab0894d01b0dde7ee536fd408",
+            "target": "7b36dcff247147aca98d76f14a460305",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d49b4e9c40764bbe9468ad32d90f05fa",
+            "target": "fcbbecaab0894d01b0dde7ee536fd408",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fcbbecaab0894d01b0dde7ee536fd408",
+            "target": "15beeb5599c743d6bfe863a11e19e58a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f5599cb2fe2a41b69cbeb9aad33ad03c",
+            "target": "fcbbecaab0894d01b0dde7ee536fd408",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fcbbecaab0894d01b0dde7ee536fd408",
+            "target": "8afb93321d0e4ed2bceebb0433a9b737",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fcbbecaab0894d01b0dde7ee536fd408",
+            "target": "e6d028d7d74a4cbf986267a908511f28",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "225f24cb8b074256a4edf48cb12ecc39",
+            "target": "e6d028d7d74a4cbf986267a908511f28",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e6d028d7d74a4cbf986267a908511f28",
+            "target": "8afb93321d0e4ed2bceebb0433a9b737",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e270a434b54e4feeab7f1309f8fe9c01",
+            "target": "e6d028d7d74a4cbf986267a908511f28",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e6d028d7d74a4cbf986267a908511f28",
+            "target": "15beeb5599c743d6bfe863a11e19e58a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e6d028d7d74a4cbf986267a908511f28",
+            "target": "7b36dcff247147aca98d76f14a460305",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e6d028d7d74a4cbf986267a908511f28",
+            "target": "fcbbecaab0894d01b0dde7ee536fd408",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d49b4e9c40764bbe9468ad32d90f05fa",
+            "target": "b6225b6fb3644f65891bde85d313634c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d49b4e9c40764bbe9468ad32d90f05fa",
+            "target": "6583c4b1d5ee430a81b8b17de6b0ea0d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d49b4e9c40764bbe9468ad32d90f05fa",
+            "target": "ed5995226d6a4fd4b9bef2670c7e4b4e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c606eece7b9d4d82ae4e39fe26531865",
+            "target": "d49b4e9c40764bbe9468ad32d90f05fa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d49b4e9c40764bbe9468ad32d90f05fa",
+            "target": "d197a405582c489790a49d381746decc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d49b4e9c40764bbe9468ad32d90f05fa",
+            "target": "41324b12eae0497f87d842f845a57568",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f5599cb2fe2a41b69cbeb9aad33ad03c",
+            "target": "b6225b6fb3644f65891bde85d313634c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f5599cb2fe2a41b69cbeb9aad33ad03c",
+            "target": "6583c4b1d5ee430a81b8b17de6b0ea0d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "324bb292ebd44bd593e87de5e5cf9111",
+            "target": "f5599cb2fe2a41b69cbeb9aad33ad03c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f5599cb2fe2a41b69cbeb9aad33ad03c",
+            "target": "d197a405582c489790a49d381746decc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8afb93321d0e4ed2bceebb0433a9b737",
+            "target": "d78f73cf749f4fcba8e654a42aee14d0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e270a434b54e4feeab7f1309f8fe9c01",
+            "target": "d36f9dcc344c42b5b07f63e2a631ad57",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7d3a5b36613648b09642490f55d6ee79",
+            "target": "e270a434b54e4feeab7f1309f8fe9c01",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f0088f2b21cd4299b465205d1c9678db",
+            "target": "40790645f14844548d13bdcbeb774adf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "699468b6aeb944bebf6cc584edbd93e9",
+            "target": "f0535a49352c413591000207be709776",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f0535a49352c413591000207be709776",
+            "target": "1cc067e720e04d99ab3beb9f82c5a842",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f0535a49352c413591000207be709776",
+            "target": "ae9b89185aa54d50837c31bd683198c6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cbd6cd4f88674a7ca39e889e7adda3a0",
+            "target": "d78f73cf749f4fcba8e654a42aee14d0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7a20edcf61043a2a17502effe9a917b",
+            "target": "ae9b89185aa54d50837c31bd683198c6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7a20edcf61043a2a17502effe9a917b",
+            "target": "1cc067e720e04d99ab3beb9f82c5a842",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32b6a355172f45b59ceea68f2a9b0457",
+            "target": "b66a4201c0494bf6bb376f69a7c24b32",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b66a4201c0494bf6bb376f69a7c24b32",
+            "target": "ba43131e42c8490a801d7b1b05afb81e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e807e32469124cda8c066cb24fc32040",
+            "target": "ba43131e42c8490a801d7b1b05afb81e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ba43131e42c8490a801d7b1b05afb81e",
+            "target": "b66a4201c0494bf6bb376f69a7c24b32",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6efa46954bed4ec4b4f9e8d1bc0e5367",
+            "target": "47848fb9a43c447c8bcb77571abd8b8a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3548596b140944c782cb2672c33d1718",
+            "target": "6efa46954bed4ec4b4f9e8d1bc0e5367",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e3b85b055386430494b32262c6ff3987",
+            "target": "d59d18a43c9e4bd2bcbb62264b92fbb7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d59d18a43c9e4bd2bcbb62264b92fbb7",
+            "target": "47848fb9a43c447c8bcb77571abd8b8a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a959eb8952944948fe0e3571aa68d96",
+            "target": "92be8f5900b04717b65c6c517f9d2d9e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a959eb8952944948fe0e3571aa68d96",
+            "target": "9364ffb57d2540a9b94d9730e36de88d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3edf77f8c0de49d19ffc9c4546f2ebf5",
+            "target": "adbb17f9f9e24875af71ceacdbb2b62c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3edf77f8c0de49d19ffc9c4546f2ebf5",
+            "target": "760db5a6fa9f4c1eb355140c1e59caca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3edf77f8c0de49d19ffc9c4546f2ebf5",
+            "target": "e6d83693b4d2476eb2c4b7be9a5d1e6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3edf77f8c0de49d19ffc9c4546f2ebf5",
+            "target": "7b6c1650ada04a2593143b77d3f93e91",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d47c5ea4f2a14ab38899684fe7f48ad5",
+            "target": "7b6c1650ada04a2593143b77d3f93e91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b6c1650ada04a2593143b77d3f93e91",
+            "target": "adbb17f9f9e24875af71ceacdbb2b62c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b6c1650ada04a2593143b77d3f93e91",
+            "target": "e6d83693b4d2476eb2c4b7be9a5d1e6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b6c1650ada04a2593143b77d3f93e91",
+            "target": "760db5a6fa9f4c1eb355140c1e59caca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b6c1650ada04a2593143b77d3f93e91",
+            "target": "3edf77f8c0de49d19ffc9c4546f2ebf5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ce7ff462997c4b3aa31e70695f56ac93",
+            "target": "8091d013a1ec45f9af2d7540ee87e73a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8091d013a1ec45f9af2d7540ee87e73a",
+            "target": "ce7ff462997c4b3aa31e70695f56ac93",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "aa95481c16eb4eaea04182214896b207",
+            "target": "9a04d548f108404dbf646642543aa8bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa95481c16eb4eaea04182214896b207",
+            "target": "9e71edadb739439ebfe2456cc471ea11",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa95481c16eb4eaea04182214896b207",
+            "target": "6d5ef518908d486a92905fca2af7397b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa95481c16eb4eaea04182214896b207",
+            "target": "86bd5000778c49219168d259499f0115",
+            "relation": "CHILD"
+        },
+        {
+            "source": "86bd5000778c49219168d259499f0115",
+            "target": "7a6b2b53c5da48179f78461f2a330f9f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2ad93399ada04b72b0d4ab0c423091bd",
+            "target": "9ead9154d42d44d397f35928fb079fa9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa95481c16eb4eaea04182214896b207",
+            "target": "2ad93399ada04b72b0d4ab0c423091bd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa95481c16eb4eaea04182214896b207",
+            "target": "94cda2f1da324c4d907baf26d59417bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa95481c16eb4eaea04182214896b207",
+            "target": "4fcf56dee5dc4913981831f56b28c32c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa95481c16eb4eaea04182214896b207",
+            "target": "1dd910d36ba94670a881b73dd043e035",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d1ce1e46c3a842e19c0c317fc2a5da7e",
+            "target": "d1d2d337c3a643b39fffa491e427c7d7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a627b07d56b242c19620bf9dc5e3706e",
+            "target": "e06a03efb61b4c7a882bd84ce7789cb1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a627b07d56b242c19620bf9dc5e3706e",
+            "target": "4ee2d02cd99c4c5f8574b0fbf37f80a1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a627b07d56b242c19620bf9dc5e3706e",
+            "target": "14b3a5a57fa3455285a4e42a5abaab24",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a627b07d56b242c19620bf9dc5e3706e",
+            "target": "afb527f094f54d62ba69bf4672e0e5a9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "afb527f094f54d62ba69bf4672e0e5a9",
+            "target": "e06a03efb61b4c7a882bd84ce7789cb1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "afb527f094f54d62ba69bf4672e0e5a9",
+            "target": "4ee2d02cd99c4c5f8574b0fbf37f80a1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e9fae113b7f4609920487d6738d5487",
+            "target": "afb527f094f54d62ba69bf4672e0e5a9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "afb527f094f54d62ba69bf4672e0e5a9",
+            "target": "14b3a5a57fa3455285a4e42a5abaab24",
+            "relation": "CHILD"
+        },
+        {
+            "source": "afb527f094f54d62ba69bf4672e0e5a9",
+            "target": "a627b07d56b242c19620bf9dc5e3706e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e2d9f8b901114292a27e964f35e42cc5",
+            "target": "96075f7da03b4ade98240194215e02c6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "96075f7da03b4ade98240194215e02c6",
+            "target": "06856c6793544ee69592ca57a99bd960",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e2d9f8b901114292a27e964f35e42cc5",
+            "target": "f1fc1dd07ce6408a922f59380cbe71f0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e2d9f8b901114292a27e964f35e42cc5",
+            "target": "66c7a53b93bc4d0dbaab4171b014bdbe",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7a6b2b53c5da48179f78461f2a330f9f",
+            "target": "86bd5000778c49219168d259499f0115",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

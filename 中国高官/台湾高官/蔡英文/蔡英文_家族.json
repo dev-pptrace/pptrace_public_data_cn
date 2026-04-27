@@ -1,0 +1,540 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1956-08-31T00:00:00Z",
+            "descJa": "第7代中華民国総統",
+            "nativeName": "蔡英文",
+            "descZhhans": "中华民国第14、15任总统，中华民国第4位民选总统（第1位女总统），前民主进步党主席，法律学者",
+            "gender": "female",
+            "nameFr": "Tsai Ing-wen",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q233984",
+            "descAr": "رئيسة جمهورية الصين (تايوان)",
+            "source": "https://www.wikidata.org/wiki/Q233984",
+            "uid": "a0f66c6bef6f448e92f275020e410917",
+            "nameRu": "Цай Инвэнь",
+            "descFr": "ancienne présidente de la République de Chine (Taïwan)",
+            "modified": "2025-10-05T03:45:35.235Z",
+            "nameJa": "蔡英文",
+            "descRu": "тайваньский политик, Президент Китайской Республики",
+            "image": "https://blog.pptrace.com/blogs/images/20251005/1759635931590_8487.jpg",
+            "nameAr": "تساي إنغ ون",
+            "nameZh": "蔡英文",
+            "nameZhhans": "蔡英文",
+            "nameEn": "Tsai Ing-wen",
+            "protectedLevel": "1",
+            "nameKo": "차이잉원",
+            "descEn": "President of Taiwan from 2016 to 2024",
+            "nationality": "Taiwan",
+            "descZh": "中華民國第14、15任總統，中華民國第4位民選總統（首位女性總統），前民主進步黨主席，法律學者",
+            "relationCount": 2,
+            "descKo": "중화민국의 제14,15대 총통"
+        },
+        {
+            "birthday": "1925",
+            "image": "https://blog.pptrace.com/blogs/images/20251005/1759635940527_6516.jpg",
+            "nativeName": "张金凤",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "蔡英文的母亲",
+            "gender": "female",
+            "nameZhhans": "张金凤",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Jinfeng",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E9%87%91%E5%87%A4/22409289",
+            "protectedLevel": 1,
+            "uid": "15763b2ac74a481c9d0ad8d699fb42cb",
+            "descEn": "Tsai Ing-wen's mother",
+            "createDateUTC": "2025-10-05T03:45:43.390Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:57.277Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1918-00-00T00:00:00Z",
+            "nativeName": "蔡洁生",
+            "descJa": "台湾の起業家 (1918-2006)",
+            "descZhhans": "台湾企业家",
+            "gender": "male",
+            "nameFr": "Tsai Chieh-sheng",
+            "lastModifier": "ken@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q15930130",
+            "oid": "Q15930130",
+            "uid": "d8321d623ed142a89adf2741683aec5e",
+            "nameRu": "Цай Цзешэн",
+            "descFr": "entrepreneur taïwanais",
+            "modified": "2025-10-05T03:45:38.973Z",
+            "nameJa": "蔡潔生",
+            "image": "https://blog.pptrace.com/blogs/images/20251005/1759635937993_3729.jpg",
+            "nameZh": "蔡潔生",
+            "nameZhhans": "蔡洁生",
+            "nameEn": "Tsai Chieh-sheng",
+            "protectedLevel": "1",
+            "nameKo": "차이제성",
+            "descEn": "Taiwanese entrepreneur",
+            "nationality": "Q137816",
+            "descZh": "臺灣企業家",
+            "relationCount": 14,
+            "descKo": "대만 기업가"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡瀛明",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "蔡洁生的儿子，旅居日本",
+            "gender": "male",
+            "nameZhhans": "蔡瀛明",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cai Yingming",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "6e0698ccef86426c906aa9e817821022",
+            "descEn": "Cai Jiesheng's son, living in Japan.",
+            "createDateUTC": "2025-10-05T04:04:47.632Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:58.178Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "蔡瀛阳",
+            "descJa": "台湾の医師",
+            "descZhhans": "台湾医师",
+            "gender": "male",
+            "nameFr": "Tsai Ying-yang",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q24833232",
+            "source": "https://www.wikidata.org/wiki/Q24833232",
+            "uid": "ec62d2114ce94ea898b7d5e7eec9c16d",
+            "descFr": "médecin taïwanais",
+            "modified": "2025-10-05T04:02:46.222Z",
+            "nameJa": "蔡瀛陽",
+            "image": "https://blog.pptrace.com/blogs/images/20251005/1759636962913_2717.jpg",
+            "nameZh": "蔡瀛陽",
+            "nameZhhans": "蔡瀛阳",
+            "nameEn": "Tsai Ying-yang",
+            "protectedLevel": "1",
+            "nameKo": "차이잉양",
+            "descEn": "doctor from Taiwan",
+            "nationality": "",
+            "descZh": "台灣醫師",
+            "relationCount": 3,
+            "descKo": "대만 의사"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡英玲",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "心理咨商专家，淡江大学讲师",
+            "gender": "female",
+            "nameZhhans": "蔡英玲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cai Yingling",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "033154b1ff8247c683e6db508c9acf84",
+            "descEn": "Psychological Counseling Expert, Lecturer at Tamkang University",
+            "createDateUTC": "2025-10-05T03:59:56.019Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:59.037Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡凤娇",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "蔡洁生的女儿，定居美国加州圣荷西",
+            "gender": "female",
+            "nameZhhans": "蔡凤娇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cai Fengjiao",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "6b38a4c17bbe40d0880a0e869d0a50d0",
+            "descEn": "Cai Jiesheng's daughter, settled in San Jose, California, USA.",
+            "createDateUTC": "2025-10-05T03:55:05.077Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:59.845Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡瀛任",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "蔡洁生与杨阿乖的长子，1991年去世",
+            "gender": "male",
+            "nameZhhans": "蔡瀛任",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cai Yingren",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "dbf9b10ec442455a9584032e42638737",
+            "descEn": "Cai Jiesheng and Yang Agegui's eldest son, who passed away in 1991.",
+            "createDateUTC": "2025-10-05T03:55:59.251Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:00.685Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡瀛君",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "蔡洁生的女儿",
+            "gender": "female",
+            "nameZhhans": "蔡瀛君",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cai Yingjun",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "3c839824a9f94a9188a1c72778aca427",
+            "descEn": "Cai Jiesheng's daughter",
+            "createDateUTC": "2025-10-05T03:56:37.569Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:01.460Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251005/1759636675874_8614.jpg",
+            "nativeName": "蔡瀛如",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "声乐家，旅居加州南部",
+            "gender": "female",
+            "nameZhhans": "蔡瀛如",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cai Yingru",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "cb4c54a1734840a6a0af60fdc3483881",
+            "descEn": "Vocalist, residing in Southern California",
+            "createDateUTC": "2025-10-05T03:57:56.672Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:02.200Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡瀛南",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "正中企业董事长",
+            "gender": "male",
+            "nameZhhans": "蔡瀛南",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cai Yingnan",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "3243c0ace82a4919a69d2df316b9833c",
+            "descEn": "Chairman of Zhengzhong Enterprise",
+            "createDateUTC": "2025-10-05T03:53:48.859Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:02.963Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡月英",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "蔡洁生的长女",
+            "gender": "female",
+            "nameZhhans": "蔡月英",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cai Yueying",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "080bcdeff4dd4ce9867f7b3ab38656b6",
+            "descEn": "Cai Jie's eldest daughter",
+            "createDateUTC": "2025-10-05T03:51:26.256Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:03.717Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨阿乖",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "蔡洁生的第三任妻子",
+            "gender": "female",
+            "nameZhhans": "杨阿乖",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Agui",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "73e57e14669a4abda6a29c92a5bb610d",
+            "descEn": "Cai Jie's third wife",
+            "createDateUTC": "2025-10-05T03:50:21.447Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:04.497Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "梁玉禅",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "蔡洁生的第二任妻子",
+            "gender": "female",
+            "nameZhhans": "梁玉禅",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liang Yu Chan",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "03a4d851c05e43008999ce349214109d",
+            "descEn": "Cai Jiesheng's second wife",
+            "createDateUTC": "2025-10-05T03:49:53.602Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:05.257Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘省仔",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "蔡洁生的首任妻子",
+            "gender": "female",
+            "nameZhhans": "刘省仔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Shengzai",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "be35b8f0733142d6b27de5f6f51e7726",
+            "descEn": "Cai Jiesheng's first wife",
+            "createDateUTC": "2025-10-05T03:49:21.044Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:06.103Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "谭雯栩",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "富钛投资董事长",
+            "gender": "female",
+            "nameZhhans": "谭雯栩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wenxu Tan",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "4d2c32dda9074f2e9e237a6fc68d9a40",
+            "descEn": "Chairman of Futai Investment",
+            "createDateUTC": "2025-10-05T04:03:20.682Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:06.923Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡元仕",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "检察官，蔡洁生的孙子",
+            "gender": "male",
+            "nameZhhans": "蔡元仕",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cai Yuan Shi",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "0d70ae05f3f74845bd569cf16e47836d",
+            "descEn": "Prosecutor, Cai Jiesheng's grandson",
+            "createDateUTC": "2025-10-05T03:53:00.643Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:07.678Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘锦添",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "台大经济系教授",
+            "gender": "male",
+            "nameZhhans": "刘锦添",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Jintian",
+            "source": "https://zh.wikipedia.org/wiki/%E8%94%A1%E6%BD%94%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "e12a92178e4748abba69706508a32096",
+            "descEn": "NTU Economics Professor",
+            "createDateUTC": "2025-10-05T04:00:51.762Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:08.477Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "15763b2ac74a481c9d0ad8d699fb42cb",
+            "target": "a0f66c6bef6f448e92f275020e410917",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "a0f66c6bef6f448e92f275020e410917",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15763b2ac74a481c9d0ad8d699fb42cb",
+            "target": "6e0698ccef86426c906aa9e817821022",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15763b2ac74a481c9d0ad8d699fb42cb",
+            "target": "ec62d2114ce94ea898b7d5e7eec9c16d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15763b2ac74a481c9d0ad8d699fb42cb",
+            "target": "033154b1ff8247c683e6db508c9acf84",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15763b2ac74a481c9d0ad8d699fb42cb",
+            "target": "d8321d623ed142a89adf2741683aec5e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "6e0698ccef86426c906aa9e817821022",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "033154b1ff8247c683e6db508c9acf84",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "6b38a4c17bbe40d0880a0e869d0a50d0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "dbf9b10ec442455a9584032e42638737",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "3c839824a9f94a9188a1c72778aca427",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "cb4c54a1734840a6a0af60fdc3483881",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "3243c0ace82a4919a69d2df316b9833c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "080bcdeff4dd4ce9867f7b3ab38656b6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "73e57e14669a4abda6a29c92a5bb610d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "03a4d851c05e43008999ce349214109d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "be35b8f0733142d6b27de5f6f51e7726",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "15763b2ac74a481c9d0ad8d699fb42cb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d8321d623ed142a89adf2741683aec5e",
+            "target": "ec62d2114ce94ea898b7d5e7eec9c16d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ec62d2114ce94ea898b7d5e7eec9c16d",
+            "target": "4d2c32dda9074f2e9e237a6fc68d9a40",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "be35b8f0733142d6b27de5f6f51e7726",
+            "target": "080bcdeff4dd4ce9867f7b3ab38656b6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "be35b8f0733142d6b27de5f6f51e7726",
+            "target": "d8321d623ed142a89adf2741683aec5e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "03a4d851c05e43008999ce349214109d",
+            "target": "3243c0ace82a4919a69d2df316b9833c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "03a4d851c05e43008999ce349214109d",
+            "target": "d8321d623ed142a89adf2741683aec5e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "73e57e14669a4abda6a29c92a5bb610d",
+            "target": "6b38a4c17bbe40d0880a0e869d0a50d0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "73e57e14669a4abda6a29c92a5bb610d",
+            "target": "dbf9b10ec442455a9584032e42638737",
+            "relation": "CHILD"
+        },
+        {
+            "source": "73e57e14669a4abda6a29c92a5bb610d",
+            "target": "3c839824a9f94a9188a1c72778aca427",
+            "relation": "CHILD"
+        },
+        {
+            "source": "73e57e14669a4abda6a29c92a5bb610d",
+            "target": "cb4c54a1734840a6a0af60fdc3483881",
+            "relation": "CHILD"
+        },
+        {
+            "source": "73e57e14669a4abda6a29c92a5bb610d",
+            "target": "d8321d623ed142a89adf2741683aec5e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3243c0ace82a4919a69d2df316b9833c",
+            "target": "0d70ae05f3f74845bd569cf16e47836d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "033154b1ff8247c683e6db508c9acf84",
+            "target": "e12a92178e4748abba69706508a32096",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e12a92178e4748abba69706508a32096",
+            "target": "033154b1ff8247c683e6db508c9acf84",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4d2c32dda9074f2e9e237a6fc68d9a40",
+            "target": "ec62d2114ce94ea898b7d5e7eec9c16d",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

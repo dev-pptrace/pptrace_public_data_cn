@@ -1,0 +1,212 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "胡中惠",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "业余演员，郭德纲的第一任妻子",
+            "gender": "female",
+            "nameZhhans": "胡中惠",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hu Zhonghui",
+            "source": "https://baike.baidu.com/item/%E8%83%A1%E4%B8%AD%E6%83%A0/8575772",
+            "protectedLevel": 99,
+            "uid": "381e84bd482b48749866c22684b5d083",
+            "descEn": "Amateur actor, Guo Degang's first wife",
+            "createDateUTC": "2025-10-13T01:27:38.632Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:53.645Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1973-01-18",
+            "nativeName": "郭德纲",
+            "descJa": "中華人民共和国の俳優、コメディアン",
+            "descZhhans": "中国内地相声演员、北京德云社创始人",
+            "gender": "male",
+            "nameFr": "Guo Degang",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q5619584",
+            "source": "https://www.wikidata.org/wiki/Q5619584",
+            "uid": "31102e7bc8e6438c96bdca06cb0125e7",
+            "nameRu": "Деганг Го",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-13T01:26:53.385Z",
+            "nameJa": "郭徳綱",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318812218_2499.jpg",
+            "nameZh": "郭德綱",
+            "nameZhhans": "郭德纲",
+            "nameEn": "Guo Degang",
+            "protectedLevel": 99,
+            "descEn": "Chinese actor and comedian",
+            "nationality": "People's Republic of China",
+            "descZh": "中國相聲演員",
+            "relationCount": 6
+        },
+        {
+            "birthday": "1996-02-08",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318824487_2451.jpg",
+            "nativeName": "郭麒麟",
+            "descJa": "中華人民共和国の俳優",
+            "descZhhans": "中国内地相声、影视男演员",
+            "gender": "male",
+            "nameZh": "郭麒麟",
+            "nameZhhans": "郭麒麟",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Guo Qilin",
+            "descAr": "ممثل صيني",
+            "source": "https://www.wikidata.org/wiki/Q28416113",
+            "oid": "Q28416113",
+            "protectedLevel": 99,
+            "uid": "d976124ab79549849e2e132ad7ee0aee",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descFr": "acteur chinois",
+            "descZh": "中國相聲、影視演員",
+            "modified": "2025-10-13T01:27:05.449Z",
+            "relationCount": 2,
+            "nameJa": "郭麒麟"
+        },
+        {
+            "birthday": "1976-04-17",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318868717_6101.jpg",
+            "nativeName": "Wang Hui",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国京韵大鼓女演员、郭德纲的妻子",
+            "gender": "female",
+            "nameZhhans": "王惠",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E6%83%A0/426047",
+            "nameEn": "Wang Hui",
+            "protectedLevel": 99,
+            "uid": "ecb55a8130a24999bf85961c0bbfaa2d",
+            "descEn": "Chinese Jingyun Drum Female Performer, Guo Degang's wife",
+            "createDateUTC": "2025-10-13T01:27:49.534Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:54.386Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "郭玉珍",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "郭德纲的母亲",
+            "gender": "female",
+            "nameZhhans": "郭玉珍",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Guo Yuzhen",
+            "source": "https://baike.baidu.com/item/%E9%83%AD%E7%8E%89%E7%8F%8D/61397102",
+            "protectedLevel": 99,
+            "uid": "7e57c464aaab4744a763266122b29ba6",
+            "descEn": "Guo Degang's mother",
+            "createDateUTC": "2025-10-13T01:27:46.453Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:55.124Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318864515_5735.jpg",
+            "nativeName": "郭有源",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "郭德纲的父亲",
+            "gender": "male",
+            "nameZhhans": "郭有源",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Guo Youyuan",
+            "source": "https://baike.baidu.com/item/%E9%83%AD%E6%9C%89%E6%BA%90/23284539",
+            "protectedLevel": 99,
+            "uid": "71e85899386445d39ea9242e8e693dbd",
+            "descEn": "Guo Degang's father",
+            "createDateUTC": "2025-10-13T01:27:45.347Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:55.867Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2015-01-05",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318861013_6106.jpg",
+            "nativeName": "Andy[3]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "相声演员郭德纲的小儿子",
+            "gender": "male",
+            "nameZhhans": "郭汾瑒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Guo Fenmang",
+            "source": "https://baike.baidu.com/item/%E9%83%AD%E6%B1%BE%E7%91%92/19524886",
+            "protectedLevel": 99,
+            "uid": "e0ac3e5c4ca14e45888432203cdf54c9",
+            "descEn": "Guo Degang's youngest son, a cross talk performer.",
+            "createDateUTC": "2025-10-13T01:27:41.955Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:56.645Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "381e84bd482b48749866c22684b5d083",
+            "target": "31102e7bc8e6438c96bdca06cb0125e7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "381e84bd482b48749866c22684b5d083",
+            "target": "d976124ab79549849e2e132ad7ee0aee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31102e7bc8e6438c96bdca06cb0125e7",
+            "target": "d976124ab79549849e2e132ad7ee0aee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31102e7bc8e6438c96bdca06cb0125e7",
+            "target": "381e84bd482b48749866c22684b5d083",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "31102e7bc8e6438c96bdca06cb0125e7",
+            "target": "ecb55a8130a24999bf85961c0bbfaa2d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7e57c464aaab4744a763266122b29ba6",
+            "target": "31102e7bc8e6438c96bdca06cb0125e7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "71e85899386445d39ea9242e8e693dbd",
+            "target": "31102e7bc8e6438c96bdca06cb0125e7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31102e7bc8e6438c96bdca06cb0125e7",
+            "target": "e0ac3e5c4ca14e45888432203cdf54c9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ecb55a8130a24999bf85961c0bbfaa2d",
+            "target": "e0ac3e5c4ca14e45888432203cdf54c9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "71e85899386445d39ea9242e8e693dbd",
+            "target": "7e57c464aaab4744a763266122b29ba6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7e57c464aaab4744a763266122b29ba6",
+            "target": "71e85899386445d39ea9242e8e693dbd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ecb55a8130a24999bf85961c0bbfaa2d",
+            "target": "31102e7bc8e6438c96bdca06cb0125e7",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,399 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1955-07-01T00:00:00Z",
+            "nativeName": "李克强",
+            "descJa": "中国の政治家 (1955-2023)",
+            "descZhhans": "中华人民共和国国务院前总理",
+            "gender": "male",
+            "nameFr": "Li Keqiang",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q18111",
+            "descAr": "سياسي صيني تولى رئاسة وزراء بلاده (2013 - 2023)",
+            "source": "https://www.wikidata.org/wiki/Q18111",
+            "uid": "b2b8e57ca3924affb78db3e7ee3ed58e",
+            "nameRu": "Ли Кэцян",
+            "descFr": "homme d'État chinois, ancien Premier ministre de la République populaire de Chine (2013–2023)",
+            "modified": "2025-09-04T12:43:26.190Z",
+            "nameJa": "李克強",
+            "descRu": "премьер-министр Китайской Народной Республики с 2013 по 2023 годы",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/b2b8e57ca3924affb78db3e7ee3ed58e.jpg",
+            "nameAr": "لي كه تشيانغ",
+            "nameZh": "李克強",
+            "nameZhhans": "李克强",
+            "nameEn": "Li Keqiang",
+            "protectedLevel": "1",
+            "nameKo": "리커창",
+            "descEn": "Premier of the People's Republic of China from 2013 to 2023",
+            "nationality": "People's Republic of China",
+            "descZh": "第7任中华人民共和国国务院总理",
+            "relationCount": 4,
+            "descKo": "중화인민공화국의 국무원총리 (1955–2023)"
+        },
+        {
+            "birthday": "",
+            "nativeName": "李克强女儿",
+            "image": "https://blog.pptrace.com/blogs/images/20250406/1743936154046_7883.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李克强女儿",
+            "gender": "female",
+            "nameZhhans": "李克强女儿",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Keqiangnver",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%85%8B%E5%BC%BA",
+            "protectedLevel": "99",
+            "uid": "bb43d88000ff4add9b7bffb8ae2b625f",
+            "descEn": "Li Keqiang's daughter",
+            "createDateUTC": "2025-04-06T10:42:34.859Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:10.533Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "曹丽俊",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李克强的母亲",
+            "gender": "female",
+            "nameZhhans": "曹丽俊",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Cao Lijun",
+            "source": "https://baike.sogou.com/v101278259.htm",
+            "protectedLevel": "99",
+            "uid": "7fcb3dc6bacd4fcfb5783daf61896db9",
+            "descEn": "Li Keqiang's mother",
+            "createDateUTC": "2025-04-06T10:39:02.390Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:11.368Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1915-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250406/1743935761038_3365.jpg",
+            "nativeName": "李奉三",
+            "descZhhans": "李克强之父",
+            "gender": "male",
+            "nameZh": "李奉三",
+            "nameZhhans": "李奉三",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Fengsan",
+            "oid": "Q6837118",
+            "source": "https://www.wikidata.org/wiki/Q6837118",
+            "protectedLevel": "99",
+            "uid": "5500962427704e57a10cc697aa1afdb5",
+            "nameRu": "Ли Фэнсань",
+            "descEn": "father of Li Keqiang",
+            "nationality": "Republic of China",
+            "descZh": "李克强之父",
+            "modified": "2025-04-06T10:36:03.433Z",
+            "relationCount": 8,
+            "descRu": "отец Ли Кэцяна"
+        },
+        {
+            "birthday": "+1957-01-01T00:00:00Z",
+            "nativeName": "程虹",
+            "descZhhans": "中国翻译，李克强之妻",
+            "gender": "female",
+            "nameFr": "Cheng Hong",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q6836696",
+            "source": "https://www.wikidata.org/wiki/Q6836696",
+            "uid": "ad881a56719e4b3bb8932f68ba2af226",
+            "nameRu": "Чэн Хун",
+            "descFr": "professeure d'université chinoise",
+            "modified": "2025-09-04T12:43:26.970Z",
+            "nameJa": "程虹",
+            "descRu": "китайская ученая, супруга Ли Кэцяна",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ad881a56719e4b3bb8932f68ba2af226.jpg",
+            "nameAr": "تشنغ هونج",
+            "nameZh": "程虹",
+            "nameZhhans": "程虹",
+            "nameEn": "Cheng Hong",
+            "protectedLevel": "1",
+            "descEn": "Chinese professor, wife of Li Keqiang",
+            "nationality": "People's Republic of China",
+            "descZh": "中国美国文学学者、翻译，李克强的夫人",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李晓晴",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "安徽省国资委信息中心主任",
+            "gender": "female",
+            "nameZhhans": "李晓晴",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Xiaoqing",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A5%89%E4%B8%89#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": "99",
+            "uid": "77a604a4799f4e55ae6b2501f25b9aca",
+            "descEn": "Director of the Information Center of the State-owned Assets Supervision and Administration Commission of Anhui Province",
+            "createDateUTC": "2025-04-06T10:52:23.277Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:12.134Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1957-07-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250406/1743935855558_8421.jpg",
+            "nativeName": "李克明",
+            "descZhhans": "中国政治人物",
+            "gender": "male",
+            "nameZh": "李克明",
+            "nameZhhans": "李克明",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Keming",
+            "descAr": "سياسي صيني",
+            "oid": "Q6836589",
+            "source": "https://www.wikidata.org/wiki/Q6836589",
+            "protectedLevel": "99",
+            "uid": "748b11b3d26e49c5a2031d0301656a63",
+            "nameRu": "Ли Кэмин",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descFr": "homme politique chinois",
+            "descZh": "中国政治人物",
+            "modified": "2025-04-06T10:37:36.376Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李克珍",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李克强的姐姐",
+            "gender": "female",
+            "nameZhhans": "李克珍",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Kezhen",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A5%89%E4%B8%89#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": "99",
+            "uid": "703c41d1f2554587b93e2c3dc3b55c1a",
+            "descEn": "Li Keqiang's sister",
+            "createDateUTC": "2025-04-06T10:50:40.120Z",
+            "nationality": "",
+            "modified": "2025-08-14T12:03:49.590Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李克平",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李克强的同父异母哥哥",
+            "gender": "male",
+            "nameZhhans": "李克平",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Keping",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A5%89%E4%B8%89#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": "99",
+            "uid": "280fdacb801141d8ada9917f553bbcd8",
+            "descEn": "Li Keqiang's brother",
+            "createDateUTC": "2025-04-06T10:49:31.883Z",
+            "nationality": "",
+            "modified": "2025-08-14T12:06:02.472Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1953",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李克和",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "航天部二院，李克强同父异母的哥哥",
+            "gender": "male",
+            "nameZhhans": "李克和",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A5%89%E4%B8%89#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Li Kehe",
+            "protectedLevel": 99,
+            "uid": "2b183a0467194fb4bbcf0da790ade7af",
+            "descEn": "The Second Academy of the China Aerospace Corporation, Li Keqiang's half-brother",
+            "createDateUTC": "2025-04-06T10:48:25.360Z",
+            "nationality": "",
+            "modified": "2025-10-27T06:00:10.849Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "李奉三前妻",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李奉三前妻",
+            "gender": "female",
+            "nameZhhans": "李奉三前妻",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Fengsanqianqi",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A5%89%E4%B8%89#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": "99",
+            "uid": "f9e14ad09d0646be8127b2e13aa0862b",
+            "descEn": "Li Fengsan's ex-wife",
+            "createDateUTC": "2025-04-06T10:44:45.999Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:15.368Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘益清",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "新华社记者，程虹母亲",
+            "gender": "female",
+            "nameZhhans": "刘益清",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Liu Yiqing",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E7%9B%8A%E6%B8%85/61550254",
+            "protectedLevel": "99",
+            "uid": "9ae8f3f9010f4a54a28ec339fbbb1da7",
+            "descEn": "Xinhua News Agency reporter, Cheng Hong's mother",
+            "createDateUTC": "2025-04-06T10:40:31.997Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:16.168Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1926-08-13T00:00:00Z",
+            "nativeName": "程金瑞",
+            "image": "https://blog.pptrace.com/blogs/images/20250406/1743935814606_8862.jpg",
+            "descZhhans": "中华人民共和国官员",
+            "gender": "male",
+            "nameZh": "程金瑞",
+            "nameZhhans": "程金瑞",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Cheng Jinrui",
+            "source": "https://www.wikidata.org/wiki/Q48645461",
+            "oid": "Q48645461",
+            "protectedLevel": "99",
+            "uid": "1bc99dac9e0b44d58d318fd723a13ecd",
+            "descEn": "Official of the People's Republic of China",
+            "nationality": "Republic of China",
+            "modified": "2025-07-11T09:11:16.953Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "b2b8e57ca3924affb78db3e7ee3ed58e",
+            "target": "bb43d88000ff4add9b7bffb8ae2b625f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7fcb3dc6bacd4fcfb5783daf61896db9",
+            "target": "b2b8e57ca3924affb78db3e7ee3ed58e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5500962427704e57a10cc697aa1afdb5",
+            "target": "b2b8e57ca3924affb78db3e7ee3ed58e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2b8e57ca3924affb78db3e7ee3ed58e",
+            "target": "ad881a56719e4b3bb8932f68ba2af226",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ad881a56719e4b3bb8932f68ba2af226",
+            "target": "bb43d88000ff4add9b7bffb8ae2b625f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7fcb3dc6bacd4fcfb5783daf61896db9",
+            "target": "77a604a4799f4e55ae6b2501f25b9aca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7fcb3dc6bacd4fcfb5783daf61896db9",
+            "target": "748b11b3d26e49c5a2031d0301656a63",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7fcb3dc6bacd4fcfb5783daf61896db9",
+            "target": "5500962427704e57a10cc697aa1afdb5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5500962427704e57a10cc697aa1afdb5",
+            "target": "77a604a4799f4e55ae6b2501f25b9aca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5500962427704e57a10cc697aa1afdb5",
+            "target": "703c41d1f2554587b93e2c3dc3b55c1a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5500962427704e57a10cc697aa1afdb5",
+            "target": "280fdacb801141d8ada9917f553bbcd8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5500962427704e57a10cc697aa1afdb5",
+            "target": "2b183a0467194fb4bbcf0da790ade7af",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5500962427704e57a10cc697aa1afdb5",
+            "target": "f9e14ad09d0646be8127b2e13aa0862b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5500962427704e57a10cc697aa1afdb5",
+            "target": "7fcb3dc6bacd4fcfb5783daf61896db9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5500962427704e57a10cc697aa1afdb5",
+            "target": "748b11b3d26e49c5a2031d0301656a63",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9ae8f3f9010f4a54a28ec339fbbb1da7",
+            "target": "ad881a56719e4b3bb8932f68ba2af226",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1bc99dac9e0b44d58d318fd723a13ecd",
+            "target": "ad881a56719e4b3bb8932f68ba2af226",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ad881a56719e4b3bb8932f68ba2af226",
+            "target": "b2b8e57ca3924affb78db3e7ee3ed58e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f9e14ad09d0646be8127b2e13aa0862b",
+            "target": "703c41d1f2554587b93e2c3dc3b55c1a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f9e14ad09d0646be8127b2e13aa0862b",
+            "target": "280fdacb801141d8ada9917f553bbcd8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f9e14ad09d0646be8127b2e13aa0862b",
+            "target": "2b183a0467194fb4bbcf0da790ade7af",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f9e14ad09d0646be8127b2e13aa0862b",
+            "target": "5500962427704e57a10cc697aa1afdb5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9ae8f3f9010f4a54a28ec339fbbb1da7",
+            "target": "1bc99dac9e0b44d58d318fd723a13ecd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1bc99dac9e0b44d58d318fd723a13ecd",
+            "target": "9ae8f3f9010f4a54a28ec339fbbb1da7",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

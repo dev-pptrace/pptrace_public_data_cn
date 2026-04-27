@@ -1,0 +1,86 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1931-01-02T00:00:00Z",
+            "nativeName": "海部 俊樹",
+            "descJa": "日本の第76・77代内閣総理大臣 (1931-2022)",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Toshiki Kaifu",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "oid": "Q315579",
+            "source": "https://www.wikidata.org/wiki/Q315579",
+            "uid": "2906c2155f764a93bdf64586b02e1ec8",
+            "nameRu": "Тосики Кайфу",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T06:47:27.712Z",
+            "nameJa": "海部俊樹",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2906c2155f764a93bdf64586b02e1ec8.webp",
+            "nameAr": "توشيكي كايفو",
+            "nameZh": "海部俊樹",
+            "nameZhhans": "海部俊树",
+            "nameEn": "Toshiki Kaifu",
+            "protectedLevel": 99,
+            "nameKo": "가이후 도시키",
+            "descEn": "Japanese politician (former Prime Minister) (1931-2022)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 1,
+            "descKo": "일본의 제76·77대 내각총리대신 (1931–2022)"
+        },
+        {
+            "birthday": "+1959-03-13T00:00:00Z",
+            "nativeName": "海部正樹",
+            "descZhhans": "1959年-",
+            "nameAr": "ماساكي كايفو",
+            "gender": "male",
+            "nameZh": "海部正樹",
+            "nameZhhans": "海部正树",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Masaki Kaifu",
+            "source": "https://www.wikidata.org/wiki/Q11559328",
+            "oid": "Q11559328",
+            "protectedLevel": 99,
+            "nameKo": "카이후 마사키",
+            "uid": "944e526159124712b07d8069333ebf0b",
+            "nameRu": "Масаки Кайфу",
+            "descEn": "1959-",
+            "nationality": "Japan",
+            "modified": "2025-11-16T10:34:26.866Z",
+            "relationCount": 2,
+            "nameJa": "海部正樹",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0f10420aacac4fb4aca02700153dd1ac.webp",
+            "descJa": "日本の元内閣総理大臣夫人",
+            "descZhhans": "日本政治家夫人，曾任第一夫人。",
+            "gender": "female",
+            "nameZhhans": "海部幸世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yukiyo Kaihai",
+            "oid": "Q106994797",
+            "source": "https://www.wikidata.org/wiki/Q106994797",
+            "protectedLevel": 99,
+            "uid": "0f10420aacac4fb4aca02700153dd1ac",
+            "descEn": "Japanese politician's wife, who served as First Lady.",
+            "modified": "2025-11-27T10:45:21.083Z",
+            "relationCount": 1,
+            "nameJa": "海部幸世"
+        }
+    ],
+    "edges": [
+        {
+            "source": "2906c2155f764a93bdf64586b02e1ec8",
+            "target": "944e526159124712b07d8069333ebf0b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0f10420aacac4fb4aca02700153dd1ac",
+            "target": "944e526159124712b07d8069333ebf0b",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

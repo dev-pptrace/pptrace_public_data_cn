@@ -1,0 +1,143 @@
+{
+    "nodes": [
+        {
+            "birthday": "1962-02-11",
+            "nativeName": "火风",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669538047_3774.jpg",
+            "descZhhans": "中国内地歌手，霍尊之父",
+            "gender": "male",
+            "nameZh": "火风",
+            "nameZhhans": "火风",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Huofeng",
+            "source": "https://www.wikidata.org/wiki/Q65054113",
+            "oid": "Q65054113",
+            "protectedLevel": 99,
+            "uid": "61412853c8bc4997afe444c5bf06bab1",
+            "descEn": "Huo Zun's father, a Mainland Chinese singer.",
+            "descZh": "中国内地歌手，霍尊之父",
+            "modified": "2025-10-18T22:31:26.295Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "姜华",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "歌手火风妻子",
+            "gender": "female",
+            "nameZhhans": "姜华",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%A7%9C%E5%8D%8E/58262552",
+            "nameEn": "Jiang Hua",
+            "protectedLevel": 99,
+            "uid": "fd40d17effc843919c9973986d13f1c5",
+            "descEn": "Huo Feng's wife.",
+            "createDateUTC": "2025-10-17T02:52:32.675Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:27.054Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669550657_3474.jpg",
+            "nativeName": "仲小萍",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女歌手，中国第一代流行音乐歌手",
+            "gender": "female",
+            "nameZhhans": "仲小萍",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E4%BB%B2%E5%B0%8F%E8%90%8D/15600095",
+            "nameEn": "Xiaoping Zhong",
+            "protectedLevel": 99,
+            "uid": "2e101c6dc9754857aade2b1661c91b11",
+            "descEn": "Mainland Chinese female singer, a first-generation pop music singer in China.",
+            "createDateUTC": "2025-10-17T02:52:31.493Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:27.822Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1990-09-18",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669523964_5434.jpg",
+            "nativeName": "霍尊",
+            "descZhhans": "中国内地男歌手、音乐人",
+            "gender": "male",
+            "nameZh": "霍尊",
+            "nameZhhans": "霍尊",
+            "nameFr": "Henry Huo",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Henry Huo",
+            "descAr": "مغني صيني",
+            "oid": "Q19571795",
+            "source": "https://www.wikidata.org/wiki/Q19571795",
+            "protectedLevel": 99,
+            "nameKo": "훠쭌",
+            "uid": "489799cf6ede4f2da74b425e7f2e316c",
+            "descEn": "Chinese singer",
+            "nationality": "People's Republic of China",
+            "descFr": "chanteur chinois",
+            "descZh": "中國男歌手",
+            "modified": "2025-10-17T02:52:07.555Z",
+            "relationCount": 2,
+            "descKo": "중국 가수"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669544741_9591.jpg",
+            "nativeName": "霍焰",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "话剧演员",
+            "gender": "male",
+            "nameZhhans": "霍焰",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%9C%8D%E7%84%B0/22740237",
+            "nameEn": "Huo Yan",
+            "protectedLevel": 99,
+            "uid": "da8ae0aedea14c2daa424580129a9b0a",
+            "descEn": "stage actor",
+            "createDateUTC": "2025-10-17T02:52:27.807Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:28.615Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "61412853c8bc4997afe444c5bf06bab1",
+            "target": "fd40d17effc843919c9973986d13f1c5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "61412853c8bc4997afe444c5bf06bab1",
+            "target": "2e101c6dc9754857aade2b1661c91b11",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "61412853c8bc4997afe444c5bf06bab1",
+            "target": "489799cf6ede4f2da74b425e7f2e316c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da8ae0aedea14c2daa424580129a9b0a",
+            "target": "61412853c8bc4997afe444c5bf06bab1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e101c6dc9754857aade2b1661c91b11",
+            "target": "489799cf6ede4f2da74b425e7f2e316c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e101c6dc9754857aade2b1661c91b11",
+            "target": "61412853c8bc4997afe444c5bf06bab1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fd40d17effc843919c9973986d13f1c5",
+            "target": "61412853c8bc4997afe444c5bf06bab1",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

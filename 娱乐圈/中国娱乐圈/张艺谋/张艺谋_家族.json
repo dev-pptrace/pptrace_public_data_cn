@@ -1,0 +1,360 @@
+{
+    "nodes": [
+        {
+            "birthday": "1950-04-02",
+            "descJa": "中国の映画監督",
+            "nativeName": "張藝謀",
+            "descZhhans": "中国电影导演，中国“第五代导演”代表人物之一",
+            "gender": "male",
+            "nameFr": "Zhang Yimou",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q55430",
+            "source": "https://www.wikidata.org/wiki/Q55430",
+            "descAr": "مخرج أفلام صيني",
+            "uid": "42eee4fe972a419daecc53c880ab59bf",
+            "nameRu": "Чжан Имоу",
+            "descFr": "réalisateur chinois",
+            "modified": "2025-10-15T07:41:07.837Z",
+            "nameJa": "張芸謀",
+            "descRu": "китайский актёр, режиссёр, продюсер, сценарист",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/42eee4fe972a419daecc53c880ab59bf.jpg",
+            "nameAr": "زانج ييمو",
+            "nameZh": "張藝謀",
+            "nameZhhans": "张艺谋",
+            "nameEn": "Zhang Yimou",
+            "protectedLevel": 99,
+            "nameKo": "장이머우",
+            "descEn": "Chinese filmmaker",
+            "nationality": "People's Republic of China",
+            "descZh": "中國導演、演員",
+            "relationCount": 8
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250625/1750850778224_4399.jpg",
+            "nativeName": "张孝友",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张艺谋母亲，西安交通大学附属医院退休教授",
+            "gender": "female",
+            "nameZhhans": "张孝友",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Xiaoyou",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%AD%9D%E5%8F%8B/10644958",
+            "protectedLevel": 1,
+            "uid": "5c4eb5827c28469cb5f6302921d0b958",
+            "descEn": "Zhang Yimou's mother, a retired professor at Xi'an Jiaotong University Affiliated Hospital",
+            "createDateUTC": "2025-06-25T11:22:38.020Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:33.111Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1920",
+            "image": "https://blog.pptrace.com/blogs/images/20250625/1750850518106_3580.jpg",
+            "nativeName": "张秉钧",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张艺谋的父亲",
+            "gender": "male",
+            "nameZhhans": "张秉钧",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Bingjun",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E7%A7%89%E9%92%A7/16838285",
+            "protectedLevel": 1,
+            "uid": "fdab542d8af84721a373c2f96f85fa1f",
+            "descEn": "Zhang Yimou's father",
+            "createDateUTC": "2025-06-25T11:21:58.784Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:34.038Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1983-04-31T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250625/1750850363910_3179.jpg",
+            "nativeName": "张末",
+            "descZhhans": "中国内地女导演、编剧、剪辑师、字幕师",
+            "nameAr": "تشانغ مو",
+            "gender": "female",
+            "nameZh": "张末",
+            "nameZhhans": "张末",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Mo",
+            "source": "https://www.wikidata.org/wiki/Q43388599",
+            "oid": "Q43388599",
+            "descAr": "مخرجة أفلام صينية",
+            "protectedLevel": "1",
+            "uid": "2be1c69c9bc947e6b985c89f1f97d6ba",
+            "nameRu": "Мо Чжан",
+            "descEn": "Chinese film director",
+            "nationality": "People's Republic of China",
+            "descFr": "réalisatrice chinoise",
+            "modified": "2025-06-25T11:19:26.958Z",
+            "relationCount": 3,
+            "nameJa": "張末"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514101956_1392.jpg",
+            "nativeName": "肖华",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "导演张艺谋的前妻",
+            "gender": "female",
+            "nameZhhans": "肖华",
+            "lastModifier": "ken@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%82%96%E5%8D%8E/967538",
+            "nameEn": "Xiao Hua",
+            "protectedLevel": 99,
+            "uid": "32e7d131dbae4b47ab9292f043fc6e7e",
+            "descEn": "Zhang Yimou's ex-wife",
+            "createDateUTC": "2025-06-25T11:18:10.128Z",
+            "nationality": "",
+            "modified": "2025-10-15T07:41:42.938Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2001-05-16",
+            "image": "https://blog.pptrace.com/blogs/images/20250625/1750850215551_5106.jpg",
+            "nativeName": "张壹男",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国内地男导演、演员，张艺谋的大儿子",
+            "gender": "male",
+            "nameZhhans": "张壹男",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Yinan",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%A3%B9%E7%94%B7/19672722",
+            "protectedLevel": 1,
+            "uid": "b893f81fc4a64dfc9829518a8b8d5379",
+            "descEn": "Mainland Chinese male director and actor, the eldest son of Zhang Yimou.",
+            "createDateUTC": "2025-06-25T11:16:56.236Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:35.811Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2004-03-03",
+            "image": "https://blog.pptrace.com/blogs/images/20250625/1750850171973_9155.jpg",
+            "nativeName": "张壹丁",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张艺谋的二儿子",
+            "gender": "male",
+            "nameZhhans": "张壹丁",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhang Yiding",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%A3%B9%E4%B8%81/23737851",
+            "protectedLevel": 99,
+            "uid": "5700bce4345d4a6896c892c3504defdb",
+            "descEn": "Zhang Yimou's second son",
+            "createDateUTC": "2025-06-25T11:16:12.629Z",
+            "nationality": "",
+            "modified": "2025-10-15T07:43:45.337Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2006-12-27",
+            "image": "https://blog.pptrace.com/blogs/images/20250625/1750850124333_3024.jpg",
+            "nativeName": "张壹娇",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国导演张艺谋的小女儿，童书作者",
+            "gender": "female",
+            "nameZhhans": "张壹娇",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhang Yijiao",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%A3%B9%E5%A8%87/15917873",
+            "protectedLevel": 99,
+            "uid": "23692263343e471c8d5c50279077a614",
+            "descEn": "Zhang Yimou's youngest daughter",
+            "createDateUTC": "2025-06-25T11:15:25.129Z",
+            "nationality": "",
+            "modified": "2025-10-15T07:43:26.753Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1981-09-30",
+            "image": "https://blog.pptrace.com/blogs/images/20250625/1750850052032_9016.jpg",
+            "nativeName": "陈婷",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国内地女演员、张艺谋的第二任妻子",
+            "gender": "female",
+            "nameZhhans": "陈婷",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E5%A9%B7/5450886",
+            "nameEn": "Chen Ting",
+            "protectedLevel": 1,
+            "uid": "6fea33c1c9444665b0c9d7c6cc211594",
+            "descEn": "Mainland Chinese actress, second wife of Zhang Yimou",
+            "createDateUTC": "2025-06-25T11:14:14.462Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:38.171Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张伟谋",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张艺谋的弟弟",
+            "gender": "male",
+            "nameZhhans": "张伟谋",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Weimou",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E8%89%BA%E8%B0%8B#%E5%AE%B6%E5%BA%AD%E5%A9%9A%E5%A7%BB",
+            "protectedLevel": 1,
+            "uid": "965deec5819d428da4f9522a4ebb6551",
+            "descEn": "Zhang Yimou's younger brother",
+            "createDateUTC": "2025-06-25T11:27:27.045Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:38.957Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张启谋",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张艺谋的弟弟",
+            "gender": "male",
+            "nameZhhans": "张启谋",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Qimou",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E8%89%BA%E8%B0%8B#%E5%AE%B6%E5%BA%AD%E5%A9%9A%E5%A7%BB",
+            "protectedLevel": 1,
+            "uid": "b52c590789534f3f92335e18771963cc",
+            "descEn": "Zhang Yimou's younger brother",
+            "createDateUTC": "2025-06-25T11:27:56.030Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:39.715Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250625/1750850434827_7609.jpg",
+            "nativeName": "Daniel Manwaring",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张末丈夫",
+            "gender": "male",
+            "nameZhhans": "孟丹青",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%AD%9F%E4%B8%B9%E9%9D%92/12585428",
+            "nameEn": "Meng Danqing",
+            "protectedLevel": 1,
+            "uid": "b0a9b13d2e764ec69a74424d0c2a2dac",
+            "descEn": "Zhang Mo's husband",
+            "createDateUTC": "2025-06-25T11:20:35.547Z",
+            "nationality": "Swiss Confederation",
+            "modified": "2025-07-11T09:18:40.580Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "5c4eb5827c28469cb5f6302921d0b958",
+            "target": "42eee4fe972a419daecc53c880ab59bf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fdab542d8af84721a373c2f96f85fa1f",
+            "target": "42eee4fe972a419daecc53c880ab59bf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42eee4fe972a419daecc53c880ab59bf",
+            "target": "2be1c69c9bc947e6b985c89f1f97d6ba",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42eee4fe972a419daecc53c880ab59bf",
+            "target": "32e7d131dbae4b47ab9292f043fc6e7e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "42eee4fe972a419daecc53c880ab59bf",
+            "target": "b893f81fc4a64dfc9829518a8b8d5379",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42eee4fe972a419daecc53c880ab59bf",
+            "target": "5700bce4345d4a6896c892c3504defdb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42eee4fe972a419daecc53c880ab59bf",
+            "target": "23692263343e471c8d5c50279077a614",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42eee4fe972a419daecc53c880ab59bf",
+            "target": "6fea33c1c9444665b0c9d7c6cc211594",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5c4eb5827c28469cb5f6302921d0b958",
+            "target": "965deec5819d428da4f9522a4ebb6551",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5c4eb5827c28469cb5f6302921d0b958",
+            "target": "b52c590789534f3f92335e18771963cc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5c4eb5827c28469cb5f6302921d0b958",
+            "target": "fdab542d8af84721a373c2f96f85fa1f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fdab542d8af84721a373c2f96f85fa1f",
+            "target": "b52c590789534f3f92335e18771963cc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fdab542d8af84721a373c2f96f85fa1f",
+            "target": "965deec5819d428da4f9522a4ebb6551",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fdab542d8af84721a373c2f96f85fa1f",
+            "target": "5c4eb5827c28469cb5f6302921d0b958",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2be1c69c9bc947e6b985c89f1f97d6ba",
+            "target": "b0a9b13d2e764ec69a74424d0c2a2dac",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "32e7d131dbae4b47ab9292f043fc6e7e",
+            "target": "2be1c69c9bc947e6b985c89f1f97d6ba",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32e7d131dbae4b47ab9292f043fc6e7e",
+            "target": "42eee4fe972a419daecc53c880ab59bf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6fea33c1c9444665b0c9d7c6cc211594",
+            "target": "b893f81fc4a64dfc9829518a8b8d5379",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6fea33c1c9444665b0c9d7c6cc211594",
+            "target": "5700bce4345d4a6896c892c3504defdb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6fea33c1c9444665b0c9d7c6cc211594",
+            "target": "23692263343e471c8d5c50279077a614",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6fea33c1c9444665b0c9d7c6cc211594",
+            "target": "42eee4fe972a419daecc53c880ab59bf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b0a9b13d2e764ec69a74424d0c2a2dac",
+            "target": "2be1c69c9bc947e6b985c89f1f97d6ba",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

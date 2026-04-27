@@ -1,0 +1,127 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1955-04-26T00:00:00Z",
+            "nativeName": "陈道明",
+            "descJa": "中華人民共和国の俳優",
+            "descZhhans": "中国大陆男演员",
+            "gender": "male",
+            "nameFr": "Chen Daoming",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q717442",
+            "source": "https://www.wikidata.org/wiki/Q717442",
+            "uid": "47ab8ad1930b4ee18fbe375cd8d39345",
+            "nameRu": "Чэнь Даомин/Чень Даомин",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-02T00:04:33.913Z",
+            "nameJa": "陳道明",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363472889_2767.jpg",
+            "nameZh": "陈道明",
+            "nameZhhans": "陈道明",
+            "nameEn": "Chen Daoming",
+            "protectedLevel": "1",
+            "nameKo": "진도명",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国大陆男演员",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1985",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363462880_1553.jpg",
+            "nativeName": "陈格",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZhhans": "陈格",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E6%A0%BC/6438887",
+            "nameEn": "Chen Ge",
+            "protectedLevel": 1,
+            "uid": "191230520249466c9756e79c0afb78ab",
+            "descEn": "Mainland Chinese actress",
+            "createDateUTC": "2025-10-02T00:04:28.776Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:54.927Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1954-09-23T00:00:00Z",
+            "nativeName": "杜宪",
+            "descZhhans": "中国电视播音员",
+            "gender": "female",
+            "nameFr": "Du Xian",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q8950368",
+            "source": "https://www.wikidata.org/wiki/Q8950368",
+            "descAr": "مقدمة تلفزيونية صينية",
+            "uid": "f4f93bd8aa0d443c9a75eafa12d6d76b",
+            "descFr": "animatrice de télévision chinoise",
+            "modified": "2025-10-02T00:04:32.334Z",
+            "nameJa": "杜憲",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363471060_8228.jpg",
+            "nameZh": "杜宪",
+            "nameZhhans": "杜宪",
+            "nameEn": "Du Xian",
+            "protectedLevel": "1",
+            "nameKo": "두셴",
+            "descEn": "Chinese television presenter",
+            "nationality": "People's Republic of China",
+            "descZh": "中国电视播音员",
+            "relationCount": 3,
+            "descKo": "중국 방송인"
+        },
+        {
+            "birthday": "+1919-04-14T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363480316_5443.jpg",
+            "nativeName": "杜庆华",
+            "descZhhans": "中国机械工程专家",
+            "gender": "male",
+            "nameZh": "杜庆华",
+            "nameZhhans": "杜庆华",
+            "nameFr": "Du Qinghua",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Du Qinghua",
+            "oid": "Q5310068",
+            "source": "https://www.wikidata.org/wiki/Q5310068",
+            "protectedLevel": "1",
+            "uid": "8ced60d4348b4cbfbeeeca9fbb734c76",
+            "nameRu": "Ду Цинхуа",
+            "descEn": "Chinese aeronautic and astronautic material engineer",
+            "nationality": "Republic of China",
+            "descZh": "中国机械工程专家",
+            "modified": "2025-10-02T00:04:41.533Z",
+            "relationCount": 1,
+            "nameJa": "杜慶華"
+        }
+    ],
+    "edges": [
+        {
+            "source": "47ab8ad1930b4ee18fbe375cd8d39345",
+            "target": "191230520249466c9756e79c0afb78ab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "47ab8ad1930b4ee18fbe375cd8d39345",
+            "target": "f4f93bd8aa0d443c9a75eafa12d6d76b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f4f93bd8aa0d443c9a75eafa12d6d76b",
+            "target": "191230520249466c9756e79c0afb78ab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8ced60d4348b4cbfbeeeca9fbb734c76",
+            "target": "f4f93bd8aa0d443c9a75eafa12d6d76b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f4f93bd8aa0d443c9a75eafa12d6d76b",
+            "target": "47ab8ad1930b4ee18fbe375cd8d39345",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

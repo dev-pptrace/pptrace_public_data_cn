@@ -1,0 +1,343 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1917-02-01T00:00:00Z",
+            "nativeName": "張春橋",
+            "descZhhans": "中华人民共和国政治人物，“四人帮”成员",
+            "gender": "male",
+            "nameFr": "Zhang Chunqiao",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q197170",
+            "source": "https://www.wikidata.org/wiki/Q197170",
+            "uid": "471ed3abcbb544fcb10d7d7cc5e1f832",
+            "nameRu": "Чжан Чуньцяо",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:44:09.549Z",
+            "nameJa": "張春橋",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/471ed3abcbb544fcb10d7d7cc5e1f832.jpg",
+            "nameAr": "زانج تشانكيو",
+            "nameZh": "张春桥",
+            "nameZhhans": "张春桥",
+            "nameEn": "Zhang Chunqiao",
+            "protectedLevel": "1",
+            "nameKo": "장춘차오",
+            "descEn": "member of the Gang of Four (1917–2005)",
+            "nationality": "People's Republic of China",
+            "descZh": "中华人民共和国政治人物，“四人帮”成员",
+            "relationCount": 7
+        },
+        {
+            "birthday": "1894",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "宋惠卿",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张春桥的母亲",
+            "gender": "female",
+            "nameZhhans": "宋惠卿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Song Huiqing",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "a40ebbc6cc314bfd87d39e20ec89fcef",
+            "descEn": "Zhang Chunqiao's mother",
+            "createDateUTC": "2025-09-08T00:57:25.379Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:32:55.407Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1899",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张开益",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "原国民党济南市政府戒烟院院长,张春桥父亲",
+            "gender": "male",
+            "nameZhhans": "张开益",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Kaiyi",
+            "source": "https://www.baike.com/wikiid/6786923666417694034",
+            "protectedLevel": 1,
+            "uid": "c8c4f899b7d6485da09bc601d718c721",
+            "descEn": "Former director of the Jinan City Government Tobacco Cessation Center and father of Zhang Chunqiao.",
+            "createDateUTC": "2025-09-08T00:52:09.654Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:32:56.248Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张薇薇",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张春桥的小女儿",
+            "gender": "female",
+            "nameZhhans": "张薇薇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Weiwei",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "893a13f20e2a4b40aed7ac404ceecdbd",
+            "descEn": "Zhang Chunqiao's youngest daughter",
+            "createDateUTC": "2025-09-08T00:49:55.779Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:32:57.035Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张旗",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张春桥的儿子",
+            "gender": "male",
+            "nameZhhans": "张旗",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Zhang Qi",
+            "protectedLevel": 1,
+            "uid": "80e37975d6924108af8e2154c63dceab",
+            "descEn": "Zhang Chunqiao's son",
+            "createDateUTC": "2025-09-08T00:50:49.796Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:32:57.853Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1948",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张海娃",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张春桥的次女",
+            "gender": "female",
+            "nameZhhans": "张海娃",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Haiwa",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "8dce64057e8241a4b4e4861d49daef8e",
+            "descEn": "Zhang Chunqiao's second daughter",
+            "createDateUTC": "2025-09-08T00:41:05.201Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:32:58.668Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250908/1757291994588_7904.jpg",
+            "nativeName": "张维维",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张春桥的长女",
+            "gender": "female",
+            "nameZhhans": "张维维",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Weiwei",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "f6bf2be13d3d439bab90e1e1bd627654",
+            "descEn": "Zhang Chunqiao's eldest daughter",
+            "createDateUTC": "2025-09-08T00:39:12.221Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:32:59.488Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1916",
+            "image": "https://blog.pptrace.com/blogs/images/20250908/1757291863168_8618.jpg",
+            "nativeName": "李淑芳",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张春桥的夫人",
+            "gender": "female",
+            "nameZhhans": "文静",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%96%87%E9%9D%99/14442950",
+            "nameEn": "Wen Jing",
+            "protectedLevel": 1,
+            "uid": "d46c16b0e6764a6d890cbb2756ac45bc",
+            "descEn": "Zhang Chunqiao's wife",
+            "createDateUTC": "2025-09-08T00:37:45.534Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:33:00.252Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张协忠",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张春桥的祖父",
+            "gender": "male",
+            "nameZhhans": "张协忠",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Xiezhong",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "fe5d8d8675304570bcbe25bd94f817b6",
+            "descEn": "Zhang Chunqiao's grandfather",
+            "createDateUTC": "2025-09-08T00:58:30.995Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:33:01.048Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1928-03",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张佩瑛",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张春桥的妹妹",
+            "gender": "female",
+            "nameZhhans": "张佩瑛",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Peiying",
+            "source": "https://www.baike.com/wikiid/1287970893998912252",
+            "protectedLevel": 1,
+            "uid": "58d09f98c23241b0932f78aab7e0e11b",
+            "descEn": "Zhang Chunqiao's sister",
+            "createDateUTC": "2025-09-08T00:55:37.256Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:33:01.849Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1920-09-00T00:00:00Z",
+            "nativeName": "张秋桥",
+            "image": "https://blog.pptrace.com/blogs/images/20250908/1757292851339_6673.jpg",
+            "descZhhans": "中国解放军总政治部原宣传部副部长, 张春桥的弟弟",
+            "gender": "male",
+            "nameZh": "张秋桥",
+            "nameZhhans": "张秋桥",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Qiuqiao",
+            "oid": "Q48645625",
+            "source": "https://www.wikidata.org/wiki/Q48645625",
+            "protectedLevel": "1",
+            "uid": "269f181304c14eaca680d08e62f9cbc9",
+            "descEn": "Brother of Zhang Chunqiao, formerly the Deputy Minister of the Propaganda Department of the General Political Department of the Chinese People's Liberation Army.",
+            "nationality": "People's Republic of China",
+            "modified": "2025-09-18T06:33:02.648Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张在文",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张春桥的曾祖父",
+            "gender": "male",
+            "nameZhhans": "张在文",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Zaiwen",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%A5%E6%A1%A5#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "656ef581289d42bfb9d2cfe5739055a6",
+            "descEn": "Zhang Chunqiao's great-grandfather",
+            "createDateUTC": "2025-09-08T00:59:16.000Z",
+            "nationality": "",
+            "modified": "2025-09-18T06:33:03.448Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "a40ebbc6cc314bfd87d39e20ec89fcef",
+            "target": "471ed3abcbb544fcb10d7d7cc5e1f832",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c8c4f899b7d6485da09bc601d718c721",
+            "target": "471ed3abcbb544fcb10d7d7cc5e1f832",
+            "relation": "CHILD"
+        },
+        {
+            "source": "471ed3abcbb544fcb10d7d7cc5e1f832",
+            "target": "893a13f20e2a4b40aed7ac404ceecdbd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "471ed3abcbb544fcb10d7d7cc5e1f832",
+            "target": "80e37975d6924108af8e2154c63dceab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "471ed3abcbb544fcb10d7d7cc5e1f832",
+            "target": "8dce64057e8241a4b4e4861d49daef8e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "471ed3abcbb544fcb10d7d7cc5e1f832",
+            "target": "f6bf2be13d3d439bab90e1e1bd627654",
+            "relation": "CHILD"
+        },
+        {
+            "source": "471ed3abcbb544fcb10d7d7cc5e1f832",
+            "target": "d46c16b0e6764a6d890cbb2756ac45bc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d46c16b0e6764a6d890cbb2756ac45bc",
+            "target": "80e37975d6924108af8e2154c63dceab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d46c16b0e6764a6d890cbb2756ac45bc",
+            "target": "893a13f20e2a4b40aed7ac404ceecdbd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d46c16b0e6764a6d890cbb2756ac45bc",
+            "target": "8dce64057e8241a4b4e4861d49daef8e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d46c16b0e6764a6d890cbb2756ac45bc",
+            "target": "f6bf2be13d3d439bab90e1e1bd627654",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d46c16b0e6764a6d890cbb2756ac45bc",
+            "target": "471ed3abcbb544fcb10d7d7cc5e1f832",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fe5d8d8675304570bcbe25bd94f817b6",
+            "target": "c8c4f899b7d6485da09bc601d718c721",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c8c4f899b7d6485da09bc601d718c721",
+            "target": "a40ebbc6cc314bfd87d39e20ec89fcef",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c8c4f899b7d6485da09bc601d718c721",
+            "target": "58d09f98c23241b0932f78aab7e0e11b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c8c4f899b7d6485da09bc601d718c721",
+            "target": "269f181304c14eaca680d08e62f9cbc9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a40ebbc6cc314bfd87d39e20ec89fcef",
+            "target": "269f181304c14eaca680d08e62f9cbc9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a40ebbc6cc314bfd87d39e20ec89fcef",
+            "target": "58d09f98c23241b0932f78aab7e0e11b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a40ebbc6cc314bfd87d39e20ec89fcef",
+            "target": "c8c4f899b7d6485da09bc601d718c721",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "656ef581289d42bfb9d2cfe5739055a6",
+            "target": "fe5d8d8675304570bcbe25bd94f817b6",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

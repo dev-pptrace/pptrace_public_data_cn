@@ -1,0 +1,67 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1899-12-03T00:00:00Z",
+            "nativeName": "池田勇人",
+            "descJa": "日本の第58・59・60代内閣総理大臣 (1899-1965)",
+            "descZhhans": "日本的1960年至1964年的首相",
+            "gender": "male",
+            "nameFr": "Hayato Ikeda",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q299142",
+            "descAr": "رئيس وزراء اليابان",
+            "source": "https://www.wikidata.org/wiki/Q299142",
+            "uid": "e3f5aa3301154b8f956f62e494bc15d7",
+            "nameRu": "Хаято Икэда",
+            "descFr": "Premier ministre du Japon de 1960 à 1964",
+            "modified": "2025-11-17T06:46:38.656Z",
+            "descRu": "японский политик и экономист, бывший премьер–министр",
+            "nameJa": "池田勇人",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/e3f5aa3301154b8f956f62e494bc15d7.webp",
+            "nameAr": "هاياتو إيكيدا",
+            "nameZh": "池田勇人",
+            "nameZhhans": "池田勇人",
+            "nameEn": "Hayato Ikeda",
+            "protectedLevel": 99,
+            "nameKo": "이케다 하야토",
+            "descEn": "Prime Minister of Japan from 1960 to 1964",
+            "nationality": "Japan",
+            "relationCount": 1,
+            "descKo": "일본의 제58—60대 내각총리대신"
+        },
+        {
+            "birthday": "+1912-01-15T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/07e3eab5ec7d46e4bdaf4b7e80672ab4.webp",
+            "nativeName": "池田満枝",
+            "descJa": "元内閣総理大臣夫人 (1912-2001)",
+            "descZhhans": "1912年——2001年1月9日",
+            "gender": "female",
+            "nameZh": "池田滿枝",
+            "nameZhhans": "池田满枝",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mitsue Ikeda",
+            "oid": "Q106994473",
+            "source": "https://www.wikidata.org/wiki/Q106994473",
+            "protectedLevel": 99,
+            "uid": "07e3eab5ec7d46e4bdaf4b7e80672ab4",
+            "descEn": "1912 - certain 9 Jan 2001",
+            "nationality": "Japan",
+            "modified": "2025-11-17T06:46:39.553Z",
+            "relationCount": 1,
+            "nameJa": "池田満枝"
+        }
+    ],
+    "edges": [
+        {
+            "source": "e3f5aa3301154b8f956f62e494bc15d7",
+            "target": "07e3eab5ec7d46e4bdaf4b7e80672ab4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "07e3eab5ec7d46e4bdaf4b7e80672ab4",
+            "target": "e3f5aa3301154b8f956f62e494bc15d7",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

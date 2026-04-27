@@ -1,0 +1,154 @@
+{
+    "nodes": [
+        {
+            "birthday": "2015-02-26",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈浩锋",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "现代人物",
+            "gender": "male",
+            "nameZhhans": "陈浩锋",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Haofeng",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E6%B5%A9%E9%94%8B/2296897",
+            "protectedLevel": 99,
+            "uid": "8d5ec485c02747acbe636133678c220a",
+            "descEn": "Modern figures",
+            "createDateUTC": "2025-10-12T08:29:26.821Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:36.646Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1981-04-01",
+            "nativeName": "陳茵媺",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760257734144_5011.jpg",
+            "descZhhans": "香港加拿大籍女演员",
+            "gender": "female",
+            "nameZh": "陳茵媺",
+            "nameZhhans": "陈茵媺",
+            "nameFr": "Aimee Chan",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Aimee Chan",
+            "descAr": "ممثلة كندية",
+            "source": "https://www.wikidata.org/wiki/Q4697140",
+            "oid": "Q4697140",
+            "protectedLevel": 99,
+            "uid": "3d52e38fc64e46779a0dbcf241686934",
+            "nameRu": "Чан, Эйми",
+            "descEn": "Canadian actress",
+            "nationality": "Q8646",
+            "descFr": "actrice canadienne",
+            "descZh": "香港加拿大籍女演員",
+            "modified": "2025-10-12T08:28:55.087Z",
+            "relationCount": 4,
+            "descRu": "канадская актриса"
+        },
+        {
+            "birthday": "1971-04-16",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760257715404_6789.jpg",
+            "nativeName": "Moses Chan",
+            "descZhhans": "香港男艺人、演员、主持人",
+            "nameAr": "موسى تشن",
+            "gender": "male",
+            "nameZh": "陳豪",
+            "nameZhhans": "陈豪",
+            "nameFr": "Moses Chan",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Moses Chan",
+            "descAr": "ممثل أسترالي",
+            "oid": "Q713956",
+            "source": "https://www.wikidata.org/wiki/Q713956",
+            "protectedLevel": 99,
+            "nameKo": "천하오",
+            "uid": "132006c343aa4cfb91224f9ae2305bbd",
+            "nameRu": "Моусес Чан",
+            "descEn": "Hong Kong actor",
+            "nationality": "Australia",
+            "descZh": "香港男藝人、演員、主持人",
+            "modified": "2025-10-12T08:28:36.641Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2016-04-29",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760257770997_2036.jpg",
+            "nativeName": "camilla",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈豪和陈茵媺的第三个孩子",
+            "gender": "female",
+            "nameZhhans": "camilla",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Camilla",
+            "source": "https://baike.baidu.com/item/camilla/19627987",
+            "protectedLevel": 99,
+            "uid": "837551ec550246f7a44642b373f72c26",
+            "descEn": "Chen Hao and Chen Yǐn Mèi's third child",
+            "createDateUTC": "2025-10-12T08:29:31.935Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:37.388Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2013-12-04",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈梓烨",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈茵媺和陈豪的长子",
+            "gender": "male",
+            "nameZhhans": "陈梓烨",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Ziye",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E6%A2%93%E7%83%A8/18679728",
+            "protectedLevel": 99,
+            "uid": "a7797f7f9f104665ac83a725cf9773aa",
+            "descEn": "Chen Yinyi and Chen Hao's eldest son",
+            "createDateUTC": "2025-10-12T08:29:28.074Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:38.134Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "3d52e38fc64e46779a0dbcf241686934",
+            "target": "8d5ec485c02747acbe636133678c220a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "132006c343aa4cfb91224f9ae2305bbd",
+            "target": "8d5ec485c02747acbe636133678c220a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3d52e38fc64e46779a0dbcf241686934",
+            "target": "837551ec550246f7a44642b373f72c26",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3d52e38fc64e46779a0dbcf241686934",
+            "target": "a7797f7f9f104665ac83a725cf9773aa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3d52e38fc64e46779a0dbcf241686934",
+            "target": "132006c343aa4cfb91224f9ae2305bbd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "132006c343aa4cfb91224f9ae2305bbd",
+            "target": "837551ec550246f7a44642b373f72c26",
+            "relation": "CHILD"
+        },
+        {
+            "source": "132006c343aa4cfb91224f9ae2305bbd",
+            "target": "a7797f7f9f104665ac83a725cf9773aa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "132006c343aa4cfb91224f9ae2305bbd",
+            "target": "3d52e38fc64e46779a0dbcf241686934",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

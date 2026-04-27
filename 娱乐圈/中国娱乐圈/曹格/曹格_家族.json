@@ -1,0 +1,143 @@
+{
+    "nodes": [
+        {
+            "birthday": "2008-08-21",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311855734_4822.jpg",
+            "nativeName": "Joe Chaw",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "曹格和吴速玲的儿子",
+            "gender": "male",
+            "nameZhhans": "曹三丰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cao Sanfeng",
+            "source": "https://baike.baidu.com/item/%E6%9B%B9%E4%B8%89%E4%B8%B0/269896",
+            "protectedLevel": 99,
+            "uid": "4df33a9d0c8c4bfcb775e6f9d27d61dc",
+            "descEn": "Gao Ge and Wu Suling's son",
+            "createDateUTC": "2025-10-12T23:30:56.848Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:20.331Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1979-04-05",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311862972_2482.jpg",
+            "nativeName": "吴速玲",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "音乐制作经纪公司总裁、歌手曹格的前妻",
+            "gender": "female",
+            "nameZhhans": "吴速玲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Suling",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E9%80%9F%E7%8E%B2/1685435",
+            "protectedLevel": 99,
+            "uid": "7680b19e4fdb453c948f35dc747ae2fe",
+            "descEn": "The president of a music production agency and the ex-wife of singer Gary Cao.",
+            "createDateUTC": "2025-10-12T23:31:03.968Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:21.089Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1979-07-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311846333_4448.jpg",
+            "nativeName": "Gary Chaw",
+            "descZhhans": "马来西亚创作歌手",
+            "nameAr": "غاري كاو",
+            "gender": "male",
+            "nameZh": "曹格",
+            "nameZhhans": "曹格",
+            "nameFr": "Gary Chaw",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Gary Chaw",
+            "descAr": "مغن مؤلف ماليزي",
+            "oid": "Q712926",
+            "source": "https://www.wikidata.org/wiki/Q712926",
+            "protectedLevel": 99,
+            "uid": "d2ff76c8d6594b109dc59c7e1111fb6d",
+            "nameRu": "Гарри Цао",
+            "descEn": "Malaysian singer-songwriter",
+            "nationality": "Malaysia",
+            "descZh": "馬來西亞創作歌手",
+            "modified": "2025-10-12T23:30:47.802Z",
+            "relationCount": 4,
+            "nameJa": "曹格"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311866433_2115.jpg",
+            "nativeName": "曹景堂",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "曹格的父亲，曾参与综艺节目《旋风孝子》。",
+            "gender": "male",
+            "nameZhhans": "曹景堂",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cao Jingtang",
+            "source": "https://baike.baidu.com/item/%E6%9B%B9%E6%99%AF%E5%A0%82/55874498",
+            "protectedLevel": 99,
+            "uid": "17bd5e5fe8bc4dd9bf1073206955ded4",
+            "descEn": "Gao Ge's father participated in the variety show \"Whirlwind Filial Son.\"",
+            "createDateUTC": "2025-10-12T23:31:07.288Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:21.835Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2010-09-24",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311859273_9244.jpg",
+            "nativeName": "Grace Chaw",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "曹格与吴速玲的女儿",
+            "gender": "female",
+            "nameZhhans": "曹华恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cao Hua'en",
+            "source": "https://baike.baidu.com/item/%E6%9B%B9%E5%8D%8E%E6%81%A9/14589618",
+            "protectedLevel": 99,
+            "uid": "b1fc645ccd194b609e4c037fe0fc7aa7",
+            "descEn": "Gao Ge and Wu Suling's daughter",
+            "createDateUTC": "2025-10-12T23:31:00.171Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:22.606Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "7680b19e4fdb453c948f35dc747ae2fe",
+            "target": "4df33a9d0c8c4bfcb775e6f9d27d61dc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d2ff76c8d6594b109dc59c7e1111fb6d",
+            "target": "4df33a9d0c8c4bfcb775e6f9d27d61dc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "17bd5e5fe8bc4dd9bf1073206955ded4",
+            "target": "d2ff76c8d6594b109dc59c7e1111fb6d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d2ff76c8d6594b109dc59c7e1111fb6d",
+            "target": "7680b19e4fdb453c948f35dc747ae2fe",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d2ff76c8d6594b109dc59c7e1111fb6d",
+            "target": "b1fc645ccd194b609e4c037fe0fc7aa7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7680b19e4fdb453c948f35dc747ae2fe",
+            "target": "b1fc645ccd194b609e4c037fe0fc7aa7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7680b19e4fdb453c948f35dc747ae2fe",
+            "target": "d2ff76c8d6594b109dc59c7e1111fb6d",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

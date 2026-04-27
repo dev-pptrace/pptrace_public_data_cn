@@ -1,0 +1,311 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1969-11-14T00:00:00Z",
+            "nativeName": "高晓松",
+            "descZhhans": "音乐人",
+            "gender": "male",
+            "nameFr": "Gao Xiaosong",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "موسيقي صيني",
+            "oid": "Q5521640",
+            "source": "https://www.wikidata.org/wiki/Q5521640",
+            "uid": "02814baef8f14c33aa3fbf8f8a5823c7",
+            "nameRu": "Сяосун Гао",
+            "descFr": "musicien chinois",
+            "modified": "2025-10-01T23:19:08.588Z",
+            "nameJa": "高暁松",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360747428_9193.jpg",
+            "nameAr": "قاو شياو سونغ",
+            "nameZh": "高晓松",
+            "nameZhhans": "高晓松",
+            "nameEn": "Gao Xiaosong",
+            "protectedLevel": "1",
+            "nameKo": "가오샤오쑹",
+            "descEn": "Chinese musician",
+            "nationality": "People's Republic of China",
+            "descZh": "音樂人",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "沈欢",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "高晓松的第一任妻子",
+            "gender": "female",
+            "nameZhhans": "沈欢",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%B2%88%E6%AC%A2/668227",
+            "nameEn": "Shen Huan",
+            "protectedLevel": 1,
+            "uid": "cd271875f1424248ac3ad4ad67ae653b",
+            "descEn": "Gao Xiaosong's first wife",
+            "createDateUTC": "2025-10-01T23:22:07.093Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:24.732Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1988-03-23",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360924928_7352.jpg",
+            "nativeName": "徐粲金",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "高晓松前妻",
+            "gender": "female",
+            "nameZhhans": "徐粲金",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xu Canjin",
+            "source": "https://baike.baidu.com/item/%E5%BE%90%E7%B2%B2%E9%87%91/3341251",
+            "protectedLevel": 1,
+            "uid": "7eefced5a81044a6a94125328f7a9164",
+            "descEn": "Gao Xiaosong's ex-wife",
+            "createDateUTC": "2025-10-01T23:22:05.872Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:25.507Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2007-0底",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360921060_6016.jpg",
+            "nativeName": "Zoe",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "音乐人高晓松女儿",
+            "gender": "",
+            "nameZhhans": "Zoe",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zoe ",
+            "source": "https://baike.baidu.com/item/Zoe/18712076",
+            "protectedLevel": 1,
+            "uid": "f1e31bf993ab47fc8fbd973c221a186d",
+            "descEn": "Gao Xiaosong's daughter",
+            "createDateUTC": "2025-10-01T23:22:01.990Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:26.248Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1942-12-31",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360908454_7697.jpg",
+            "nativeName": "张克群",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "高晓松母亲、一级注册建筑师",
+            "gender": "female",
+            "nameZhhans": "张克群",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Kequn",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%85%8B%E7%BE%A4/1467360",
+            "protectedLevel": 1,
+            "uid": "d352e4b6a0534366aaf02f1ce801c642",
+            "descEn": "Gao Xiaosong's mother, a Level 1 Registered Architect",
+            "createDateUTC": "2025-10-01T23:21:51.682Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:27.013Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1911-03-18T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360773464_8961.jpg",
+            "nativeName": "陆士嘉",
+            "descZhhans": "中国物理学家",
+            "gender": "female",
+            "nameZh": "陆士嘉",
+            "nameZhhans": "陆士嘉",
+            "nameFr": "Lu Shijia",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Lu Shijia",
+            "descAr": "فيزيائية صينية",
+            "oid": "Q8288981",
+            "source": "https://www.wikidata.org/wiki/Q8288981",
+            "protectedLevel": "1",
+            "uid": "87d9d52aaeba4f4a90c5fafea75ca260",
+            "descEn": "Chinese physicist (1911-1986)",
+            "nationality": "People's Republic of China",
+            "descFr": "physicienne chinoise",
+            "descZh": "中國物理學家",
+            "modified": "2025-10-01T23:19:34.331Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1913-05-22T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360769068_2129.jpg",
+            "nativeName": "张维",
+            "descZhhans": "力学家",
+            "gender": "male",
+            "nameZh": "张维",
+            "nameZhhans": "张维",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhang Wei",
+            "descAr": "مهندس صيني",
+            "oid": "Q11067555",
+            "source": "https://www.wikidata.org/wiki/Q11067555",
+            "protectedLevel": "1",
+            "uid": "e9e483a8958a4419a1b1440f705797ca",
+            "descEn": "Chinese engineer",
+            "nationality": "People's Republic of China",
+            "descFr": "ingénieur chinois",
+            "descZh": "力学家",
+            "modified": "2025-10-01T23:19:30.052Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "0009-13",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360914614_6462.jpg",
+            "nativeName": "高晓江",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "高晓松妹妹",
+            "gender": "female",
+            "nameZhhans": "高晓江",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Gao Xiaojiang",
+            "source": "https://baike.baidu.com/item/%E9%AB%98%E6%99%93%E6%B1%9F/19657891",
+            "protectedLevel": 1,
+            "uid": "2380c06e252a472aba12006254eb2d0c",
+            "descEn": "Gao Xiaosong's sister",
+            "createDateUTC": "2025-10-01T23:21:55.462Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:27.947Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1947-03",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360917994_1419.jpg",
+            "nativeName": "张克澄",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "张维的儿子",
+            "gender": "",
+            "nameZhhans": "张克澄",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Kecheng",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%85%8B%E6%BE%84/1443245",
+            "protectedLevel": 1,
+            "uid": "7a56402a88724de6807114c5da6ed405",
+            "descEn": "Zhang Wei's son",
+            "createDateUTC": "2025-10-01T23:21:58.816Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:28.828Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1878-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360782860_3242.jpg",
+            "nativeName": "陸光熙",
+            "descZhhans": "陆钟琦之子",
+            "gender": "male",
+            "nameZh": "陸光熙",
+            "nameZhhans": "陆光熙",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Lu Guangxi",
+            "oid": "Q15938863",
+            "source": "https://www.wikidata.org/wiki/Q15938863",
+            "protectedLevel": "1",
+            "uid": "0937bdc803104470bc89a7a4e61a9ed8",
+            "descEn": "Qing dynasty person CBDB = 81176",
+            "nationality": "Qing dynasty",
+            "modified": "2025-10-01T23:19:43.811Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1848-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360801798_5113.jpg",
+            "nativeName": "陸鍾琦",
+            "descZhhans": "清末山西巡抚",
+            "gender": "male",
+            "nameZh": "陸鍾琦",
+            "nameZhhans": "陆钟琦",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Lu Zhongqi",
+            "oid": "Q16076608",
+            "source": "https://www.wikidata.org/wiki/Q16076608",
+            "protectedLevel": "1",
+            "uid": "6e4ddb3a5add45258aed4007fcc3c559",
+            "descEn": "Qing dynasty person CBDB = 61553",
+            "nationality": "Qing dynasty",
+            "modified": "2025-10-01T23:20:02.753Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "02814baef8f14c33aa3fbf8f8a5823c7",
+            "target": "cd271875f1424248ac3ad4ad67ae653b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "02814baef8f14c33aa3fbf8f8a5823c7",
+            "target": "7eefced5a81044a6a94125328f7a9164",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "02814baef8f14c33aa3fbf8f8a5823c7",
+            "target": "f1e31bf993ab47fc8fbd973c221a186d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d352e4b6a0534366aaf02f1ce801c642",
+            "target": "02814baef8f14c33aa3fbf8f8a5823c7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "87d9d52aaeba4f4a90c5fafea75ca260",
+            "target": "d352e4b6a0534366aaf02f1ce801c642",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e9e483a8958a4419a1b1440f705797ca",
+            "target": "d352e4b6a0534366aaf02f1ce801c642",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d352e4b6a0534366aaf02f1ce801c642",
+            "target": "2380c06e252a472aba12006254eb2d0c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e9e483a8958a4419a1b1440f705797ca",
+            "target": "7a56402a88724de6807114c5da6ed405",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e9e483a8958a4419a1b1440f705797ca",
+            "target": "87d9d52aaeba4f4a90c5fafea75ca260",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "87d9d52aaeba4f4a90c5fafea75ca260",
+            "target": "7a56402a88724de6807114c5da6ed405",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0937bdc803104470bc89a7a4e61a9ed8",
+            "target": "87d9d52aaeba4f4a90c5fafea75ca260",
+            "relation": "CHILD"
+        },
+        {
+            "source": "87d9d52aaeba4f4a90c5fafea75ca260",
+            "target": "e9e483a8958a4419a1b1440f705797ca",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6e4ddb3a5add45258aed4007fcc3c559",
+            "target": "0937bdc803104470bc89a7a4e61a9ed8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7eefced5a81044a6a94125328f7a9164",
+            "target": "f1e31bf993ab47fc8fbd973c221a186d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7eefced5a81044a6a94125328f7a9164",
+            "target": "02814baef8f14c33aa3fbf8f8a5823c7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cd271875f1424248ac3ad4ad67ae653b",
+            "target": "02814baef8f14c33aa3fbf8f8a5823c7",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

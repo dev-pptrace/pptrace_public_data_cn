@@ -1,0 +1,154 @@
+{
+    "nodes": [
+        {
+            "birthday": "1979-05-22",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760334313988_3674.jpg",
+            "nativeName": "Margaret Denise Quigley[35]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "美国亚裔影视女演员",
+            "gender": "female",
+            "nameZhhans": "李美琪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Meiqi",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E7%BE%8E%E7%90%AA/3884490",
+            "protectedLevel": 99,
+            "uid": "15fa364fb2c544c08ca694ea424f7b89",
+            "descEn": "Asian American female film and television actress in the United States",
+            "createDateUTC": "2025-10-13T05:45:14.932Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:43.426Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1978-05-26",
+            "nativeName": "Lisa Selesner",
+            "descZhhans": "香港模特",
+            "gender": "female",
+            "nameFr": "Lisa S.",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q624637",
+            "source": "https://www.wikidata.org/wiki/Q624637",
+            "uid": "40ba1d44e39f4b65af198edd0f9ac43b",
+            "nameRu": "Лиза С.",
+            "descFr": "mannequin monégasque–américaine, basée à Hong Kong",
+            "modified": "2025-10-13T05:44:29.633Z",
+            "nameJa": "Lisa S.",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760334268695_3952.jpg",
+            "nameAr": "ليزا إس.",
+            "nameZh": "Lisa S.",
+            "nameZhhans": "Lisa S.",
+            "nameEn": "Lisa S.",
+            "protectedLevel": 99,
+            "nameKo": "리사 S.",
+            "descEn": "American–Monegasque model based in Hong Kong",
+            "nationality": "United States of America",
+            "descZh": "香港模特",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1974-09-30",
+            "nativeName": "Daniel Wu",
+            "descJa": "香港の中国人アメリカ人俳優、映画監督",
+            "descZhhans": "华语影视男演员、导演、制片人",
+            "gender": "male",
+            "nameFr": "Daniel Wu",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل أمريكي",
+            "oid": "Q277193",
+            "source": "https://www.wikidata.org/wiki/Q277193",
+            "uid": "40b7b4f90a8f4ecbb0ca59f130057fe6",
+            "nameRu": "Дэниэл Ву",
+            "descFr": "acteur et réalisateur américain",
+            "modified": "2025-10-13T05:43:11.003Z",
+            "nameJa": "呉彦祖",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760334190014_2370.jpg",
+            "nameAr": "دانيال وو",
+            "nameZh": "吴彦祖",
+            "nameZhhans": "吴彦祖",
+            "nameEn": "Daniel Wu",
+            "protectedLevel": 99,
+            "nameKo": "오언조",
+            "descEn": "American actor and film producer based in Hong Kong",
+            "nationality": "United States of America",
+            "descZh": "香港男演员",
+            "relationCount": 3,
+            "descKo": "홍콩의 배우이다."
+        },
+        {
+            "birthday": "2013-05-30",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760334317455_3998.jpg",
+            "nativeName": "吴斐然",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴彦祖与Lisa S的女儿",
+            "gender": "female",
+            "nameZhhans": "吴斐然",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Feiran",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E6%96%90%E7%84%B6/9054138",
+            "protectedLevel": 99,
+            "uid": "5785a750872741a0bafa62856765f36b",
+            "descEn": "Daniel Wu and Lisa S's daughter",
+            "createDateUTC": "2025-10-13T05:45:18.270Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:44.170Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760334320743_7216.jpg",
+            "nativeName": "盖瑞·史莱斯纳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "美国拉斯维加斯凯撒宫赌场总裁",
+            "gender": "male",
+            "nameZhhans": "盖瑞·史莱斯纳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Gary Slesner",
+            "source": "https://baike.baidu.com/item/%E7%9B%96%E7%91%9E%C2%B7%E5%8F%B2%E8%8E%B1%E6%96%AF%E7%BA%B3/11069265",
+            "protectedLevel": 99,
+            "uid": "e6ce992df56a47a4a6567bef92f79fa1",
+            "descEn": "President of Caesars Palace Casino in Las Vegas, USA",
+            "createDateUTC": "2025-10-13T05:45:21.517Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:44.904Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "40ba1d44e39f4b65af198edd0f9ac43b",
+            "target": "15fa364fb2c544c08ca694ea424f7b89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40b7b4f90a8f4ecbb0ca59f130057fe6",
+            "target": "15fa364fb2c544c08ca694ea424f7b89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40b7b4f90a8f4ecbb0ca59f130057fe6",
+            "target": "5785a750872741a0bafa62856765f36b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40b7b4f90a8f4ecbb0ca59f130057fe6",
+            "target": "40ba1d44e39f4b65af198edd0f9ac43b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "40ba1d44e39f4b65af198edd0f9ac43b",
+            "target": "5785a750872741a0bafa62856765f36b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e6ce992df56a47a4a6567bef92f79fa1",
+            "target": "40ba1d44e39f4b65af198edd0f9ac43b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40ba1d44e39f4b65af198edd0f9ac43b",
+            "target": "40b7b4f90a8f4ecbb0ca59f130057fe6",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,172 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "Emma",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "杨爱瑾和郭永淳的女儿",
+            "gender": "female",
+            "nameZhhans": "Emma",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Emma",
+            "source": "https://baike.baidu.com/item/Emma/63784231",
+            "protectedLevel": 99,
+            "uid": "aeb1c9c2702f430792f411cfc373600a",
+            "descEn": "The daughter of Yang Aijin and Guo Yongchun",
+            "createDateUTC": "2025-10-12T23:42:57.862Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:28.646Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1976",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312584039_7375.jpg",
+            "nativeName": "郭永淳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "话题人物",
+            "gender": "male",
+            "nameZhhans": "郭永淳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Guo Yongchun",
+            "source": "https://baike.baidu.com/item/%E9%83%AD%E6%B0%B8%E6%B7%B3/7295558",
+            "protectedLevel": 99,
+            "uid": "20e4f3c743394c20a52aa5cdf6e667cc",
+            "descEn": "Topic Person",
+            "createDateUTC": "2025-10-12T23:43:04.848Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:29.386Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "1985-02-14",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312348958_2981.jpg",
+            "nativeName": "楊愛瑾",
+            "descZhhans": "香港女歌手、演员",
+            "nameAr": "ميكي يانغ",
+            "gender": "female",
+            "nameZh": "楊愛瑾",
+            "nameZhhans": "杨爱瑾",
+            "nameFr": "Miki Yeung",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Miki Yeung",
+            "oid": "Q838425",
+            "source": "https://www.wikidata.org/wiki/Q838425",
+            "protectedLevel": 99,
+            "nameKo": "양애근",
+            "uid": "e72a03cec93541b9812dab3580e13fc3",
+            "nameRu": "Мики Ян",
+            "descEn": "Hong Kong singer-actor",
+            "nationality": "People's Republic of China",
+            "descZh": "香港女歌手、演員",
+            "modified": "2025-10-12T23:39:09.992Z",
+            "relationCount": 3,
+            "nameJa": "ミキ・ヨン"
+        },
+        {
+            "birthday": "2017-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312580937_2743.jpg",
+            "nativeName": "Luken",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "杨爱瑾和郭永淳的儿子",
+            "gender": "male",
+            "nameZhhans": "Luken",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Luken",
+            "source": "https://baike.baidu.com/item/Luken/63781892",
+            "protectedLevel": 99,
+            "uid": "5143a82bac1d4db2bfc3aa36567ecd64",
+            "descEn": "The son of Yang Aijin and Guo Yongchun",
+            "createDateUTC": "2025-10-12T23:43:01.885Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:30.140Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "伍智恆",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312428450_3576.jpg",
+            "descZhhans": "郭永淳前妻",
+            "gender": "female",
+            "nameZh": "伍智恆",
+            "nameZhhans": "伍智恒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Zhiheng",
+            "source": "https://www.wikidata.org/wiki/Q97351128",
+            "oid": "Q97351128",
+            "protectedLevel": 99,
+            "uid": "45ed229b6eb34411b1fa153ddc6e733c",
+            "descEn": "Guo Yongchun's ex-wife",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:46.426Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "郭志权",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "香港永安集团总经理",
+            "gender": "male",
+            "nameZhhans": "郭志权",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Guo Zhiquan",
+            "source": "https://baike.baidu.com/item/%E9%83%AD%E5%BF%97%E6%9D%83/9893966",
+            "protectedLevel": 99,
+            "uid": "7516497cf0254bb38abe1b252d40fd7e",
+            "descEn": "General Manager of Hong Kong Wing On Group",
+            "createDateUTC": "2025-10-12T23:43:06.280Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:30.922Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "20e4f3c743394c20a52aa5cdf6e667cc",
+            "target": "aeb1c9c2702f430792f411cfc373600a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e72a03cec93541b9812dab3580e13fc3",
+            "target": "aeb1c9c2702f430792f411cfc373600a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e72a03cec93541b9812dab3580e13fc3",
+            "target": "20e4f3c743394c20a52aa5cdf6e667cc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e72a03cec93541b9812dab3580e13fc3",
+            "target": "5143a82bac1d4db2bfc3aa36567ecd64",
+            "relation": "CHILD"
+        },
+        {
+            "source": "20e4f3c743394c20a52aa5cdf6e667cc",
+            "target": "5143a82bac1d4db2bfc3aa36567ecd64",
+            "relation": "CHILD"
+        },
+        {
+            "source": "20e4f3c743394c20a52aa5cdf6e667cc",
+            "target": "45ed229b6eb34411b1fa153ddc6e733c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7516497cf0254bb38abe1b252d40fd7e",
+            "target": "20e4f3c743394c20a52aa5cdf6e667cc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "20e4f3c743394c20a52aa5cdf6e667cc",
+            "target": "e72a03cec93541b9812dab3580e13fc3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "45ed229b6eb34411b1fa153ddc6e733c",
+            "target": "20e4f3c743394c20a52aa5cdf6e667cc",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

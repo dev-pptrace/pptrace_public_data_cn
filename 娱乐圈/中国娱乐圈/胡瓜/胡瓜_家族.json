@@ -1,0 +1,146 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514846365_5771.jpg",
+            "nativeName": "李进良",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "台湾整容医生",
+            "gender": "male",
+            "nameZhhans": "李进良",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E8%BF%9B%E8%89%AF/8276015",
+            "nameEn": "Li Jinliang",
+            "protectedLevel": 99,
+            "uid": "3d6e88f765cd4890a7eff6f32bca5aba",
+            "descEn": "\"台湾整容医生\" — \"Taiwanese plastic (or cosmetic) surgeon\" (also: \"Taiwan plastic/cosmetic surgeon\").",
+            "createDateUTC": "2025-10-15T07:54:07.194Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:41.705Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1984-12-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514791118_2595.jpg",
+            "nativeName": "胡盈禎",
+            "descZhhans": "台湾演员",
+            "nameAr": "كارين هو",
+            "gender": "female",
+            "nameZh": "胡盈禎",
+            "nameZhhans": "胡盈祯",
+            "nameFr": "Karen Hu",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Hu Ying-chen",
+            "descAr": "ممثلة تايوانية",
+            "oid": "Q9329609",
+            "source": "https://www.wikidata.org/wiki/Q9329609",
+            "protectedLevel": 99,
+            "uid": "34157f3724c94f98af87914002a2b6df",
+            "nameRu": "Карен Ху",
+            "descEn": "Taiwanese actress",
+            "nationality": "Taiwan",
+            "descFr": "actrice taïwanaise",
+            "descZh": "台湾演员",
+            "modified": "2025-10-15T07:53:12.102Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1959-06-04T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/75fdfb91c372419a97c32f63bd8dc16b.jpg",
+            "descJa": "台湾の俳優",
+            "nativeName": "胡瓜",
+            "descZhhans": "台湾电视主持人",
+            "gender": "male",
+            "nameZh": "胡瓜",
+            "nameZhhans": "胡瓜",
+            "nameFr": "Woo Gwa",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Woo Gwa",
+            "oid": "Q9329589",
+            "source": "https://www.wikidata.org/wiki/Q9329589",
+            "protectedLevel": 99,
+            "uid": "75fdfb91c372419a97c32f63bd8dc16b",
+            "descEn": "Taiwanese actor",
+            "nationality": "Taiwan",
+            "descZh": "台灣電視主持人",
+            "modified": "2025-10-27T03:39:42.030Z",
+            "relationCount": 3,
+            "nameJa": "胡瓜"
+        },
+        {
+            "birthday": "1995-04-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514830042_6341.jpg",
+            "nativeName": "胡釋安",
+            "descZhhans": "台湾演员",
+            "gender": "male",
+            "nameZh": "胡釋安",
+            "nameZhhans": "胡释安",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Shawn Hu",
+            "oid": "Q56259836",
+            "source": "https://www.wikidata.org/wiki/Q56259836",
+            "protectedLevel": 99,
+            "uid": "d15353bd6b0942be9c25f0a7960dff6c",
+            "descEn": "Taiwanese actor",
+            "descFr": "acteur de cinéma taïwanais",
+            "nationality": "Taiwan",
+            "descZh": "台湾演员",
+            "modified": "2025-10-15T07:53:51.015Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1970-08-07",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514841794_1384.jpg",
+            "nativeName": "丁柔安",
+            "descZhhans": "台湾女歌手、演员",
+            "gender": "female",
+            "nameZh": "丁柔安",
+            "nameZhhans": "丁柔安",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Ting Ro-an",
+            "oid": "Q8949721",
+            "source": "https://www.wikidata.org/wiki/Q8949721",
+            "protectedLevel": 99,
+            "uid": "ac76d7946c3044e28bbce9c7d775c2cf",
+            "descEn": "Taiwanese actress",
+            "descFr": "actrice",
+            "nationality": "Taiwan",
+            "descZh": "臺灣女歌手、演員",
+            "modified": "2025-10-15T07:54:02.735Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "3d6e88f765cd4890a7eff6f32bca5aba",
+            "target": "34157f3724c94f98af87914002a2b6df",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "34157f3724c94f98af87914002a2b6df",
+            "target": "3d6e88f765cd4890a7eff6f32bca5aba",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "75fdfb91c372419a97c32f63bd8dc16b",
+            "target": "34157f3724c94f98af87914002a2b6df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "75fdfb91c372419a97c32f63bd8dc16b",
+            "target": "d15353bd6b0942be9c25f0a7960dff6c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "75fdfb91c372419a97c32f63bd8dc16b",
+            "target": "ac76d7946c3044e28bbce9c7d775c2cf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ac76d7946c3044e28bbce9c7d775c2cf",
+            "target": "75fdfb91c372419a97c32f63bd8dc16b",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,2734 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1743-04-13T00:00:00Z",
+            "nativeName": "Thomas Jefferson",
+            "descJa": "アメリカ合衆国の第3代大統領",
+            "descZhhans": "美国开国元勋",
+            "gender": "male",
+            "nameFr": "Thomas Jefferson",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q11812",
+            "descAr": "الرئيس الثالث للولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q11812",
+            "uid": "a7cc119f76234af28e6d859e3ad16176",
+            "nameRu": "Томас Джефферсон",
+            "descFr": "troisième président des États-Unis de 1801 à 1809 (1743-1826)",
+            "modified": "2025-11-17T06:37:22.945Z",
+            "descRu": "третий президент США, 1-й Госсекретарь США",
+            "nameJa": "トーマス・ジェファーソン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a7cc119f76234af28e6d859e3ad16176.webp",
+            "nameAr": "توماس جفرسون",
+            "nameZh": "托马斯·杰斐逊",
+            "nameZhhans": "托马斯·杰斐逊",
+            "nameEn": "Thomas Jefferson",
+            "protectedLevel": 99,
+            "nameKo": "토머스 제퍼슨",
+            "descEn": "president of the United States from 1801 to 1809",
+            "nationality": "United States of America",
+            "descZh": "美國第3任總統",
+            "relationCount": 12,
+            "descKo": "미국의 제3대 대통령 (1743–1826)"
+        },
+        {
+            "birthday": "+1778-08-01T00:00:00Z",
+            "nativeName": "Mary Jefferson Eppes",
+            "descZhhans": "托马斯·杰斐逊的幼子",
+            "gender": "female",
+            "nameZh": "瑪麗·傑佛遜·埃佩斯",
+            "nameZhhans": "玛丽·杰佛逊·埃佩斯",
+            "nameFr": "Mary Jefferson Eppes",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Jefferson Eppes",
+            "oid": "Q6779916",
+            "source": "https://www.wikidata.org/wiki/Q6779916",
+            "protectedLevel": 99,
+            "uid": "02bd4890089747f0b0df133c9cd7487b",
+            "descEn": "Thomas Jefferson's younger child",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:02:46.077Z",
+            "relationCount": 4,
+            "nameJa": "メアリー・ジェファーソン・エップス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1772-09-27T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7120f0f237e2425eae84c749ac2501da.webp",
+            "nativeName": "Martha Jefferson Randolph",
+            "descZhhans": "1801年至1809年美国第一夫人",
+            "nameAr": "مارثا جيفرسون راندولف",
+            "gender": "female",
+            "nameZh": "瑪莎",
+            "nameZhhans": "玛莎·杰斐逊·伦道夫",
+            "nameFr": "Martha Jefferson Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Jefferson Randolph",
+            "oid": "Q255159",
+            "source": "https://www.wikidata.org/wiki/Q255159",
+            "protectedLevel": 99,
+            "uid": "7120f0f237e2425eae84c749ac2501da",
+            "nameRu": "Марта Джефферсон Рендольф",
+            "descEn": "First Lady of the United States from 1801 to 1809",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:37:22.122Z",
+            "relationCount": 15,
+            "descRu": "дочь Томаса Джефферсона, третьего президента США",
+            "nameJa": "マーサ・ワシントン・ジェファーソン"
+        },
+        {
+            "birthday": "+1777-05-28T00:00:00Z",
+            "descZhhans": "（1777-1777）",
+            "gender": "male",
+            "nameZhhans": "杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "unnamed son Jefferson",
+            "oid": "Q75766879",
+            "source": "https://www.wikidata.org/wiki/Q75766879",
+            "protectedLevel": 99,
+            "uid": "46ff66e219d041d69b034a69e3aa5718",
+            "descEn": "(1777-1777)",
+            "modified": "2025-11-16T10:02:56.345Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1805-01-18T00:00:00Z",
+            "nativeName": "Madison Hemings",
+            "descZhhans": "美国解放的奴隶，托马斯·杰斐逊和莎莉·海明斯的儿子（1805-1877）",
+            "gender": "male",
+            "nameZh": "麥迪遜·海明斯",
+            "nameZhhans": "麦迪逊·海明斯",
+            "nameFr": "Madison Hemings",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Madison Hemings",
+            "oid": "Q11239932",
+            "source": "https://www.wikidata.org/wiki/Q11239932",
+            "protectedLevel": 99,
+            "nameKo": "매디슨 헤밍스",
+            "uid": "0c04ab2bd4414bb0ad1289b26889be7f",
+            "descEn": "American freed slave, son of Thomas Jefferson and Sally Hemings (1805-1877)",
+            "nationality": "United States of America",
+            "descFr": "écrivain américain",
+            "modified": "2025-11-16T10:02:02.252Z",
+            "relationCount": 3,
+            "nameJa": "マディソン・ヘミングス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1782-05-08T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊（1782-1784）的女儿",
+            "gender": "female",
+            "nameZhhans": "露西·伊丽莎白·杰斐逊二世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lucy Elizabeth Jefferson II",
+            "oid": "Q75766886",
+            "source": "https://www.wikidata.org/wiki/Q75766886",
+            "protectedLevel": 99,
+            "uid": "cd5d736438524f3db84945e75fea819c",
+            "descEn": "daughter of Thomas Jefferson (1782-1784)",
+            "modified": "2025-11-28T20:10:41.575Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1808-05-21T00:00:00Z",
+            "nativeName": "Eston Hemings",
+            "descZhhans": "托马斯·杰斐逊和莎莉·海明斯的儿子（1808-1856）",
+            "gender": "male",
+            "nameZh": "愛斯頓·海明斯",
+            "nameZhhans": "爱斯顿·海明斯",
+            "nameFr": "Eston Hemings",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q5401423",
+            "nameEn": "Eston Hemings",
+            "source": "https://www.wikidata.org/wiki/Q5401423",
+            "protectedLevel": 99,
+            "nameKo": "이스턴 헤밍스",
+            "uid": "09228de4a45c4913a2774a7a5d3ea287",
+            "descEn": "son of Thomas Jefferson and Sally Hemings (1808-1856)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:02:07.057Z",
+            "relationCount": 4,
+            "nameJa": "エストン・ヘミングス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1774-04-03T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊（1774-1775）的女儿",
+            "gender": "female",
+            "nameZhhans": "简·兰道夫·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Randolph Jefferson",
+            "oid": "Q75766877",
+            "source": "https://www.wikidata.org/wiki/Q75766877",
+            "protectedLevel": 99,
+            "uid": "164f649932854482bf712bbdf3c81c25",
+            "descEn": "daughter of Thomas Jefferson (1774-1775)",
+            "modified": "2025-11-28T20:10:42.426Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1801-01-01T00:00:00Z",
+            "nativeName": "Harriet Hemings",
+            "descZhhans": "托马斯·杰斐逊和莎莉·海明斯的女儿",
+            "gender": "female",
+            "nameZh": "哈麗特·海明斯",
+            "nameZhhans": "哈丽特·海明斯",
+            "nameFr": "Harriet Hemings",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Harriet Hemings",
+            "oid": "Q5664155",
+            "source": "https://www.wikidata.org/wiki/Q5664155",
+            "protectedLevel": 99,
+            "uid": "020e8688b81b48fc87edcd7fadb0acaf",
+            "descEn": "daughter of Thomas Jefferson and Sally Hemings",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:02:07.891Z",
+            "relationCount": 2,
+            "nameJa": "ハリエット・ヘミングス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1708-02-29T00:00:00Z",
+            "nativeName": "Peter Jefferson",
+            "nameAr": "بيتر جيفرسون",
+            "descZhhans": "美国总统托马斯·杰斐逊（1708-1757）的父亲",
+            "gender": "male",
+            "nameZhhans": "彼得·杰斐逊",
+            "nameFr": "Peter Jefferson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Peter Jefferson",
+            "oid": "Q3376670",
+            "descAr": "عالم رسم خرائط من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q3376670",
+            "protectedLevel": 99,
+            "uid": "d531bdf54f114a34845d7c551095ef80",
+            "nameRu": "Питер Джефферсон",
+            "descEn": "father of American president Thomas Jefferson (1708-1757)",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:10:43.243Z",
+            "relationCount": 13,
+            "descRu": "отец Томаса Джефферсона",
+            "nameJa": "ピーター・ジェファーソン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1780-11-03T00:00:00Z",
+            "descZhhans": "1780年至1781年",
+            "gender": "female",
+            "nameZhhans": "露西·伊丽莎白·杰斐逊 I",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lucy Elizabeth Jefferson I",
+            "oid": "Q75766883",
+            "source": "https://www.wikidata.org/wiki/Q75766883",
+            "protectedLevel": 99,
+            "uid": "299afa6311914718901a7489d0ef1a49",
+            "descEn": "(1780-1781)",
+            "modified": "2025-11-28T20:10:44.280Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1720-02-09T00:00:00Z",
+            "nativeName": "Jane Randolph Jefferson",
+            "nameAr": "جين راندولف جيفرسون",
+            "descZhhans": "托马斯·杰斐逊的母亲（1721-1776）",
+            "gender": "female",
+            "nameZhhans": "简·兰道夫·杰斐逊",
+            "nameFr": "Jane Randolph Jefferson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Randolph Jefferson",
+            "oid": "Q3161892",
+            "source": "https://www.wikidata.org/wiki/Q3161892",
+            "protectedLevel": 99,
+            "uid": "2c6dcd2939034000be503c0a38847ce4",
+            "nameRu": "Джейн Рэндольф Джефферсон",
+            "descEn": "Thomas Jefferson's mother (1721-1776)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:02:05.431Z",
+            "relationCount": 13,
+            "descRu": "мать Томаса Джефферсона",
+            "nameJa": "ジェーン・ランドルフ・ジェファーソン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1748-10-30T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ccf4138779e64793a3dbfe95b6078a5f.webp",
+            "nativeName": "Martha Wayles Skelton Jefferson",
+            "descZhhans": "弗吉尼亚第一夫人，托马斯·杰斐逊的妻子（1748-1782）",
+            "nameAr": "مارثا جيفرسون",
+            "gender": "female",
+            "nameZh": "玛莎·威尔斯·斯凯尔顿·杰斐逊",
+            "nameZhhans": "玛莎·威尔斯·斯凯尔顿·杰斐逊",
+            "nameFr": "Martha Wayles Skelton Jefferson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Jefferson",
+            "oid": "Q238001",
+            "source": "https://www.wikidata.org/wiki/Q238001",
+            "descAr": "السيدة الأولى لفرجينيا",
+            "protectedLevel": 99,
+            "uid": "ccf4138779e64793a3dbfe95b6078a5f",
+            "nameRu": "Марта Джефферсон",
+            "descEn": "First lady of Virginia, wife of Thomas Jefferson (1748-1782)",
+            "nationality": "United States of America",
+            "descFr": "femme politique américaine",
+            "modified": "2025-11-17T06:37:24.619Z",
+            "relationCount": 10,
+            "nameJa": "マーサ・ジェファーソン"
+        },
+        {
+            "birthday": "+1801-09-20T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/20c73e2ff26c41b49a2260cac5cf3948.webp",
+            "nativeName": "Francis W. Eppes",
+            "descZhhans": "美国政治家（1801-1881）",
+            "nameAr": "فرانسيس جورج إيبس",
+            "gender": "male",
+            "nameZhhans": "弗朗西斯·W·艾普斯",
+            "nameFr": "Francis W. Eppes",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Francis W. Eppes",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1441763",
+            "source": "https://www.wikidata.org/wiki/Q1441763",
+            "protectedLevel": 99,
+            "uid": "20c73e2ff26c41b49a2260cac5cf3948",
+            "descEn": "American politician (1801-1881)",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:37:36.741Z",
+            "relationCount": 2,
+            "nameJa": "フランシス・W・エップス"
+        },
+        {
+            "birthday": "+1773-04-19T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/8765fbef4b1b4725ab4b47c67ed72137.webp",
+            "nativeName": "John Wayles Eppes",
+            "descZhhans": "美国政治家（1773-1823）",
+            "nameAr": "جون وايلز إيبس",
+            "gender": "male",
+            "nameZhhans": "约翰·韦尔斯·艾普斯",
+            "nameFr": "John Wayles Eppes",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Wayles Eppes",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1702116",
+            "source": "https://www.wikidata.org/wiki/Q1702116",
+            "protectedLevel": 99,
+            "uid": "8765fbef4b1b4725ab4b47c67ed72137",
+            "descEn": "American politician (1773-1823)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-29T00:59:57.240Z",
+            "relationCount": 2,
+            "nameJa": "ジョン・ウェイルズ・エッパーズ"
+        },
+        {
+            "birthday": "+1796-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6dc88b3cf7414850b3005e2abacba3a0.webp",
+            "nativeName": "Ellen Wayles Randolph",
+            "descZhhans": "托马斯·杰斐逊（1796-1876）的孙女",
+            "gender": "female",
+            "nameZhhans": "艾伦·韦尔斯·兰道夫",
+            "nameFr": "Ellen Wayles Randolph Coolidge",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ellen Wayles Randolph",
+            "oid": "Q60536153",
+            "source": "https://www.wikidata.org/wiki/Q60536153",
+            "protectedLevel": 99,
+            "uid": "6dc88b3cf7414850b3005e2abacba3a0",
+            "nameRu": "Эллен Уэйлс Рэндольф",
+            "descEn": "granddaughter of Thomas Jefferson (1796-1876)",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T00:59:58.085Z",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1818-03-10T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0a46ae961ed64f64835a09bc86cf7cdd.webp",
+            "nativeName": "George Wythe Randolph",
+            "descZhhans": "南方联盟军将军，托马斯·杰斐逊的孙子（1818-1867）",
+            "nameAr": "جورج راندولف",
+            "gender": "male",
+            "nameZh": "喬治·倫道夫",
+            "nameZhhans": "乔治·伦道夫",
+            "nameFr": "George W. Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Wythe Randolph",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q325998",
+            "source": "https://www.wikidata.org/wiki/Q325998",
+            "protectedLevel": 99,
+            "uid": "0a46ae961ed64f64835a09bc86cf7cdd",
+            "nameRu": "Джордж Уит Рэндольф",
+            "descEn": "Confederate Army general, grandson of Thomas Jefferson (1818-1867)",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T00:59:59.027Z",
+            "relationCount": 2,
+            "nameJa": "ジョージ・ランドルフ",
+            "descRu": "военный министр Конфедерации штатов Америки (1862)"
+        },
+        {
+            "birthday": "+1801-01-01T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊的孙子",
+            "gender": "female",
+            "nameZhhans": "弗吉尼亚·杰斐逊·兰道夫·特里斯",
+            "nameFr": "Virginia Jefferson Randolph Trist",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Virginia Jefferson Randolph Trist",
+            "oid": "Q58461016",
+            "source": "https://www.wikidata.org/wiki/Q58461016",
+            "protectedLevel": 99,
+            "uid": "2fb2df0d3c5d4f3da209d7875523939b",
+            "nameRu": "Вирджиния Джефферсон Рендольф",
+            "descEn": "grandchild of Thomas Jefferson",
+            "modified": "2025-11-16T10:01:54.111Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1792-09-12T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/8aa2e8a0a93941de8c052556ebdbe167.webp",
+            "nativeName": "Thomas Jefferson Randolph",
+            "descZhhans": "美国种植者和政治家，托马斯·杰斐逊的孙子",
+            "nameAr": "توماس جيفرسون راندولف",
+            "gender": "male",
+            "nameZhhans": "托马斯·杰斐逊·兰道夫",
+            "nameFr": "Thomas Jefferson Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Jefferson Randolph",
+            "oid": "Q2425078",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q2425078",
+            "protectedLevel": 99,
+            "uid": "8aa2e8a0a93941de8c052556ebdbe167",
+            "nameRu": "Томас Джефферсон Рендольф",
+            "descEn": "American planter and politician, grandson of Thomas Jefferson",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:37:23.819Z",
+            "relationCount": 11,
+            "nameJa": "トーマス・ジェファーソン・ランドルフ"
+        },
+        {
+            "birthday": "+1794-08-30T00:00:00Z",
+            "nativeName": "Eleonora Wayles Randolph",
+            "descZhhans": "美国总统托马斯·杰斐逊（1794-1795）的孙女",
+            "gender": "female",
+            "nameZhhans": "伊莲诺拉·韦尔斯·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eleonora Wayles Randolph",
+            "oid": "Q105144879",
+            "source": "https://www.wikidata.org/wiki/Q105144879",
+            "protectedLevel": 99,
+            "uid": "b3f5270b289b4ac1bd14d82ed77ed9ed",
+            "nameRu": "Элеонора Уэйлс Рендольф",
+            "descEn": "granddaughter of U.S. president Thomas Jefferson (1794-1795)",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:10:47.711Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1803-11-02T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊的孙女",
+            "gender": "female",
+            "nameZhhans": "玛丽·杰斐逊·兰道夫",
+            "nameFr": "Mary Jefferson Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Jefferson Randolph",
+            "oid": "Q60560219",
+            "source": "https://www.wikidata.org/wiki/Q60560219",
+            "protectedLevel": 99,
+            "uid": "adebaddb8dbe4302ae8b5d6c1ab5487d",
+            "nameRu": "Мэри Джефферсон Рендольф",
+            "descEn": "granddaughter of Thomas Jefferson",
+            "modified": "2025-11-16T10:01:55.699Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1808-07-14T00:00:00Z",
+            "nativeName": "Benjamin Franklin Randolph",
+            "descZhhans": "医生，托马斯·杰斐逊（1808-1871）的孙子",
+            "gender": "male",
+            "nameZhhans": "本杰明·富兰克林·兰道夫",
+            "nameFr": "Benjamin Franklin Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Franklin Randolph",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q817492",
+            "source": "https://www.wikidata.org/wiki/Q817492",
+            "protectedLevel": 99,
+            "uid": "ad80c23a413d4c2e8a40839aa21d7a9d",
+            "nameRu": "Бенджамин Франклин Рендольф",
+            "descEn": "doctor, grandson of Thomas Jefferson (1808-1871)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:01:57.311Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1806-00-00T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊的孙子",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·麦迪逊·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Madison Randolph",
+            "oid": "Q60560299",
+            "source": "https://www.wikidata.org/wiki/Q60560299",
+            "protectedLevel": 99,
+            "uid": "bc0766e349f74cbfabb78d505fb94bcf",
+            "nameRu": "Джеймс Мэдисон Рендольф",
+            "descEn": "grandson of Thomas Jefferson",
+            "modified": "2025-11-16T10:01:58.134Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1810-01-10T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a296cd36ce8c41fa95b7445c51084199.webp",
+            "nativeName": "Meriwether Lewis Randolph",
+            "descZhhans": "美国政治家（1810-1837）",
+            "gender": "male",
+            "nameZhhans": "梅里韦瑟·路易斯·兰道夫",
+            "nameFr": "Meriwether Lewis Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Meriwether Lewis Randolph",
+            "oid": "Q1801037",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q1801037",
+            "protectedLevel": 99,
+            "uid": "a296cd36ce8c41fa95b7445c51084199",
+            "nameRu": "Мериуэтер Льюис Рендольф",
+            "descEn": "American politician (1810-1837)",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-29T01:00:00.084Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1799-01-01T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊（1799-1871）的孙女",
+            "gender": "female",
+            "nameZhhans": "康奈利亚·J·兰道夫",
+            "nameFr": "Cornelia J. Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cornelia J. Randolph",
+            "oid": "Q60536111",
+            "source": "https://www.wikidata.org/wiki/Q60536111",
+            "protectedLevel": 99,
+            "uid": "8b663b44aa6443698629f1fe8fc75505",
+            "nameRu": "Корнелия Джефферсон Рендольф",
+            "descEn": "granddaughter of Thomas Jefferson (1799-1871)",
+            "modified": "2025-11-16T10:01:58.951Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1814-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/481c0ac4e3024c0ba38890cadd18be06.webp",
+            "descZhhans": "托马斯·杰斐逊的孙女",
+            "gender": "female",
+            "nameZhhans": "塞普蒂米亚·兰道夫·迈克尔汉姆",
+            "nameFr": "Septimia Randolph Meikleham",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Septimia Randolph Meikleham",
+            "oid": "Q60531307",
+            "source": "https://www.wikidata.org/wiki/Q60531307",
+            "protectedLevel": 99,
+            "uid": "481c0ac4e3024c0ba38890cadd18be06",
+            "nameRu": "Септимия Энн Рендольф Миклехем",
+            "descEn": "granddaughter of Thomas Jefferson",
+            "modified": "2025-11-17T06:37:25.425Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1791-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/14d1afc61df74e0da7bd6e3dfb043e00.webp",
+            "descZhhans": "托马斯·杰斐逊的孙女",
+            "gender": "female",
+            "nameZhhans": "安妮·凯莉·兰道夫·班克黑德",
+            "nameFr": "Anne Cary Randolph Bankhead",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Cary Randolph Bankhead",
+            "oid": "Q60531110",
+            "source": "https://www.wikidata.org/wiki/Q60531110",
+            "protectedLevel": 99,
+            "uid": "14d1afc61df74e0da7bd6e3dfb043e00",
+            "nameRu": "Энн Кэри Рендольф",
+            "descEn": "granddaughter of Thomas Jefferson",
+            "modified": "2025-11-17T06:37:26.219Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1768-10-01T00:00:00Z",
+            "nativeName": "Thomas Mann Randolph",
+            "descZhhans": "美国政治家，托马斯·杰斐逊（1768–1828）的女婿",
+            "gender": "male",
+            "nameFr": "Thomas Mann Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q881117",
+            "source": "https://www.wikidata.org/wiki/Q881117",
+            "uid": "798919ee4e844efeb207716a20d6a71d",
+            "nameRu": "Томас Манн Рэндольф",
+            "descFr": "politicien américain",
+            "modified": "2025-11-29T01:00:01.100Z",
+            "nameJa": "トーマス・マン・ランドルフ・ジュニア",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/798919ee4e844efeb207716a20d6a71d.webp",
+            "nameAr": "توماس مان راندولف",
+            "nameZh": "小托马斯·曼伦道夫",
+            "nameZhhans": "小托马斯·曼伦道夫",
+            "nameEn": "Thomas Mann Randolph",
+            "protectedLevel": 99,
+            "nameKo": "토머스 맨 랜돌프",
+            "descEn": "American politician, son-in-law of Thomas Jefferson (1768–1828)",
+            "nationality": "United States of America",
+            "relationCount": 15,
+            "descKo": "미국 정치인"
+        },
+        {
+            "birthday": "+1773-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/72bebfbb8521490eb7cf9f03071a6e02.webp",
+            "nativeName": "Sally Hemings",
+            "nameAr": "سالي همينجز",
+            "descZhhans": "托马斯·杰斐逊（约1773–1835）的奴隶",
+            "gender": "female",
+            "nameZh": "莎麗·海明斯",
+            "nameZhhans": "莎丽·海明斯",
+            "nameFr": "Sally Hemings",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q257464",
+            "nameEn": "Sally Hemings",
+            "source": "https://www.wikidata.org/wiki/Q257464",
+            "protectedLevel": 99,
+            "nameKo": "샐리 헤밍스",
+            "uid": "72bebfbb8521490eb7cf9f03071a6e02",
+            "nameRu": "Салли Хемингс",
+            "descEn": "slave of Thomas Jefferson (c.1773–1835)",
+            "nationality": "United States of America",
+            "descFr": "esclave américaine, amante de Thomas Jefferson (1773–1835)",
+            "modified": "2025-11-17T06:37:27.078Z",
+            "relationCount": 5,
+            "nameJa": "サリー・ヘミングス"
+        },
+        {
+            "birthday": "+1856-06-13T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊和莎莉·海明斯的孙女（1856-1940）",
+            "gender": "female",
+            "nameZhhans": "艾伦·海明斯·罗伯茨",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ellen Hemings Roberts",
+            "oid": "Q58476763",
+            "source": "https://www.wikidata.org/wiki/Q58476763",
+            "protectedLevel": 99,
+            "uid": "cddc57f6be96431c9b46c7d8c4a6fd10",
+            "descEn": "granddaughter of Thomas Jefferson and Sally Hemings (1856-1940)",
+            "modified": "2025-11-16T10:02:03.817Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1835-05-08T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/da7c6eed4e204c0f9b5f2bfdfa0fbcf7.webp",
+            "nativeName": "John Wayles Jefferson",
+            "descZhhans": "联邦军上校，托马斯·杰斐逊和莎莉·海明斯的孙子（1835-1892）",
+            "gender": "male",
+            "nameZhhans": "约翰·韦尔斯·杰斐逊",
+            "nameFr": "John Wayles Jefferson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Wayles Jefferson",
+            "oid": "Q6263272",
+            "descAr": "صحفي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q6263272",
+            "protectedLevel": 99,
+            "nameKo": "존 웨일스 제퍼슨",
+            "uid": "da7c6eed4e204c0f9b5f2bfdfa0fbcf7",
+            "descEn": "Union Army colonel, grandson of Thomas Jefferson and Sally Hemings (1835-1892)",
+            "nationality": "United States of America",
+            "descFr": "journaliste américain",
+            "modified": "2025-11-29T01:00:01.980Z",
+            "relationCount": 1,
+            "nameJa": "ジョン・ワイス・ジェファーソン"
+        },
+        {
+            "birthday": "+1836-00-00T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊的孙女 1836-1866",
+            "gender": "female",
+            "nameZhhans": "安娜·韦尔斯·海明斯·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anna Wayles Hemings Jefferson",
+            "oid": "Q65517873",
+            "source": "https://www.wikidata.org/wiki/Q65517873",
+            "protectedLevel": 99,
+            "uid": "7f4502727d344298b5ad1912015775c4",
+            "descEn": "granddaughter of Thomas Jefferson 1836-1866",
+            "modified": "2025-11-28T20:10:51.037Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1741-01-01T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊的姐姐，生于1741年",
+            "gender": "female",
+            "nameZhhans": "玛丽·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Jefferson",
+            "oid": "Q75766890",
+            "source": "https://www.wikidata.org/wiki/Q75766890",
+            "protectedLevel": 99,
+            "uid": "8d194a27610243e5953860267b044785",
+            "descEn": "Thomas Jefferson's older sister b.1741",
+            "modified": "2025-11-16T10:02:35.511Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1748-00-00T00:00:00Z",
+            "descZhhans": "(1748-1748)",
+            "gender": "male",
+            "nameZhhans": "彼得·菲尔德·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Peter Field Jefferson",
+            "oid": "Q75766894",
+            "source": "https://www.wikidata.org/wiki/Q75766894",
+            "protectedLevel": 99,
+            "uid": "1a61b8e9133e433e84898b8b945fa930",
+            "descEn": "(1748-1748)",
+            "modified": "2025-11-16T10:02:04.575Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1680-01-01T00:00:00Z",
+            "descZhhans": "1680-1715",
+            "gender": "female",
+            "nameZhhans": "玛丽 菲尔",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766914",
+            "nameEn": "Mary Field",
+            "source": "https://www.wikidata.org/wiki/Q75766914",
+            "protectedLevel": 99,
+            "uid": "f661558f5b2349c089434e3d7ce61a8e",
+            "descEn": "(1680-1715)",
+            "modified": "2025-11-16T10:01:51.631Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1755-10-01T00:00:00Z",
+            "nativeName": "Randolph Jefferson",
+            "descZhhans": "托马斯·杰斐逊（1755-1815）的兄弟",
+            "gender": "male",
+            "nameZhhans": "兰道夫·杰斐逊",
+            "nameFr": "Randolph Jefferson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Randolph Jefferson",
+            "oid": "Q7291842",
+            "source": "https://www.wikidata.org/wiki/Q7291842",
+            "protectedLevel": 99,
+            "uid": "6e73c3c699174bc09f97099d2086e477",
+            "descEn": "Brother of Thomas Jefferson (1755-1815)",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:10:51.785Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1752-10-10T00:00:00Z",
+            "nativeName": "Lucy Jefferson Lewis",
+            "descZhhans": "托马斯·杰斐逊（1752-1810）的姐妹",
+            "gender": "female",
+            "nameZhhans": "露西·杰斐逊·刘易斯",
+            "nameFr": "Lucy Jefferson Lewis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lucy Jefferson Lewis",
+            "oid": "Q6698378",
+            "source": "https://www.wikidata.org/wiki/Q6698378",
+            "protectedLevel": 99,
+            "uid": "baeadc78f78b4dd8bc7c04260349fa7b",
+            "descEn": "Sister of Thomas Jefferson (1752-1810)",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:10:52.601Z",
+            "relationCount": 5,
+            "nameJa": "ルーシー・ジェファーソン・ルイス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1755-01-01T00:00:00Z",
+            "descZhhans": "美国总统托马斯·杰斐逊（1755-1828）的姐妹",
+            "gender": "female",
+            "nameZhhans": "安娜·斯科特·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anna Scott Jefferson",
+            "oid": "Q75766898",
+            "source": "https://www.wikidata.org/wiki/Q75766898",
+            "protectedLevel": 99,
+            "uid": "ded0809d8f1a4e69b30a38e823c81d02",
+            "descEn": "sister of US President Thomas Jefferson (1755-1828)",
+            "modified": "2025-11-16T10:02:33.113Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1679-01-01T00:00:00Z",
+            "descZhhans": "约1679年至1731年",
+            "gender": "male",
+            "nameZhhans": "托马斯·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Jefferson",
+            "source": "https://www.wikidata.org/wiki/Q75766912",
+            "oid": "Q75766912",
+            "protectedLevel": 99,
+            "uid": "63b37962888e4bd7aecb40a62b3f4fb2",
+            "nameRu": "Томас Джефферсон",
+            "descEn": "(abt. 1679 - abt. 1731)",
+            "modified": "2025-11-16T10:01:52.399Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1750-00-00T00:00:00Z",
+            "descZhhans": "(1750-1750)",
+            "gender": "male",
+            "nameZhhans": "杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "unnamed son Jefferson",
+            "oid": "Q75766895",
+            "source": "https://www.wikidata.org/wiki/Q75766895",
+            "protectedLevel": 99,
+            "uid": "b7f7c8e48a5b47a4a31dea79329b31b5",
+            "descEn": "(1750-1750)",
+            "modified": "2025-11-28T20:10:53.361Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1746-05-29T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/33626831787043c9995f6f51c2f9f554.webp",
+            "descZhhans": "托马斯·杰斐逊（1746-1811）的姐妹",
+            "gender": "female",
+            "nameZhhans": "玛莎·杰斐逊·卡尔",
+            "nameFr": "Martha Jefferson Carr",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Jefferson Carr",
+            "oid": "Q60525643",
+            "source": "https://www.wikidata.org/wiki/Q60525643",
+            "protectedLevel": 99,
+            "uid": "33626831787043c9995f6f51c2f9f554",
+            "descEn": "sister of Thomas Jefferson (1746-1811)",
+            "modified": "2025-11-17T06:37:29.664Z",
+            "relationCount": 8
+        },
+        {
+            "birthday": "+1740-01-01T00:00:00Z",
+            "descZhhans": "1740年至1765年",
+            "gender": "female",
+            "nameZhhans": "简·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766888",
+            "nameEn": "Jane Jefferson",
+            "source": "https://www.wikidata.org/wiki/Q75766888",
+            "protectedLevel": 99,
+            "uid": "18b1b6d7f6ef4a6bb62f94af7bc5473b",
+            "descEn": "(1740-1765)",
+            "modified": "2025-11-28T20:10:54.241Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1744-01-01T00:00:00Z",
+            "descZhhans": "1744年至1773年",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Jefferson",
+            "oid": "Q75766891",
+            "source": "https://www.wikidata.org/wiki/Q75766891",
+            "protectedLevel": 99,
+            "uid": "fb7fb91592a747f9a0b4b299c74196bb",
+            "descEn": "(1744-1773)",
+            "modified": "2025-11-16T10:02:34.618Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1698-01-01T00:00:00Z",
+            "descZhhans": "(1698-1760)",
+            "gender": "female",
+            "nameZhhans": "简·罗杰斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96083047",
+            "nameEn": "Jane Rogers",
+            "source": "https://www.wikidata.org/wiki/Q96083047",
+            "protectedLevel": 99,
+            "uid": "f160b69735aa495eac57387f4da33901",
+            "descEn": "(1698-1760)",
+            "modified": "2025-11-16T10:02:33.862Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1687-12-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/27db1c50196b4461ac513137a7cc5a19.webp",
+            "nativeName": "Isham Randolph",
+            "descZhhans": "美国种植者（1684-1742）",
+            "gender": "male",
+            "nameZhhans": "伊莎姆·兰道夫",
+            "nameFr": "Isham Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isham Randolph",
+            "oid": "Q16738492",
+            "source": "https://www.wikidata.org/wiki/Q16738492",
+            "protectedLevel": 99,
+            "uid": "27db1c50196b4461ac513137a7cc5a19",
+            "nameRu": "Айшем Рэндольф",
+            "descEn": "American planter (1684-1742)",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:02.960Z",
+            "relationCount": 9,
+            "descRu": "дед Томаса Джефферсона"
+        },
+        {
+            "birthday": "+1721-04-10T00:00:00Z",
+            "descZhhans": "(1712年4月10日 - 1748年11月5日)",
+            "gender": "female",
+            "nameZhhans": "玛莎·艾普斯",
+            "nameFr": "Martha Eppes",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q89491274",
+            "nameEn": "Martha Eppes",
+            "source": "https://www.wikidata.org/wiki/Q89491274",
+            "protectedLevel": 99,
+            "uid": "ec7362da86ff4012a7d010de858afe4b",
+            "descEn": "(10 Apr 1712 - 5 Nov 1748)",
+            "modified": "2025-11-28T20:10:55.926Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1715-01-31T00:00:00Z",
+            "nativeName": "John Wayles",
+            "descZhhans": "美国律师和种植园主（1715年-1773年）",
+            "gender": "male",
+            "nameZh": "约翰·威利斯",
+            "nameZhhans": "约翰·威利斯",
+            "nameFr": "John Wayles",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Wayles",
+            "oid": "Q16859631",
+            "source": "https://www.wikidata.org/wiki/Q16859631",
+            "protectedLevel": 99,
+            "uid": "f41dc1b989224288b4091555ffab0302",
+            "nameRu": "Джон Уэйлз",
+            "descEn": "American lawyer and planter (1715-1773)",
+            "nationality": "England",
+            "modified": "2025-11-16T10:02:08.711Z",
+            "relationCount": 9,
+            "descRu": "американский адвокат и плантатор",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1744-01-01T00:00:00Z",
+            "descZhhans": "律师（1744-1768）",
+            "gender": "male",
+            "nameZhhans": "巴瑟斯特·斯克尔顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Bathurst Skelton",
+            "oid": "Q96083046",
+            "source": "https://www.wikidata.org/wiki/Q96083046",
+            "protectedLevel": 99,
+            "uid": "b0efa19ad26f4132a4e4e04f30796f89",
+            "descEn": "attorney (1744-1768)",
+            "modified": "2025-11-16T10:02:21.772Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1771-10-09T00:00:00Z",
+            "nativeName": "Samuel Carr",
+            "descZhhans": "美国政治家，托马斯·杰斐逊的侄子",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·卡尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Carr",
+            "source": "https://www.wikidata.org/wiki/Q47011306",
+            "oid": "Q47011306",
+            "protectedLevel": 99,
+            "uid": "d2c0aa5142984a24b3e775f188620839",
+            "descEn": "American politician, nephew of Thomas Jefferson",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:10:56.892Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1768-03-07T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊的侄女",
+            "gender": "female",
+            "nameZhhans": "露西·卡尔·特雷尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lucy Carr Terrell",
+            "oid": "Q60525693",
+            "source": "https://www.wikidata.org/wiki/Q60525693",
+            "protectedLevel": 99,
+            "uid": "54a5383d12774b2cb655695524f95063",
+            "descEn": "niece of Thomas Jefferson",
+            "modified": "2025-11-28T20:10:57.864Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1766-01-01T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊（1766-1840）侄女",
+            "gender": "female",
+            "nameZhhans": "珍·芭芭拉·卡尔",
+            "nameFr": "Jean Barbara Carr",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jean Barbara Carr",
+            "oid": "Q97941318",
+            "source": "https://www.wikidata.org/wiki/Q97941318",
+            "protectedLevel": 99,
+            "uid": "b268479269324c29baf7a1d7caf36305",
+            "descEn": "niece of Thomas Jefferson (1766-1840)",
+            "modified": "2025-11-28T20:10:58.673Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1743-10-26T00:00:00Z",
+            "nativeName": "Dabney Carr",
+            "nameAr": "دابني كار",
+            "descZhhans": "弗吉尼亚政治家，托马斯·杰斐逊的姻亲兄弟",
+            "gender": "male",
+            "nameZhhans": "达布尼·卡尔",
+            "nameFr": "Dabney Carr",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q5207506",
+            "nameEn": "Dabney Carr",
+            "source": "https://www.wikidata.org/wiki/Q5207506",
+            "protectedLevel": 99,
+            "uid": "cd9d4843e4f742749f73ea169cf6bc7c",
+            "descEn": "Virginia politician, brother-in-law of Thomas Jefferson",
+            "descFr": "homme politique américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:10:59.617Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1750-01-01T00:00:00Z",
+            "descZhhans": "(1750-1811)",
+            "gender": "male",
+            "nameZhhans": "哈斯廷斯·马克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hastings Marks",
+            "source": "https://www.wikidata.org/wiki/Q96090257",
+            "oid": "Q96090257",
+            "protectedLevel": 99,
+            "uid": "52387375832c4e348ef0ddc092b8c1d6",
+            "descEn": "(1750-1811)",
+            "modified": "2025-11-16T10:02:41.359Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "乔治·刘易斯的杀人犯，一名被奴役的男孩",
+            "gender": "male",
+            "nameZhhans": "莱尔本·刘易斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lilburne Lewis",
+            "source": "https://www.wikidata.org/wiki/Q122959832",
+            "oid": "Q122959832",
+            "protectedLevel": 99,
+            "uid": "98d12ff2cea9459a92dc55b2f7af1d5b",
+            "descEn": "murderer of George Lewis, an enslaved boy",
+            "modified": "2025-11-28T20:17:21.797Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "乔治·路易斯的杀害者，一个被奴役的男孩",
+            "gender": "male",
+            "nameZhhans": "伊肖姆·刘易斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isham Lewis",
+            "source": "https://www.wikidata.org/wiki/Q122959872",
+            "oid": "Q122959872",
+            "protectedLevel": 99,
+            "uid": "9337d9a34a2243feae8b73b6d497d73c",
+            "descEn": "murderer of George Lewis, an enslaved boy",
+            "modified": "2025-11-16T10:36:40.504Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1747-01-01T00:00:00Z",
+            "descZhhans": "美国拓荒者",
+            "gender": "male",
+            "nameZhhans": "查尔斯·李尔本·刘易斯",
+            "nameFr": "Charles Lilburn Lewis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Lilburn Lewis",
+            "source": "https://www.wikidata.org/wiki/Q5080247",
+            "oid": "Q5080247",
+            "protectedLevel": 99,
+            "uid": "22559d80d7ef49879ec00291ce05b35d",
+            "descEn": "American pioneer",
+            "modified": "2025-11-28T20:11:00.501Z",
+            "relationCount": 5,
+            "nameJa": "チャールズ・リルバーン・ルイス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "- 下午4点7分",
+            "gender": "male",
+            "nameZhhans": "查尔斯·罗杰斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Rogers",
+            "source": "https://www.wikidata.org/wiki/Q96199962",
+            "oid": "Q96199962",
+            "protectedLevel": 99,
+            "uid": "41cd01aea84b4aec84c521a5e19aab66",
+            "descEn": "- Aft 1704",
+            "modified": "2025-11-28T20:17:22.556Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1779-00-00T00:00:00Z",
+            "descZhhans": "大约1750年-1784年之后",
+            "gender": "male",
+            "nameZhhans": "阿奇博尔德·博林",
+            "nameFr": "Archibald Bolling",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Archibald Bolling",
+            "oid": "Q87167930",
+            "source": "https://www.wikidata.org/wiki/Q87167930",
+            "protectedLevel": 99,
+            "uid": "c424f4ab21e4453e9fdbcb48bb77f4ec",
+            "descEn": "(Abt 1750-Aft 1784)",
+            "modified": "2025-11-16T10:02:37.976Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1773-01-01T00:00:00Z",
+            "descZhhans": "1773年至1839年",
+            "gender": "male",
+            "nameZhhans": "罗伯特·博林",
+            "nameFr": "Robert Bolling",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q112617717",
+            "nameEn": "Robert Bolling",
+            "source": "https://www.wikidata.org/wiki/Q112617717",
+            "protectedLevel": 99,
+            "uid": "0c1f26fe5d104735996501755fe9d166",
+            "descEn": "(1773 - 1839)",
+            "modified": "2025-11-28T20:11:01.382Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1737-01-01T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊（1737-1800）的女婿",
+            "gender": "male",
+            "nameZhhans": "约翰·博林三世",
+            "nameFr": "Col. John Bolling III",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Bolling III",
+            "oid": "Q87167495",
+            "source": "https://www.wikidata.org/wiki/Q87167495",
+            "protectedLevel": 99,
+            "uid": "f3143ac5b6e340169ef2fcd48bc4f6b1",
+            "descEn": "brother in law of Thomas Jefferson (1737-1800)",
+            "modified": "2025-11-16T10:02:39.751Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1735-00-00T00:00:00Z",
+            "descZhhans": "1735年至1765年",
+            "gender": "female",
+            "nameZhhans": "安妮·兰诺德",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q87168547",
+            "nameEn": "Ann Randolph",
+            "source": "https://www.wikidata.org/wiki/Q87168547",
+            "protectedLevel": 99,
+            "uid": "1a62f6fa021945ebbfc91c6b5c26e200",
+            "descEn": "(1735 - 1765)",
+            "modified": "2025-11-28T20:11:02.324Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1727-00-00T00:00:00Z",
+            "descZhhans": "(1727 - 1791)",
+            "gender": "male",
+            "nameZhhans": "威廉·拉尔夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Randolph",
+            "source": "https://www.wikidata.org/wiki/Q87169018",
+            "oid": "Q87169018",
+            "protectedLevel": 99,
+            "uid": "e27805d58955453fa55d34c36dc4be08",
+            "descEn": "(1727 - 1791)",
+            "modified": "2025-11-16T10:02:22.591Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1738-01-01T00:00:00Z",
+            "descZhhans": "(1738-1806)",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susannah Randolph",
+            "oid": "Q90078864",
+            "source": "https://www.wikidata.org/wiki/Q90078864",
+            "protectedLevel": 99,
+            "uid": "7270d86ee1744b87a663c01e00fbabb9",
+            "descEn": "(1738-1806)",
+            "modified": "2025-11-16T10:02:16.885Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1725-10-15T00:00:00Z",
+            "descZhhans": "(1725-1803)",
+            "gender": "female",
+            "nameZhhans": "玛丽·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q87168282",
+            "nameEn": "Mary Randolph",
+            "source": "https://www.wikidata.org/wiki/Q87168282",
+            "protectedLevel": 99,
+            "uid": "afbf292397794359850a3b3c4739d859",
+            "descEn": "(1725-1803)",
+            "modified": "2025-11-16T10:02:59.491Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1650-11-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/edcc18cf2b8842b2a031472fc7e0b904.webp",
+            "nativeName": "William Randolph",
+            "descZhhans": "美国政治家，出生于1650年",
+            "gender": "male",
+            "nameZhhans": "威廉·兰道夫",
+            "nameFr": "William Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Randolph",
+            "source": "https://www.wikidata.org/wiki/Q8017362",
+            "oid": "Q8017362",
+            "protectedLevel": 99,
+            "uid": "edcc18cf2b8842b2a031472fc7e0b904",
+            "nameRu": "Уильям Рэндольф",
+            "descEn": "American politician,born 1650",
+            "descFr": "personnalité politique américaine",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:27.923Z",
+            "relationCount": 11
+        },
+        {
+            "birthday": "+1660-10-10T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/875cccf728c742bda616c91bd3c25116.webp",
+            "descZhhans": "(1660-1735)",
+            "gender": "female",
+            "nameZhhans": "玛丽·伊莎姆",
+            "nameFr": "Mary Isham",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Isham",
+            "oid": "Q16738491",
+            "source": "https://www.wikidata.org/wiki/Q16738491",
+            "protectedLevel": 99,
+            "uid": "875cccf728c742bda616c91bd3c25116",
+            "nameRu": "Мэри Айшем",
+            "descEn": "(1660-1735)",
+            "modified": "2025-11-29T01:00:03.860Z",
+            "relationCount": 11
+        },
+        {
+            "birthday": "+1728-00-00T00:00:00Z",
+            "descZhhans": "1728-1798",
+            "gender": "male",
+            "nameZhhans": "托马斯·伊莎姆·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Isham Randolph",
+            "oid": "Q87168735",
+            "source": "https://www.wikidata.org/wiki/Q87168735",
+            "protectedLevel": 99,
+            "uid": "c5b4d87e9ed14f2b84b4996d6ef980b9",
+            "descEn": "(1728-1798)",
+            "modified": "2025-11-28T20:11:03.896Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1735-00-00T00:00:00Z",
+            "nativeName": "Betty Hemings",
+            "descZhhans": "莎莉·海明斯的母亲",
+            "gender": "female",
+            "nameZh": "伊丽莎白·海明斯",
+            "nameZhhans": "伊丽莎白·海明斯",
+            "nameFr": "Betty Hemings",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q4898836",
+            "nameEn": "Betty Hemings",
+            "source": "https://www.wikidata.org/wiki/Q4898836",
+            "protectedLevel": 99,
+            "nameKo": "베티 헤밍스",
+            "uid": "d45928cd11b54f7fb1199aa72a35a26b",
+            "nameRu": "Бетти Хемингс",
+            "descEn": "mother of Sally Hemings",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:02:06.238Z",
+            "relationCount": 9,
+            "nameJa": "ベティ・ヘミングス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1828-12-29T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d2e619389ebf4407ba892c217ac44abb.webp",
+            "nativeName": "Joseph Randolph Coolidge",
+            "descZhhans": "土木工程师，律师（1828–1925）",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·兰道夫·库利奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Randolph Coolidge",
+            "oid": "Q60562831",
+            "source": "https://www.wikidata.org/wiki/Q60562831",
+            "protectedLevel": 99,
+            "uid": "d2e619389ebf4407ba892c217ac44abb",
+            "descEn": "civil engineer, lawyer (1828–1925)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:31.358Z",
+            "relationCount": 8
+        },
+        {
+            "birthday": "+1831-08-26T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/291e66524ad740e1b61e7628167fb045.webp",
+            "nativeName": "Thomas Jefferson Coolidge",
+            "descZhhans": "美国商人和外交官",
+            "gender": "male",
+            "nameZh": "T·傑佛遜·柯立芝",
+            "nameZhhans": "T·杰佛逊·柯立芝",
+            "nameFr": "Thomas Jefferson Coolidge",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Jefferson Coolidge",
+            "oid": "Q23035106",
+            "source": "https://www.wikidata.org/wiki/Q23035106",
+            "protectedLevel": 99,
+            "uid": "291e66524ad740e1b61e7628167fb045",
+            "nameRu": "Томас Джефферсон Кулидж",
+            "descEn": "American businessman and diplomat",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:34.478Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1830-08-22T00:00:00Z",
+            "descZhhans": "科学家",
+            "gender": "male",
+            "nameZhhans": "菲利普·西德尼·库利奇",
+            "nameFr": "Phillip Sidney Coolidge",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Phillip Sidney Coolidge",
+            "oid": "Q20752358",
+            "source": "https://www.wikidata.org/wiki/Q20752358",
+            "protectedLevel": 99,
+            "uid": "cb13eb86be5c42e38ac866131c7d1666",
+            "descEn": "scientist",
+            "modified": "2025-11-16T10:02:49.851Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1830-08-22T00:00:00Z",
+            "descZhhans": "美国医生（1830-1912）》",
+            "gender": "male",
+            "nameZhhans": "阿尔杰农·库立奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Algernon Coolidge",
+            "source": "https://www.wikidata.org/wiki/Q60561631",
+            "oid": "Q60561631",
+            "protectedLevel": 99,
+            "uid": "8f6d90afecfd42979eae309430baacbb",
+            "descEn": "American physician (1830-1912)",
+            "modified": "2025-11-28T20:11:04.774Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1798-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4a2c3113be184facb39cb24756fafa20.webp",
+            "descZhhans": "(1798-1879) 波士顿商人，托马斯·杰斐逊的女婿",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·库利奇",
+            "nameFr": "Joseph Coolidge",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Coolidge",
+            "oid": "Q60536207",
+            "source": "https://www.wikidata.org/wiki/Q60536207",
+            "protectedLevel": 99,
+            "uid": "4a2c3113be184facb39cb24756fafa20",
+            "nameRu": "Джозеф Кулидж",
+            "descEn": "(1798-1879) Boston merchant, grandson-in-law of Thomas Jefferson",
+            "modified": "2025-11-29T01:00:04.680Z",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1826-01-01T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊的曾孙女",
+            "gender": "female",
+            "nameZhhans": "瑪莎‧杰斐遜·特里斯特·伯克",
+            "nameFr": "Martha Jefferson Trist Burke",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Jefferson Trist Burke",
+            "oid": "Q58461121",
+            "source": "https://www.wikidata.org/wiki/Q58461121",
+            "protectedLevel": 99,
+            "uid": "984ad10044f2403bacaa7f8c8d70ddab",
+            "descEn": "great-granddaughter of Thomas Jefferson",
+            "modified": "2025-11-16T10:02:01.400Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1832-01-01T00:00:00Z",
+            "descZhhans": "美国医生（1832-1896）",
+            "gender": "male",
+            "nameZhhans": "霍尔·布罗斯特",
+            "nameFr": "Hore Browse Trist",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hore Browse Trist",
+            "oid": "Q60531215",
+            "source": "https://www.wikidata.org/wiki/Q60531215",
+            "protectedLevel": 99,
+            "uid": "244a2f56b0534d5abd4d6e814ed6507a",
+            "descEn": "American physician (1832-1896)",
+            "modified": "2025-11-28T20:11:06.385Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1800-06-02T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/8b56658aaacd465cbf9058817eba052d.webp",
+            "nativeName": "Nicholas Trist",
+            "descZhhans": "美国外交官（1800-1874）",
+            "gender": "male",
+            "nameZhhans": "尼古拉斯·特里斯特",
+            "nameFr": "Nicholas Trist",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Nicholas Trist",
+            "descAr": "دبلوماسي أمريكي",
+            "oid": "Q1985012",
+            "source": "https://www.wikidata.org/wiki/Q1985012",
+            "protectedLevel": 99,
+            "uid": "8b56658aaacd465cbf9058817eba052d",
+            "descEn": "American diplomat (1800-1874)",
+            "nationality": "United States of America",
+            "descFr": "diplomate américain",
+            "modified": "2025-11-29T01:00:05.464Z",
+            "relationCount": 5,
+            "nameJa": "ニコラス・トリスト"
+        },
+        {
+            "birthday": "+1822-12-17T00:00:00Z",
+            "descZhhans": "艾奇希尔女子学校校长，托马斯·杰斐逊的后裔",
+            "gender": "female",
+            "nameZhhans": "玛丽·布坎南·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Buchanan Randolph",
+            "oid": "Q60560558",
+            "source": "https://www.wikidata.org/wiki/Q60560558",
+            "protectedLevel": 99,
+            "uid": "7f3818b4eee844f6bc0ea4e7abe55b65",
+            "descEn": "principal of a girls' school at Edgehill, descendant of Thomas Jefferson",
+            "modified": "2025-11-16T10:02:13.676Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1816-03-07T00:00:00Z",
+            "descZhhans": "1816年3月7日——1842年12月20日",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·史密斯·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Smith Randolph",
+            "oid": "Q114441358",
+            "source": "https://www.wikidata.org/wiki/Q114441358",
+            "protectedLevel": 99,
+            "uid": "dec180f7edc24b358ab13e3d0aea520d",
+            "descEn": "7 Mar 1816 - 20 Dec 1842",
+            "modified": "2025-11-28T20:11:08.163Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1829-00-00T00:00:00Z",
+            "nativeName": "Thomas Jefferson Randolph, Jr.",
+            "descZhhans": "托马斯·杰斐逊的曾孙，1829—1872",
+            "gender": "male",
+            "nameZhhans": "托马斯·杰斐逊·兰多夫 Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Jefferson Randolph, Jr.",
+            "source": "https://www.wikidata.org/wiki/Q65501428",
+            "oid": "Q65501428",
+            "protectedLevel": 99,
+            "uid": "851ed6cd360e4a4d9b91ce1f7a339218",
+            "descEn": "great grandson of Thomas Jefferson, 1829 – 1872",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:02:31.582Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1834-01-01T00:00:00Z",
+            "descZhhans": "1834年至1907年",
+            "gender": "male",
+            "nameZhhans": "威尔逊·卡里·尼古拉斯·兰道夫",
+            "nameFr": "Wilson Cary Nicholas Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wilson Cary Nicholas Randolph",
+            "oid": "Q60560502",
+            "source": "https://www.wikidata.org/wiki/Q60560502",
+            "protectedLevel": 99,
+            "uid": "edd7d6cba9f54252a87bb3af1563ff4f",
+            "descEn": "(1834-1907)",
+            "modified": "2025-11-16T10:02:30.771Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1817-07-20T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊（1817-1857）的曾孙女",
+            "gender": "female",
+            "nameZhhans": "玛莎·杰斐逊·兰道夫·泰勒",
+            "nameFr": "Martha Jefferson Randolph Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Jefferson Randolph Taylor",
+            "oid": "Q110089243",
+            "source": "https://www.wikidata.org/wiki/Q110089243",
+            "protectedLevel": 99,
+            "uid": "6814f0469b1c49ffa74d1767606810fa",
+            "descEn": "great granddaughter of Thomas Jefferson (1817-1857)",
+            "modified": "2025-11-28T20:11:08.961Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "托马斯·杰斐逊的孙女和托马斯·杰斐逊·兰道夫的女儿，具有历史联系的著名美国家族成员。",
+            "gender": "female",
+            "nameZhhans": "玛丽亚·杰斐逊·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Maria Jefferson Randolph",
+            "source": "https://www.wikidata.org/wiki/Q121935304",
+            "oid": "Q121935304",
+            "protectedLevel": 99,
+            "uid": "e2104483c730461990afa0f8cc7cf982",
+            "descEn": "Granddaughter of Thomas Jefferson and daughter of Thomas Jefferson Randolph, notable American family member with historical ties to U.S. presidency.",
+            "modified": "2025-11-27T11:16:26.698Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1788-01-01T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊孙女的丈夫",
+            "gender": "male",
+            "nameZhhans": "查尔斯·路易斯·班克海德",
+            "nameFr": "Charles Lewis Bankhead",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Lewis Bankhead",
+            "source": "https://www.wikidata.org/wiki/Q60531113",
+            "oid": "Q60531113",
+            "protectedLevel": 99,
+            "uid": "4642612833904654ad0f210c0959d96d",
+            "descEn": "husband of Thomas Jefferson's granddaughter",
+            "modified": "2025-11-28T20:11:09.706Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1741-01-01T00:00:00Z",
+            "descZhhans": "弗吉尼亚立法者（1741–1793）",
+            "gender": "male",
+            "nameZhhans": "托马斯·曼·兰道夫 Sr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Mann Randolph Sr.",
+            "source": "https://www.wikidata.org/wiki/Q50294757",
+            "oid": "Q50294757",
+            "protectedLevel": 99,
+            "uid": "a55786c5a31949c0b823e3e00cbee0bf",
+            "descEn": "Virginia legislator (1741–1793)",
+            "modified": "2025-11-28T20:11:10.484Z",
+            "relationCount": 12,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1745-01-01T00:00:00Z",
+            "descZhhans": "F；生于1745年；1789年3月逝世",
+            "gender": "female",
+            "nameZhhans": "安妮·凯瑞",
+            "nameFr": "Anne Cary",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q86978816",
+            "nameEn": "Anne Cary",
+            "source": "https://www.wikidata.org/wiki/Q86978816",
+            "protectedLevel": 99,
+            "uid": "6747ee8fc8db40778596c39bd03d015f",
+            "descEn": "F; born 1745; died 1789 March",
+            "modified": "2025-11-16T10:02:44.551Z",
+            "relationCount": 11,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1645-01-01T00:00:00Z",
+            "descZhhans": "约1646年（萨塞克斯州莉特林顿）——约1703年",
+            "gender": "female",
+            "nameZhhans": "朱迪丝·索姆斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Judith Somes",
+            "oid": "Q96083066",
+            "source": "https://www.wikidata.org/wiki/Q96083066",
+            "protectedLevel": 99,
+            "uid": "1afbbcd132a340edb857aec0b4259efc",
+            "descEn": "Abt 1646 (Litlington, Sussex) - Abt 1703",
+            "modified": "2025-11-28T20:11:11.241Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "大约1647年，查尔斯市，亨里科县——1707年7月24日，圣彼得教区，纽肯特县",
+            "gender": "male",
+            "nameZhhans": "彼得·菲尔德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Peter Field",
+            "source": "https://www.wikidata.org/wiki/Q96199940",
+            "oid": "Q96199940",
+            "protectedLevel": 99,
+            "uid": "7e0026a5530146089bd8095cf1062eb6",
+            "descEn": "Abt 1647 Charles City, Henrico County - 24 Jul 1707 St.Peter's Parish, New Kent Co",
+            "modified": "2025-11-16T10:36:36.039Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1709-05-00T00:00:00Z",
+            "descZhhans": "（1709-1755）",
+            "gender": "female",
+            "nameZhhans": "玛丽·菲尔德·图尔平",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Field Turpin",
+            "oid": "Q104425412",
+            "source": "https://www.wikidata.org/wiki/Q104425412",
+            "protectedLevel": 99,
+            "uid": "ddc13a1ead5d47c8bb6cfc22bc6f18e5",
+            "descEn": "(1709-1755)",
+            "modified": "2025-11-16T10:02:20.920Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "e74b2af7926145c092e2f70563ad7a65",
+            "gender": "male",
+            "nameZhhans": "菲尔德·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:03:32.280Z",
+            "relationCount": 3,
+            "nameEn": "Field Jefferson",
+            "source": "https://www.wikidata.org/wiki/Q117280745",
+            "oid": "Q117280745",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1698-08-30T00:00:00Z",
+            "descZhhans": "托马斯·杰斐逊的姑妈（1698-1786）",
+            "gender": "female",
+            "nameZhhans": "朱迪思·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Judith Jefferson",
+            "oid": "Q96321356",
+            "source": "https://www.wikidata.org/wiki/Q96321356",
+            "protectedLevel": 99,
+            "uid": "229c072749164651971bf6c38a64aebf",
+            "descEn": "aunt of Thomas Jefferson (1698-1786)",
+            "modified": "2025-11-16T10:01:50.858Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1640-00-00T00:00:00Z",
+            "descZhhans": "约1640年至1697年",
+            "gender": "male",
+            "nameZhhans": "托马斯·杰斐逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Jefferson",
+            "source": "https://www.wikidata.org/wiki/Q96199930",
+            "oid": "Q96199930",
+            "protectedLevel": 99,
+            "uid": "7009cb9d23c246c69e480c7a18c90aa1",
+            "nameRu": "Томас Джефферсон",
+            "descEn": "(abt. 1640 - 1697)",
+            "modified": "2025-11-16T10:02:15.263Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1861-12-02T00:00:00Z",
+            "descZhhans": "美国商人（1861-1917）",
+            "gender": "male",
+            "nameZhhans": "华特·贝弗利·皮尔逊",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "رائد أعمال أمريكي",
+            "nameEn": "Walter Beverly Pearson",
+            "source": "https://www.wikidata.org/wiki/Q7964302",
+            "oid": "Q7964302",
+            "protectedLevel": 99,
+            "uid": "a7bd71ebdfca4e83b5f6bc7544606be6",
+            "descEn": "American businessman (1861-1917)",
+            "modified": "2025-11-28T20:11:12.109Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1686-10-10T00:00:00Z",
+            "descZhhans": "1686-1734",
+            "gender": "male",
+            "nameZhhans": "弗朗西斯·艾普斯四世",
+            "nameFr": "Francis IV Eppes",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Francis Eppes IV",
+            "oid": "Q89491960",
+            "source": "https://www.wikidata.org/wiki/Q89491960",
+            "protectedLevel": 99,
+            "uid": "8662b5f2259344b397c6fb328aeb7e3d",
+            "descEn": "(1686-1734)",
+            "modified": "2025-11-16T10:02:46.836Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1753-01-01T00:00:00Z",
+            "nativeName": "Mary Hemings",
+            "descZhhans": "美国奴隶",
+            "gender": "female",
+            "nameZhhans": "玛丽·海明斯",
+            "nameFr": "Mary Hemings",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Hemings",
+            "oid": "Q6779764",
+            "source": "https://www.wikidata.org/wiki/Q6779764",
+            "protectedLevel": 99,
+            "nameKo": "메리 헤밍스 벨",
+            "uid": "4e382887b8f1410d9e5e70cc0152d138",
+            "descEn": "American slave",
+            "descFr": "écrivaine américaine",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:11:13.037Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1753-11-16T00:00:00Z",
+            "descZhhans": "贵族人士编号=578448",
+            "gender": "female",
+            "nameZhhans": "塔比莎·韦尔斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tabitha Wayles",
+            "source": "https://www.wikidata.org/wiki/Q76169841",
+            "oid": "Q76169841",
+            "protectedLevel": 99,
+            "uid": "f7565d4b52434fc9be180ca1dd0f4891",
+            "descEn": "Peerage person ID=578448",
+            "modified": "2025-11-28T20:11:13.861Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=578458",
+            "gender": "female",
+            "nameZhhans": "安妮·韦尔斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Wayles",
+            "source": "https://www.wikidata.org/wiki/Q76169855",
+            "oid": "Q76169855",
+            "protectedLevel": 99,
+            "uid": "d57266f033c54eea8cc3eb85ec48a3cb",
+            "descEn": "Peerage person ID=578458",
+            "modified": "2025-11-16T10:36:37.876Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1770-00-00T00:00:00Z",
+            "descZhhans": "美国酿酒师、厨师和裁缝，在蒙蒂塞洛被奴役",
+            "gender": "male",
+            "nameZhhans": "彼得·海明斯",
+            "nameFr": "Peter Hemings",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q110088927",
+            "nameEn": "Peter Hemings",
+            "source": "https://www.wikidata.org/wiki/Q110088927",
+            "protectedLevel": 99,
+            "uid": "32ca555b7be5486593a76466185ab4e6",
+            "descEn": "American brewer, cook, and tailor, enslaved at Monticello",
+            "modified": "2025-11-16T10:02:51.431Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1765-01-01T00:00:00Z",
+            "nativeName": "James Hemings",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/27e96717096f4caba8e792964c1f7e5a.webp",
+            "descZhhans": "美国厨师与奴隶",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·海明斯",
+            "nameFr": "James Hemings",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q6135835",
+            "nameEn": "James Hemings",
+            "source": "https://www.wikidata.org/wiki/Q6135835",
+            "descAr": "طاهي من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "27e96717096f4caba8e792964c1f7e5a",
+            "descEn": "American chef and enslaved person",
+            "descFr": "chef cuisinier américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-27T10:43:48.797Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1879-09-14T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/94e0f1a6b7a14ac690eba5cf31e137e4.webp",
+            "nativeName": "Frederick Madison Roberts",
+            "descZhhans": "非裔美国政治家，托马斯·杰斐逊（1879-1952）的曾孙",
+            "nameAr": "فريدريك ماديسون روبرتس",
+            "gender": "male",
+            "nameZhhans": "弗雷德里克·麦迪逊·罗伯茨",
+            "nameFr": "Frederick Madison Roberts",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frederick Madison Roberts",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q5498340",
+            "source": "https://www.wikidata.org/wiki/Q5498340",
+            "protectedLevel": 99,
+            "nameKo": "프레더릭 메디슨 로버츠",
+            "uid": "94e0f1a6b7a14ac690eba5cf31e137e4",
+            "descEn": "African-American politician, great grandson of Thomas Jefferson (1879-1952)",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-29T01:00:06.347Z",
+            "relationCount": 3,
+            "nameJa": "フレデリック・マディソン・ロバーツ"
+        },
+        {
+            "birthday": "+1851-00-00T00:00:00Z",
+            "descZhhans": "美国商人兼殡仪馆老板",
+            "gender": "male",
+            "nameZhhans": "安德鲁·杰克逊·罗伯茨",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew Jackson Roberts",
+            "source": "https://www.wikidata.org/wiki/Q100145794",
+            "oid": "Q100145794",
+            "protectedLevel": 99,
+            "uid": "07bf0e9a6adb411bb44995be61b5b0e1",
+            "descEn": "American businessman and mortician",
+            "modified": "2025-11-16T10:02:42.119Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "02bd4890089747f0b0df133c9cd7487b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "7120f0f237e2425eae84c749ac2501da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "46ff66e219d041d69b034a69e3aa5718",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "0c04ab2bd4414bb0ad1289b26889be7f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "cd5d736438524f3db84945e75fea819c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "09228de4a45c4913a2774a7a5d3ea287",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "164f649932854482bf712bbdf3c81c25",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "020e8688b81b48fc87edcd7fadb0acaf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "a7cc119f76234af28e6d859e3ad16176",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "299afa6311914718901a7489d0ef1a49",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "a7cc119f76234af28e6d859e3ad16176",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7cc119f76234af28e6d859e3ad16176",
+            "target": "ccf4138779e64793a3dbfe95b6078a5f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "02bd4890089747f0b0df133c9cd7487b",
+            "target": "20c73e2ff26c41b49a2260cac5cf3948",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ccf4138779e64793a3dbfe95b6078a5f",
+            "target": "02bd4890089747f0b0df133c9cd7487b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "02bd4890089747f0b0df133c9cd7487b",
+            "target": "8765fbef4b1b4725ab4b47c67ed72137",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "6dc88b3cf7414850b3005e2abacba3a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "0a46ae961ed64f64835a09bc86cf7cdd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "2fb2df0d3c5d4f3da209d7875523939b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "8aa2e8a0a93941de8c052556ebdbe167",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "b3f5270b289b4ac1bd14d82ed77ed9ed",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "adebaddb8dbe4302ae8b5d6c1ab5487d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ccf4138779e64793a3dbfe95b6078a5f",
+            "target": "7120f0f237e2425eae84c749ac2501da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "ad80c23a413d4c2e8a40839aa21d7a9d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "bc0766e349f74cbfabb78d505fb94bcf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "a296cd36ce8c41fa95b7445c51084199",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "8b663b44aa6443698629f1fe8fc75505",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "481c0ac4e3024c0ba38890cadd18be06",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "14d1afc61df74e0da7bd6e3dfb043e00",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7120f0f237e2425eae84c749ac2501da",
+            "target": "798919ee4e844efeb207716a20d6a71d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ccf4138779e64793a3dbfe95b6078a5f",
+            "target": "46ff66e219d041d69b034a69e3aa5718",
+            "relation": "CHILD"
+        },
+        {
+            "source": "72bebfbb8521490eb7cf9f03071a6e02",
+            "target": "0c04ab2bd4414bb0ad1289b26889be7f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0c04ab2bd4414bb0ad1289b26889be7f",
+            "target": "cddc57f6be96431c9b46c7d8c4a6fd10",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ccf4138779e64793a3dbfe95b6078a5f",
+            "target": "cd5d736438524f3db84945e75fea819c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09228de4a45c4913a2774a7a5d3ea287",
+            "target": "da7c6eed4e204c0f9b5f2bfdfa0fbcf7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09228de4a45c4913a2774a7a5d3ea287",
+            "target": "7f4502727d344298b5ad1912015775c4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "72bebfbb8521490eb7cf9f03071a6e02",
+            "target": "09228de4a45c4913a2774a7a5d3ea287",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ccf4138779e64793a3dbfe95b6078a5f",
+            "target": "164f649932854482bf712bbdf3c81c25",
+            "relation": "CHILD"
+        },
+        {
+            "source": "72bebfbb8521490eb7cf9f03071a6e02",
+            "target": "020e8688b81b48fc87edcd7fadb0acaf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "8d194a27610243e5953860267b044785",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "1a61b8e9133e433e84898b8b945fa930",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f661558f5b2349c089434e3d7ce61a8e",
+            "target": "d531bdf54f114a34845d7c551095ef80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "6e73c3c699174bc09f97099d2086e477",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "baeadc78f78b4dd8bc7c04260349fa7b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "ded0809d8f1a4e69b30a38e823c81d02",
+            "relation": "CHILD"
+        },
+        {
+            "source": "63b37962888e4bd7aecb40a62b3f4fb2",
+            "target": "d531bdf54f114a34845d7c551095ef80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "b7f7c8e48a5b47a4a31dea79329b31b5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "33626831787043c9995f6f51c2f9f554",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "18b1b6d7f6ef4a6bb62f94af7bc5473b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "fb7fb91592a747f9a0b4b299c74196bb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d531bdf54f114a34845d7c551095ef80",
+            "target": "2c6dcd2939034000be503c0a38847ce4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ccf4138779e64793a3dbfe95b6078a5f",
+            "target": "299afa6311914718901a7489d0ef1a49",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "18b1b6d7f6ef4a6bb62f94af7bc5473b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "6e73c3c699174bc09f97099d2086e477",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "b7f7c8e48a5b47a4a31dea79329b31b5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "33626831787043c9995f6f51c2f9f554",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "ded0809d8f1a4e69b30a38e823c81d02",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "baeadc78f78b4dd8bc7c04260349fa7b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f160b69735aa495eac57387f4da33901",
+            "target": "2c6dcd2939034000be503c0a38847ce4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "fb7fb91592a747f9a0b4b299c74196bb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "1a61b8e9133e433e84898b8b945fa930",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "8d194a27610243e5953860267b044785",
+            "relation": "CHILD"
+        },
+        {
+            "source": "27db1c50196b4461ac513137a7cc5a19",
+            "target": "2c6dcd2939034000be503c0a38847ce4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c6dcd2939034000be503c0a38847ce4",
+            "target": "d531bdf54f114a34845d7c551095ef80",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ec7362da86ff4012a7d010de858afe4b",
+            "target": "ccf4138779e64793a3dbfe95b6078a5f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f41dc1b989224288b4091555ffab0302",
+            "target": "ccf4138779e64793a3dbfe95b6078a5f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ccf4138779e64793a3dbfe95b6078a5f",
+            "target": "a7cc119f76234af28e6d859e3ad16176",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ccf4138779e64793a3dbfe95b6078a5f",
+            "target": "b0efa19ad26f4132a4e4e04f30796f89",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "33626831787043c9995f6f51c2f9f554",
+            "target": "d2c0aa5142984a24b3e775f188620839",
+            "relation": "CHILD"
+        },
+        {
+            "source": "33626831787043c9995f6f51c2f9f554",
+            "target": "54a5383d12774b2cb655695524f95063",
+            "relation": "CHILD"
+        },
+        {
+            "source": "33626831787043c9995f6f51c2f9f554",
+            "target": "b268479269324c29baf7a1d7caf36305",
+            "relation": "CHILD"
+        },
+        {
+            "source": "33626831787043c9995f6f51c2f9f554",
+            "target": "cd9d4843e4f742749f73ea169cf6bc7c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ded0809d8f1a4e69b30a38e823c81d02",
+            "target": "52387375832c4e348ef0ddc092b8c1d6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "baeadc78f78b4dd8bc7c04260349fa7b",
+            "target": "98d12ff2cea9459a92dc55b2f7af1d5b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "baeadc78f78b4dd8bc7c04260349fa7b",
+            "target": "9337d9a34a2243feae8b73b6d497d73c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "baeadc78f78b4dd8bc7c04260349fa7b",
+            "target": "22559d80d7ef49879ec00291ce05b35d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "41cd01aea84b4aec84c521a5e19aab66",
+            "target": "f160b69735aa495eac57387f4da33901",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f160b69735aa495eac57387f4da33901",
+            "target": "27db1c50196b4461ac513137a7cc5a19",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8d194a27610243e5953860267b044785",
+            "target": "c424f4ab21e4453e9fdbcb48bb77f4ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8d194a27610243e5953860267b044785",
+            "target": "0c1f26fe5d104735996501755fe9d166",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8d194a27610243e5953860267b044785",
+            "target": "f3143ac5b6e340169ef2fcd48bc4f6b1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "27db1c50196b4461ac513137a7cc5a19",
+            "target": "1a62f6fa021945ebbfc91c6b5c26e200",
+            "relation": "CHILD"
+        },
+        {
+            "source": "27db1c50196b4461ac513137a7cc5a19",
+            "target": "e27805d58955453fa55d34c36dc4be08",
+            "relation": "CHILD"
+        },
+        {
+            "source": "27db1c50196b4461ac513137a7cc5a19",
+            "target": "7270d86ee1744b87a663c01e00fbabb9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "27db1c50196b4461ac513137a7cc5a19",
+            "target": "afbf292397794359850a3b3c4739d859",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edcc18cf2b8842b2a031472fc7e0b904",
+            "target": "27db1c50196b4461ac513137a7cc5a19",
+            "relation": "CHILD"
+        },
+        {
+            "source": "875cccf728c742bda616c91bd3c25116",
+            "target": "27db1c50196b4461ac513137a7cc5a19",
+            "relation": "CHILD"
+        },
+        {
+            "source": "27db1c50196b4461ac513137a7cc5a19",
+            "target": "c5b4d87e9ed14f2b84b4996d6ef980b9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "27db1c50196b4461ac513137a7cc5a19",
+            "target": "f160b69735aa495eac57387f4da33901",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d45928cd11b54f7fb1199aa72a35a26b",
+            "target": "72bebfbb8521490eb7cf9f03071a6e02",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f41dc1b989224288b4091555ffab0302",
+            "target": "72bebfbb8521490eb7cf9f03071a6e02",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8765fbef4b1b4725ab4b47c67ed72137",
+            "target": "20c73e2ff26c41b49a2260cac5cf3948",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8765fbef4b1b4725ab4b47c67ed72137",
+            "target": "02bd4890089747f0b0df133c9cd7487b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6dc88b3cf7414850b3005e2abacba3a0",
+            "target": "d2e619389ebf4407ba892c217ac44abb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6dc88b3cf7414850b3005e2abacba3a0",
+            "target": "291e66524ad740e1b61e7628167fb045",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6dc88b3cf7414850b3005e2abacba3a0",
+            "target": "cb13eb86be5c42e38ac866131c7d1666",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "6dc88b3cf7414850b3005e2abacba3a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6dc88b3cf7414850b3005e2abacba3a0",
+            "target": "8f6d90afecfd42979eae309430baacbb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6dc88b3cf7414850b3005e2abacba3a0",
+            "target": "4a2c3113be184facb39cb24756fafa20",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "0a46ae961ed64f64835a09bc86cf7cdd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fb2df0d3c5d4f3da209d7875523939b",
+            "target": "984ad10044f2403bacaa7f8c8d70ddab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fb2df0d3c5d4f3da209d7875523939b",
+            "target": "244a2f56b0534d5abd4d6e814ed6507a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "2fb2df0d3c5d4f3da209d7875523939b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fb2df0d3c5d4f3da209d7875523939b",
+            "target": "8b56658aaacd465cbf9058817eba052d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8aa2e8a0a93941de8c052556ebdbe167",
+            "target": "7f3818b4eee844f6bc0ea4e7abe55b65",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8aa2e8a0a93941de8c052556ebdbe167",
+            "target": "dec180f7edc24b358ab13e3d0aea520d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8aa2e8a0a93941de8c052556ebdbe167",
+            "target": "851ed6cd360e4a4d9b91ce1f7a339218",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "8aa2e8a0a93941de8c052556ebdbe167",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8aa2e8a0a93941de8c052556ebdbe167",
+            "target": "edd7d6cba9f54252a87bb3af1563ff4f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8aa2e8a0a93941de8c052556ebdbe167",
+            "target": "6814f0469b1c49ffa74d1767606810fa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8aa2e8a0a93941de8c052556ebdbe167",
+            "target": "e2104483c730461990afa0f8cc7cf982",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "b3f5270b289b4ac1bd14d82ed77ed9ed",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "adebaddb8dbe4302ae8b5d6c1ab5487d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "ad80c23a413d4c2e8a40839aa21d7a9d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "bc0766e349f74cbfabb78d505fb94bcf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "a296cd36ce8c41fa95b7445c51084199",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "8b663b44aa6443698629f1fe8fc75505",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "481c0ac4e3024c0ba38890cadd18be06",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "14d1afc61df74e0da7bd6e3dfb043e00",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14d1afc61df74e0da7bd6e3dfb043e00",
+            "target": "4642612833904654ad0f210c0959d96d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a55786c5a31949c0b823e3e00cbee0bf",
+            "target": "798919ee4e844efeb207716a20d6a71d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6747ee8fc8db40778596c39bd03d015f",
+            "target": "798919ee4e844efeb207716a20d6a71d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "798919ee4e844efeb207716a20d6a71d",
+            "target": "7120f0f237e2425eae84c749ac2501da",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1afbbcd132a340edb857aec0b4259efc",
+            "target": "f661558f5b2349c089434e3d7ce61a8e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7e0026a5530146089bd8095cf1062eb6",
+            "target": "f661558f5b2349c089434e3d7ce61a8e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f661558f5b2349c089434e3d7ce61a8e",
+            "target": "ddc13a1ead5d47c8bb6cfc22bc6f18e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f661558f5b2349c089434e3d7ce61a8e",
+            "target": "e74b2af7926145c092e2f70563ad7a65",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f661558f5b2349c089434e3d7ce61a8e",
+            "target": "229c072749164651971bf6c38a64aebf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f661558f5b2349c089434e3d7ce61a8e",
+            "target": "63b37962888e4bd7aecb40a62b3f4fb2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7009cb9d23c246c69e480c7a18c90aa1",
+            "target": "63b37962888e4bd7aecb40a62b3f4fb2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "63b37962888e4bd7aecb40a62b3f4fb2",
+            "target": "229c072749164651971bf6c38a64aebf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "63b37962888e4bd7aecb40a62b3f4fb2",
+            "target": "ddc13a1ead5d47c8bb6cfc22bc6f18e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "63b37962888e4bd7aecb40a62b3f4fb2",
+            "target": "e74b2af7926145c092e2f70563ad7a65",
+            "relation": "CHILD"
+        },
+        {
+            "source": "63b37962888e4bd7aecb40a62b3f4fb2",
+            "target": "f661558f5b2349c089434e3d7ce61a8e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7f4502727d344298b5ad1912015775c4",
+            "target": "a7bd71ebdfca4e83b5f6bc7544606be6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8662b5f2259344b397c6fb328aeb7e3d",
+            "target": "ec7362da86ff4012a7d010de858afe4b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ec7362da86ff4012a7d010de858afe4b",
+            "target": "f41dc1b989224288b4091555ffab0302",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f41dc1b989224288b4091555ffab0302",
+            "target": "4e382887b8f1410d9e5e70cc0152d138",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f41dc1b989224288b4091555ffab0302",
+            "target": "f7565d4b52434fc9be180ca1dd0f4891",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f41dc1b989224288b4091555ffab0302",
+            "target": "d57266f033c54eea8cc3eb85ec48a3cb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f41dc1b989224288b4091555ffab0302",
+            "target": "32ca555b7be5486593a76466185ab4e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f41dc1b989224288b4091555ffab0302",
+            "target": "27e96717096f4caba8e792964c1f7e5a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f41dc1b989224288b4091555ffab0302",
+            "target": "d45928cd11b54f7fb1199aa72a35a26b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f41dc1b989224288b4091555ffab0302",
+            "target": "ec7362da86ff4012a7d010de858afe4b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b0efa19ad26f4132a4e4e04f30796f89",
+            "target": "ccf4138779e64793a3dbfe95b6078a5f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cddc57f6be96431c9b46c7d8c4a6fd10",
+            "target": "94e0f1a6b7a14ac690eba5cf31e137e4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cddc57f6be96431c9b46c7d8c4a6fd10",
+            "target": "07bf0e9a6adb411bb44995be61b5b0e1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4642612833904654ad0f210c0959d96d",
+            "target": "14d1afc61df74e0da7bd6e3dfb043e00",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4a2c3113be184facb39cb24756fafa20",
+            "target": "d2e619389ebf4407ba892c217ac44abb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd9d4843e4f742749f73ea169cf6bc7c",
+            "target": "b268479269324c29baf7a1d7caf36305",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd9d4843e4f742749f73ea169cf6bc7c",
+            "target": "54a5383d12774b2cb655695524f95063",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd9d4843e4f742749f73ea169cf6bc7c",
+            "target": "d2c0aa5142984a24b3e775f188620839",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd9d4843e4f742749f73ea169cf6bc7c",
+            "target": "33626831787043c9995f6f51c2f9f554",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4a2c3113be184facb39cb24756fafa20",
+            "target": "cb13eb86be5c42e38ac866131c7d1666",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a2c3113be184facb39cb24756fafa20",
+            "target": "8f6d90afecfd42979eae309430baacbb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a2c3113be184facb39cb24756fafa20",
+            "target": "291e66524ad740e1b61e7628167fb045",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a2c3113be184facb39cb24756fafa20",
+            "target": "6dc88b3cf7414850b3005e2abacba3a0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8b56658aaacd465cbf9058817eba052d",
+            "target": "984ad10044f2403bacaa7f8c8d70ddab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8b56658aaacd465cbf9058817eba052d",
+            "target": "244a2f56b0534d5abd4d6e814ed6507a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8b56658aaacd465cbf9058817eba052d",
+            "target": "2fb2df0d3c5d4f3da209d7875523939b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "22559d80d7ef49879ec00291ce05b35d",
+            "target": "98d12ff2cea9459a92dc55b2f7af1d5b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d45928cd11b54f7fb1199aa72a35a26b",
+            "target": "4e382887b8f1410d9e5e70cc0152d138",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a55786c5a31949c0b823e3e00cbee0bf",
+            "target": "6747ee8fc8db40778596c39bd03d015f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6747ee8fc8db40778596c39bd03d015f",
+            "target": "a55786c5a31949c0b823e3e00cbee0bf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "07bf0e9a6adb411bb44995be61b5b0e1",
+            "target": "94e0f1a6b7a14ac690eba5cf31e137e4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d45928cd11b54f7fb1199aa72a35a26b",
+            "target": "32ca555b7be5486593a76466185ab4e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d45928cd11b54f7fb1199aa72a35a26b",
+            "target": "27e96717096f4caba8e792964c1f7e5a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d45928cd11b54f7fb1199aa72a35a26b",
+            "target": "f41dc1b989224288b4091555ffab0302",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "edcc18cf2b8842b2a031472fc7e0b904",
+            "target": "875cccf728c742bda616c91bd3c25116",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "07bf0e9a6adb411bb44995be61b5b0e1",
+            "target": "cddc57f6be96431c9b46c7d8c4a6fd10",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "22559d80d7ef49879ec00291ce05b35d",
+            "target": "9337d9a34a2243feae8b73b6d497d73c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "52387375832c4e348ef0ddc092b8c1d6",
+            "target": "ded0809d8f1a4e69b30a38e823c81d02",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "875cccf728c742bda616c91bd3c25116",
+            "target": "edcc18cf2b8842b2a031472fc7e0b904",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "afbf292397794359850a3b3c4739d859",
+            "target": "22559d80d7ef49879ec00291ce05b35d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "22559d80d7ef49879ec00291ce05b35d",
+            "target": "baeadc78f78b4dd8bc7c04260349fa7b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f3143ac5b6e340169ef2fcd48bc4f6b1",
+            "target": "c424f4ab21e4453e9fdbcb48bb77f4ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f3143ac5b6e340169ef2fcd48bc4f6b1",
+            "target": "0c1f26fe5d104735996501755fe9d166",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f3143ac5b6e340169ef2fcd48bc4f6b1",
+            "target": "8d194a27610243e5953860267b044785",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

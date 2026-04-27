@@ -1,0 +1,36 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1922-08-27T00:00:00Z",
+            "nativeName": "宇野宗佑",
+            "descJa": "日本の第75代内閣総理大臣 (1922-1998)",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Sōsuke Uno",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q315591",
+            "descAr": "رئيس وزراء سابق في اليابان",
+            "source": "https://www.wikidata.org/wiki/Q315591",
+            "uid": "d9ff8d2a34c0434aab50a8d6089232fe",
+            "nameRu": "Сосукэ Уно",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T06:47:26.920Z",
+            "nameJa": "宇野宗佑",
+            "descRu": "японский политик и дипломат, премьер-министр Японии (1989), министр иностранных дел Японии (1987-1989)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d9ff8d2a34c0434aab50a8d6089232fe.webp",
+            "nameAr": "سوسوكه أونو",
+            "nameZh": "宇野宗佑",
+            "nameZhhans": "宇野宗佑",
+            "nameEn": "Sōsuke Uno",
+            "protectedLevel": 99,
+            "nameKo": "우노 소스케",
+            "descEn": "The 75th Prime Minister of Japan (1922-1998)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 0,
+            "descKo": "일본의 제75대 내각총리대신 (1922–1998)"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

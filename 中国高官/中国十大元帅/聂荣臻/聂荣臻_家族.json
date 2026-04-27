@@ -1,0 +1,155 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1899-12-29T00:00:00Z",
+            "nativeName": "聂荣臻",
+            "descJa": "中華人民共和国の軍人、政治家",
+            "descZhhans": "中华人民共和国元帅",
+            "gender": "male",
+            "nameFr": "Nie Rongzhen",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q701453",
+            "source": "https://www.wikidata.org/wiki/Q701453",
+            "uid": "213b3aaed1b944e1935be442362d481b",
+            "nameRu": "Не Жунчжэнь",
+            "descFr": "homme politique chinois",
+            "modified": "2025-10-01T10:24:18.000Z",
+            "nameJa": "聶栄臻",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759314256747_4710.jpg",
+            "nameAr": "Nie Rongzhen",
+            "nameZh": "聂荣臻",
+            "nameZhhans": "聂荣臻",
+            "nameEn": "Nie Rongzhen",
+            "protectedLevel": "1",
+            "nameKo": "네룽전",
+            "descEn": "Marshal of the People's Republic of China (1899-1992)",
+            "nationality": "Qing dynasty",
+            "descZh": "中华人民共和国元帅",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1909-02-11",
+            "nativeName": "张瑞华",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759314272170_9886.jpg",
+            "descZhhans": "聂荣臻元帅的夫人",
+            "gender": "",
+            "nameZh": "张瑞华",
+            "nameZhhans": "张瑞华",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Ruihua",
+            "source": "https://www.wikidata.org/wiki/Q106714007",
+            "oid": "Q106714007",
+            "protectedLevel": "1",
+            "uid": "3936bfeda66e46b1853347d6b5c49f6f",
+            "descEn": "The wife of Marshal Nie Rongzhen",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:57.532Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1930-00-00T00:00:00Z",
+            "nativeName": "聂力",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759314283985_2147.jpg",
+            "descZhhans": "中国将军",
+            "gender": "female",
+            "nameZh": "聂力",
+            "nameZhhans": "聂力",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Nie Li",
+            "oid": "Q8248937",
+            "source": "https://www.wikidata.org/wiki/Q8248937",
+            "protectedLevel": "1",
+            "uid": "e8c51bd5915b47dea62446e4700e30da",
+            "descEn": "Lieutenant General of the Chinese army",
+            "nationality": "Republic of China",
+            "descZh": "中国将军",
+            "modified": "2025-10-01T10:24:45.075Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1897-00-00T00:00:00Z",
+            "nativeName": "龍升賢",
+            "descZhhans": "聂荣臻原配夫人",
+            "gender": "female",
+            "nameZh": "龍升賢",
+            "nameZhhans": "龙升贤",
+            "nameEn": "Long Shengxian",
+            "oid": "Q8248302",
+            "source": "https://www.wikidata.org/wiki/Q8248302",
+            "protectedLevel": "1",
+            "uid": "8baf63e710d34ff6bfc5030766d3e27f",
+            "descEn": "wife of Nie Rongzhen",
+            "nationality": "Qing dynasty",
+            "descZh": "聂荣臻原配夫人",
+            "modified": "2021-04-14T05:25:55Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1931-02-03T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759314287934_9748.jpg",
+            "nativeName": "丁衡高",
+            "descZhhans": "中国惯性和精密机械专家",
+            "gender": "male",
+            "nameZh": "丁衡高",
+            "nameZhhans": "丁衡高",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Ding Henggao",
+            "descAr": "مهندس صيني",
+            "source": "https://www.wikidata.org/wiki/Q8297128",
+            "oid": "Q8297128",
+            "protectedLevel": "1",
+            "uid": "f8c10eadb2e14ae38e9a3cc04a25c968",
+            "descEn": "Chinese engineer",
+            "nationality": "Republic of China",
+            "descFr": "ingénieur chinois",
+            "descZh": "中国惯性和精密机械专家",
+            "modified": "2025-10-01T10:24:48.768Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "213b3aaed1b944e1935be442362d481b",
+            "target": "3936bfeda66e46b1853347d6b5c49f6f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "213b3aaed1b944e1935be442362d481b",
+            "target": "e8c51bd5915b47dea62446e4700e30da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "213b3aaed1b944e1935be442362d481b",
+            "target": "8baf63e710d34ff6bfc5030766d3e27f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3936bfeda66e46b1853347d6b5c49f6f",
+            "target": "e8c51bd5915b47dea62446e4700e30da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e8c51bd5915b47dea62446e4700e30da",
+            "target": "f8c10eadb2e14ae38e9a3cc04a25c968",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3936bfeda66e46b1853347d6b5c49f6f",
+            "target": "213b3aaed1b944e1935be442362d481b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f8c10eadb2e14ae38e9a3cc04a25c968",
+            "target": "e8c51bd5915b47dea62446e4700e30da",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8baf63e710d34ff6bfc5030766d3e27f",
+            "target": "213b3aaed1b944e1935be442362d481b",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

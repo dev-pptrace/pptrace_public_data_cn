@@ -1,0 +1,150 @@
+{
+    "nodes": [
+        {
+            "birthday": "1957-12-27",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676963823_2023.jpg",
+            "nativeName": "蔡衍明",
+            "descZhhans": "旺旺集团主席、行政总裁、执行董事",
+            "gender": "male",
+            "nameZh": "蔡衍明",
+            "nameZhhans": "蔡衍明",
+            "nameFr": "Tsai Eng-meng",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Tsai Eng-meng",
+            "oid": "Q7211799",
+            "descAr": "رائد أعمال تايواني",
+            "source": "https://www.wikidata.org/wiki/Q7211799",
+            "protectedLevel": 99,
+            "nameKo": "차이옌밍",
+            "uid": "7d8ab61e3f844563a12abdef1b94e1d4",
+            "descEn": "Major shareholder of Traditional media,Businessman lives in Taiwan,",
+            "nationality": "Taiwan",
+            "descZh": "台湾传统媒体及食品企业集团主席",
+            "modified": "2025-10-17T04:56:04.841Z",
+            "relationCount": 5,
+            "descKo": "대만 기업가"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡绍云",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "神旺控股执行总经理特助",
+            "gender": "female",
+            "nameZhhans": "蔡绍云",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%94%A1%E7%BB%8D%E4%BA%91/61815386",
+            "nameEn": "Cai Shaoyun",
+            "protectedLevel": 99,
+            "uid": "45561ccf53b04147aa3efe266f5bbbbd",
+            "descEn": "Special Assistant to the Executive General Manager of Shenwang Holdings.",
+            "createDateUTC": "2025-10-17T04:56:41.215Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:51.642Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡旺洳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "旺旺集团掌门人蔡衍明女儿",
+            "gender": "female",
+            "nameZhhans": "蔡旺洳",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%94%A1%E6%97%BA%E6%B4%B3/61815323",
+            "nameEn": "Cai Wangru",
+            "protectedLevel": 99,
+            "uid": "9b3fbf95d35c4b0da810cadca087b730",
+            "descEn": "The daughter of Tsai Eng-ming, the head of Want Want Group.",
+            "createDateUTC": "2025-10-17T04:56:40.049Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:52.414Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1991",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676997942_4284.jpg",
+            "nativeName": "蔡旺庭",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国旺旺集团总经理、邦德咖啡馆创始人、中国台湾创业青年代表",
+            "gender": "male",
+            "nameZhhans": "蔡旺庭",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%94%A1%E6%97%BA%E5%BA%AD/61815240",
+            "nameEn": "Cai Wangting",
+            "protectedLevel": 99,
+            "uid": "c79845ac1c7040dfaa63479293c65d2a",
+            "descEn": "General Manager of Want Want Group China, founder of Bond Cafe, and representative of Taiwan's young entrepreneurs.",
+            "createDateUTC": "2025-10-17T04:56:38.772Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:53.159Z",
+            "relationCount": 1
+        },
+        {
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676985415_9272.jpg",
+            "nativeName": "蔡紹中",
+            "descZhhans": "旺旺集团副董事长",
+            "gender": "male",
+            "nameZh": "蔡紹中",
+            "nameZhhans": "蔡绍中",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Tsai Shao-chung",
+            "source": "https://www.wikidata.org/wiki/Q123046620",
+            "oid": "Q123046620",
+            "protectedLevel": 99,
+            "uid": "dbcbb44a568c4838aed1bd22339a5b23",
+            "descEn": "Taiwanese business executive",
+            "nationality": "Taiwan",
+            "descZh": "台灣企業主管",
+            "modified": "2025-10-17T04:56:26.364Z",
+            "relationCount": 1
+        },
+        {
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676993941_5781.jpg",
+            "nativeName": "蔡旺家",
+            "descZhhans": "旺旺集团副总裁、首席营运官",
+            "gender": "male",
+            "nameZh": "蔡旺家",
+            "nameZhhans": "蔡旺家",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Tsai Wang-Chia",
+            "source": "https://www.wikidata.org/wiki/Q118397697",
+            "oid": "Q118397697",
+            "protectedLevel": 99,
+            "uid": "d492e814e4cb414e9cc8f256421af872",
+            "descEn": "Taiwanese business executive",
+            "nationality": "Taiwan",
+            "modified": "2025-10-17T04:56:34.922Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "7d8ab61e3f844563a12abdef1b94e1d4",
+            "target": "45561ccf53b04147aa3efe266f5bbbbd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7d8ab61e3f844563a12abdef1b94e1d4",
+            "target": "9b3fbf95d35c4b0da810cadca087b730",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7d8ab61e3f844563a12abdef1b94e1d4",
+            "target": "c79845ac1c7040dfaa63479293c65d2a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7d8ab61e3f844563a12abdef1b94e1d4",
+            "target": "dbcbb44a568c4838aed1bd22339a5b23",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7d8ab61e3f844563a12abdef1b94e1d4",
+            "target": "d492e814e4cb414e9cc8f256421af872",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

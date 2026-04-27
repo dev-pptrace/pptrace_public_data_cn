@@ -1,0 +1,36 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1867-09-28T00:00:00Z",
+            "nativeName": "平沼騏一郎",
+            "descJa": "日本の政治家、第35代内閣総理大臣 (1867-1952)",
+            "descZhhans": "日本前首相，二战甲级战犯",
+            "gender": "male",
+            "nameFr": "Hiranuma Kiichirō",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q379996",
+            "oid": "Q379996",
+            "uid": "46abb41c04574bc3b13fd7af86f94f9a",
+            "nameRu": "Хиранума Киитиро",
+            "descFr": "homme politique japonais, criminel de guerre de classe A, jugé et condamné à la perpétuité, libéré par le Gvt japonais en 1952",
+            "modified": "2025-11-17T10:09:05.955Z",
+            "descRu": "политический деятель, участник второй мировой войны, военный преступник",
+            "nameJa": "平沼騏一郎",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/46abb41c04574bc3b13fd7af86f94f9a.webp",
+            "nameAr": "هيرانوما كيتشيرو",
+            "nameZh": "平沼騏一郎",
+            "nameZhhans": "平沼骐一郎",
+            "nameEn": "Hiranuma Kiichirō",
+            "protectedLevel": 99,
+            "nameKo": "히라누마 기이치로",
+            "descEn": "Japanese politician (1867-1952)",
+            "nationality": "Japan",
+            "descZh": "日本前首相，二战甲级战犯",
+            "relationCount": 0,
+            "descKo": "일본 제국의 제35대 내각총리대신 (1867-1952)"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

@@ -1,0 +1,141 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435009666_4323.jpg",
+            "nativeName": "Jo Tsai",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "蔡依林的姐姐",
+            "gender": "female",
+            "nameZhhans": "蔡旻纹",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%94%A1%E6%97%BB%E7%BA%B9/6939474",
+            "nameEn": "Cai Minwen",
+            "protectedLevel": 99,
+            "uid": "25ea0c7d46454841ad9a8c51a840c3f9",
+            "descEn": "Jolin Tsai's older sister.",
+            "createDateUTC": "2025-10-14T09:43:32.769Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:36.312Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435018815_3047.jpg",
+            "nativeName": "林传凯",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "美齐科技监察人及法人代表人",
+            "gender": "male",
+            "nameZhhans": "林传凯",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9E%97%E4%BC%A0%E5%87%AF/6889134",
+            "nameEn": "Lin Chuankai",
+            "protectedLevel": 99,
+            "uid": "1c0a37d46cf24e1f9796732e90bfc980",
+            "descEn": "Supervisor and legal representative of Meiqi Technology.",
+            "createDateUTC": "2025-10-14T09:43:39.641Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:37.081Z",
+            "relationCount": 1
+        },
+        {
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760434993279_5541.jpg",
+            "nativeName": "陳澤杉",
+            "descZhhans": "中国台湾唱片公司高层、创意人、艺人经纪人泽山音乐娱乐董事长",
+            "gender": "male",
+            "nameZh": "陳澤杉",
+            "nameZhhans": "陈泽杉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sam Chen",
+            "source": "https://www.wikidata.org/wiki/Q15940589",
+            "oid": "Q15940589",
+            "protectedLevel": 99,
+            "uid": "242b6563a7154c0aaa0db08c5f774a62",
+            "descEn": "Senior executive at a Taiwanese record company, creative professional, artist manager, and chairman of Zeshan Music Entertainment.",
+            "nationality": "Taiwan",
+            "modified": "2025-10-15T11:37:58.625Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435015666_1123.jpg",
+            "nativeName": "蔡柱陈",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "歌手蔡依林生父",
+            "gender": "male",
+            "nameZhhans": "蔡柱陈",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%94%A1%E6%9F%B1%E9%99%88/50145142",
+            "nameEn": "Cai Zhuchen",
+            "protectedLevel": 99,
+            "uid": "2510903f73fc4c1da1685b6c5fef17fa",
+            "descEn": "the biological father of singer Jolin Tsai",
+            "createDateUTC": "2025-10-14T09:43:36.460Z",
+            "nationality": "",
+            "modified": "2025-10-16T06:28:23.639Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1980-09-15",
+            "nativeName": "蔡依林",
+            "descJa": "台湾の歌手、ソングライター、女優",
+            "descZhhans": "中国台湾流行乐女歌手、演员、服装设计师",
+            "gender": "female",
+            "nameFr": "Jolin Tsai",
+            "lastModifier": "ken@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q51101",
+            "oid": "Q51101",
+            "descAr": "مغنية وكاتبة أغاني وممثلة تايوانية",
+            "uid": "4c3117b8408146988126d3f3eb63d43d",
+            "nameRu": "Джолин Цай",
+            "descFr": "chanteuse, compositrice et actrice taïwanaise",
+            "modified": "2025-10-14T09:42:26.032Z",
+            "nameJa": "ジョリン・ツァイ",
+            "descRu": "тайваньская певица, автор песен и актриса",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760434941957_1236.jpg",
+            "nameAr": "جولين تساي",
+            "nameZh": "蔡依林",
+            "nameZhhans": "蔡依林",
+            "nameEn": "Jolin Tsai",
+            "protectedLevel": 99,
+            "nameKo": "채의림",
+            "descEn": "Taiwanese singer, songwriter, and actress",
+            "nationality": "Taiwan",
+            "descZh": "臺灣歌手、詞曲作家、演員",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "25ea0c7d46454841ad9a8c51a840c3f9",
+            "target": "1c0a37d46cf24e1f9796732e90bfc980",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "25ea0c7d46454841ad9a8c51a840c3f9",
+            "target": "242b6563a7154c0aaa0db08c5f774a62",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2510903f73fc4c1da1685b6c5fef17fa",
+            "target": "25ea0c7d46454841ad9a8c51a840c3f9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2510903f73fc4c1da1685b6c5fef17fa",
+            "target": "4c3117b8408146988126d3f3eb63d43d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "242b6563a7154c0aaa0db08c5f774a62",
+            "target": "25ea0c7d46454841ad9a8c51a840c3f9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1c0a37d46cf24e1f9796732e90bfc980",
+            "target": "25ea0c7d46454841ad9a8c51a840c3f9",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

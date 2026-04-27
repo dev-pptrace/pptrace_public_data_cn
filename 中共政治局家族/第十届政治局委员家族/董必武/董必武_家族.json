@@ -1,0 +1,213 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1886-03-05T00:00:00Z",
+            "nativeName": "董必武",
+            "descJa": "中華人民共和国主席代理",
+            "descZhhans": "中华人民共和国代主席",
+            "gender": "male",
+            "nameFr": "Dong Biwu",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q968038",
+            "source": "https://www.wikidata.org/wiki/Q968038",
+            "uid": "6147ed96b2d340e3bf00c7224a2a529c",
+            "nameRu": "Дун Биу",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:44:07.116Z",
+            "nameJa": "董必武",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6147ed96b2d340e3bf00c7224a2a529c.jpg",
+            "nameAr": "دونغ بيوو",
+            "nameZh": "董必武",
+            "nameZhhans": "董必武",
+            "nameEn": "Dong Biwu",
+            "protectedLevel": "1",
+            "nameKo": "둥비우",
+            "descEn": "former acting President of the People's Republic of China (1886–1975)",
+            "nationality": "People's Republic of China",
+            "descZh": "前中华人民共和国副主席",
+            "relationCount": 6,
+            "descKo": "중화인민공화국의 정치인 (1886–1975)"
+        },
+        {
+            "birthday": "1905",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "何莲芝",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "国家副主席、代主席董必武的夫人",
+            "gender": "",
+            "nameZhhans": "何莲芝",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "He Lianzhi",
+            "source": "https://baike.baidu.com/item/%E4%BD%95%E8%8E%B2%E8%8A%9D/6867164",
+            "protectedLevel": 1,
+            "uid": "f31683d89ffb4ce29104c3ef4c51e5a2",
+            "descEn": "Madam Dong Biwu, wife of the Vice President and Acting President",
+            "createDateUTC": "2025-10-03T12:03:44.670Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:47.425Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "黄俊贞",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "董必武同志的第一位妻子",
+            "gender": "",
+            "nameZhhans": "黄俊贞",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Huang Junzheng",
+            "source": "https://baike.baidu.com/item/%E9%BB%84%E4%BF%8A%E8%B4%9E/56811702",
+            "protectedLevel": 1,
+            "uid": "515b3dde34fd42518b6a155e0f842bac",
+            "descEn": "Comrade Dong Biwu's first wife",
+            "createDateUTC": "2025-10-03T12:03:43.562Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:48.339Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1908",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈碧英",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "董必武的第二位妻子",
+            "gender": "",
+            "nameZhhans": "陈碧英",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Biying",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E7%A2%A7%E8%8B%B1/48333",
+            "protectedLevel": 1,
+            "uid": "2331dfd026fe4f72a5469e6332c2cb2f",
+            "descEn": "Dong Biwu's second wife",
+            "createDateUTC": "2025-10-03T12:03:42.359Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:49.097Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1945",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759493020048_8867.jpg",
+            "nativeName": "董良翮",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "董必武幼子",
+            "gender": "male",
+            "nameZhhans": "董良翮",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dong Liangzhe",
+            "source": "https://baike.baidu.com/item/%E8%91%A3%E8%89%AF%E7%BF%AE/8947222",
+            "protectedLevel": 1,
+            "uid": "398682b9de534339b530338603695d3d",
+            "descEn": "Dong Biren's youngest son",
+            "createDateUTC": "2025-10-03T12:03:41.038Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:49.957Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1938",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759493015986_8885.jpg",
+            "nativeName": "董良羽",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "董必武长子",
+            "gender": "male",
+            "nameZhhans": "董良羽",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dong Liangyu",
+            "source": "https://baike.baidu.com/item/%E8%91%A3%E8%89%AF%E7%BE%BD/1726684",
+            "protectedLevel": 1,
+            "uid": "1fe5fe8e70564883af55c364e1378123",
+            "descEn": "Dong Biwu's eldest son",
+            "createDateUTC": "2025-10-03T12:03:37.198Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:50.723Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1941-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759493012990_7077.jpg",
+            "nativeName": "董良翚",
+            "descZhhans": "中国文联原党组成员、书记处书记",
+            "gender": "female",
+            "nameZh": "董良翚",
+            "nameZhhans": "董良翚",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Dong Lianghui",
+            "descAr": "سياسية صينية",
+            "source": "https://www.wikidata.org/wiki/Q16906852",
+            "oid": "Q16906852",
+            "protectedLevel": "1",
+            "uid": "68a42f5d7736463a91d5e5896d3dc75e",
+            "nameRu": "Дун Лянхуэй",
+            "descEn": "Chinese politician",
+            "descFr": "femme politique chinoise",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-03T12:03:34.666Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "6147ed96b2d340e3bf00c7224a2a529c",
+            "target": "f31683d89ffb4ce29104c3ef4c51e5a2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6147ed96b2d340e3bf00c7224a2a529c",
+            "target": "515b3dde34fd42518b6a155e0f842bac",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6147ed96b2d340e3bf00c7224a2a529c",
+            "target": "2331dfd026fe4f72a5469e6332c2cb2f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6147ed96b2d340e3bf00c7224a2a529c",
+            "target": "398682b9de534339b530338603695d3d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6147ed96b2d340e3bf00c7224a2a529c",
+            "target": "1fe5fe8e70564883af55c364e1378123",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6147ed96b2d340e3bf00c7224a2a529c",
+            "target": "68a42f5d7736463a91d5e5896d3dc75e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f31683d89ffb4ce29104c3ef4c51e5a2",
+            "target": "1fe5fe8e70564883af55c364e1378123",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f31683d89ffb4ce29104c3ef4c51e5a2",
+            "target": "68a42f5d7736463a91d5e5896d3dc75e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f31683d89ffb4ce29104c3ef4c51e5a2",
+            "target": "398682b9de534339b530338603695d3d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2331dfd026fe4f72a5469e6332c2cb2f",
+            "target": "6147ed96b2d340e3bf00c7224a2a529c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "515b3dde34fd42518b6a155e0f842bac",
+            "target": "6147ed96b2d340e3bf00c7224a2a529c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f31683d89ffb4ce29104c3ef4c51e5a2",
+            "target": "6147ed96b2d340e3bf00c7224a2a529c",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,152 @@
+{
+    "nodes": [
+        {
+            "birthday": "1990-08-15",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510803492_9666.jpg",
+            "nativeName": "吳姍儒",
+            "descZhhans": "中国台湾女主持人、吴宗宪的大女儿",
+            "gender": "female",
+            "nameZh": "吳姍儒",
+            "nameZhhans": "吴姗儒",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Sandy Wu",
+            "oid": "Q22099755",
+            "source": "https://www.wikidata.org/wiki/Q22099755",
+            "protectedLevel": 99,
+            "uid": "418343b4fc4d4bf385c4d0087b8e48ff",
+            "descEn": "Taiwanese presenter",
+            "descFr": "animatrice de télévision taïwanaise",
+            "nationality": "Taiwan",
+            "descZh": "台灣女藝人",
+            "modified": "2025-10-15T06:46:44.523Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1962-05",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510809576_8443.jpg",
+            "nativeName": "张葳葳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴宗宪的妻子",
+            "gender": "female",
+            "nameZhhans": "张葳葳",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E8%91%B3%E8%91%B3/4903121",
+            "nameEn": "Zhang Weiwei",
+            "protectedLevel": 99,
+            "uid": "525fb650a552435f9a682aca28088bb5",
+            "descEn": "Jacky Wu's wife",
+            "createDateUTC": "2025-10-15T06:46:50.434Z",
+            "nationality": "",
+            "modified": "2025-10-16T06:30:10.180Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1962-09-26",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510763131_3822.jpg",
+            "nativeName": "吳宗憲",
+            "descJa": "台湾バラエティキング",
+            "nameAr": "جاكي وو",
+            "descZhhans": "中国台湾综艺节目男主持人、流行乐歌手、演员、导演",
+            "gender": "male",
+            "nameZh": "吳宗憲",
+            "nameZhhans": "吴宗宪",
+            "nameFr": "Jacky Wu",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Jacky Wu",
+            "oid": "Q697458",
+            "source": "https://www.wikidata.org/wiki/Q697458",
+            "protectedLevel": 99,
+            "nameKo": "오종현",
+            "uid": "34804a7f0f3d4e61a7f54c298dfb1d95",
+            "descEn": "Taiwanese comedian, television host, singer and actor",
+            "nationality": "Taiwan",
+            "descZh": "台灣藝人",
+            "modified": "2025-10-15T06:46:04.103Z",
+            "relationCount": 4,
+            "nameJa": "呉宗憲"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "吴则含",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾艺人吴宗宪的二女儿，企业家",
+            "gender": "female",
+            "nameZhhans": "吴则含",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E5%88%99%E5%90%AB/61749043",
+            "nameEn": "Wu Zehan",
+            "protectedLevel": 99,
+            "uid": "7ebea6936f8c495b86ce8d7108388ec5",
+            "descEn": "The second daughter of Taiwanese entertainer Wu Zongxian, an entrepreneur.",
+            "createDateUTC": "2025-10-15T06:46:46.954Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:20.903Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1998-07",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510784192_5095.jpg",
+            "nativeName": "吳睿軒",
+            "descZhhans": "中国男歌手、吴宗宪的儿子",
+            "gender": "male",
+            "nameZh": "吳睿軒",
+            "nameZhhans": "吴睿轩",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Rick Wu",
+            "oid": "Q56025462",
+            "source": "https://www.wikidata.org/wiki/Q56025462",
+            "protectedLevel": 99,
+            "uid": "d55e6073fa4f45af9e463ae1a4b87e2c",
+            "descEn": "Taiwanese singer",
+            "descFr": "chanteur taïwanais",
+            "nationality": "Taiwan",
+            "descZh": "臺灣男歌手",
+            "modified": "2025-10-15T06:46:25.108Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "525fb650a552435f9a682aca28088bb5",
+            "target": "418343b4fc4d4bf385c4d0087b8e48ff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "34804a7f0f3d4e61a7f54c298dfb1d95",
+            "target": "418343b4fc4d4bf385c4d0087b8e48ff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "34804a7f0f3d4e61a7f54c298dfb1d95",
+            "target": "525fb650a552435f9a682aca28088bb5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "34804a7f0f3d4e61a7f54c298dfb1d95",
+            "target": "7ebea6936f8c495b86ce8d7108388ec5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "34804a7f0f3d4e61a7f54c298dfb1d95",
+            "target": "d55e6073fa4f45af9e463ae1a4b87e2c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "525fb650a552435f9a682aca28088bb5",
+            "target": "d55e6073fa4f45af9e463ae1a4b87e2c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "525fb650a552435f9a682aca28088bb5",
+            "target": "7ebea6936f8c495b86ce8d7108388ec5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "525fb650a552435f9a682aca28088bb5",
+            "target": "34804a7f0f3d4e61a7f54c298dfb1d95",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

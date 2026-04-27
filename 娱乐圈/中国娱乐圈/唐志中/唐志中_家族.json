@@ -1,0 +1,173 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510291635_5657.jpg",
+            "nativeName": "唐宇嘉",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾男艺人唐志中的女儿",
+            "gender": "female",
+            "nameZhhans": "唐宇嘉",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%94%90%E5%AE%87%E5%98%89/17556779",
+            "nameEn": "Tang Yujia",
+            "protectedLevel": 99,
+            "uid": "157c62d345614fd18a2fc31ac35ea7cd",
+            "descEn": "the daughter of Taiwanese male entertainer Tang Zhi-zhong.",
+            "createDateUTC": "2025-10-15T06:38:14.723Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:06.211Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1978-11-17",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760436343408_3475.jpg",
+            "nativeName": "唐志中",
+            "descZhhans": "中国台湾男演员",
+            "gender": "male",
+            "nameZh": "唐志中",
+            "nameZhhans": "唐志中",
+            "nameFr": "Jason",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jason",
+            "oid": "Q10922781",
+            "source": "https://www.wikidata.org/wiki/Q10922781",
+            "protectedLevel": 99,
+            "uid": "f09aa5a37fc540c4b38834093d3fc136",
+            "descEn": "Taiwanese male actor",
+            "nationality": "Taiwan",
+            "modified": "2025-10-15T11:37:06.952Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510298270_4380.jpg",
+            "nativeName": "张庭婕",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "唐志中妻子，育有三名子女",
+            "gender": "female",
+            "nameZhhans": "张庭婕",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%BA%AD%E5%A9%95/17567699",
+            "nameEn": "Zhang Tingjie",
+            "protectedLevel": 99,
+            "uid": "a5fb45dc6e89461781a6ff4a7af487b9",
+            "descEn": "Tang Zhizhong's wife has three children",
+            "createDateUTC": "2025-10-15T06:38:19.229Z",
+            "nationality": "",
+            "modified": "2025-10-16T06:20:29.941Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2012-10-23",
+            "nativeName": "香香",
+            "descZhhans": "唐志中的二女儿，童星",
+            "gender": "female",
+            "nameZh": "香香",
+            "nameZhhans": "香香",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xiangxiang",
+            "oid": "Q97058240",
+            "source": "https://www.wikidata.org/wiki/Q97058240",
+            "protectedLevel": 99,
+            "uid": "6d1ae9c90e834a0a9ccb1162144ad9b2",
+            "descEn": "Tang Zhizhong's second daughter, a child star.",
+            "nationality": "Taiwan",
+            "descZh": "臺灣演員",
+            "modified": "2025-10-15T11:37:08.545Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "1947-09-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510305966_5180.jpg",
+            "nativeName": "Shang-chin Hon",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国女演员、编剧",
+            "gender": "female",
+            "nameZhhans": "韩湘琴",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Han Xiangqin",
+            "source": "https://baike.baidu.com/item/%E9%9F%A9%E6%B9%98%E7%90%B4/5775104",
+            "protectedLevel": 99,
+            "uid": "a54568c1c9ef40bc87b333053bae8c9f",
+            "descEn": "Chinese actress and screenwriter",
+            "createDateUTC": "2025-10-15T06:38:26.920Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:09.325Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510302863_4286.jpg",
+            "nativeName": "唐威",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾男演员",
+            "gender": "male",
+            "nameZhhans": "唐威",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%94%90%E5%A8%81/20630124",
+            "nameEn": "Tang Wei",
+            "protectedLevel": 99,
+            "uid": "41ec4ac4c55a41149b4033c25f93e2ce",
+            "descEn": "Taiwanese male actor.",
+            "createDateUTC": "2025-10-15T06:38:23.703Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:10.067Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "f09aa5a37fc540c4b38834093d3fc136",
+            "target": "157c62d345614fd18a2fc31ac35ea7cd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a5fb45dc6e89461781a6ff4a7af487b9",
+            "target": "157c62d345614fd18a2fc31ac35ea7cd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a5fb45dc6e89461781a6ff4a7af487b9",
+            "target": "6d1ae9c90e834a0a9ccb1162144ad9b2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a5fb45dc6e89461781a6ff4a7af487b9",
+            "target": "f09aa5a37fc540c4b38834093d3fc136",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f09aa5a37fc540c4b38834093d3fc136",
+            "target": "a5fb45dc6e89461781a6ff4a7af487b9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f09aa5a37fc540c4b38834093d3fc136",
+            "target": "6d1ae9c90e834a0a9ccb1162144ad9b2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a54568c1c9ef40bc87b333053bae8c9f",
+            "target": "f09aa5a37fc540c4b38834093d3fc136",
+            "relation": "CHILD"
+        },
+        {
+            "source": "41ec4ac4c55a41149b4033c25f93e2ce",
+            "target": "f09aa5a37fc540c4b38834093d3fc136",
+            "relation": "CHILD"
+        },
+        {
+            "source": "41ec4ac4c55a41149b4033c25f93e2ce",
+            "target": "a54568c1c9ef40bc87b333053bae8c9f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a54568c1c9ef40bc87b333053bae8c9f",
+            "target": "41ec4ac4c55a41149b4033c25f93e2ce",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

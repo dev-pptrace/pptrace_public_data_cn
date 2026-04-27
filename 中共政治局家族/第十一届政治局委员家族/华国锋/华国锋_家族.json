@@ -1,0 +1,207 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1921-02-16T00:00:00Z",
+            "nativeName": "华国锋",
+            "descJa": "中国の政治家、元中国共産党中央委員会主席・国務院総理",
+            "descZhhans": "前中国共产党中央委员会主席，原中华人民共和国最高领导人",
+            "gender": "male",
+            "nameFr": "Hua Guofeng",
+            "lastModifier": "admin@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q41570",
+            "source": "https://www.wikidata.org/wiki/Q41570",
+            "uid": "9b7c1251aa6f4928999093ba1def18c6",
+            "nameRu": "Хуа Гофэн",
+            "descFr": "homme politique chinois",
+            "modified": "2025-03-17T06:38:51.304Z",
+            "nameJa": "華国鋒",
+            "descRu": "китайский политик",
+            "image": "https://blog.pptrace.com/blogs/images/20250317/1742193528676_8552.jpg",
+            "nameAr": "هوا جيو فينج",
+            "nameZh": "华国锋",
+            "nameZhhans": "华国锋",
+            "nameEn": "Hua Guofeng",
+            "protectedLevel": "99",
+            "nameKo": "화궈펑",
+            "descEn": "2nd Chairman of the Chinese Communist Party, 2nd Premier of the People's Republic of China (1921–2008)",
+            "nationality": "People's Republic of China",
+            "descZh": "第二任中国共产党中央委员会主席，第二任中华人民共和国国务院总理",
+            "relationCount": 6,
+            "descKo": "전 중국공산당 중앙위원회 주석 (1921–2008)"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "苏庆惠",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "华国锋的父亲",
+            "gender": "male",
+            "nameZhhans": "苏庆惠",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Su Qinghui",
+            "source": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B",
+            "protectedLevel": "99",
+            "uid": "b897484c69b64a449911e90a7ea8b131",
+            "descEn": "Hua Guofeng's father",
+            "createDateUTC": "2025-03-17T06:37:33.186Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:04.635Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250317/1742193370563_1015.jpg",
+            "nativeName": "苏莉",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "华国锋的次女",
+            "gender": "female",
+            "nameZhhans": "苏莉",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Su Li",
+            "source": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B",
+            "protectedLevel": "99",
+            "uid": "696cfd458cbf4151b065efbe3b05b66d",
+            "descEn": "Hua Guofeng's second daughter",
+            "createDateUTC": "2025-03-17T06:36:11.466Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:05.528Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250317/1742193129542_3968.jpg",
+            "nativeName": "苏华",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "华国锋长子，空军某部的一位将军",
+            "gender": "male",
+            "nameZhhans": "苏华",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B",
+            "nameEn": "Su Hua",
+            "protectedLevel": "99",
+            "uid": "88b0dc46d4824e65b7f07e8d873cabee",
+            "descEn": "Huà Guófēng's eldest son, a general in a certain Air Force unit.",
+            "createDateUTC": "2025-03-17T06:32:12.258Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:06.391Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1953-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250317/1742192889719_5224.jpg",
+            "nativeName": "苏玲",
+            "descZhhans": "华国锋之女，原民航局空管局工会主席",
+            "gender": "female",
+            "nameZh": "苏玲",
+            "nameZhhans": "苏玲",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Su Ling",
+            "oid": "Q16906743",
+            "source": "https://www.wikidata.org/wiki/Q16906743",
+            "protectedLevel": "99",
+            "uid": "ddfd50e75b0a45938f3158b6e0f849b9",
+            "descEn": "The daughter of Hua Guofeng, former Chairwoman of the Civil Aviation Administration's Air Traffic Management Bureau Trade Union.",
+            "nationality": "People's Republic of China",
+            "modified": "2025-07-11T09:13:07.275Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1930-02-21T00:00:00Z",
+            "nativeName": "韩芝俊",
+            "image": "https://blog.pptrace.com/blogs/images/20250317/1742192926899_7719.jpg",
+            "descZhhans": "华国锋同志的夫人",
+            "gender": "female",
+            "nameZh": "韩芝俊",
+            "nameZhhans": "韩芝俊",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Han Zhijun",
+            "oid": "Q2694653",
+            "source": "https://www.wikidata.org/wiki/Q2694653",
+            "protectedLevel": "99",
+            "uid": "884324ebfcdd4eb49e202961434140b8",
+            "descEn": "Comrade Hua Guofeng's wife",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:08.208Z",
+            "relationCount": 5,
+            "nameJa": "韓芝俊"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250317/1742192626659_6508.jpg",
+            "nativeName": "苏斌",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "华国锋之子，北京卫戍区干部",
+            "gender": "male",
+            "nameZhhans": "苏斌",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%8B%8F%E6%96%8C/17132762",
+            "nameEn": "Su Bin",
+            "protectedLevel": "99",
+            "uid": "ef2b17eb7679420397c6a51163f1afef",
+            "descEn": "Hua Guofeng's son, a cadre of the Beijing Garrison District.",
+            "createDateUTC": "2025-03-17T06:23:49.526Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:09.011Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "b897484c69b64a449911e90a7ea8b131",
+            "target": "9b7c1251aa6f4928999093ba1def18c6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9b7c1251aa6f4928999093ba1def18c6",
+            "target": "696cfd458cbf4151b065efbe3b05b66d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9b7c1251aa6f4928999093ba1def18c6",
+            "target": "88b0dc46d4824e65b7f07e8d873cabee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9b7c1251aa6f4928999093ba1def18c6",
+            "target": "ddfd50e75b0a45938f3158b6e0f849b9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9b7c1251aa6f4928999093ba1def18c6",
+            "target": "884324ebfcdd4eb49e202961434140b8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9b7c1251aa6f4928999093ba1def18c6",
+            "target": "ef2b17eb7679420397c6a51163f1afef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "884324ebfcdd4eb49e202961434140b8",
+            "target": "696cfd458cbf4151b065efbe3b05b66d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "884324ebfcdd4eb49e202961434140b8",
+            "target": "88b0dc46d4824e65b7f07e8d873cabee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "884324ebfcdd4eb49e202961434140b8",
+            "target": "ddfd50e75b0a45938f3158b6e0f849b9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "884324ebfcdd4eb49e202961434140b8",
+            "target": "ef2b17eb7679420397c6a51163f1afef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "884324ebfcdd4eb49e202961434140b8",
+            "target": "9b7c1251aa6f4928999093ba1def18c6",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

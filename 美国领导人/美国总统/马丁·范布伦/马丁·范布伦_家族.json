@@ -1,0 +1,2356 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1782-12-05T00:00:00Z",
+            "nativeName": "Martin Van Buren",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "美国第8任总统",
+            "gender": "male",
+            "nameFr": "Martin Van Buren",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q11820",
+            "oid": "Q11820",
+            "descAr": "رئيس أمريكي سابق",
+            "uid": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "nameRu": "Мартин Ван Бюрен",
+            "descFr": "président des États-Unis de 1837 à 1841 (1782-1862)",
+            "modified": "2025-11-17T06:38:29.197Z",
+            "descRu": "8-й Президент США",
+            "nameJa": "マーティン・ヴァン・ビューレン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7bf91fb932ac4c689bb9ca04b9a9f665.webp",
+            "nameAr": "مارتن فان بيورين",
+            "nameZh": "马丁·范布伦",
+            "nameZhhans": "马丁·范布伦",
+            "nameEn": "Martin Van Buren",
+            "protectedLevel": 99,
+            "nameKo": "마틴 밴 뷰런",
+            "descEn": "president of the United States from 1837 to 1841",
+            "nationality": "United States of America",
+            "descZh": "美国第8任总统",
+            "relationCount": 8,
+            "descKo": "미국의 제8대 대통령 (1782–1862)"
+        },
+        {
+            "birthday": "+1812-12-20T00:00:00Z",
+            "descZhhans": "1812-1855",
+            "gender": "male",
+            "nameZhhans": "马丁·范布伦 Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martin Van Buren Jr.",
+            "source": "https://www.wikidata.org/wiki/Q75766972",
+            "oid": "Q75766972",
+            "protectedLevel": 99,
+            "nameKo": "마틴 밴뷰런 주니어",
+            "uid": "eee2195c527b4abb809f27b0e440893b",
+            "nameRu": "Мартин Ван Бюрен — младший",
+            "descEn": "(1812-1855)",
+            "modified": "2025-11-16T10:05:51.869Z",
+            "relationCount": 2,
+            "descKo": "마틴 밴뷰런의 아들",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1748-01-01T00:00:00Z",
+            "descZhhans": "1748-1817",
+            "gender": "female",
+            "nameZhhans": "玛丽亚·霍斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766985",
+            "nameEn": "Maria Hoes",
+            "source": "https://www.wikidata.org/wiki/Q75766985",
+            "protectedLevel": 99,
+            "uid": "3fc6a18bbc724089bf324986d23ef88d",
+            "descEn": "(1748-1817)",
+            "modified": "2025-11-16T10:05:52.652Z",
+            "relationCount": 12,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1807-11-27T00:00:00Z",
+            "nativeName": "Abraham Van Buren",
+            "descZhhans": "美国陆军司药官，美国总统马丁·范布伦（1807-1873）的长子",
+            "gender": "male",
+            "nameFr": "Abraham Van Buren",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q4669211",
+            "descAr": "عسكري من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q4669211",
+            "uid": "01fe434b8ab540928896b3d3703dd0be",
+            "nameRu": "Абрахам Ван Бюрен",
+            "modified": "2025-11-17T06:38:30.064Z",
+            "nameJa": "エイブラハム・ヴァン・ビューレン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/01fe434b8ab540928896b3d3703dd0be.webp",
+            "nameAr": "إبراهام فـان بيرن",
+            "nameZh": "亞伯拉罕·范布倫",
+            "nameZhhans": "亚伯拉罕·范布伦",
+            "nameEn": "Abraham Van Buren",
+            "protectedLevel": 99,
+            "nameKo": "에이브러햄 밴뷰런 2세",
+            "descEn": "United States Army paymaster, eldest son of US President Martin Van Buren (1807-1873)",
+            "nationality": "United States of America",
+            "relationCount": 4,
+            "descKo": "마틴 밴뷰런의 큰아들"
+        },
+        {
+            "birthday": "+1814-00-00T00:00:00Z",
+            "descZhhans": "美国总统马丁·范布伦（1814-1814）的儿子",
+            "gender": "male",
+            "nameZhhans": "温菲尔德·斯科特·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Winfield Scott Van Buren",
+            "oid": "Q75766974",
+            "source": "https://www.wikidata.org/wiki/Q75766974",
+            "protectedLevel": 99,
+            "nameKo": "윈필드 스콧 밴뷰런",
+            "uid": "f91eb367829e4546a4159d3644db3264",
+            "nameRu": "Винфилд Скотт Ван Бюрен",
+            "descEn": "son of U.S. president Martin Van Buren (1814-1814)",
+            "modified": "2025-11-16T10:05:54.299Z",
+            "relationCount": 2,
+            "descKo": "마틴 밴뷰런의 아들",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1737-00-00T00:00:00Z",
+            "nativeName": "Abraham Van Buren",
+            "descZhhans": "商人，马丁·范布伦的父亲",
+            "gender": "male",
+            "nameZh": "亞伯拉罕·范布倫",
+            "nameZhhans": "亚伯拉罕·范布伦",
+            "nameFr": "Abraham Van Buren",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abraham Van Buren",
+            "source": "https://www.wikidata.org/wiki/Q20767892",
+            "oid": "Q20767892",
+            "protectedLevel": 99,
+            "uid": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "descEn": "businessman, father of Martin van Buren",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:05:55.200Z",
+            "relationCount": 8,
+            "nameJa": "エイブラハム・ヴァン・ビューレン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1817-01-16T00:00:00Z",
+            "nativeName": "Smith Thompson Van Buren",
+            "descZhhans": "（1817-1876）",
+            "gender": "male",
+            "nameZhhans": "史密斯·汤普森·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Smith Thompson Van Buren",
+            "oid": "Q75766975",
+            "source": "https://www.wikidata.org/wiki/Q75766975",
+            "protectedLevel": 99,
+            "uid": "5b340be7ef224d71b6c12c75a3cc0328",
+            "nameRu": "Смит Томпсон Ван Бюрен",
+            "descEn": "(1817-1876)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:05:56.030Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1810-02-18T00:00:00Z",
+            "nativeName": "John Van Buren",
+            "descZhhans": "美国律师和政治家",
+            "gender": "male",
+            "nameFr": "John Van Buren",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "محامي من الولايات المتحدة الأمريكية",
+            "oid": "Q6261749",
+            "source": "https://www.wikidata.org/wiki/Q6261749",
+            "uid": "40946a90c70944ab97b31d9b8b7ad4f0",
+            "nameRu": "Джон Ван Бюрен",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:38:30.923Z",
+            "nameJa": "ジョン・ヴァン・ビューレン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/40946a90c70944ab97b31d9b8b7ad4f0.webp",
+            "nameAr": "جون فـان بيرن",
+            "nameZh": "约翰·范布伦",
+            "nameZhhans": "约翰·范布伦",
+            "nameEn": "John Van Buren",
+            "protectedLevel": 99,
+            "nameKo": "존 밴뷰런",
+            "descEn": "American lawyer and politician",
+            "nationality": "United States of America",
+            "relationCount": 4,
+            "descKo": "미국 법조인, 정치인"
+        },
+        {
+            "birthday": "+1783-03-08T00:00:00Z",
+            "nativeName": "Hannah Van Buren",
+            "descZhhans": "马丁·范布伦的妻子",
+            "gender": "female",
+            "nameFr": "Hannah Van Buren",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q255310",
+            "source": "https://www.wikidata.org/wiki/Q255310",
+            "uid": "9325718e139b4a3bb97e8a949e290541",
+            "nameRu": "Ван Бюрен, Ханна",
+            "descFr": "épouse de Martin Van Buren",
+            "modified": "2025-11-17T06:38:31.777Z",
+            "nameJa": "ハンナ・ヴァン・ビューレン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9325718e139b4a3bb97e8a949e290541.webp",
+            "nameAr": "هانا فان بيورين",
+            "nameZh": "汉娜·范布伦",
+            "nameZhhans": "汉娜·范布伦",
+            "nameEn": "Hannah Van Buren",
+            "protectedLevel": 99,
+            "nameKo": "해나 밴뷰런",
+            "descEn": "Wife of Martin Van Buren",
+            "nationality": "United States of America",
+            "relationCount": 8,
+            "descKo": "마틴 밴 뷰런의 아내 (1783-1819)"
+        },
+        {
+            "birthday": "+1700-05-12T00:00:00Z",
+            "descZhhans": "估计为1700年",
+            "gender": "male",
+            "nameZhhans": "约翰内斯·迪克森·霍斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Johannes Dircksen Hoes",
+            "oid": "Q96199834",
+            "source": "https://www.wikidata.org/wiki/Q96199834",
+            "protectedLevel": 99,
+            "uid": "103b91da676445589e914c1d40f79521",
+            "descEn": "Est 1700 -",
+            "modified": "2025-11-16T10:05:58.752Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1786-01-01T00:00:00Z",
+            "descZhhans": "(1786-1868)",
+            "gender": "male",
+            "nameZhhans": "劳伦斯·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lawrence Van Buren",
+            "oid": "Q75766991",
+            "source": "https://www.wikidata.org/wiki/Q75766991",
+            "protectedLevel": 99,
+            "uid": "de47a31b9abe4e31b3021578b2dfcd06",
+            "descEn": "(1786-1868)",
+            "modified": "2025-11-16T10:05:59.532Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1780-01-01T00:00:00Z",
+            "descZhhans": "（一七八零年出生）",
+            "gender": "female",
+            "nameZhhans": "汉娜·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Van Buren",
+            "oid": "Q75766989",
+            "source": "https://www.wikidata.org/wiki/Q75766989",
+            "protectedLevel": 99,
+            "uid": "308592cd90e44d5daeecaa7ae1a5b2fc",
+            "descEn": "(born 1780)",
+            "modified": "2025-11-16T10:06:00.372Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1705-03-25T00:00:00Z",
+            "descZhhans": "成立于1707年",
+            "gender": "female",
+            "nameZhhans": "雅妮捷·劳伦斯·范·沙克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jannetje Laurense Van Schaick",
+            "oid": "Q96199841",
+            "source": "https://www.wikidata.org/wiki/Q96199841",
+            "protectedLevel": 99,
+            "uid": "3245359634884c89ae9bd1b1f244f879",
+            "descEn": "Est 1707 -",
+            "modified": "2025-11-16T10:06:01.159Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1772-12-31T00:00:00Z",
+            "nativeName": "James Isaac Van Alen",
+            "descZhhans": "美国政治家（1772–1870）",
+            "nameAr": "جيمس الأول. فـان ألين",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·艾萨克·范阿伦",
+            "nameFr": "James I. Van Alen",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Isaac Van Alen",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1282062",
+            "source": "https://www.wikidata.org/wiki/Q1282062",
+            "protectedLevel": 99,
+            "uid": "cdabe91c1dec43cc8c2ee84a20a54c08",
+            "descEn": "American politician (1772–1870)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-16T10:06:01.931Z",
+            "relationCount": 2,
+            "descRu": "американский политик",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1777-01-01T00:00:00Z",
+            "descZhhans": "1777-1865",
+            "gender": "male",
+            "nameZhhans": "德瑞克·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Derike Van Buren",
+            "source": "https://www.wikidata.org/wiki/Q75766986",
+            "oid": "Q75766986",
+            "protectedLevel": 99,
+            "uid": "0b45ec28a3714a17871a804b3f1d4178",
+            "descEn": "(1777-1865)",
+            "modified": "2025-11-16T10:06:02.714Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1770-01-01T00:00:00Z",
+            "descZhhans": "1770年至1805年",
+            "gender": "male",
+            "nameZhhans": "约翰内斯·范·艾伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Johannes Van Alen",
+            "source": "https://www.wikidata.org/wiki/Q75766999",
+            "oid": "Q75766999",
+            "protectedLevel": 99,
+            "uid": "f1be40eb7f27485ea72a2e0bf90f1311",
+            "descEn": "(1770-1805)",
+            "modified": "2025-11-16T10:06:03.524Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1768-01-01T00:00:00Z",
+            "descZhhans": "1768-1829",
+            "gender": "female",
+            "nameZhhans": "玛丽泽·范·阿伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Marytje Van Alen",
+            "oid": "Q75766997",
+            "source": "https://www.wikidata.org/wiki/Q75766997",
+            "protectedLevel": 99,
+            "uid": "eeb1360395e842799bab245340248a81",
+            "descEn": "(1768-1829)",
+            "modified": "2025-11-16T10:06:04.356Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1788-01-01T00:00:00Z",
+            "descZhhans": "1788-1836",
+            "gender": "male",
+            "nameZhhans": "亚伯拉罕·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abraham Van Buren",
+            "source": "https://www.wikidata.org/wiki/Q75766993",
+            "oid": "Q75766993",
+            "protectedLevel": 99,
+            "uid": "ee876992b2f34dd9a4a71209a8a3917a",
+            "descEn": "(1788-1836)",
+            "modified": "2025-11-16T10:06:05.286Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1744-01-01T00:00:00Z",
+            "descZhhans": "1744-1773",
+            "gender": "male",
+            "nameZhhans": "约翰内斯·范·阿伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Johannes Van Alen",
+            "source": "https://www.wikidata.org/wiki/Q75766995",
+            "oid": "Q75766995",
+            "protectedLevel": 99,
+            "uid": "42f3398af7ef4e12a131b3190d595bcd",
+            "descEn": "(1744-1773)",
+            "modified": "2025-11-16T10:06:06.212Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1841-06-16T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/669d524956da4bc49667c6a32e3a3e43.webp",
+            "nativeName": "Singleton Van Buren",
+            "descZhhans": "美国总统马丁·范布伦的孙子",
+            "gender": "male",
+            "nameZhhans": "辛格尔顿·范比伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Singleton Van Buren",
+            "source": "https://www.wikidata.org/wiki/Q100145362",
+            "oid": "Q100145362",
+            "protectedLevel": 99,
+            "nameKo": "싱글턴 밴뷰런",
+            "uid": "669d524956da4bc49667c6a32e3a3e43",
+            "descEn": "grandson of U.S. president Martin Van Buren",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:38:32.564Z",
+            "relationCount": 2,
+            "descKo": "마틴 밴뷰런의 손자"
+        },
+        {
+            "birthday": "+1818-02-13T00:00:00Z",
+            "nativeName": "Angelica Singleton Van Buren",
+            "descZhhans": "美国第一夫人",
+            "gender": "female",
+            "nameFr": "Angelica Singleton Van Buren",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q233656",
+            "source": "https://www.wikidata.org/wiki/Q233656",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "uid": "4380f7c0610b47b9b0a337725ace282a",
+            "nameRu": "Ван Бюрен, Анджелика",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:38:33.363Z",
+            "nameJa": "アンジェリカ・ヴァン・ビューレン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4380f7c0610b47b9b0a337725ace282a.webp",
+            "nameAr": "انجليكا سينغلتون فان بورين",
+            "nameZh": "安杰莉卡·辛格顿·范布伦",
+            "nameZhhans": "安杰莉卡·辛格顿·范布伦",
+            "nameEn": "Angelica Singleton Van Buren",
+            "protectedLevel": 99,
+            "nameKo": "안젤리카 싱글턴 밴 뷰런",
+            "descEn": "First Lady of the United States",
+            "nationality": "United States of America",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1701-00-00T00:00:00Z",
+            "descZhhans": "1701-1748",
+            "gender": "male",
+            "nameZhhans": "马丁·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martin Van Buren",
+            "source": "https://www.wikidata.org/wiki/Q96199822",
+            "oid": "Q96199822",
+            "protectedLevel": 99,
+            "uid": "e99d4fa5615f427ab8174a19d7ee5c2a",
+            "descEn": "(1701-1748)",
+            "modified": "2025-11-16T10:06:08.689Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1710-04-30T00:00:00Z",
+            "descZhhans": "1710",
+            "gender": "female",
+            "nameZhhans": "迪尔克·范·阿斯泰恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dirkje Van Alstyne",
+            "oid": "Q96199823",
+            "source": "https://www.wikidata.org/wiki/Q96199823",
+            "protectedLevel": 99,
+            "uid": "e4e6817250e145508530c0b138a935ff",
+            "descEn": "1710",
+            "modified": "2025-11-16T10:06:09.475Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1813-01-20T00:00:00Z",
+            "descZhhans": "（1813-1849）",
+            "gender": "female",
+            "nameZhhans": "艾伦·金杰姆斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ellen King James",
+            "oid": "Q75766980",
+            "source": "https://www.wikidata.org/wiki/Q75766980",
+            "protectedLevel": 99,
+            "uid": "8e9cb83afcba419babe70e5ee2528561",
+            "descEn": "(1813-1849)",
+            "modified": "2025-11-16T10:06:10.236Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1821-04-13T00:00:00Z",
+            "descZhhans": "出生于1821年",
+            "gender": "female",
+            "nameZhhans": "亨丽雅·艾克福德·欧文",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Henrietta Eckford Irving",
+            "oid": "Q75766983",
+            "source": "https://www.wikidata.org/wiki/Q75766983",
+            "protectedLevel": 99,
+            "uid": "4671e60a995148c4b67c1a92fb7aa32b",
+            "descEn": "(born 1821)",
+            "modified": "2025-11-16T10:06:11.000Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1842-07-30T00:00:00Z",
+            "nativeName": "Anna Vanderpoel Van Buren Duer",
+            "descZhhans": "美国总统马丁·凡布伦的孙女",
+            "gender": "female",
+            "nameZhhans": "安娜·范德普尔·范布伦·杜尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anna Vanderpoel Van Buren Duer",
+            "oid": "Q100152789",
+            "source": "https://www.wikidata.org/wiki/Q100152789",
+            "protectedLevel": 99,
+            "uid": "6ee7ed6a282d4a42a335669dacd2518e",
+            "descEn": "granddaughter of U.S. president Martin Van Buren",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:06:11.813Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1810-05-22T00:00:00Z",
+            "descZhhans": "1810年至1844年",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·范德波尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Vanderpoel",
+            "oid": "Q75766979",
+            "source": "https://www.wikidata.org/wiki/Q75766979",
+            "protectedLevel": 99,
+            "uid": "be39f5907831422eaee77cab28488bb4",
+            "descEn": "(1810-1844)",
+            "modified": "2025-11-16T10:06:12.742Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1753-05-25T00:00:00Z",
+            "descZhhans": "1753年5月25日 - 1789年1月25日",
+            "gender": "male",
+            "nameZhhans": "约翰·迪克森·霍斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Dircksen Hoes",
+            "source": "https://www.wikidata.org/wiki/Q96200627",
+            "oid": "Q96200627",
+            "protectedLevel": 99,
+            "uid": "b87481330fe549c7852b64be97c070c2",
+            "descEn": "(25 May 1753 - 25 Jan 1789)",
+            "modified": "2025-11-16T10:06:13.579Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1753-01-26T00:00:00Z",
+            "descZhhans": "（1753-1852）",
+            "gender": "female",
+            "nameZhhans": "玛莉亚·夸肯博斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Maria Quackenboss",
+            "oid": "Q96200633",
+            "source": "https://www.wikidata.org/wiki/Q96200633",
+            "protectedLevel": 99,
+            "uid": "720108a94ecb4d959e4c72dccf2120af",
+            "descEn": "(1753-1852)",
+            "modified": "2025-11-16T10:06:14.407Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1675-00-00T00:00:00Z",
+            "descZhhans": "成立于1675年，不确定于1732年",
+            "gender": "male",
+            "nameZhhans": "德尔克·简斯·胡斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dirk Jansz Hoes",
+            "oid": "Q96199836",
+            "source": "https://www.wikidata.org/wiki/Q96199836",
+            "protectedLevel": 99,
+            "uid": "8a7e8f2d650448aeae3599407721e857",
+            "descEn": "(est. 1675 - uncertain 1732)",
+            "modified": "2025-11-16T10:06:15.258Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1721-00-00T00:00:00Z",
+            "descZhhans": "（成立于1721年）",
+            "gender": "male",
+            "nameZhhans": "迪尔克·霍斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dirck Hoes",
+            "source": "https://www.wikidata.org/wiki/Q96200628",
+            "oid": "Q96200628",
+            "protectedLevel": 99,
+            "uid": "d239872d3fa0422dae640a17a7c0a9a5",
+            "descEn": "(est. 1721 - )",
+            "modified": "2025-11-16T10:06:16.092Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1679-00-00T00:00:00Z",
+            "descZhhans": "(1679年起)",
+            "gender": "female",
+            "nameZhhans": "詹妮捷·奥图特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jannetje Oothout",
+            "oid": "Q96199844",
+            "source": "https://www.wikidata.org/wiki/Q96199844",
+            "protectedLevel": 99,
+            "uid": "3092f12e9da84ed29d86bb4b92cb1306",
+            "descEn": "(1679 - )",
+            "modified": "2025-11-16T10:06:16.921Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1665-00-00T00:00:00Z",
+            "descZhhans": "（约1665年－1720年以后）",
+            "gender": "male",
+            "nameZhhans": "洛伦斯·范·沙克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Laurens Van Schaick",
+            "oid": "Q96199842",
+            "source": "https://www.wikidata.org/wiki/Q96199842",
+            "protectedLevel": 99,
+            "uid": "e0bab96b5ffd4ab68012cb64510b683f",
+            "descEn": "(est. 1665 - after 1720)",
+            "modified": "2025-11-16T10:06:17.892Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1670-00-00T00:00:00Z",
+            "descZhhans": "（约1670年—1755年11月24日）",
+            "gender": "male",
+            "nameZhhans": "彼得·马森·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Pieter Martensen Van Buren",
+            "source": "https://www.wikidata.org/wiki/Q102358655",
+            "oid": "Q102358655",
+            "protectedLevel": 99,
+            "uid": "b822078663bc4268b997280be892615e",
+            "descEn": "(est. 1670 - 24 Nov 1755)",
+            "modified": "2025-11-16T10:06:18.707Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1650-00-00T00:00:00Z",
+            "descZhhans": "1650",
+            "gender": "male",
+            "nameZhhans": "亚伯拉罕·简斯·范·阿尔斯泰恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abraham Janse Van Alstyne",
+            "source": "https://www.wikidata.org/wiki/Q96199827",
+            "oid": "Q96199827",
+            "protectedLevel": 99,
+            "uid": "95c5afc15b244b28a0223805a0eec048",
+            "descEn": "1650",
+            "modified": "2025-11-16T10:06:19.532Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1675-00-00T00:00:00Z",
+            "descZhhans": "成立于1675年",
+            "gender": "female",
+            "nameZhhans": "玛丽蒂娅·特维塞·范·德乌森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Marritje Teuwisse Van Deusen",
+            "oid": "Q96199829",
+            "source": "https://www.wikidata.org/wiki/Q96199829",
+            "protectedLevel": 99,
+            "uid": "1dfc7b230840440793ddeb2c5cec6003",
+            "descEn": "(est. 1675 - )",
+            "modified": "2025-11-16T10:06:20.398Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1878-09-16T00:00:00Z",
+            "descZhhans": "马丁·范布伦的孙女",
+            "gender": "female",
+            "nameZhhans": "安娜洁拉·辛格顿·吉布斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Angelica Singleton Gibbs",
+            "oid": "Q102225936",
+            "source": "https://www.wikidata.org/wiki/Q102225936",
+            "protectedLevel": 99,
+            "uid": "abaffffd00bc4d76a384efe733e2182a",
+            "descEn": "grand-daughter of Martin Van Buren",
+            "modified": "2025-11-16T10:06:21.172Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1782-01-01T00:00:00Z",
+            "descZhhans": "1782-1859",
+            "gender": "female",
+            "nameZhhans": "凯瑟琳·巴伯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Catharine Barber",
+            "oid": "Q90914956",
+            "source": "https://www.wikidata.org/wiki/Q90914956",
+            "protectedLevel": 99,
+            "uid": "1c85d1047e7a42d3bd2e5ac124cd98e9",
+            "descEn": "(1782-1859)",
+            "modified": "2025-11-16T10:06:22.012Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1771-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/331e36dfe8ca432a96feadaddbc2a252.webp",
+            "descZhhans": "出生于爱尔兰的美国商业巨头和金融家（1771-1832）",
+            "gender": "male",
+            "nameZhhans": "威廉·詹姆斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William James",
+            "source": "https://www.wikidata.org/wiki/Q90914951",
+            "oid": "Q90914951",
+            "protectedLevel": 99,
+            "uid": "331e36dfe8ca432a96feadaddbc2a252",
+            "descEn": "Irish-born American business magnate and financier (1771-1832)",
+            "modified": "2025-11-17T06:38:34.177Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1720-02-17T00:00:00Z",
+            "descZhhans": "(1720-1775)",
+            "gender": "female",
+            "nameZhhans": "克里斯蒂娜·范艾伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Christina Van Alen",
+            "oid": "Q96200631",
+            "source": "https://www.wikidata.org/wiki/Q96200631",
+            "protectedLevel": 99,
+            "uid": "cef6f500f01845789cd93400f356ab91",
+            "descEn": "(1720-1775)",
+            "modified": "2025-11-16T10:06:23.615Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1630-00-00T00:00:00Z",
+            "descZhhans": "（约1630年—1705年5月31日）",
+            "gender": "male",
+            "nameZhhans": "简·蒂森·霍斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jan Tyssen Hoes",
+            "oid": "Q96199837",
+            "source": "https://www.wikidata.org/wiki/Q96199837",
+            "protectedLevel": 99,
+            "uid": "4e3d5a2266e7414ab820b64b639795da",
+            "descEn": "(est. 1630 - 31 May 1705)",
+            "modified": "2025-11-16T10:06:24.464Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1645-00-00T00:00:00Z",
+            "descZhhans": "（1645年至今）",
+            "gender": "female",
+            "nameZhhans": "克里斯蒂妮·范·胡森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Christyntje Van Hoesen",
+            "oid": "Q96199839",
+            "source": "https://www.wikidata.org/wiki/Q96199839",
+            "protectedLevel": 99,
+            "uid": "4f879e2775d141d3a0dd1b16338082ef",
+            "descEn": "(1645 - )",
+            "modified": "2025-11-16T10:06:25.296Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1811-06-03T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/b2fbe075aaeb418ebff8521fd167c661.webp",
+            "nativeName": "Henry James, Sr.",
+            "descZhhans": "美国新教徒神学家（1811年–1882年）",
+            "nameAr": "هنري جيمس سينيور",
+            "gender": "male",
+            "nameZh": "老亨利·詹姆斯",
+            "nameZhhans": "老亨利·詹姆斯",
+            "nameFr": "Henry James",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Henry James, Sr.",
+            "descAr": "فيلسوف امريكي",
+            "oid": "Q2694988",
+            "source": "https://www.wikidata.org/wiki/Q2694988",
+            "protectedLevel": 99,
+            "nameKo": "헨리 제임스 (신학자)",
+            "uid": "b2fbe075aaeb418ebff8521fd167c661",
+            "descEn": "American Swedenborgian theologian (1811–1882)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:38:34.940Z",
+            "relationCount": 7,
+            "descKo": "미국의 신학자로 스베덴보리교에 심취함",
+            "nameJa": "ヘンリー・ジェームズ・シニア"
+        },
+        {
+            "birthday": "+1807-06-29T00:00:00Z",
+            "descZhhans": "1807年6月29日 — 1866年11月29日",
+            "gender": "male",
+            "nameZhhans": "奥古斯都·J·詹姆斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Augustus J. James",
+            "oid": "Q90914948",
+            "source": "https://www.wikidata.org/wiki/Q90914948",
+            "protectedLevel": 99,
+            "uid": "2f95bbe7e7d4445ab3a7dd5749f1f93c",
+            "descEn": "29 Jun 1807 - 29 Nov 1866",
+            "modified": "2025-11-16T10:06:26.858Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1902-03-15T00:00:00Z",
+            "nativeName": "Wolcott Gibbs",
+            "nameAr": "ولكوت جيبس",
+            "descZhhans": "美国戏剧评论家、幽默作家和编辑（1902-1958）",
+            "gender": "male",
+            "nameZh": "沃科特·吉布斯",
+            "nameZhhans": "沃科特·吉布斯",
+            "nameFr": "Wolcott Gibbs",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q8029721",
+            "nameEn": "Wolcott Gibbs",
+            "source": "https://www.wikidata.org/wiki/Q8029721",
+            "protectedLevel": 99,
+            "uid": "2c6a55a402f945e3b0f5b4961b6d75d9",
+            "descEn": "American theater critic, humorist and editor (1902-1958)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:06:27.632Z",
+            "relationCount": 2,
+            "nameJa": "ウォルコット・ギブス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1908-00-00T00:00:00Z",
+            "descJa": "アメリカ合衆国の著作家",
+            "nativeName": "Angelica Gibbs",
+            "descZhhans": "美国作家",
+            "nameAr": "أنجيليكا جيبس",
+            "gender": "female",
+            "nameZhhans": "安洁莉卡·吉布斯",
+            "nameFr": "Angelica Gibbs",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Angelica Gibbs",
+            "oid": "Q19878435",
+            "source": "https://www.wikidata.org/wiki/Q19878435",
+            "descAr": "كاتبة من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "36d7ea8e643546e785ec7149044b8600",
+            "descEn": "American writer",
+            "nationality": "United States of America",
+            "descFr": "écrivaine américaine",
+            "descZh": "美國作家",
+            "modified": "2025-11-16T08:39:13.398Z",
+            "relationCount": 2,
+            "descKo": "미국의 작가",
+            "descRu": "американская писательница",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1839-11-30T00:00:00Z",
+            "descZhhans": "1840年-",
+            "gender": "male",
+            "nameZhhans": "爱德华·亚历山大·杜尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edward Alexander Duer",
+            "source": "https://www.wikidata.org/wiki/Q102226033",
+            "oid": "Q102226033",
+            "protectedLevel": 99,
+            "uid": "f5702f68e674485ebeab98a11c9d6383",
+            "descEn": "1840-",
+            "modified": "2025-11-16T10:06:28.409Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1640-00-00T00:00:00Z",
+            "descZhhans": "1640年 - 1695年3月13日",
+            "gender": "female",
+            "nameZhhans": "亨德丽克耶·康奈利丝·范内斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hendrickje Cornelisse van Ness",
+            "oid": "Q96199848",
+            "source": "https://www.wikidata.org/wiki/Q96199848",
+            "protectedLevel": 99,
+            "uid": "42b063f5c7b04486bd3718e656a533c8",
+            "descEn": "(1640 - 13 Mar 1695)",
+            "modified": "2025-11-16T10:06:29.174Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "成立于1640年至1695年",
+            "gender": "male",
+            "nameZhhans": "简 简斯 欧特赫特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jan Janse Oothout",
+            "oid": "Q96199847",
+            "source": "https://www.wikidata.org/wiki/Q96199847",
+            "protectedLevel": 99,
+            "uid": "ee35090b77ba45a181292018e82f65dc",
+            "descEn": "(est. 1640 - 1695)",
+            "modified": "2025-11-16T10:36:57.437Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1642-00-00T00:00:00Z",
+            "descZhhans": "（1642年－1728年2月8日）",
+            "gender": "female",
+            "nameZhhans": "贾妮特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "(Jannetje ?)",
+            "oid": "Q96198836",
+            "source": "https://www.wikidata.org/wiki/Q96198836",
+            "protectedLevel": 99,
+            "uid": "a57691a2d2f4487a9d1df96c67668de5",
+            "descEn": "(1642 - 8 Feb 1728)",
+            "modified": "2025-11-16T10:06:29.930Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1633-00-00T00:00:00Z",
+            "descZhhans": "1633年至1699年",
+            "gender": "male",
+            "nameZhhans": "克拉斯·赫瑞策·范·肖克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Claas Gerritse Van Schaick",
+            "oid": "Q96198835",
+            "source": "https://www.wikidata.org/wiki/Q96198835",
+            "protectedLevel": 99,
+            "uid": "c4af2919dfdb478fbe049cd7667fd63c",
+            "descEn": "(1633-1699)",
+            "modified": "2025-11-16T10:06:30.685Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "（成立于1640年 - 1703年11月13日）",
+            "gender": "male",
+            "nameZhhans": "马蒂安·范贝伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martien Van Buren",
+            "oid": "Q102358656",
+            "source": "https://www.wikidata.org/wiki/Q102358656",
+            "protectedLevel": 99,
+            "uid": "d9e1de7ec2264616b0baaede78b3bb6f",
+            "descEn": "(est. 1640 - 13 Nov 1703)",
+            "modified": "2025-11-16T10:36:58.276Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1631年之后——1700年前后",
+            "gender": "female",
+            "nameZhhans": "海伦娜·罗伯茨",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Helena Robberts",
+            "oid": "Q96199831",
+            "source": "https://www.wikidata.org/wiki/Q96199831",
+            "protectedLevel": 99,
+            "uid": "0ab229d00f0048538b3d198d31b590c0",
+            "descEn": "(aft. 1631 - after 1700)",
+            "modified": "2025-11-16T10:36:59.175Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1631-00-00T00:00:00Z",
+            "descZhhans": "大约1631年",
+            "gender": "male",
+            "nameZhhans": "特维斯·亚伯拉罕塞·范·德乌森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Teuwis Abrahamse Van Deusen",
+            "oid": "Q96199830",
+            "source": "https://www.wikidata.org/wiki/Q96199830",
+            "protectedLevel": 99,
+            "uid": "5aa03a2baee4484b923f34b1baf012be",
+            "descEn": "Abt 1631 -",
+            "modified": "2025-11-16T10:06:31.451Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1680-00-00T00:00:00Z",
+            "descZhhans": "1680 - 1706年11月19日之一\n\nNote: The translation provided is based on the assumption that the phrase represents a date range or historical record. If you need a more specific context translation, please provide additional information.",
+            "gender": "male",
+            "nameZhhans": "伊曼纽尔·范·沙伊克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Emanuel Van Schaick",
+            "source": "https://www.wikidata.org/wiki/Q96198834",
+            "oid": "Q96198834",
+            "protectedLevel": 99,
+            "uid": "79d366b7df8e4518a63da4fbf62a4d59",
+            "descEn": "1680 - certain 19 Nov 1706",
+            "modified": "2025-11-16T10:06:32.218Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1869-02-14T00:00:00Z",
+            "nativeName": "Lucius Tuckerman Gibbs",
+            "descZhhans": "1869-1909",
+            "gender": "male",
+            "nameZhhans": "卢修斯·塔克曼·吉布斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lucius Tuckerman Gibbs",
+            "oid": "Q102225896",
+            "source": "https://www.wikidata.org/wiki/Q102225896",
+            "protectedLevel": 99,
+            "uid": "b73ecf76427041ff895adc775ad31c47",
+            "descEn": "(1869-1909)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:06:32.998Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1813-11-10T00:00:00Z",
+            "descZhhans": "（1813-1863）",
+            "gender": "female",
+            "nameZhhans": "卡罗琳·金杜尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Caroline King Duer",
+            "oid": "Q91114199",
+            "source": "https://www.wikidata.org/wiki/Q91114199",
+            "protectedLevel": 99,
+            "uid": "58e3d84f055e4c328cfc133f034e1df2",
+            "descEn": "(1813-1863)",
+            "modified": "2025-11-16T10:06:33.814Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1812-12-06T00:00:00Z",
+            "nativeName": "William Denning Duer",
+            "descZhhans": "（1812-1891）",
+            "gender": "male",
+            "nameZhhans": "威廉·丹宁·杜尔",
+            "nameFr": "William Denning Duer",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Denning Duer",
+            "oid": "Q91114507",
+            "source": "https://www.wikidata.org/wiki/Q91114507",
+            "protectedLevel": 99,
+            "uid": "f7d31b8f1c254675a64414c7a894717f",
+            "descEn": "(1812-1891)",
+            "descFr": "avocat américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:06:34.652Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1612-00-00T00:00:00Z",
+            "descZhhans": "1612年至1648年",
+            "gender": "male",
+            "nameZhhans": "康奈利斯·梅森（梅斯）范·比伦",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q102358659",
+            "nameEn": "Cornelis Maessen (Maesz) van Buren",
+            "source": "https://www.wikidata.org/wiki/Q102358659",
+            "protectedLevel": 99,
+            "uid": "a0a0ad809e004e22ac3e9d5328b030de",
+            "descEn": "(1612-1648)",
+            "modified": "2025-11-16T10:06:35.510Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1678-00-00T00:00:00Z",
+            "descZhhans": "1678年 - 1740年10月21日",
+            "gender": "male",
+            "nameZhhans": "马丁·马腾斯·彼特尔斯·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martin Martense Pieterse Van Buren",
+            "source": "https://www.wikidata.org/wiki/Q112257671",
+            "oid": "Q112257671",
+            "protectedLevel": 99,
+            "uid": "ece2e68a67894dcd9c406859ad5b3276",
+            "descEn": "1678 - 21 Oct 1740",
+            "modified": "2025-11-16T10:06:36.343Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1615-01-01T00:00:00Z",
+            "descZhhans": "1615 - 不确定 1648",
+            "gender": "female",
+            "nameZhhans": "凯特琳提·马尔滕斯·范·埃尔斯泰恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Catelyntje Martense van Aelsteyn",
+            "oid": "Q102358664",
+            "source": "https://www.wikidata.org/wiki/Q102358664",
+            "protectedLevel": 99,
+            "uid": "059be5a92c504f9d9bd2c329c1a2f6f6",
+            "descEn": "1615 - uncertain 1648",
+            "modified": "2025-11-16T10:06:37.218Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "美国总统马丁·范布伦的后代，跨世代拥有著名的家族关系。",
+            "gender": "female",
+            "nameZhhans": "特恩捷·马腾斯·范布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Teuntje Martense Van Buren",
+            "source": "https://www.wikidata.org/wiki/Q120832950",
+            "oid": "Q120832950",
+            "protectedLevel": 99,
+            "uid": "a13f06614ef34b959b120bed00427974",
+            "descEn": "Descendant of U.S. President Martin Van Buren, with notable familial ties across generations.",
+            "modified": "2025-11-27T11:16:40.292Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1843-04-15T00:00:00Z",
+            "nativeName": "Henry James",
+            "descJa": "アメリカ出身のイギリスの作家",
+            "descZhhans": "英美作家（Henry James，1843—1916）",
+            "gender": "male",
+            "nameFr": "Henry James",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q170509",
+            "source": "https://www.wikidata.org/wiki/Q170509",
+            "uid": "f461c1424a5541d1801bbcc66ddef0af",
+            "nameRu": "Генри Джеймс",
+            "descFr": "écrivain américain",
+            "modified": "2025-11-17T06:38:35.694Z",
+            "nameJa": "ヘンリー・ジェイムズ",
+            "descRu": "американский писатель и литературный критик",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f461c1424a5541d1801bbcc66ddef0af.webp",
+            "nameAr": "هنري جيمس",
+            "nameZh": "亨利·詹姆斯",
+            "nameZhhans": "亨利·詹姆斯",
+            "nameEn": "Henry James",
+            "protectedLevel": 99,
+            "nameKo": "헨리 제임스",
+            "descEn": "American and British writer (1843–1916)",
+            "nationality": "United States of America",
+            "descZh": "英美作家（Henry James，1843—1916）",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1846-01-01T00:00:00Z",
+            "nativeName": "Robertson James",
+            "descZhhans": "（1846年－1910年）",
+            "gender": "male",
+            "nameZhhans": "罗伯逊·詹姆斯",
+            "nameFr": "Robertson James",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robertson James",
+            "oid": "Q110038910",
+            "source": "https://www.wikidata.org/wiki/Q110038910",
+            "protectedLevel": 99,
+            "uid": "cdd165fc7dfc4899a7783b35591a3307",
+            "descEn": "(1846-1910)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:06:38.016Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1848-08-07T00:00:00Z",
+            "nativeName": "Alice James",
+            "descZhhans": "美国日记作者",
+            "gender": "female",
+            "nameFr": "Alice James",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "كاتبة أمريكية",
+            "oid": "Q427767",
+            "source": "https://www.wikidata.org/wiki/Q427767",
+            "uid": "032e8d9c3fd445729c038ce5c64b15f3",
+            "nameRu": "Элис Джеймс",
+            "descFr": "écrivain américaine",
+            "modified": "2025-11-17T06:38:36.503Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/032e8d9c3fd445729c038ce5c64b15f3.webp",
+            "nameAr": "أليس جيمس",
+            "nameZh": "愛麗絲·詹姆斯",
+            "nameZhhans": "爱丽丝·詹姆斯",
+            "nameEn": "Alice James",
+            "protectedLevel": 99,
+            "nameKo": "앨리스 제임스",
+            "descEn": "American diarist",
+            "nationality": "United States of America",
+            "relationCount": 2,
+            "descKo": "미국 작가"
+        },
+        {
+            "birthday": "+1842-01-11T00:00:00Z",
+            "nativeName": "William James",
+            "descJa": "アメリカ合衆国の哲学者 (1842–1910)",
+            "descZhhans": "美国哲学家与心理学家 (1842–1910)",
+            "gender": "male",
+            "nameFr": "William James",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q125249",
+            "descAr": "فيلسوف براغماتي وعالم نفس أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q125249",
+            "uid": "15916a609f8a4b1d9c66ad35d8fc74be",
+            "nameRu": "Уильям Джеймс",
+            "descFr": "psychologue et philosophe américain (1842–1910)",
+            "modified": "2025-11-17T06:38:37.320Z",
+            "descRu": "американский философ и психолог (1842–1910)",
+            "nameJa": "ウィリアム・ジェームズ",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/15916a609f8a4b1d9c66ad35d8fc74be.webp",
+            "nameAr": "ويليام جيمس",
+            "nameZh": "威廉·詹姆士",
+            "nameZhhans": "威廉·詹姆士",
+            "nameEn": "William James",
+            "protectedLevel": 99,
+            "nameKo": "윌리엄 제임스",
+            "descEn": "American philosopher, psychologist, and pragmatist (1842–1910)",
+            "nationality": "United States of America",
+            "descZh": "美國哲學家與心理學家 (1842–1910)",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1810-01-01T00:00:00Z",
+            "descZhhans": "名流",
+            "gender": "female",
+            "nameZhhans": "玛丽·沃尔什·詹姆斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Walsh James",
+            "oid": "Q107382824",
+            "source": "https://www.wikidata.org/wiki/Q107382824",
+            "protectedLevel": 99,
+            "nameKo": "메리 월시 제임스",
+            "uid": "f0ed430b230942789000af827bfcf120",
+            "descEn": "socialite",
+            "modified": "2025-11-16T10:06:39.584Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1841-11-29T00:00:00Z",
+            "descZhhans": "1841年11月29日——1904年9月29日",
+            "gender": "female",
+            "nameZhhans": "玛丽·贝·詹姆斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Marie Bay James",
+            "oid": "Q90914730",
+            "source": "https://www.wikidata.org/wiki/Q90914730",
+            "protectedLevel": 99,
+            "uid": "1e0f45b7b74745e68ae8979270cfd7a1",
+            "descEn": "29 Nov 1841 - certain 29 Sep 1904",
+            "modified": "2025-11-16T10:06:40.372Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "美国总统马丁·范布伦的一位祖先，与著名的荷裔美国血统有关。",
+            "gender": "female",
+            "nameZhhans": "特林杰·特维斯·范·德森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Trijntje Teuwisse Van Deusen",
+            "source": "https://www.wikidata.org/wiki/Q96198456",
+            "oid": "Q96198456",
+            "protectedLevel": 99,
+            "uid": "ceb552a24ad1490dabf153455ebc3721",
+            "descEn": "An ancestor of U.S. President Martin Van Buren, related to prominent Dutch-American lineage.",
+            "modified": "2025-11-27T11:16:41.148Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1658-00-00T00:00:00Z",
+            "descZhhans": "大约1658年至1746年",
+            "gender": "female",
+            "nameZhhans": "莉丝贝丝·范德森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lysbeth Van Deusen",
+            "oid": "Q96311165",
+            "source": "https://www.wikidata.org/wiki/Q96311165",
+            "protectedLevel": 99,
+            "uid": "6b361111da814158b048452682c781e4",
+            "descEn": "Abt 1658 - 1746",
+            "modified": "2025-11-16T10:04:52.264Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1608-00-00T00:00:00Z",
+            "descZhhans": "1608年至1665年",
+            "gender": "male",
+            "nameZhhans": "简·弗兰森·范·霍森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jan Fransen Van Hoesen",
+            "oid": "Q96198840",
+            "source": "https://www.wikidata.org/wiki/Q96198840",
+            "protectedLevel": 99,
+            "uid": "5b05ab8921d0481db6d1442371548147",
+            "descEn": "(1608-1665)",
+            "modified": "2025-11-16T10:06:41.148Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1602-00-00T00:00:00Z",
+            "descZhhans": "（1602年－1664年3月24日）",
+            "gender": "female",
+            "nameZhhans": "玛丽珍·亨德里克斯·范登布尔赫拉夫",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96199850",
+            "source": "https://www.wikidata.org/wiki/Q96199850",
+            "nameEn": "Marijen Hendricks van den Burchgraeff",
+            "protectedLevel": 99,
+            "uid": "4fe5aee7f5ee4544938da688bae9507b",
+            "descEn": "(1602 - 24 Mar 1664)",
+            "modified": "2025-11-16T10:06:41.953Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1602-03-17T00:00:00Z",
+            "descZhhans": "（1602年3月17日－1684年11月12日以后）",
+            "gender": "male",
+            "nameZhhans": "康尼斯·亨德里克斯·范内斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cornelis Hendrickse van Ness",
+            "source": "https://www.wikidata.org/wiki/Q96199849",
+            "oid": "Q96199849",
+            "protectedLevel": 99,
+            "uid": "4b987916d36c41359ae881758e2e698c",
+            "descEn": "(17 Mar 1602 - after 12 Nov 1684)",
+            "modified": "2025-11-16T10:06:42.796Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1624-00-00T00:00:00Z",
+            "descZhhans": "（1624-1689）",
+            "gender": "female",
+            "nameZhhans": "格丽特·范·尼斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Grietje van Ness",
+            "oid": "Q99744158",
+            "source": "https://www.wikidata.org/wiki/Q99744158",
+            "protectedLevel": 99,
+            "uid": "3d15c4b7d1ec4379b1f2840d6eeb5e0a",
+            "descEn": "(1624-1689)",
+            "modified": "2025-11-28T20:11:40.129Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1831-06-24T00:00:00Z",
+            "descZhhans": "（1831-1882）",
+            "gender": "male",
+            "nameZhhans": "弗朗西斯·萨罗森·吉布斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Francis Sarason Gibbs",
+            "oid": "Q102225898",
+            "source": "https://www.wikidata.org/wiki/Q102225898",
+            "protectedLevel": 99,
+            "uid": "2951a052481847459de10d63c93617f8",
+            "descEn": "(1831-1882)",
+            "modified": "2025-11-28T20:11:41.103Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1867-01-01T00:00:00Z",
+            "descZhhans": "美国银行家（1867–1918）",
+            "gender": "male",
+            "nameZhhans": "威廉·B·考斯特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William B. Coster",
+            "source": "https://www.wikidata.org/wiki/Q60607864",
+            "oid": "Q60607864",
+            "protectedLevel": 99,
+            "uid": "efb0964139c24dbe98c7af603e264f9b",
+            "descEn": "American banker (1867–1918)",
+            "modified": "2025-11-28T20:11:41.922Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1873-01-01T00:00:00Z",
+            "nativeName": "Edward Holton James",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0626980e377c4cb8af4c3bf91e2ee6c7.webp",
+            "descZhhans": "美国社会主义者",
+            "gender": "male",
+            "nameZhhans": "爱德华·霍尔顿·詹姆斯",
+            "nameFr": "Edward Holton James",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edward Holton James",
+            "oid": "Q5343495",
+            "source": "https://www.wikidata.org/wiki/Q5343495",
+            "protectedLevel": 99,
+            "uid": "0626980e377c4cb8af4c3bf91e2ee6c7",
+            "descEn": "American socialist",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:11.666Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1882-00-00T00:00:00Z",
+            "nativeName": "William James",
+            "descJa": "アメリカ合衆国の画家 (1882-1961)",
+            "descZhhans": "美国画家，1882-1961",
+            "nameAr": "ويليام جيمس",
+            "gender": "male",
+            "nameZhhans": "威廉·詹姆斯",
+            "nameFr": "William James",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William James",
+            "oid": "Q22002311",
+            "source": "https://www.wikidata.org/wiki/Q22002311",
+            "descAr": "رسام من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "edb09a98b35240e594175ccabc7e0f31",
+            "nameRu": "Уильям Джеймс",
+            "descEn": "American painter, 1882-1961",
+            "nationality": "United States of America",
+            "descFr": "peintre américain, né 1882",
+            "modified": "2025-11-28T20:11:43.635Z",
+            "relationCount": 2,
+            "nameJa": "ウィリアム・ジェームズ",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1849-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1a9fbd5a7b4545149e9c6e86dce5d460.webp",
+            "nativeName": "Alice Gibbens James",
+            "descJa": "アメリカ合衆国のソーシャライト (1849-1922)",
+            "descZhhans": "美国名流",
+            "gender": "female",
+            "nameZhhans": "爱丽丝·吉本斯·詹姆斯",
+            "nameFr": "Alice Howe Gibbens James",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alice Gibbens James",
+            "oid": "Q107382823",
+            "source": "https://www.wikidata.org/wiki/Q107382823",
+            "protectedLevel": 99,
+            "uid": "1a9fbd5a7b4545149e9c6e86dce5d460",
+            "descEn": "American socialite",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:12.540Z",
+            "relationCount": 2,
+            "nameJa": "アリス・ギベンズ・ジェームズ"
+        },
+        {
+            "descZhhans": "大约1686年至1708年3月14日，或约1715年",
+            "gender": "male",
+            "nameZhhans": "罗伯特·本森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Benson",
+            "source": "https://www.wikidata.org/wiki/Q96198454",
+            "oid": "Q96198454",
+            "protectedLevel": 99,
+            "uid": "c1ea9d5542d94e9989e37762437f40c6",
+            "descEn": "Est 1686 - 14 Mar 1708 or circa 1715",
+            "modified": "2025-11-28T20:17:24.063Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1682-01-01T00:00:00Z",
+            "descZhhans": "1682年10月8日 - 约1708年",
+            "gender": "female",
+            "nameZhhans": "海伦娜·本森",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96311163",
+            "nameEn": "Helena Benson",
+            "source": "https://www.wikidata.org/wiki/Q96311163",
+            "protectedLevel": 99,
+            "uid": "bfdf7604e8624a06831af75b643def89",
+            "descEn": "8 Oct 1682 - Abt 1708",
+            "modified": "2025-11-16T10:04:49.844Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1791-05-08T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f48afd920b744586949c6fb542313964.webp",
+            "nativeName": "James G. King",
+            "nameAr": "جيمس جي. كينغ",
+            "descZhhans": "美国政治家（1791-1853）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·G·金",
+            "nameFr": "James G. King",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James G. King",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1680421",
+            "source": "https://www.wikidata.org/wiki/Q1680421",
+            "protectedLevel": 99,
+            "nameKo": "제임스 G. 킹",
+            "uid": "f48afd920b744586949c6fb542313964",
+            "descEn": "American politician (1791-1853)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-29T01:00:13.366Z",
+            "relationCount": 5,
+            "descKo": "미국 정치인",
+            "nameJa": "ジェームズ・ゴア・キング"
+        },
+        {
+            "birthday": "+1791-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/57f206cae121478d81affde1d5ab1464.webp",
+            "descZhhans": "1791-1878",
+            "gender": "female",
+            "nameZhhans": "莎拉·格雷西·金",
+            "nameFr": "Sarah Gracie King",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Gracie King",
+            "oid": "Q66458791",
+            "source": "https://www.wikidata.org/wiki/Q66458791",
+            "protectedLevel": 99,
+            "uid": "57f206cae121478d81affde1d5ab1464",
+            "descEn": "(1791-1878)",
+            "modified": "2025-11-29T01:00:14.188Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1841-09-09T00:00:00Z",
+            "uid": "9db638fdad6743d5b61e98ac9ed5a67e",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·高尔·金·杜尔",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T19:58:25.603Z",
+            "relationCount": 4,
+            "nameEn": "James Gore King Duer",
+            "source": "https://www.wikidata.org/wiki/Q91114725",
+            "oid": "Q91114725",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1848-11-23T00:00:00Z",
+            "descZhhans": "(1848-1905)",
+            "gender": "male",
+            "nameZhhans": "威廉·亚历山大·杜尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Alexander Duer",
+            "oid": "Q91115666",
+            "source": "https://www.wikidata.org/wiki/Q91115666",
+            "protectedLevel": 99,
+            "uid": "7fd47bae77d74ab8ae04d067141b39cc",
+            "descEn": "(1848-1905)",
+            "modified": "2025-11-28T20:11:46.905Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "b4e1220e92754f2481c0f78ea23e7421",
+            "gender": "female",
+            "nameZhhans": "汉娜·玛丽亚·丹宁",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:03:36.829Z",
+            "relationCount": 1,
+            "nameEn": "Hannah Maria Denning",
+            "source": "https://www.wikidata.org/wiki/Q99176526",
+            "oid": "Q99176526",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1780-09-08T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f4dff2ceafc5468ab8660ee5418f3e28.webp",
+            "nativeName": "William Alexander Duer",
+            "descZhhans": "美国律师、法学家和教育家（1780-1858）",
+            "gender": "male",
+            "nameZhhans": "威廉·亚历山大·杜尔",
+            "nameFr": "William Alexander Duer",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Alexander Duer",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q8004263",
+            "source": "https://www.wikidata.org/wiki/Q8004263",
+            "protectedLevel": 99,
+            "uid": "f4dff2ceafc5468ab8660ee5418f3e28",
+            "descEn": "United States lawyer, jurist and educator (1780-1858)",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:14.980Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1734-01-01T00:00:00Z",
+            "descZhhans": "1734-1797",
+            "gender": "male",
+            "nameZhhans": "康奈留斯·范·沙克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cornelius Van Schaak",
+            "oid": "Q96076961",
+            "source": "https://www.wikidata.org/wiki/Q96076961",
+            "protectedLevel": 99,
+            "uid": "6a21e8f5dc2347c0bb51e8a31d3c4b27",
+            "descEn": "(1734-1797)",
+            "modified": "2025-11-16T10:20:42.690Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1705-10-17T00:00:00Z",
+            "descZhhans": "1705年10月17日 — 1776年10月13日",
+            "gender": "male",
+            "nameZhhans": "康纳利乌斯·范·沙克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cornelius van Schaack",
+            "source": "https://www.wikidata.org/wiki/Q113017170",
+            "oid": "Q113017170",
+            "protectedLevel": 99,
+            "uid": "ffd0615395764789b21b697eaf3ee278",
+            "descEn": "17 Oct 1705 - 13 Oct 1776",
+            "modified": "2025-11-28T20:11:48.748Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "74bbfce11aa8419080663ac5aa9fd125",
+            "gender": "female",
+            "nameZhhans": "安娜·范·霍森",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:03:37.682Z",
+            "relationCount": 2,
+            "nameEn": "Anna Van Hoesen",
+            "source": "https://www.wikidata.org/wiki/Q96198839",
+            "oid": "Q96198839",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1644-05-19T00:00:00Z",
+            "descZhhans": "1644年5月19日 - 1729年11月26日",
+            "gender": "female",
+            "nameZhhans": "克里斯蒂娜·科内利谢·特恩·布鲁克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Christina Cornelisse ten Broeck",
+            "oid": "Q102358686",
+            "source": "https://www.wikidata.org/wiki/Q102358686",
+            "protectedLevel": 99,
+            "uid": "8bcf6f2c5fbc476aadf1ef176fec1647",
+            "descEn": "19 May 1644 - 26 Nov 1729",
+            "modified": "2025-11-28T20:11:49.743Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1725-11-21T00:00:00Z",
+            "descZhhans": "1725年11月21日",
+            "gender": "male",
+            "nameZhhans": "约翰内斯·范·布伦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Johannes van Buren",
+            "oid": "Q112257670",
+            "source": "https://www.wikidata.org/wiki/Q112257670",
+            "protectedLevel": 99,
+            "uid": "d90e42f4ea6a4446a2e544d707e23d08",
+            "descEn": "21 Nov 1725 -",
+            "modified": "2025-11-28T20:11:50.548Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "1bbb77b862304c3a8ff9541973246a4a",
+            "gender": "female",
+            "nameZhhans": "巴塔·拉文尼斯·邓巴",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:03:38.463Z",
+            "relationCount": 2,
+            "nameEn": "Bata Lavinius Dunbar",
+            "source": "https://www.wikidata.org/wiki/Q120832948",
+            "oid": "Q120832948",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "target": "eee2195c527b4abb809f27b0e440893b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "target": "01fe434b8ab540928896b3d3703dd0be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "target": "f91eb367829e4546a4159d3644db3264",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "target": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "target": "5b340be7ef224d71b6c12c75a3cc0328",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "target": "40946a90c70944ab97b31d9b8b7ad4f0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "target": "9325718e139b4a3bb97e8a949e290541",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9325718e139b4a3bb97e8a949e290541",
+            "target": "eee2195c527b4abb809f27b0e440893b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "103b91da676445589e914c1d40f79521",
+            "target": "3fc6a18bbc724089bf324986d23ef88d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "de47a31b9abe4e31b3021578b2dfcd06",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "308592cd90e44d5daeecaa7ae1a5b2fc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3245359634884c89ae9bd1b1f244f879",
+            "target": "3fc6a18bbc724089bf324986d23ef88d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "cdabe91c1dec43cc8c2ee84a20a54c08",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "0b45ec28a3714a17871a804b3f1d4178",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "f1be40eb7f27485ea72a2e0bf90f1311",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "eeb1360395e842799bab245340248a81",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "ee876992b2f34dd9a4a71209a8a3917a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "42f3398af7ef4e12a131b3190d595bcd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3fc6a18bbc724089bf324986d23ef88d",
+            "target": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "01fe434b8ab540928896b3d3703dd0be",
+            "target": "669d524956da4bc49667c6a32e3a3e43",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9325718e139b4a3bb97e8a949e290541",
+            "target": "01fe434b8ab540928896b3d3703dd0be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01fe434b8ab540928896b3d3703dd0be",
+            "target": "4380f7c0610b47b9b0a337725ace282a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9325718e139b4a3bb97e8a949e290541",
+            "target": "f91eb367829e4546a4159d3644db3264",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "target": "308592cd90e44d5daeecaa7ae1a5b2fc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e99d4fa5615f427ab8174a19d7ee5c2a",
+            "target": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "target": "de47a31b9abe4e31b3021578b2dfcd06",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "target": "ee876992b2f34dd9a4a71209a8a3917a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "target": "0b45ec28a3714a17871a804b3f1d4178",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e4e6817250e145508530c0b138a935ff",
+            "target": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2d1f885aa8924e4d8424c6ed2d0fd1a9",
+            "target": "3fc6a18bbc724089bf324986d23ef88d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9325718e139b4a3bb97e8a949e290541",
+            "target": "5b340be7ef224d71b6c12c75a3cc0328",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5b340be7ef224d71b6c12c75a3cc0328",
+            "target": "8e9cb83afcba419babe70e5ee2528561",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5b340be7ef224d71b6c12c75a3cc0328",
+            "target": "4671e60a995148c4b67c1a92fb7aa32b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9325718e139b4a3bb97e8a949e290541",
+            "target": "40946a90c70944ab97b31d9b8b7ad4f0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40946a90c70944ab97b31d9b8b7ad4f0",
+            "target": "6ee7ed6a282d4a42a335669dacd2518e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40946a90c70944ab97b31d9b8b7ad4f0",
+            "target": "be39f5907831422eaee77cab28488bb4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b87481330fe549c7852b64be97c070c2",
+            "target": "9325718e139b4a3bb97e8a949e290541",
+            "relation": "CHILD"
+        },
+        {
+            "source": "720108a94ecb4d959e4c72dccf2120af",
+            "target": "9325718e139b4a3bb97e8a949e290541",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9325718e139b4a3bb97e8a949e290541",
+            "target": "7bf91fb932ac4c689bb9ca04b9a9f665",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4380f7c0610b47b9b0a337725ace282a",
+            "target": "669d524956da4bc49667c6a32e3a3e43",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4380f7c0610b47b9b0a337725ace282a",
+            "target": "01fe434b8ab540928896b3d3703dd0be",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8a7e8f2d650448aeae3599407721e857",
+            "target": "103b91da676445589e914c1d40f79521",
+            "relation": "CHILD"
+        },
+        {
+            "source": "103b91da676445589e914c1d40f79521",
+            "target": "d239872d3fa0422dae640a17a7c0a9a5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3092f12e9da84ed29d86bb4b92cb1306",
+            "target": "3245359634884c89ae9bd1b1f244f879",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3245359634884c89ae9bd1b1f244f879",
+            "target": "d239872d3fa0422dae640a17a7c0a9a5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e0bab96b5ffd4ab68012cb64510b683f",
+            "target": "3245359634884c89ae9bd1b1f244f879",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42f3398af7ef4e12a131b3190d595bcd",
+            "target": "cdabe91c1dec43cc8c2ee84a20a54c08",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42f3398af7ef4e12a131b3190d595bcd",
+            "target": "f1be40eb7f27485ea72a2e0bf90f1311",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42f3398af7ef4e12a131b3190d595bcd",
+            "target": "eeb1360395e842799bab245340248a81",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42f3398af7ef4e12a131b3190d595bcd",
+            "target": "3fc6a18bbc724089bf324986d23ef88d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b822078663bc4268b997280be892615e",
+            "target": "e99d4fa5615f427ab8174a19d7ee5c2a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "95c5afc15b244b28a0223805a0eec048",
+            "target": "e4e6817250e145508530c0b138a935ff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1dfc7b230840440793ddeb2c5cec6003",
+            "target": "e4e6817250e145508530c0b138a935ff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "be39f5907831422eaee77cab28488bb4",
+            "target": "6ee7ed6a282d4a42a335669dacd2518e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6ee7ed6a282d4a42a335669dacd2518e",
+            "target": "abaffffd00bc4d76a384efe733e2182a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "be39f5907831422eaee77cab28488bb4",
+            "target": "40946a90c70944ab97b31d9b8b7ad4f0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1c85d1047e7a42d3bd2e5ac124cd98e9",
+            "target": "8e9cb83afcba419babe70e5ee2528561",
+            "relation": "CHILD"
+        },
+        {
+            "source": "331e36dfe8ca432a96feadaddbc2a252",
+            "target": "8e9cb83afcba419babe70e5ee2528561",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e9cb83afcba419babe70e5ee2528561",
+            "target": "5b340be7ef224d71b6c12c75a3cc0328",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4671e60a995148c4b67c1a92fb7aa32b",
+            "target": "5b340be7ef224d71b6c12c75a3cc0328",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d239872d3fa0422dae640a17a7c0a9a5",
+            "target": "b87481330fe549c7852b64be97c070c2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cef6f500f01845789cd93400f356ab91",
+            "target": "b87481330fe549c7852b64be97c070c2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4e3d5a2266e7414ab820b64b639795da",
+            "target": "8a7e8f2d650448aeae3599407721e857",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4f879e2775d141d3a0dd1b16338082ef",
+            "target": "8a7e8f2d650448aeae3599407721e857",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c85d1047e7a42d3bd2e5ac124cd98e9",
+            "target": "b2fbe075aaeb418ebff8521fd167c661",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c85d1047e7a42d3bd2e5ac124cd98e9",
+            "target": "2f95bbe7e7d4445ab3a7dd5749f1f93c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c85d1047e7a42d3bd2e5ac124cd98e9",
+            "target": "331e36dfe8ca432a96feadaddbc2a252",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "331e36dfe8ca432a96feadaddbc2a252",
+            "target": "b2fbe075aaeb418ebff8521fd167c661",
+            "relation": "CHILD"
+        },
+        {
+            "source": "331e36dfe8ca432a96feadaddbc2a252",
+            "target": "2f95bbe7e7d4445ab3a7dd5749f1f93c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "331e36dfe8ca432a96feadaddbc2a252",
+            "target": "1c85d1047e7a42d3bd2e5ac124cd98e9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "abaffffd00bc4d76a384efe733e2182a",
+            "target": "2c6a55a402f945e3b0f5b4961b6d75d9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abaffffd00bc4d76a384efe733e2182a",
+            "target": "36d7ea8e643546e785ec7149044b8600",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f5702f68e674485ebeab98a11c9d6383",
+            "target": "abaffffd00bc4d76a384efe733e2182a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "42b063f5c7b04486bd3718e656a533c8",
+            "target": "3092f12e9da84ed29d86bb4b92cb1306",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ee35090b77ba45a181292018e82f65dc",
+            "target": "3092f12e9da84ed29d86bb4b92cb1306",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a57691a2d2f4487a9d1df96c67668de5",
+            "target": "e0bab96b5ffd4ab68012cb64510b683f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c4af2919dfdb478fbe049cd7667fd63c",
+            "target": "e0bab96b5ffd4ab68012cb64510b683f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d9e1de7ec2264616b0baaede78b3bb6f",
+            "target": "b822078663bc4268b997280be892615e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0ab229d00f0048538b3d198d31b590c0",
+            "target": "1dfc7b230840440793ddeb2c5cec6003",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5aa03a2baee4484b923f34b1baf012be",
+            "target": "1dfc7b230840440793ddeb2c5cec6003",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a57691a2d2f4487a9d1df96c67668de5",
+            "target": "79d366b7df8e4518a63da4fbf62a4d59",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c4af2919dfdb478fbe049cd7667fd63c",
+            "target": "79d366b7df8e4518a63da4fbf62a4d59",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b73ecf76427041ff895adc775ad31c47",
+            "target": "2c6a55a402f945e3b0f5b4961b6d75d9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b73ecf76427041ff895adc775ad31c47",
+            "target": "36d7ea8e643546e785ec7149044b8600",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58e3d84f055e4c328cfc133f034e1df2",
+            "target": "f5702f68e674485ebeab98a11c9d6383",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f7d31b8f1c254675a64414c7a894717f",
+            "target": "f5702f68e674485ebeab98a11c9d6383",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a0a0ad809e004e22ac3e9d5328b030de",
+            "target": "d9e1de7ec2264616b0baaede78b3bb6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d9e1de7ec2264616b0baaede78b3bb6f",
+            "target": "ece2e68a67894dcd9c406859ad5b3276",
+            "relation": "CHILD"
+        },
+        {
+            "source": "059be5a92c504f9d9bd2c329c1a2f6f6",
+            "target": "d9e1de7ec2264616b0baaede78b3bb6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d9e1de7ec2264616b0baaede78b3bb6f",
+            "target": "a13f06614ef34b959b120bed00427974",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2fbe075aaeb418ebff8521fd167c661",
+            "target": "f461c1424a5541d1801bbcc66ddef0af",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2fbe075aaeb418ebff8521fd167c661",
+            "target": "cdd165fc7dfc4899a7783b35591a3307",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2fbe075aaeb418ebff8521fd167c661",
+            "target": "032e8d9c3fd445729c038ce5c64b15f3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2fbe075aaeb418ebff8521fd167c661",
+            "target": "15916a609f8a4b1d9c66ad35d8fc74be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2fbe075aaeb418ebff8521fd167c661",
+            "target": "f0ed430b230942789000af827bfcf120",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2f95bbe7e7d4445ab3a7dd5749f1f93c",
+            "target": "1e0f45b7b74745e68ae8979270cfd7a1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0ab229d00f0048538b3d198d31b590c0",
+            "target": "ceb552a24ad1490dabf153455ebc3721",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0ab229d00f0048538b3d198d31b590c0",
+            "target": "6b361111da814158b048452682c781e4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5aa03a2baee4484b923f34b1baf012be",
+            "target": "ceb552a24ad1490dabf153455ebc3721",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5aa03a2baee4484b923f34b1baf012be",
+            "target": "6b361111da814158b048452682c781e4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5b05ab8921d0481db6d1442371548147",
+            "target": "4f879e2775d141d3a0dd1b16338082ef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4fe5aee7f5ee4544938da688bae9507b",
+            "target": "42b063f5c7b04486bd3718e656a533c8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4b987916d36c41359ae881758e2e698c",
+            "target": "42b063f5c7b04486bd3718e656a533c8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4fe5aee7f5ee4544938da688bae9507b",
+            "target": "3d15c4b7d1ec4379b1f2840d6eeb5e0a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4b987916d36c41359ae881758e2e698c",
+            "target": "3d15c4b7d1ec4379b1f2840d6eeb5e0a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2951a052481847459de10d63c93617f8",
+            "target": "b73ecf76427041ff895adc775ad31c47",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1e0f45b7b74745e68ae8979270cfd7a1",
+            "target": "efb0964139c24dbe98c7af603e264f9b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f0ed430b230942789000af827bfcf120",
+            "target": "f461c1424a5541d1801bbcc66ddef0af",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cdd165fc7dfc4899a7783b35591a3307",
+            "target": "0626980e377c4cb8af4c3bf91e2ee6c7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f0ed430b230942789000af827bfcf120",
+            "target": "032e8d9c3fd445729c038ce5c64b15f3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15916a609f8a4b1d9c66ad35d8fc74be",
+            "target": "edb09a98b35240e594175ccabc7e0f31",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f0ed430b230942789000af827bfcf120",
+            "target": "15916a609f8a4b1d9c66ad35d8fc74be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15916a609f8a4b1d9c66ad35d8fc74be",
+            "target": "1a9fbd5a7b4545149e9c6e86dce5d460",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f0ed430b230942789000af827bfcf120",
+            "target": "b2fbe075aaeb418ebff8521fd167c661",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ceb552a24ad1490dabf153455ebc3721",
+            "target": "c1ea9d5542d94e9989e37762437f40c6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6b361111da814158b048452682c781e4",
+            "target": "bfdf7604e8624a06831af75b643def89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f48afd920b744586949c6fb542313964",
+            "target": "58e3d84f055e4c328cfc133f034e1df2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "57f206cae121478d81affde1d5ab1464",
+            "target": "58e3d84f055e4c328cfc133f034e1df2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58e3d84f055e4c328cfc133f034e1df2",
+            "target": "9db638fdad6743d5b61e98ac9ed5a67e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58e3d84f055e4c328cfc133f034e1df2",
+            "target": "7fd47bae77d74ab8ae04d067141b39cc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58e3d84f055e4c328cfc133f034e1df2",
+            "target": "f7d31b8f1c254675a64414c7a894717f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b4e1220e92754f2481c0f78ea23e7421",
+            "target": "f7d31b8f1c254675a64414c7a894717f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f7d31b8f1c254675a64414c7a894717f",
+            "target": "7fd47bae77d74ab8ae04d067141b39cc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f7d31b8f1c254675a64414c7a894717f",
+            "target": "9db638fdad6743d5b61e98ac9ed5a67e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f4dff2ceafc5468ab8660ee5418f3e28",
+            "target": "f7d31b8f1c254675a64414c7a894717f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f7d31b8f1c254675a64414c7a894717f",
+            "target": "58e3d84f055e4c328cfc133f034e1df2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "79d366b7df8e4518a63da4fbf62a4d59",
+            "target": "6a21e8f5dc2347c0bb51e8a31d3c4b27",
+            "relation": "CHILD"
+        },
+        {
+            "source": "79d366b7df8e4518a63da4fbf62a4d59",
+            "target": "ffd0615395764789b21b697eaf3ee278",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5b05ab8921d0481db6d1442371548147",
+            "target": "74bbfce11aa8419080663ac5aa9fd125",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a0a0ad809e004e22ac3e9d5328b030de",
+            "target": "8bcf6f2c5fbc476aadf1ef176fec1647",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ece2e68a67894dcd9c406859ad5b3276",
+            "target": "d90e42f4ea6a4446a2e544d707e23d08",
+            "relation": "CHILD"
+        },
+        {
+            "source": "059be5a92c504f9d9bd2c329c1a2f6f6",
+            "target": "8bcf6f2c5fbc476aadf1ef176fec1647",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a13f06614ef34b959b120bed00427974",
+            "target": "1bbb77b862304c3a8ff9541973246a4a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f48afd920b744586949c6fb542313964",
+            "target": "57f206cae121478d81affde1d5ab1464",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "57f206cae121478d81affde1d5ab1464",
+            "target": "f48afd920b744586949c6fb542313964",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1a9fbd5a7b4545149e9c6e86dce5d460",
+            "target": "edb09a98b35240e594175ccabc7e0f31",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1a9fbd5a7b4545149e9c6e86dce5d460",
+            "target": "15916a609f8a4b1d9c66ad35d8fc74be",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ffd0615395764789b21b697eaf3ee278",
+            "target": "6a21e8f5dc2347c0bb51e8a31d3c4b27",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

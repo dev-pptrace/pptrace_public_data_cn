@@ -1,0 +1,68 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1872-09-13T00:00:00Z",
+            "nativeName": "幣原喜重郎",
+            "descJa": "日本の第44代内閣総理大臣 (1872-1951)",
+            "descZhhans": "日本第44任首相",
+            "gender": "male",
+            "nameFr": "Kijūrō Shidehara",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q335191",
+            "oid": "Q335191",
+            "uid": "7ad83b9606f84f3d95e86df24a06e00c",
+            "nameRu": "Кидзюро Сидэхара",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:09:37.809Z",
+            "nameJa": "幣原喜重郎",
+            "descRu": "японский политик, премьер-министр Японии (1945-1946)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7ad83b9606f84f3d95e86df24a06e00c.webp",
+            "nameAr": "كيجيورو شيديهارا",
+            "nameZh": "幣原喜重郎",
+            "nameZhhans": "币原喜重郎",
+            "nameEn": "Kijūrō Shidehara",
+            "protectedLevel": 99,
+            "nameKo": "시데하라 기주로",
+            "descEn": "Japanese politician (1872-1951)",
+            "nationality": "Japan",
+            "descZh": "日本第44任首相",
+            "relationCount": 1,
+            "descKo": "일본의 제44대 내각총리대신, 외교관 (1872-1951)"
+        },
+        {
+            "birthday": "+1881-12-18T00:00:00Z",
+            "descJa": "幣原喜重郎の妻",
+            "nativeName": "幣原雅子",
+            "descZhhans": "志筑久良的妻子（1881 - 1956）",
+            "gender": "female",
+            "nameZhhans": "志田原 雅子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Shidehara Masako",
+            "oid": "Q106995156",
+            "source": "https://www.wikidata.org/wiki/Q106995156",
+            "protectedLevel": 99,
+            "uid": "6a1eda9d1ec34b238bf061044e934c9f",
+            "nameRu": "Масако Мотохара",
+            "descEn": "Kijuro Shidehara's wife (1881 - 1956)",
+            "nationality": "Japan",
+            "modified": "2025-11-17T09:50:06.718Z",
+            "relationCount": 1,
+            "nameJa": "幣原雅子",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "7ad83b9606f84f3d95e86df24a06e00c",
+            "target": "6a1eda9d1ec34b238bf061044e934c9f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6a1eda9d1ec34b238bf061044e934c9f",
+            "target": "7ad83b9606f84f3d95e86df24a06e00c",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

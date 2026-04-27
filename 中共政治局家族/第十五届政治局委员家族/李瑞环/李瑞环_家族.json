@@ -1,0 +1,33 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1934-09-17T00:00:00Z",
+            "nativeName": "李瑞环",
+            "descJa": "中華人民共和国の政治家。第6代中国人民政治協商会議主席",
+            "descZhhans": "前中华人民共和国中央政治局常务委员会委员",
+            "gender": "male",
+            "nameFr": "Li Ruihuan",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q704916",
+            "source": "https://www.wikidata.org/wiki/Q704916",
+            "uid": "de604fc6d07848f191189556a73cb31d",
+            "nameRu": "Ли Жуйхуань",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:43:51.409Z",
+            "nameJa": "李瑞環",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/de604fc6d07848f191189556a73cb31d.jpg",
+            "nameZh": "李瑞环",
+            "nameZhhans": "李瑞环",
+            "nameEn": "Li Ruihuan",
+            "protectedLevel": "1",
+            "nameKo": "리루이환",
+            "descEn": "former Politburo Standing Committee member of the Chinese Communist Party",
+            "nationality": "People's Republic of China",
+            "descZh": "中共第十三、十四、十五届中央政治局常委，第八、九届全国政协主席",
+            "relationCount": 0
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

@@ -1,0 +1,176 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321813858_3919.jpg",
+            "nativeName": "Zhezhen Zeng[1]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾女演员",
+            "gender": "female",
+            "nameZhhans": "曾哲贞",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9B%BE%E5%93%B2%E8%B4%9E/5129535",
+            "nameEn": "Zeng Zhezhen",
+            "protectedLevel": 99,
+            "uid": "4aa7f529e2ba46f59a2ead27101a9ebf",
+            "descEn": "Taiwanese actress from China",
+            "createDateUTC": "2025-10-13T02:16:54.680Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:08.397Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1960-05-21",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321795374_6001.jpg",
+            "nativeName": "林瑞陽",
+            "descZhhans": "中国台湾男演员、企业家",
+            "gender": "male",
+            "nameZh": "林瑞陽",
+            "nameZhhans": "林瑞阳",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Lin Jui-yang",
+            "oid": "Q9293260",
+            "source": "https://www.wikidata.org/wiki/Q9293260",
+            "protectedLevel": 99,
+            "uid": "3a46501ea93a45baa2e41374e5ee0b9e",
+            "descEn": "Taiwanese actor",
+            "nationality": "Taiwan",
+            "descZh": "台湾演员",
+            "modified": "2025-10-13T02:16:36.314Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "1990-11-03",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321777494_2928.jpg",
+            "nativeName": "林禹",
+            "descZhhans": "中国台湾男演员、歌手",
+            "gender": "male",
+            "nameZh": "林禹",
+            "nameZhhans": "林禹",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Lin Yu",
+            "oid": "Q110105744",
+            "source": "https://www.wikidata.org/wiki/Q110105744",
+            "protectedLevel": 99,
+            "uid": "1335224ef0e3416799ef02d7d2618e9a",
+            "descEn": "Taiwanese actor",
+            "nationality": "Taiwan",
+            "modified": "2025-10-13T02:16:18.795Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2012-01-06",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "林秉翰",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "张庭与林瑞阳之子",
+            "gender": "male",
+            "nameZhhans": "林秉翰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lin Binghan",
+            "source": "https://baike.baidu.com/item/%E6%9E%97%E7%A7%89%E7%BF%B0/9154171",
+            "protectedLevel": 99,
+            "uid": "fb4b081da72c4e478284d2f9e2315f09",
+            "descEn": "Zhang Ting and Lin Ruiyang's son",
+            "createDateUTC": "2025-10-13T02:16:58.798Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:09.206Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2009-12-10",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321816948_2106.jpg",
+            "nativeName": "Jialin[5]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员林瑞阳和张庭的女儿",
+            "gender": "female",
+            "nameZhhans": "林希曈",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lin Xitong",
+            "source": "https://baike.baidu.com/item/%E6%9E%97%E5%B8%8C%E6%9B%88/65533514",
+            "protectedLevel": 99,
+            "uid": "5f5263f38b6946ea81f6349638f1cd8c",
+            "descEn": "The daughter of actor Lin Ruiyang and Zhang Ting",
+            "createDateUTC": "2025-10-13T02:16:57.745Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:09.947Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1970-06-20",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321808921_3719.jpg",
+            "nativeName": "張庭",
+            "descZhhans": "台湾女演员",
+            "gender": "female",
+            "nameZh": "張庭",
+            "nameZhhans": "张庭",
+            "nameFr": "Zhang Ting",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chang Ting",
+            "oid": "Q6803926",
+            "source": "https://www.wikidata.org/wiki/Q6803926",
+            "protectedLevel": 99,
+            "uid": "b990f07449914f09b05fe93103c21802",
+            "nameRu": "Тинг Чан",
+            "descEn": "Taiwanese actress",
+            "nationality": "Taiwan",
+            "descZh": "台湾女演员",
+            "modified": "2025-10-13T02:16:49.854Z",
+            "relationCount": 3,
+            "nameJa": "張庭"
+        }
+    ],
+    "edges": [
+        {
+            "source": "4aa7f529e2ba46f59a2ead27101a9ebf",
+            "target": "3a46501ea93a45baa2e41374e5ee0b9e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4aa7f529e2ba46f59a2ead27101a9ebf",
+            "target": "1335224ef0e3416799ef02d7d2618e9a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3a46501ea93a45baa2e41374e5ee0b9e",
+            "target": "1335224ef0e3416799ef02d7d2618e9a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3a46501ea93a45baa2e41374e5ee0b9e",
+            "target": "4aa7f529e2ba46f59a2ead27101a9ebf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3a46501ea93a45baa2e41374e5ee0b9e",
+            "target": "fb4b081da72c4e478284d2f9e2315f09",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3a46501ea93a45baa2e41374e5ee0b9e",
+            "target": "5f5263f38b6946ea81f6349638f1cd8c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3a46501ea93a45baa2e41374e5ee0b9e",
+            "target": "b990f07449914f09b05fe93103c21802",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b990f07449914f09b05fe93103c21802",
+            "target": "5f5263f38b6946ea81f6349638f1cd8c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b990f07449914f09b05fe93103c21802",
+            "target": "fb4b081da72c4e478284d2f9e2315f09",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b990f07449914f09b05fe93103c21802",
+            "target": "3a46501ea93a45baa2e41374e5ee0b9e",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,459 @@
+{
+    "nodes": [
+        {
+            "birthday": "1862",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨邦盛",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "清末的一名秀才",
+            "gender": "male",
+            "nameZhhans": "杨邦盛",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E9%82%A6%E7%9B%9B/2510903",
+            "nameEn": "Yang Bangsheng",
+            "protectedLevel": 99,
+            "uid": "11cc8b6103534221bb2bd790e4fbf55a",
+            "descEn": "A xiucai from the late Qing Dynasty.",
+            "createDateUTC": "2025-10-18T21:39:25.684Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:32:40.538Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1896-04-14",
+            "nativeName": "杨武之",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823523813_2609.jpg",
+            "descZhhans": "中国数学家、数学教育家，中国近代数论开创者",
+            "gender": "male",
+            "nameZh": "杨武之",
+            "nameZhhans": "杨武之",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Yang Wu-chih",
+            "source": "https://www.wikidata.org/wiki/Q15913465",
+            "oid": "Q15913465",
+            "protectedLevel": 99,
+            "uid": "c89a5ca1f23e4db9afe877c709690e61",
+            "descEn": "Ph.D. The University of Chicago 1928",
+            "descZh": "中国数学家、数学教育家",
+            "modified": "2025-10-18T21:38:45.063Z",
+            "relationCount": 4,
+            "nameJa": "楊武之"
+        },
+        {
+            "birthday": "1896",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823962395_5836.jpg",
+            "nativeName": "罗孟华",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "物理学家杨振宁母亲",
+            "gender": "female",
+            "nameZhhans": "罗孟华",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%BD%97%E5%AD%9F%E5%8D%8E/66253861",
+            "nameEn": "Menghua Luo",
+            "protectedLevel": 99,
+            "uid": "85ca23dd8453435393990896c122efa2",
+            "descEn": "The mother of physicist Chen-Ning Yang.",
+            "createDateUTC": "2025-10-18T21:46:05.691Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:32:39.022Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1932",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823569193_1997.jpg",
+            "nativeName": "杨振汉",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "数学家杨武之之子",
+            "gender": "male",
+            "nameZhhans": "杨振汉",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E6%8C%AF%E6%B1%89/53475537",
+            "nameEn": "Zhenhan Yang",
+            "protectedLevel": 99,
+            "uid": "1655bb61feff49e6befde9f609687a39",
+            "descEn": "The son of the mathematician Yang Wuzhi.",
+            "createDateUTC": "2025-10-18T21:39:30.178Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:32:39.793Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1922-10-01",
+            "descJa": "中国人の物理学者",
+            "nativeName": "杨振宁",
+            "descZhhans": "中国科学院院士、理论物理学家、诺贝尔物理学奖获得者",
+            "gender": "male",
+            "nameFr": "Chen Ning Yang",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "فيزيائي صيني",
+            "oid": "Q181369",
+            "source": "https://www.wikidata.org/wiki/Q181369",
+            "uid": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "nameRu": "Янг Чжэньнин",
+            "descFr": "physicien chinois",
+            "modified": "2025-10-18T21:38:16.022Z",
+            "nameJa": "楊振寧",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823492374_4935.jpg",
+            "nameAr": "تشين يانج",
+            "nameZh": "楊振寧",
+            "nameZhhans": "杨振宁",
+            "nameEn": "Chen-ning Yang",
+            "protectedLevel": 99,
+            "nameKo": "양전닝",
+            "descEn": "Nobel prize winning Chinese physicist",
+            "nationality": "People's Republic of China",
+            "descZh": "中國物理学家",
+            "relationCount": 7,
+            "descKo": "중국계 미국인의 연구원"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杜良奎",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "杜聿明父亲，清末举人，同盟会会员",
+            "gender": "male",
+            "nameZhhans": "杜良奎",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%9C%E8%89%AF%E5%A5%8E/63771114",
+            "nameEn": "Du Liang Kui",
+            "protectedLevel": 99,
+            "uid": "58818dcf924f4847a50eb240baa12fab",
+            "descEn": "Du Yuming's father, a late Qing Dynasty juren and a Tongmenghui member.",
+            "createDateUTC": "2025-10-18T21:39:32.483Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:32:42.828Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1906",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823575490_9497.jpg",
+            "nativeName": "杜聿德",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "革命烈士，原皖北工农红军副总指挥",
+            "gender": "male",
+            "nameZhhans": "杜聿德",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%9C%E8%81%BF%E5%BE%B7/10952420",
+            "nameEn": "Du Yude",
+            "protectedLevel": 99,
+            "uid": "cc0cd9e2b97341f1913eda57804109ec",
+            "descEn": "Revolutionary martyr, former deputy commander of the Northern Anhui Workers' and Peasants' Red Army.",
+            "createDateUTC": "2025-10-18T21:39:36.564Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:32:43.594Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1904-11-28",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823553169_8921.jpg",
+            "nativeName": "杜聿明",
+            "descZhhans": "中国国民革命军中将",
+            "gender": "male",
+            "nameZh": "杜聿明",
+            "nameZhhans": "杜聿明",
+            "nameFr": "Du Yuming",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Du Yuming",
+            "oid": "Q5310099",
+            "source": "https://www.wikidata.org/wiki/Q5310099",
+            "protectedLevel": 99,
+            "nameKo": "두위밍",
+            "uid": "58145002b8964e688b331d635db61120",
+            "nameRu": "Ду Юймин",
+            "descEn": "Chinese lieutenant general",
+            "nationality": "Qing dynasty",
+            "descZh": "中華民國国民革命军中将",
+            "modified": "2025-10-18T21:39:14.102Z",
+            "relationCount": 3,
+            "nameJa": "杜聿明",
+            "descRu": "китайский генерал-лейтенант"
+        },
+        {
+            "birthday": "1902",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "曹秀清",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "原全国政协委员",
+            "gender": "female",
+            "nameZhhans": "曹秀清",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9B%B9%E7%A7%80%E6%B8%85/2924383",
+            "nameEn": "Cao Xiuqing",
+            "protectedLevel": 99,
+            "uid": "2dc56be0388345cc941457df6afe9e10",
+            "descEn": "Former member of the National Committee of the Chinese People’s Political Consultative Conference.",
+            "createDateUTC": "2025-10-18T21:39:31.353Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:32:42.058Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1929-12-29",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823541761_3055.jpg",
+            "nativeName": "杜致禮",
+            "descZhhans": "杜聿明的长女，杨振宁的原配妻子",
+            "gender": "female",
+            "nameZh": "杜致禮",
+            "nameZhhans": "杜致礼",
+            "nameFr": "Du Zhili",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Du Zhili",
+            "oid": "Q11099352",
+            "source": "https://www.wikidata.org/wiki/Q11099352",
+            "protectedLevel": 99,
+            "uid": "180cfebf13174de6b2721a4967876d30",
+            "descEn": "first wife of Chen-Ning Yang (1929-2003)",
+            "nationality": "Republic of China",
+            "descZh": "杨振宁第一任夫人",
+            "modified": "2025-10-18T21:39:02.742Z",
+            "relationCount": 6
+        },
+        {
+            "nativeName": "谭茀芸",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823946070_8471.jpg",
+            "descZhhans": "企业高管、沪港合作推动者",
+            "gender": "female",
+            "nameZh": "谭茀芸",
+            "nameZhhans": "谭茀芸",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tan Fuyun",
+            "source": "https://www.wikidata.org/wiki/Q85359094",
+            "oid": "Q85359094",
+            "protectedLevel": 99,
+            "uid": "3275594c887641218b78aefe6fa02fa0",
+            "descEn": "Corporate executive and promoter of Shanghai-Hong Kong cooperation.",
+            "modified": "2025-10-18T22:32:44.363Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1961-10-18",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760851949010_3570.jpg",
+            "nativeName": "杨又礼",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "杨振宁的女儿，美国县级医院临床医生",
+            "gender": "female",
+            "nameZhhans": "杨又礼",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.baike.com/wikiid/6955052991170991368?anchor=lrtzkd70bor",
+            "nameEn": "Yang Youli",
+            "protectedLevel": 99,
+            "uid": "70c23136e1da437f9807f2cd4af0d848",
+            "descEn": "Yang Zhenning's daughter, a clinician at a county hospital in the United States.",
+            "createDateUTC": "2025-10-19T05:32:29.953Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:19.734Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1958",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760851873469_9909.jpg",
+            "nativeName": "杨光宇",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "化学工业分析师，杨振宁和杜致礼的二儿子",
+            "gender": "male",
+            "nameZhhans": "杨光宇",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E6%8C%AF%E5%AE%81#%E5%A9%9A%E5%A7%BB%E4%B8%8E%E5%AD%90%E5%A5%B3",
+            "nameEn": "Guangyu Yang",
+            "protectedLevel": 99,
+            "uid": "b659870d9ace441aba93567a83c4c3ec",
+            "descEn": "Chemical industry analyst, the second son of Yang Zhenning and Du Zili.",
+            "createDateUTC": "2025-10-19T05:29:11.531Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:20.501Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1951",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760847010014_4222.jpg",
+            "nativeName": "杨光诺",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "杨振宁长子，电脑工程师",
+            "gender": "male",
+            "nameZhhans": "杨光诺",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.baike.com/wikiid/2425056553409807317",
+            "nameEn": "Yang Guangnuo",
+            "protectedLevel": 99,
+            "uid": "639436122e9b44199fd9597ee077898e",
+            "descEn": "Chen-Ning Yang's eldest son is a computer engineer.",
+            "createDateUTC": "2025-10-19T04:10:13.164Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:21.273Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1976-07",
+            "nativeName": "翁帆",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823511895_3503.jpg",
+            "descZhhans": "理论物理学家杨振宁第二任妻子",
+            "gender": "female",
+            "nameZh": "翁帆",
+            "nameZhhans": "翁帆",
+            "nameFr": "Wong Fan",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Weng Fan",
+            "oid": "Q9067287",
+            "source": "https://www.wikidata.org/wiki/Q9067287",
+            "protectedLevel": 99,
+            "uid": "0a1da26742954997b182f4a5026dbd6d",
+            "descEn": "wife of Chen-Ning Yang",
+            "descZh": "杨振宁之妻",
+            "modified": "2025-10-18T21:38:33.282Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760823579069_1071.jpg",
+            "nativeName": "翁云光",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "原潮州中国旅行社负责人",
+            "gender": "male",
+            "nameZhhans": "翁云光",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%BF%81%E4%BA%91%E5%85%89/6681035",
+            "nameEn": "Weng Yun-Guang",
+            "protectedLevel": 99,
+            "uid": "112f6f444fe54e28ab8ba733c045d741",
+            "descEn": "Former head of the Chaozhou China Travel Service.",
+            "createDateUTC": "2025-10-18T21:39:39.944Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:32:41.294Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "11cc8b6103534221bb2bd790e4fbf55a",
+            "target": "c89a5ca1f23e4db9afe877c709690e61",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c89a5ca1f23e4db9afe877c709690e61",
+            "target": "85ca23dd8453435393990896c122efa2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c89a5ca1f23e4db9afe877c709690e61",
+            "target": "1655bb61feff49e6befde9f609687a39",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c89a5ca1f23e4db9afe877c709690e61",
+            "target": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58818dcf924f4847a50eb240baa12fab",
+            "target": "cc0cd9e2b97341f1913eda57804109ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58818dcf924f4847a50eb240baa12fab",
+            "target": "58145002b8964e688b331d635db61120",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58145002b8964e688b331d635db61120",
+            "target": "2dc56be0388345cc941457df6afe9e10",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "58145002b8964e688b331d635db61120",
+            "target": "180cfebf13174de6b2721a4967876d30",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85ca23dd8453435393990896c122efa2",
+            "target": "c89a5ca1f23e4db9afe877c709690e61",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "85ca23dd8453435393990896c122efa2",
+            "target": "1655bb61feff49e6befde9f609687a39",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85ca23dd8453435393990896c122efa2",
+            "target": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1655bb61feff49e6befde9f609687a39",
+            "target": "3275594c887641218b78aefe6fa02fa0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "target": "70c23136e1da437f9807f2cd4af0d848",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "target": "b659870d9ace441aba93567a83c4c3ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "target": "639436122e9b44199fd9597ee077898e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "target": "0a1da26742954997b182f4a5026dbd6d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "target": "180cfebf13174de6b2721a4967876d30",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "112f6f444fe54e28ab8ba733c045d741",
+            "target": "0a1da26742954997b182f4a5026dbd6d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a1da26742954997b182f4a5026dbd6d",
+            "target": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2dc56be0388345cc941457df6afe9e10",
+            "target": "58145002b8964e688b331d635db61120",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2dc56be0388345cc941457df6afe9e10",
+            "target": "180cfebf13174de6b2721a4967876d30",
+            "relation": "CHILD"
+        },
+        {
+            "source": "180cfebf13174de6b2721a4967876d30",
+            "target": "70c23136e1da437f9807f2cd4af0d848",
+            "relation": "CHILD"
+        },
+        {
+            "source": "180cfebf13174de6b2721a4967876d30",
+            "target": "b659870d9ace441aba93567a83c4c3ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "180cfebf13174de6b2721a4967876d30",
+            "target": "639436122e9b44199fd9597ee077898e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "180cfebf13174de6b2721a4967876d30",
+            "target": "61cd32db1a7e4aeeb4b218cec70f6775",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3275594c887641218b78aefe6fa02fa0",
+            "target": "1655bb61feff49e6befde9f609687a39",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

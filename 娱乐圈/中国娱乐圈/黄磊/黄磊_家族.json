@@ -1,0 +1,150 @@
+{
+    "nodes": [
+        {
+            "birthday": "2006-02-06",
+            "nativeName": "黄忆慈",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431641067_4396.jpg",
+            "descZhhans": "黄磊和孙莉的女儿",
+            "gender": "female",
+            "nameZh": "黄忆慈",
+            "nameZhhans": "黄忆慈",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Huang Yici",
+            "source": "https://www.wikidata.org/wiki/Q55695704",
+            "oid": "Q55695704",
+            "protectedLevel": 99,
+            "uid": "ce48ef15b4a442788281aee8b205fc8c",
+            "descEn": "Huang Lei and Sun Li's daughter.",
+            "nationality": "",
+            "modified": "2025-10-16T06:10:23.227Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1971-11-06",
+            "nativeName": "黃磊",
+            "descZhhans": "中国内地男演员、歌手、导演",
+            "gender": "male",
+            "nameFr": "Huang Lei",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q5686316",
+            "source": "https://www.wikidata.org/wiki/Q5686316",
+            "uid": "4aa0fa959f11415d8a48f79433766545",
+            "nameRu": "Ли Хуанг",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-14T08:47:30.394Z",
+            "nameJa": "ホアン・レイ",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431649520_2590.jpg",
+            "nameAr": "هوانغ لي",
+            "nameZh": "黃磊",
+            "nameZhhans": "黄磊",
+            "nameEn": "Huang Lei",
+            "protectedLevel": 99,
+            "nameKo": "황레이",
+            "descEn": "Chinese actor, singer",
+            "nationality": "People's Republic of China",
+            "descZh": "中国演员",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1977-07-18",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431662168_7637.jpg",
+            "nativeName": "孙莉",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZh": "孙莉",
+            "nameZhhans": "孙莉",
+            "nameFr": "Sun Li",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Sun Li",
+            "descAr": "ممثلة صينية",
+            "oid": "Q9041812",
+            "source": "https://www.wikidata.org/wiki/Q9041812",
+            "protectedLevel": 99,
+            "nameKo": "쑨리",
+            "uid": "5790f95e02c049b69d18b4a43ed1301e",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice chinoise",
+            "descZh": "中国女演员",
+            "modified": "2025-10-14T08:47:43.107Z",
+            "relationCount": 3,
+            "descKo": "중국 배우"
+        },
+        {
+            "birthday": "2013-12-20",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431703196_1144.jpg",
+            "nativeName": "黄少艾",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "黄磊和孙莉的二女儿",
+            "gender": "female",
+            "nameZhhans": "黄少艾",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%BB%84%E5%B0%91%E8%89%BE/22263285",
+            "nameEn": "Huang Shao'ai",
+            "protectedLevel": 99,
+            "uid": "8e91beee0c384a3b96d6186945d7b5a3",
+            "descEn": "Huang Lei and Sun Li's second daughter.",
+            "createDateUTC": "2025-10-14T08:48:24.029Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:26.125Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1936",
+            "nativeName": "黄小立",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431700166_9215.jpg",
+            "descZhhans": "中国内地男演员",
+            "gender": "male",
+            "nameZh": "黄小立",
+            "nameZhhans": "黄小立",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Huang Xiaoli",
+            "source": "https://www.wikidata.org/wiki/Q10567239",
+            "oid": "Q10567239",
+            "protectedLevel": 99,
+            "uid": "b46bc8f18093449ea974e216d4a6b906",
+            "descEn": "actor",
+            "modified": "2025-10-15T11:14:50.718Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "4aa0fa959f11415d8a48f79433766545",
+            "target": "ce48ef15b4a442788281aee8b205fc8c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5790f95e02c049b69d18b4a43ed1301e",
+            "target": "ce48ef15b4a442788281aee8b205fc8c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5790f95e02c049b69d18b4a43ed1301e",
+            "target": "8e91beee0c384a3b96d6186945d7b5a3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5790f95e02c049b69d18b4a43ed1301e",
+            "target": "4aa0fa959f11415d8a48f79433766545",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4aa0fa959f11415d8a48f79433766545",
+            "target": "8e91beee0c384a3b96d6186945d7b5a3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b46bc8f18093449ea974e216d4a6b906",
+            "target": "4aa0fa959f11415d8a48f79433766545",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4aa0fa959f11415d8a48f79433766545",
+            "target": "5790f95e02c049b69d18b4a43ed1301e",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

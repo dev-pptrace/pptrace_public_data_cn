@@ -1,0 +1,132 @@
+{
+    "nodes": [
+        {
+            "birthday": "0003-08",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321652359_2885.jpg",
+            "nativeName": "刘爽",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员、制片人",
+            "gender": "female",
+            "nameZhhans": "刘爽",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E7%88%BD/3447350",
+            "nameEn": "Liu Shuang",
+            "protectedLevel": 99,
+            "uid": "7063d9ce8c694d8fa1ac4f051ff87526",
+            "descEn": "Mainland Chinese actress and producer",
+            "createDateUTC": "2025-10-13T02:14:13.161Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:04.286Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1968-09-30",
+            "nativeName": "钱雁秋",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321646493_3797.jpg",
+            "descZhhans": "中国内地男导演、编剧、演员",
+            "gender": "male",
+            "nameZh": "钱雁秋",
+            "nameZhhans": "钱雁秋",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Qian Yan Qiu",
+            "oid": "Q28418324",
+            "source": "https://www.wikidata.org/wiki/Q28418324",
+            "protectedLevel": 99,
+            "uid": "c63ddc3d531d43ebba0c9bed20b3c292",
+            "descEn": "Mainland Chinese male director, screenwriter, and actor",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-13T06:29:05.066Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2008-09-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321655953_4615.jpg",
+            "nativeName": "Guanrong Qian[4]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地男演员",
+            "gender": "male",
+            "nameZhhans": "钱冠荣",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%92%B1%E5%86%A0%E8%8D%A3/22302890",
+            "nameEn": "Qian Guanrong",
+            "protectedLevel": 99,
+            "uid": "a0d8ddbb13b1454dbb945df854ff573c",
+            "descEn": "Mainland Chinese male actor",
+            "createDateUTC": "2025-10-13T02:14:16.833Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:05.807Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321661850_8686.jpg",
+            "nativeName": "王领",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "北京人艺演员队队长、表演艺术家、一级演员",
+            "gender": "female",
+            "nameZhhans": "王领",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E9%A2%86/3312090",
+            "nameEn": "Wang Ling",
+            "protectedLevel": 99,
+            "uid": "c44afef6e5ee450dab5520a086c93be2",
+            "descEn": "Leader of Beijing People's Art Theatre troupe, performing artist, and First-Class Actor",
+            "createDateUTC": "2025-10-13T02:14:22.676Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:06.706Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321658961_4005.jpg",
+            "nativeName": "钱雨润",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "记者、翻译学者",
+            "gender": "male",
+            "nameZhhans": "钱雨润",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Qian Yurun",
+            "source": "https://baike.baidu.com/item/%E9%92%B1%E9%9B%A8%E6%B6%A6/3294344",
+            "protectedLevel": 99,
+            "uid": "50ad4c05a9c94e5d9e9adee17a23b3b6",
+            "descEn": "Journalist, translation scholar",
+            "createDateUTC": "2025-10-13T02:14:19.752Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:07.646Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "7063d9ce8c694d8fa1ac4f051ff87526",
+            "target": "c63ddc3d531d43ebba0c9bed20b3c292",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7063d9ce8c694d8fa1ac4f051ff87526",
+            "target": "a0d8ddbb13b1454dbb945df854ff573c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c63ddc3d531d43ebba0c9bed20b3c292",
+            "target": "a0d8ddbb13b1454dbb945df854ff573c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c44afef6e5ee450dab5520a086c93be2",
+            "target": "c63ddc3d531d43ebba0c9bed20b3c292",
+            "relation": "CHILD"
+        },
+        {
+            "source": "50ad4c05a9c94e5d9e9adee17a23b3b6",
+            "target": "c63ddc3d531d43ebba0c9bed20b3c292",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c63ddc3d531d43ebba0c9bed20b3c292",
+            "target": "7063d9ce8c694d8fa1ac4f051ff87526",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

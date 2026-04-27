@@ -1,0 +1,212 @@
+{
+    "nodes": [
+        {
+            "birthday": "1963-05-31",
+            "nativeName": "章小蕙",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669950983_8418.jpg",
+            "descZhhans": "加拿大籍女演员、好莱坞制片人，时尚博主",
+            "gender": "female",
+            "nameZh": "章小蕙",
+            "nameZhhans": "章小蕙",
+            "nameFr": "Teresa Cheung",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Teresa Cheung",
+            "oid": "Q9322466",
+            "source": "https://www.wikidata.org/wiki/Q9322466",
+            "protectedLevel": 99,
+            "uid": "d87a8f29da4e4dd0b357a7af7ba11d24",
+            "nameRu": "Чун, Тереза",
+            "descEn": "Hong Kong actress",
+            "nationality": "Q8646",
+            "descZh": "香港女演員",
+            "modified": "2025-10-17T02:59:11.964Z",
+            "relationCount": 3,
+            "descRu": "китайская актриса"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "钟嘉俊",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "钟镇涛的儿子",
+            "gender": "male",
+            "nameZhhans": "钟嘉俊",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%92%9F%E5%98%89%E4%BF%8A/6154473",
+            "nameEn": "Zhong Jiajun",
+            "protectedLevel": 99,
+            "uid": "f7d83819050a4d5bb5b4b45c4dcfca23",
+            "descEn": "Zhong Zhen-tao's son",
+            "createDateUTC": "2025-10-17T02:59:21.742Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:34.495Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1995-03-23",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669959508_2497.jpg",
+            "nativeName": "钟嘉晴",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "钟镇涛的大女儿",
+            "gender": "female",
+            "nameZhhans": "钟嘉晴",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%92%9F%E5%98%89%E6%99%B4/16975777",
+            "nameEn": "Jiaqing Zhong",
+            "protectedLevel": 99,
+            "uid": "0d14daa889bb4020bb202d42b162e67f",
+            "descEn": "Zhong Zhen-tao's eldest daughter",
+            "createDateUTC": "2025-10-17T02:59:20.476Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:35.254Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1953-02-23",
+            "nativeName": "鍾鎮濤",
+            "descZhhans": "香港男歌手、演员",
+            "gender": "male",
+            "nameFr": "Kenny Bee",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q837534",
+            "source": "https://www.wikidata.org/wiki/Q837534",
+            "uid": "8c07e4b272d04ae382282733c2177bae",
+            "nameRu": "Кенни Би",
+            "descFr": "chanteur, acteur et réalisateur",
+            "modified": "2025-10-17T02:58:55.858Z",
+            "nameJa": "ケニー・ビー",
+            "descRu": "гонконгский певец и актёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669934874_2876.jpg",
+            "nameAr": "كيني تشونغ",
+            "nameZh": "鍾鎮濤",
+            "nameZhhans": "钟镇涛",
+            "nameEn": "Kenny Bee",
+            "protectedLevel": 99,
+            "nameKo": "중전타오",
+            "descEn": "Hong Kong singer and actor",
+            "nationality": "Q1054923",
+            "descZh": "香港男歌手、演員",
+            "relationCount": 6
+        },
+        {
+            "birthday": "1965",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669971035_3272.jpg",
+            "nativeName": "范姜",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "钟镇涛的妻子",
+            "gender": "female",
+            "nameZhhans": "范姜",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%8C%83%E5%A7%9C/10067913",
+            "nameEn": "Fan Jiang",
+            "protectedLevel": 99,
+            "uid": "67ab2aab1d9b4d3e80d1f2d52ccc39cf",
+            "descEn": "Zhong Zhen-tao's wife.",
+            "createDateUTC": "2025-10-17T02:59:31.862Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:36.014Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669967775_8335.jpg",
+            "nativeName": "钟帼",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "钟镇涛与范姜所生的小女儿",
+            "gender": "female",
+            "nameZhhans": "钟帼",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%92%9F%E5%B8%BC/16975812",
+            "nameEn": "Zhong Guo",
+            "protectedLevel": 99,
+            "uid": "54608a2ce78246af9fa8c03c13250ec1",
+            "descEn": "the youngest daughter born to Zhong Zhen-tao and Fan Jiang.",
+            "createDateUTC": "2025-10-17T02:59:28.574Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:36.778Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2004-08-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669964500_6617.jpg",
+            "nativeName": "Blythe[3]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "歌手钟镇涛的女儿、中国内地女歌手、演员",
+            "gender": "female",
+            "nameZhhans": "钟懿",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%92%9F%E6%87%BF/1492181",
+            "nameEn": "Zhong Yi",
+            "protectedLevel": 99,
+            "uid": "603242d561a84a458477e4b41be9f869",
+            "descEn": "Daughter of singer Zhong Zhen-tao, a Mainland Chinese female singer and actress.",
+            "createDateUTC": "2025-10-17T02:59:25.299Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:37.580Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "d87a8f29da4e4dd0b357a7af7ba11d24",
+            "target": "f7d83819050a4d5bb5b4b45c4dcfca23",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d87a8f29da4e4dd0b357a7af7ba11d24",
+            "target": "0d14daa889bb4020bb202d42b162e67f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d87a8f29da4e4dd0b357a7af7ba11d24",
+            "target": "8c07e4b272d04ae382282733c2177bae",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8c07e4b272d04ae382282733c2177bae",
+            "target": "0d14daa889bb4020bb202d42b162e67f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8c07e4b272d04ae382282733c2177bae",
+            "target": "f7d83819050a4d5bb5b4b45c4dcfca23",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8c07e4b272d04ae382282733c2177bae",
+            "target": "67ab2aab1d9b4d3e80d1f2d52ccc39cf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8c07e4b272d04ae382282733c2177bae",
+            "target": "54608a2ce78246af9fa8c03c13250ec1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8c07e4b272d04ae382282733c2177bae",
+            "target": "603242d561a84a458477e4b41be9f869",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8c07e4b272d04ae382282733c2177bae",
+            "target": "d87a8f29da4e4dd0b357a7af7ba11d24",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "67ab2aab1d9b4d3e80d1f2d52ccc39cf",
+            "target": "603242d561a84a458477e4b41be9f869",
+            "relation": "CHILD"
+        },
+        {
+            "source": "67ab2aab1d9b4d3e80d1f2d52ccc39cf",
+            "target": "54608a2ce78246af9fa8c03c13250ec1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "67ab2aab1d9b4d3e80d1f2d52ccc39cf",
+            "target": "8c07e4b272d04ae382282733c2177bae",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

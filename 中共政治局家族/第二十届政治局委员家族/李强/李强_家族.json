@@ -1,0 +1,154 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1959-07-23T00:00:00Z",
+            "nativeName": "李强",
+            "descJa": "中華人民共和国の国務院総理（首相）",
+            "descZhhans": "中华人民共和国国务院总理、第二十届中共中央政治局常委",
+            "gender": "male",
+            "nameFr": "Li Qiang",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q4414390",
+            "source": "https://www.wikidata.org/wiki/Q4414390",
+            "uid": "660eccd588544136af645ca75ef6ad07",
+            "nameRu": "Ли Цян",
+            "descFr": "Premier ministre de Chine",
+            "modified": "2025-09-04T12:43:47.435Z",
+            "nameJa": "李強",
+            "descRu": "Премьер Госсовета КНР",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/660eccd588544136af645ca75ef6ad07.jpg",
+            "nameAr": "لِي تشانغ",
+            "nameZh": "李強",
+            "nameZhhans": "李强",
+            "nameEn": "Li Qiang",
+            "protectedLevel": "1",
+            "nameKo": "리창",
+            "descEn": "Premier of the People's Republic of China",
+            "nationality": "People's Republic of China",
+            "descZh": "中共二十届中央政治局常委，国务院总理、党组书记，中央金融委员会主任",
+            "relationCount": 4,
+            "descKo": "중국 의 총리 · 정치인"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "阮秀莲",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "国务院总理李强的母亲",
+            "gender": "female",
+            "nameZhhans": "阮秀莲",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ruan Xiulian",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%BC%BA_(1959%E5%B9%B4)",
+            "protectedLevel": 1,
+            "uid": "ea710a32552b4329b3657fd0147e9632",
+            "descEn": "Li Qiang's mother, the Premier of the State Council",
+            "createDateUTC": "2025-07-04T07:54:17.294Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:53.028Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李锡局",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "国务院总理李强的父亲",
+            "gender": "male",
+            "nameZhhans": "李锡局",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%BC%BA_(1959%E5%B9%B4)",
+            "nameEn": "Li Xiju",
+            "protectedLevel": 1,
+            "uid": "7b817cf69fd44e5aa0f75d7b82426332",
+            "descEn": "Li Qiang's father",
+            "createDateUTC": "2025-07-04T07:53:51.093Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:53.948Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1988-03-30",
+            "image": "https://blog.pptrace.com/blogs/images/20250704/1751615495946_4513.jpg",
+            "nativeName": "李颖",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "国务院总理李强的女儿",
+            "gender": "female",
+            "nameZhhans": "李颖",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%BC%BA_(1959%E5%B9%B4)",
+            "nameEn": "Li Ying",
+            "protectedLevel": 1,
+            "uid": "0f78afc6cc5640e8b7ed92292ed754d4",
+            "descEn": "Li Qiang's daughter, who is the Premier of the State Council",
+            "createDateUTC": "2025-07-04T07:51:38.553Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:54.888Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "林环",
+            "image": "https://blog.pptrace.com/blogs/images/20250704/1751615597427_1134.jpg",
+            "descZhhans": "国务院总理李强的夫人",
+            "gender": "female",
+            "nameZh": "林环",
+            "nameZhhans": "林环",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Lin Huan",
+            "source": "https://www.wikidata.org/wiki/Q123329314",
+            "oid": "Q123329314",
+            "protectedLevel": "1",
+            "uid": "52a86393352b4898a6265d6eee0d4c42",
+            "descEn": "Li Qiang's wife",
+            "nationality": "",
+            "descZh": "中国国务院总理李强的夫人",
+            "modified": "2025-07-11T09:11:55.808Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "ea710a32552b4329b3657fd0147e9632",
+            "target": "660eccd588544136af645ca75ef6ad07",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b817cf69fd44e5aa0f75d7b82426332",
+            "target": "660eccd588544136af645ca75ef6ad07",
+            "relation": "CHILD"
+        },
+        {
+            "source": "660eccd588544136af645ca75ef6ad07",
+            "target": "0f78afc6cc5640e8b7ed92292ed754d4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "660eccd588544136af645ca75ef6ad07",
+            "target": "52a86393352b4898a6265d6eee0d4c42",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "52a86393352b4898a6265d6eee0d4c42",
+            "target": "0f78afc6cc5640e8b7ed92292ed754d4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "52a86393352b4898a6265d6eee0d4c42",
+            "target": "660eccd588544136af645ca75ef6ad07",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7b817cf69fd44e5aa0f75d7b82426332",
+            "target": "ea710a32552b4329b3657fd0147e9632",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ea710a32552b4329b3657fd0147e9632",
+            "target": "7b817cf69fd44e5aa0f75d7b82426332",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

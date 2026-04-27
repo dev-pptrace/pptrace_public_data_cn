@@ -1,0 +1,127 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1870-05-01T00:00:00Z",
+            "nativeName": "濱口雄幸",
+            "descJa": "日本の第27代内閣総理大臣（1870-1931）",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Osachi Hamaguchi",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q351661",
+            "oid": "Q351661",
+            "uid": "90f0f63f78d14be29f20458d023f46fa",
+            "nameRu": "Осати Хамагути",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:08:40.589Z",
+            "nameJa": "濱口雄幸",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/90f0f63f78d14be29f20458d023f46fa.webp",
+            "nameAr": "أوساتشي هاماغوتشي",
+            "nameZh": "濱口雄幸",
+            "nameZhhans": "滨口雄幸",
+            "nameEn": "Osachi Hamaguchi",
+            "protectedLevel": 99,
+            "nameKo": "하마구치 오사치",
+            "descEn": "Japanese politician (1870-1931)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 3,
+            "descKo": "일본 제국의 제27대 내각총리대신 (1870-1931)"
+        },
+        {
+            "birthday": "+1899-09-21T00:00:00Z",
+            "nativeName": "浜口 巌根",
+            "descZhhans": "日本商人（1899-1976）",
+            "gender": "male",
+            "nameZh": "濱口巖根",
+            "nameZhhans": "滨口岩根",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Iwane Hamaguchi",
+            "source": "https://www.wikidata.org/wiki/Q11557570",
+            "oid": "Q11557570",
+            "protectedLevel": 99,
+            "uid": "683c50138027407eac2f4bdee48ae0d4",
+            "nameRu": "Иванэ Хамагути",
+            "descEn": "Japanese businessperson (1899-1976)",
+            "nationality": "Japan",
+            "modified": "2025-11-17T09:48:55.339Z",
+            "relationCount": 2,
+            "nameJa": "浜口巌根",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1896-08-24T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3cf27ecde92d428284013a3c087f035b.webp",
+            "nativeName": "濱口 雄彦",
+            "descZhhans": "日本商人（1896-1976）",
+            "gender": "male",
+            "nameZhhans": "浜口健彦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Takehiko Hamaguchi",
+            "source": "https://www.wikidata.org/wiki/Q11566160",
+            "oid": "Q11566160",
+            "descAr": "رجل أعمال ياباني",
+            "protectedLevel": 99,
+            "uid": "3cf27ecde92d428284013a3c087f035b",
+            "nameRu": "Такэхико Хамагути",
+            "descEn": "Japanese businessperson (1896-1976)",
+            "nationality": "Japan",
+            "modified": "2025-11-17T10:08:41.417Z",
+            "relationCount": 2,
+            "nameJa": "濱口雄彦"
+        },
+        {
+            "birthday": "+1873-02-12T00:00:00Z",
+            "nativeName": "濱口夏",
+            "descZhhans": "1873年",
+            "gender": "female",
+            "nameZhhans": "夏鬆城",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Natsu Hamaguchi",
+            "oid": "Q108777472",
+            "source": "https://www.wikidata.org/wiki/Q108777472",
+            "protectedLevel": 99,
+            "uid": "5e9457093b334abb99c91f5669198c24",
+            "descEn": "1873 -",
+            "nationality": "Japan",
+            "modified": "2025-11-17T09:48:57.179Z",
+            "relationCount": 3,
+            "nameJa": "濱口夏",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "90f0f63f78d14be29f20458d023f46fa",
+            "target": "683c50138027407eac2f4bdee48ae0d4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "90f0f63f78d14be29f20458d023f46fa",
+            "target": "3cf27ecde92d428284013a3c087f035b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "90f0f63f78d14be29f20458d023f46fa",
+            "target": "5e9457093b334abb99c91f5669198c24",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5e9457093b334abb99c91f5669198c24",
+            "target": "683c50138027407eac2f4bdee48ae0d4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e9457093b334abb99c91f5669198c24",
+            "target": "3cf27ecde92d428284013a3c087f035b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e9457093b334abb99c91f5669198c24",
+            "target": "90f0f63f78d14be29f20458d023f46fa",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,243 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1950-08-30T00:00:00Z",
+            "nativeName": "栗戰書",
+            "descJa": "中華人民共和国の政治家。第10代全国人民代表大会常務委員長",
+            "descZhhans": "中国共产党中央政治局常务委员会委员",
+            "gender": "male",
+            "nameFr": "Li Zhanshu",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q391443",
+            "source": "https://www.wikidata.org/wiki/Q391443",
+            "uid": "3edf043aae2c401fabb3936924c001ec",
+            "nameRu": "Ли Чжаньшу",
+            "descFr": "personnalité politique chinoise",
+            "modified": "2025-09-04T12:43:42.569Z",
+            "nameJa": "栗戦書",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3edf043aae2c401fabb3936924c001ec.jpg",
+            "nameAr": "لي تشان شو",
+            "nameZh": "栗戰書",
+            "nameZhhans": "栗战书",
+            "nameEn": "Li Zhanshu",
+            "protectedLevel": "1",
+            "nameKo": "리잔수",
+            "descEn": "10th Chairman of the Standing Committee of the National People's Congress of the People's Republic of China",
+            "nationality": "People's Republic of China",
+            "descZh": "中共第十九届中央政治局常委，第十三届全国人大常委会委员长",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "栗政修",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "栗战书的父亲",
+            "gender": "",
+            "nameZhhans": "栗政修",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Zhengxiu",
+            "source": "https://zh.wikipedia.org/wiki/%E6%A0%97%E6%88%98%E4%B9%A6",
+            "protectedLevel": "99",
+            "uid": "bb1559ee1ea24557a474ed60c77e9392",
+            "descEn": "Li Zhanshu's father",
+            "createDateUTC": "2025-04-05T10:13:11.517Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:43.188Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王凤霞",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "栗战书的妻子",
+            "gender": "female",
+            "nameZhhans": "王凤霞",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Fengxia",
+            "source": "https://zh.wikipedia.org/wiki/%E6%A0%97%E6%88%98%E4%B9%A6",
+            "protectedLevel": "99",
+            "uid": "4d2bfee4f2c74385adca8f8706d30cca",
+            "descEn": "Li Zhanshu's wife",
+            "createDateUTC": "2025-04-05T10:09:53.365Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:44.054Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1982-06-20T00:00:00Z",
+            "nativeName": "栗潛心",
+            "image": "https://blog.pptrace.com/blogs/images/20250405/1743848532771_7263.jpg",
+            "descZhhans": "栗战书的女儿",
+            "gender": "female",
+            "nameZh": "栗潛心",
+            "nameZhhans": "栗潛心",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Qianxin",
+            "oid": "Q98400563",
+            "source": "https://www.wikidata.org/wiki/Q98400563",
+            "protectedLevel": "99",
+            "uid": "0213070fa81f4817bc605f8980b10ab2",
+            "descEn": "Daughter of Li Zhanshu",
+            "nationality": "People's Republic of China",
+            "modified": "2025-04-05T10:22:13.661Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "栗从周",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "栗战书祖父",
+            "gender": "male",
+            "nameZhhans": "栗从周",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Congzhou",
+            "source": "https://zh.wikipedia.org/wiki/%E6%A0%97%E6%88%98%E4%B9%A6",
+            "protectedLevel": "99",
+            "uid": "b900f1dafaa943fd8935e0bace3ec7a5",
+            "descEn": "Zhus Shu's grandfather",
+            "createDateUTC": "2025-04-05T10:15:16.357Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:44.852Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1976",
+            "image": "https://blog.pptrace.com/blogs/images/20250405/1743847931795_3774.jpg",
+            "nativeName": "蔡华波",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "栗战书的女婿",
+            "gender": "male",
+            "nameZhhans": "蔡华波",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Cai Huabo",
+            "source": "https://baike.baidu.com/item/%E8%94%A1%E5%8D%8E%E6%B3%A2/22433951",
+            "protectedLevel": "99",
+            "uid": "de87b4925faa438db6e670f2662e3483",
+            "descEn": "Li Zhanshu's son-in-law",
+            "createDateUTC": "2025-04-05T10:12:12.576Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:45.689Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "栗政通",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "栗战书的叔叔",
+            "gender": "male",
+            "nameZhhans": "栗政通",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Zhengtong",
+            "source": "https://zh.wikipedia.org/wiki/%E6%A0%97%E6%88%98%E4%B9%A6",
+            "protectedLevel": "99",
+            "uid": "d0d93a1ad6264aeba1a918c853f1cbf1",
+            "descEn": "Lu Zhi's uncle",
+            "createDateUTC": "2025-04-05T10:38:03.254Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:46.522Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "栗从周父亲",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "栗战书祖父，河北平山杜家庄村校长",
+            "gender": "male",
+            "nameZhhans": "栗从周父亲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Congzhou's father",
+            "source": "https://zh.wikipedia.org/wiki/%E6%A0%97%E6%88%98%E4%B9%A6",
+            "protectedLevel": 99,
+            "uid": "6a31d088098a434387c78fe598f16de6",
+            "descEn": "Li Zhanshu's grandfather was the principal of Dujiacun Village School in Pingshan, Hebei.",
+            "createDateUTC": "2025-04-05T10:19:41.099Z",
+            "nationality": "",
+            "modified": "2025-10-27T06:00:22.129Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1908-00-00T00:00:00Z",
+            "nativeName": "栗再温",
+            "image": "https://blog.pptrace.com/blogs/images/20250405/1743848466027_6852.jpg",
+            "descZhhans": "中华全国总工会书记处原书记",
+            "gender": "male",
+            "nameZh": "栗再温",
+            "nameZhhans": "栗再温",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Zaiwen",
+            "oid": "Q18914042",
+            "source": "https://www.wikidata.org/wiki/Q18914042",
+            "protectedLevel": "99",
+            "uid": "c409034a0cef455db383d02376856516",
+            "descEn": "Former Secretary of the Secretariat of the All-China Federation of Trade Unions",
+            "nationality": "People's Republic of China",
+            "modified": "2025-07-11T09:11:48.217Z",
+            "relationCount": 1,
+            "nameJa": "栗再温(zh)"
+        }
+    ],
+    "edges": [
+        {
+            "source": "bb1559ee1ea24557a474ed60c77e9392",
+            "target": "3edf043aae2c401fabb3936924c001ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3edf043aae2c401fabb3936924c001ec",
+            "target": "4d2bfee4f2c74385adca8f8706d30cca",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3edf043aae2c401fabb3936924c001ec",
+            "target": "0213070fa81f4817bc605f8980b10ab2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b900f1dafaa943fd8935e0bace3ec7a5",
+            "target": "bb1559ee1ea24557a474ed60c77e9392",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4d2bfee4f2c74385adca8f8706d30cca",
+            "target": "0213070fa81f4817bc605f8980b10ab2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4d2bfee4f2c74385adca8f8706d30cca",
+            "target": "3edf043aae2c401fabb3936924c001ec",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0213070fa81f4817bc605f8980b10ab2",
+            "target": "de87b4925faa438db6e670f2662e3483",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b900f1dafaa943fd8935e0bace3ec7a5",
+            "target": "d0d93a1ad6264aeba1a918c853f1cbf1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6a31d088098a434387c78fe598f16de6",
+            "target": "b900f1dafaa943fd8935e0bace3ec7a5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6a31d088098a434387c78fe598f16de6",
+            "target": "c409034a0cef455db383d02376856516",
+            "relation": "CHILD"
+        },
+        {
+            "source": "de87b4925faa438db6e670f2662e3483",
+            "target": "0213070fa81f4817bc605f8980b10ab2",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

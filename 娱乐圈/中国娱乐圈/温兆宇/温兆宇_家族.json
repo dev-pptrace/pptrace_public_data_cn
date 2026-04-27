@@ -1,0 +1,133 @@
+{
+    "nodes": [
+        {
+            "birthday": "1979-11-28",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760258002060_9958.jpg",
+            "nativeName": "温兆宇",
+            "descZhhans": "台湾童星、演员",
+            "gender": "male",
+            "nameZh": "温兆宇",
+            "nameZhhans": "温兆宇",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Bin Bin",
+            "oid": "Q9307807",
+            "source": "https://www.wikidata.org/wiki/Q9307807",
+            "protectedLevel": 99,
+            "uid": "aeac233dbde047dc8127d1be9f32d47a",
+            "descEn": "Taiwanese actor",
+            "nationality": "Taiwan",
+            "descZh": "台湾童星、演员",
+            "modified": "2025-10-12T08:33:23.162Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2006-12-28",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760258026886_9541.jpg",
+            "nativeName": "温玄煜",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾知名童星",
+            "gender": "male",
+            "nameZhhans": "温玄煜",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wen Xuanyu",
+            "source": "https://baike.baidu.com/item/%E6%B8%A9%E7%8E%84%E7%85%9C/9957731",
+            "protectedLevel": 99,
+            "uid": "75c8cfc0d52a457e9c64611b77d047aa",
+            "descEn": "Famous child star from Taiwan, China",
+            "createDateUTC": "2025-10-12T08:33:47.705Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:41.152Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1989",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760258023666_8812.jpg",
+            "nativeName": "陈羿君",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾男演员温兆宇的前任妻子",
+            "gender": "female",
+            "nameZhhans": "陈羿君",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Yijun",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E7%BE%BF%E5%90%9B/4259941",
+            "protectedLevel": 99,
+            "uid": "4bb0e9c3247f4907a9f736bb73ff1d5c",
+            "descEn": "The ex-wife of Taiwanese actor Wen Zhaoyu.",
+            "createDateUTC": "2025-10-12T08:33:44.482Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:41.937Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2012-08-15",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760258019981_4650.jpg",
+            "nativeName": "温玄熙",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾童星",
+            "gender": "male",
+            "nameZhhans": "温玄熙",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wen Xuanxi",
+            "source": "https://baike.baidu.com/item/%E6%B8%A9%E7%8E%84%E7%86%99/15584239",
+            "protectedLevel": 99,
+            "uid": "c0db343053f84f5fb15b128b94b4b16e",
+            "descEn": "Child Star from Taiwan, China",
+            "createDateUTC": "2025-10-12T08:33:40.797Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:42.726Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2004-11-22",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760258016732_2710.jpg",
+            "nativeName": "Benny",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾男演员",
+            "gender": "male",
+            "nameZhhans": "小小彬",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xiao Xiao Bin",
+            "source": "https://baike.baidu.com/item/%E5%B0%8F%E5%B0%8F%E5%BD%AC/1187371",
+            "protectedLevel": 99,
+            "uid": "4ccbd6decdd147a19e200310c595455d",
+            "descEn": "Taiwanese male actor from China",
+            "createDateUTC": "2025-10-12T08:33:37.696Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:43.490Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "aeac233dbde047dc8127d1be9f32d47a",
+            "target": "75c8cfc0d52a457e9c64611b77d047aa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aeac233dbde047dc8127d1be9f32d47a",
+            "target": "4bb0e9c3247f4907a9f736bb73ff1d5c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "aeac233dbde047dc8127d1be9f32d47a",
+            "target": "c0db343053f84f5fb15b128b94b4b16e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aeac233dbde047dc8127d1be9f32d47a",
+            "target": "4ccbd6decdd147a19e200310c595455d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4bb0e9c3247f4907a9f736bb73ff1d5c",
+            "target": "c0db343053f84f5fb15b128b94b4b16e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4bb0e9c3247f4907a9f736bb73ff1d5c",
+            "target": "aeac233dbde047dc8127d1be9f32d47a",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,210 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1962-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759362072587_8031.jpg",
+            "nativeName": "毛阿敏",
+            "descZhhans": "中国女歌手",
+            "nameAr": "ماو أمين",
+            "gender": "female",
+            "nameZh": "毛阿敏",
+            "nameZhhans": "毛阿敏",
+            "nameFr": "Mao Amin",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Mao Amin",
+            "descAr": "مغنية صينية",
+            "oid": "Q6753578",
+            "source": "https://www.wikidata.org/wiki/Q6753578",
+            "protectedLevel": "1",
+            "uid": "bbd667bfe93546198b144b001fb5edab",
+            "descEn": "female Chinese singer",
+            "nationality": "People's Republic of China",
+            "descFr": "chanteuse chinoise",
+            "descZh": "中国女歌手",
+            "modified": "2025-10-01T23:41:13.508Z",
+            "relationCount": 2,
+            "nameJa": "毛阿敏"
+        },
+        {
+            "birthday": "1961-01",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759362068629_9698.jpg",
+            "nativeName": "解直锟",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中植企业集团创始人",
+            "gender": "male",
+            "nameZhhans": "解直锟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jie Zhikun",
+            "source": "https://baike.baidu.com/item/%E8%A7%A3%E7%9B%B4%E9%94%9F/6417662",
+            "protectedLevel": 1,
+            "uid": "c592735120ef4b6ca9fafb036bc0e281",
+            "descEn": "Founder of Zhongzhi Enterprise Group",
+            "createDateUTC": "2025-10-01T23:41:09.419Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:47.772Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2004",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759362064920_5497.jpg",
+            "nativeName": "解丰鸣",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "解直锟和毛阿敏的女儿",
+            "gender": "female",
+            "nameZhhans": "解丰鸣",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jie Fengming",
+            "source": "https://baike.baidu.com/item/%E8%A7%A3%E4%B8%B0%E9%B8%A3/59536151",
+            "protectedLevel": 1,
+            "uid": "f0c6500ed68143bd81a5b9af2f66535e",
+            "descEn": "Jie Zhikeng and Mao Amin's daughter",
+            "createDateUTC": "2025-10-01T23:41:06.017Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:48.567Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "解直锟父亲",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中智企业集团的创始人，杰志坤富亲的儿子，与著名歌手毛阿敏有关联。",
+            "gender": "male",
+            "nameZhhans": "解直锟父亲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jie Zhikunfuqin",
+            "source": "https://www.cnr.cn/ziben/yw/20211219/t20211219_525691788.shtml",
+            "protectedLevel": 99,
+            "uid": "8e6384c8230348b388145b70ff7cdbb7",
+            "descEn": "Founder of Zhongzhi Enterprise Group, son of Jie Zhikunfuqin, connected to the prominent singer Mao Amin.",
+            "createDateUTC": "2025-10-01T23:44:24.530Z",
+            "nationality": "",
+            "modified": "2025-11-27T11:15:24.570Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "解蕙淯",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "解直锟与前妻之女",
+            "gender": "female",
+            "nameZhhans": "解蕙淯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jie Huiyu",
+            "source": "https://baike.baidu.com/item/%E8%A7%A3%E8%95%99%E6%B7%AF/59536289",
+            "protectedLevel": 1,
+            "uid": "ae6444aefefb4ba5a44a20f6bccf5c5e",
+            "descEn": "Jie Zhikun and his ex-wife's daughter",
+            "createDateUTC": "2025-10-01T23:41:10.430Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:49.467Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1958",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759362343846_9911.jpg",
+            "nativeName": "解植春",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中央汇金投资有限责任公司原总经理",
+            "gender": "",
+            "nameZhhans": "解植春",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jie Zhichun",
+            "source": "https://baike.baidu.com/item/%E8%A7%A3%E6%A4%8D%E6%98%A5/7874316",
+            "protectedLevel": 1,
+            "uid": "e94b326edc75417bb4c119c76afc8d73",
+            "descEn": "Former General Manager of Central Huijin Investment Ltd.",
+            "createDateUTC": "2025-10-01T23:45:45.148Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:50.267Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "解植秋",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "解直锟之兄，中国工商银行大连市分行原行长",
+            "gender": "male",
+            "nameZhhans": "解植秋",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jie Zhiqiu",
+            "source": "https://baike.baidu.com/item/%E8%A7%A3%E6%A4%8D%E7%A7%8B/59533096",
+            "protectedLevel": 1,
+            "uid": "b5ac7582388644c798faee40edbde827",
+            "descEn": "Jie Zhikang's brother, the former branch manager of the Dalian City branch of the Industrial and Commercial Bank of China.",
+            "createDateUTC": "2025-10-01T23:40:19.344Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:51.067Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "解子征",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "解直锟侄子，中植系高管",
+            "gender": "male",
+            "nameZhhans": "解子征",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jie Zizheng",
+            "source": "https://baike.baidu.com/item/%E8%A7%A3%E5%AD%90%E5%BE%81/59533095",
+            "protectedLevel": 1,
+            "uid": "6928ccc27e8e402fb3d22a5dbe5bb2ab",
+            "descEn": "Jie Zhikun's nephew, senior executive of the Zhongzhi Group.",
+            "createDateUTC": "2025-10-01T23:40:18.150Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:51.834Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "bbd667bfe93546198b144b001fb5edab",
+            "target": "c592735120ef4b6ca9fafb036bc0e281",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bbd667bfe93546198b144b001fb5edab",
+            "target": "f0c6500ed68143bd81a5b9af2f66535e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e6384c8230348b388145b70ff7cdbb7",
+            "target": "c592735120ef4b6ca9fafb036bc0e281",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c592735120ef4b6ca9fafb036bc0e281",
+            "target": "ae6444aefefb4ba5a44a20f6bccf5c5e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c592735120ef4b6ca9fafb036bc0e281",
+            "target": "f0c6500ed68143bd81a5b9af2f66535e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c592735120ef4b6ca9fafb036bc0e281",
+            "target": "bbd667bfe93546198b144b001fb5edab",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8e6384c8230348b388145b70ff7cdbb7",
+            "target": "e94b326edc75417bb4c119c76afc8d73",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e6384c8230348b388145b70ff7cdbb7",
+            "target": "b5ac7582388644c798faee40edbde827",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b5ac7582388644c798faee40edbde827",
+            "target": "6928ccc27e8e402fb3d22a5dbe5bb2ab",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

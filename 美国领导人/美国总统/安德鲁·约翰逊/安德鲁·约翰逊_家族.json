@@ -1,0 +1,518 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1808-12-29T00:00:00Z",
+            "nativeName": "Andrew Johnson",
+            "descJa": "アメリカ合衆国の第17代大統領",
+            "descZhhans": "第十七届美国总统",
+            "gender": "male",
+            "nameFr": "Andrew Johnson",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q8612",
+            "source": "https://www.wikidata.org/wiki/Q8612",
+            "descAr": "الرئيس السابع عشر للولايات المتحدة الأمريكية",
+            "uid": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "nameRu": "Эндрю Джонсон",
+            "descFr": "président des États-Unis de 1865 à 1869 (1808–1875)",
+            "modified": "2025-11-17T06:40:21.901Z",
+            "nameJa": "アンドルー・ジョンソン",
+            "descRu": "17-й президент США и 16-й вице-президент США",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/01cd3a1ab04b44588c0d27f6d3693dcc.webp",
+            "nameAr": "أندرو جونسون",
+            "nameZh": "安德鲁·约翰逊",
+            "nameZhhans": "安德鲁·约翰逊",
+            "nameEn": "Andrew Johnson",
+            "protectedLevel": 99,
+            "nameKo": "앤드루 존슨",
+            "descEn": "President of the United States from 1865 to 1869",
+            "nationality": "United States of America",
+            "relationCount": 8,
+            "descKo": "제17대 미국 대통령 (1808–1875)"
+        },
+        {
+            "birthday": "+1778-01-01T00:00:00Z",
+            "nativeName": "Jacob Johnson",
+            "descJa": "アンドリュー・ジョンソンの父親",
+            "descZhhans": "美国总统安德鲁·约翰逊的父亲",
+            "nameAr": "جاكوب جونسون",
+            "gender": "male",
+            "nameZhhans": "雅各布·约翰逊",
+            "nameFr": "Jacob Johnson",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q6118810",
+            "nameEn": "Jacob Johnson",
+            "source": "https://www.wikidata.org/wiki/Q6118810",
+            "protectedLevel": 99,
+            "uid": "84e4133d746d43648140019811926522",
+            "nameRu": "Якоб Джонсон",
+            "descEn": "father of U.S. president Andrew Johnson",
+            "nationality": "England",
+            "modified": "2025-11-16T10:13:47.215Z",
+            "relationCount": 3,
+            "nameJa": "ジェイコブ・ジョンソン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1834-02-22T00:00:00Z",
+            "descZhhans": "1834-1869",
+            "gender": "male",
+            "nameZh": "罗伯特·约翰逊",
+            "nameZhhans": "罗伯特·约翰逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Johnson",
+            "source": "https://www.wikidata.org/wiki/Q75766070",
+            "oid": "Q75766070",
+            "protectedLevel": 99,
+            "uid": "07ce975e7d7244ad8e2525cb473e65ef",
+            "descEn": "(1834-1869)",
+            "modified": "2025-11-16T10:13:47.994Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1830-02-19T00:00:00Z",
+            "descZhhans": "1830年-1863年",
+            "gender": "male",
+            "nameZh": "查尔斯·约翰逊",
+            "nameZhhans": "查尔斯·约翰逊",
+            "nameFr": "Charles Johnson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Johnson",
+            "oid": "Q75766067",
+            "source": "https://www.wikidata.org/wiki/Q75766067",
+            "protectedLevel": 99,
+            "uid": "9148d3d3ffbe4534beb2fec23181ffea",
+            "descEn": "(1830-1863)",
+            "modified": "2025-11-16T10:13:48.763Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1828-10-25T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/88ad5e6f1005413a955bc73508196aef.webp",
+            "descJa": "アンドリュー・ジョンソンの娘",
+            "descZhhans": "白宫女主人对她的父亲安德鲁·约翰逊总统（1828-1901）说道",
+            "nameAr": "مارثا جونسون",
+            "gender": "female",
+            "nameZh": "玛莎·约翰逊·帕特森",
+            "nameZhhans": "玛莎·约翰逊·帕特森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Johnson Patterson",
+            "oid": "Q21009910",
+            "source": "https://www.wikidata.org/wiki/Q21009910",
+            "protectedLevel": 99,
+            "uid": "88ad5e6f1005413a955bc73508196aef",
+            "nameRu": "Марта Джонсон",
+            "descEn": "White House hostess to her father, President Andrew Johnson (1828-1901)",
+            "modified": "2025-11-17T06:40:22.719Z",
+            "relationCount": 5,
+            "nameJa": "マーサ・ジョンソン"
+        },
+        {
+            "birthday": "+1852-08-05T00:00:00Z",
+            "nativeName": "Andrew \"Frank\" Johnson, Jr.",
+            "descZhhans": "美国总统安德鲁·约翰逊（1852-1879）的儿子",
+            "gender": "male",
+            "nameZh": "小安德鲁·约翰逊",
+            "nameZhhans": "小安德鲁·约翰逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew \"Frank\" Johnson, Jr.",
+            "oid": "Q75766073",
+            "source": "https://www.wikidata.org/wiki/Q75766073",
+            "protectedLevel": 99,
+            "uid": "bb17467c0df74174a5ebbd5eb8c8e348",
+            "descEn": "son of U.S. president Andrew Johnson (1852-1879)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:13:50.416Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1832-05-08T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/66d2e0da320147e5a4680f9f296326b0.webp",
+            "descZhhans": "美国女性（1832-1883），安德鲁·约翰逊总统的女儿",
+            "nameAr": "ماري جونسون ستوفر",
+            "gender": "female",
+            "nameZh": "玛丽·约翰逊·斯托弗",
+            "nameZhhans": "玛丽·约翰逊·斯托弗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Johnson",
+            "source": "https://www.wikidata.org/wiki/Q75766068",
+            "oid": "Q75766068",
+            "protectedLevel": 99,
+            "uid": "66d2e0da320147e5a4680f9f296326b0",
+            "descEn": "American woman (1832-1883), daughter of President Andrew Johnson",
+            "modified": "2025-11-27T10:43:52.203Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1783-01-01T00:00:00Z",
+            "descZhhans": "（1783-1856）",
+            "gender": "female",
+            "nameZhhans": "玛丽·麦克唐纳",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766081",
+            "nameEn": "Mary McDonough",
+            "source": "https://www.wikidata.org/wiki/Q75766081",
+            "protectedLevel": 99,
+            "uid": "2a7c50318271411ea2e53f4e91f88f96",
+            "descEn": "(1783-1856)",
+            "modified": "2025-11-16T10:13:51.970Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1810-10-04T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/154815b176924928b5f75a8f8913aaba.webp",
+            "nativeName": "Eliza Johnson",
+            "descZhhans": "1865年至1869年的美国第一夫人",
+            "nameAr": "إليزا جونسون",
+            "gender": "female",
+            "nameZh": "伊莱莎·麦卡德尔·约翰逊",
+            "nameZhhans": "伊莱莎·麦卡德尔·约翰逊",
+            "nameFr": "Eliza McCardle Johnson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eliza McCardle Johnson",
+            "descAr": "سياسية أمريكية",
+            "oid": "Q234295",
+            "source": "https://www.wikidata.org/wiki/Q234295",
+            "protectedLevel": 99,
+            "uid": "154815b176924928b5f75a8f8913aaba",
+            "nameRu": "Маккардл-Джонсон, Элиза",
+            "descEn": "First Lady of the United States from 1865 to 1869",
+            "nationality": "United States of America",
+            "descFr": "Première dame des États-Unis (1865-1869)",
+            "modified": "2025-11-17T06:40:23.558Z",
+            "relationCount": 6,
+            "nameJa": "エライザ・ジョンソン"
+        },
+        {
+            "birthday": "+1806-01-01T00:00:00Z",
+            "nativeName": "Elizabeth Johnson",
+            "descZhhans": "美国总统安德鲁·约翰逊（1806年至1809年）的姐妹",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·约翰逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Johnson",
+            "oid": "Q75766085",
+            "source": "https://www.wikidata.org/wiki/Q75766085",
+            "protectedLevel": 99,
+            "uid": "d3cc124e932046f787e53163d3f3f462",
+            "descEn": "sister of U.S. president Andrew Johnson (1806-1809)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:13:53.566Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1804-01-01T00:00:00Z",
+            "nativeName": "William Johnson",
+            "descZhhans": "美国总统安德鲁·约翰逊（1804-1865）的兄弟",
+            "gender": "male",
+            "nameZhhans": "威廉·约翰逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Johnson",
+            "oid": "Q75766084",
+            "source": "https://www.wikidata.org/wiki/Q75766084",
+            "protectedLevel": 99,
+            "uid": "83f50a69359c4d2b8f783eeee832a37d",
+            "descEn": "brother of U.S. president Andrew Johnson (1804-1865)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:13:54.405Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1858-11-11T00:00:00Z",
+            "nativeName": "Mary Belle Patterson Landstreet",
+            "descZhhans": "美国总统安德鲁·约翰逊（1858-1891）的孙女",
+            "gender": "female",
+            "nameZhhans": "玛丽·贝尔·帕特森·兰德斯特릭",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Belle Patterson Landstreet",
+            "oid": "Q100209091",
+            "source": "https://www.wikidata.org/wiki/Q100209091",
+            "protectedLevel": 99,
+            "uid": "898e5c6a46c7460eb4bade272b99f99c",
+            "descEn": "granddaughter of U.S. president Andrew Johnson (1858-1891)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:13:55.233Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1857-02-25T00:00:00Z",
+            "nativeName": "Andrew Johnson Patterson",
+            "descZhhans": "美国总统安德鲁·约翰逊的孙子",
+            "gender": "male",
+            "nameZhhans": "安德鲁·约翰逊·帕特森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew Johnson Patterson",
+            "oid": "Q100207764",
+            "source": "https://www.wikidata.org/wiki/Q100207764",
+            "protectedLevel": 99,
+            "uid": "619d2ef37b2b4b07ab2087ab2f6f4d89",
+            "descEn": "grandson of U.S. president Andrew Johnson",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:13:56.091Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1818-02-28T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7b8f268f5cfe47998963888ee42b4351.webp",
+            "nativeName": "David T. Patterson",
+            "descJa": "アメリカ合衆国の政治家",
+            "nameAr": "ديفيد تي. باترسون",
+            "descZhhans": "美国政治家（1818-1891）",
+            "gender": "male",
+            "nameZh": "戴维·帕特森",
+            "nameZhhans": "戴维·帕特森",
+            "nameFr": "David T. Patterson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David T. Patterson",
+            "descAr": "سياسي أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q5240252",
+            "oid": "Q5240252",
+            "protectedLevel": 99,
+            "uid": "7b8f268f5cfe47998963888ee42b4351",
+            "descEn": "American politician (1818-1891)",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:40:24.438Z",
+            "relationCount": 3,
+            "nameJa": "デイビット・T・パターソン"
+        },
+        {
+            "birthday": "+1857-10-05T00:00:00Z",
+            "nativeName": "Kate May \"Bessie\" Rumbough",
+            "descZhhans": "贵族人士编号=322945",
+            "gender": "female",
+            "nameZhhans": "凯特·梅·\"贝西\"·鲁姆博",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Kate May \"Bessie\" Rumbough",
+            "oid": "Q75766079",
+            "source": "https://www.wikidata.org/wiki/Q75766079",
+            "protectedLevel": 99,
+            "uid": "9ff26e9e5c174e219b6a9c1a4d62e598",
+            "descEn": "Peerage person ID=322945",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:13:57.784Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1860-00-00T00:00:00Z",
+            "nativeName": "Andrew Johnson Stover",
+            "descZhhans": "美国总统安德鲁·约翰逊（1860-1923）的孙子",
+            "gender": "male",
+            "nameZhhans": "安德鲁·约翰逊·斯托弗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew Johnson Stover",
+            "oid": "Q105146045",
+            "source": "https://www.wikidata.org/wiki/Q105146045",
+            "protectedLevel": 99,
+            "uid": "8e3a6297f5aa44cfad4bf91f874c2363",
+            "descEn": "grandson of U.S. president Andrew Johnson (1860-1923)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:13:58.577Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1817-00-00T00:00:00Z",
+            "descZhhans": "（死于1883年）",
+            "gender": "male",
+            "nameZhhans": "威廉·拉姆齐·布朗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Ramsay Brown",
+            "oid": "Q75766077",
+            "source": "https://www.wikidata.org/wiki/Q75766077",
+            "protectedLevel": 99,
+            "uid": "e9dd2f658ae441a59da6413e8276254a",
+            "descEn": "(died 1883)",
+            "modified": "2025-11-16T10:13:59.431Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1826-11-14T00:00:00Z",
+            "descZhhans": "1826-1864",
+            "gender": "male",
+            "nameZhhans": "丹尼尔·斯托弗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Daniel Stover",
+            "source": "https://www.wikidata.org/wiki/Q75766075",
+            "oid": "Q75766075",
+            "protectedLevel": 99,
+            "uid": "1e0798160cf7431db47de3184dfb616e",
+            "descEn": "(1826-1864)",
+            "modified": "2025-11-16T10:14:00.203Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "84e4133d746d43648140019811926522",
+            "target": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "target": "07ce975e7d7244ad8e2525cb473e65ef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "target": "9148d3d3ffbe4534beb2fec23181ffea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "target": "88ad5e6f1005413a955bc73508196aef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "target": "bb17467c0df74174a5ebbd5eb8c8e348",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "target": "66d2e0da320147e5a4680f9f296326b0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2a7c50318271411ea2e53f4e91f88f96",
+            "target": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "target": "154815b176924928b5f75a8f8913aaba",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "84e4133d746d43648140019811926522",
+            "target": "d3cc124e932046f787e53163d3f3f462",
+            "relation": "CHILD"
+        },
+        {
+            "source": "84e4133d746d43648140019811926522",
+            "target": "83f50a69359c4d2b8f783eeee832a37d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "154815b176924928b5f75a8f8913aaba",
+            "target": "07ce975e7d7244ad8e2525cb473e65ef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "154815b176924928b5f75a8f8913aaba",
+            "target": "9148d3d3ffbe4534beb2fec23181ffea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "88ad5e6f1005413a955bc73508196aef",
+            "target": "898e5c6a46c7460eb4bade272b99f99c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "88ad5e6f1005413a955bc73508196aef",
+            "target": "619d2ef37b2b4b07ab2087ab2f6f4d89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "154815b176924928b5f75a8f8913aaba",
+            "target": "88ad5e6f1005413a955bc73508196aef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "88ad5e6f1005413a955bc73508196aef",
+            "target": "7b8f268f5cfe47998963888ee42b4351",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "154815b176924928b5f75a8f8913aaba",
+            "target": "bb17467c0df74174a5ebbd5eb8c8e348",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bb17467c0df74174a5ebbd5eb8c8e348",
+            "target": "9ff26e9e5c174e219b6a9c1a4d62e598",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "66d2e0da320147e5a4680f9f296326b0",
+            "target": "8e3a6297f5aa44cfad4bf91f874c2363",
+            "relation": "CHILD"
+        },
+        {
+            "source": "154815b176924928b5f75a8f8913aaba",
+            "target": "66d2e0da320147e5a4680f9f296326b0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "66d2e0da320147e5a4680f9f296326b0",
+            "target": "e9dd2f658ae441a59da6413e8276254a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "66d2e0da320147e5a4680f9f296326b0",
+            "target": "1e0798160cf7431db47de3184dfb616e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2a7c50318271411ea2e53f4e91f88f96",
+            "target": "d3cc124e932046f787e53163d3f3f462",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2a7c50318271411ea2e53f4e91f88f96",
+            "target": "83f50a69359c4d2b8f783eeee832a37d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "154815b176924928b5f75a8f8913aaba",
+            "target": "01cd3a1ab04b44588c0d27f6d3693dcc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9ff26e9e5c174e219b6a9c1a4d62e598",
+            "target": "bb17467c0df74174a5ebbd5eb8c8e348",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7b8f268f5cfe47998963888ee42b4351",
+            "target": "898e5c6a46c7460eb4bade272b99f99c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b8f268f5cfe47998963888ee42b4351",
+            "target": "619d2ef37b2b4b07ab2087ab2f6f4d89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b8f268f5cfe47998963888ee42b4351",
+            "target": "88ad5e6f1005413a955bc73508196aef",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1e0798160cf7431db47de3184dfb616e",
+            "target": "8e3a6297f5aa44cfad4bf91f874c2363",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e9dd2f658ae441a59da6413e8276254a",
+            "target": "66d2e0da320147e5a4680f9f296326b0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1e0798160cf7431db47de3184dfb616e",
+            "target": "66d2e0da320147e5a4680f9f296326b0",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

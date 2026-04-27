@@ -1,0 +1,484 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1919-10-17T00:00:00Z",
+            "nativeName": "赵紫阳",
+            "descJa": "中華人民共和国の政治家、元中国共産党総書記",
+            "descZhhans": "中国共产党中央委员会原总书记",
+            "gender": "male",
+            "nameFr": "Zhao Ziyang",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q99829",
+            "source": "https://www.wikidata.org/wiki/Q99829",
+            "uid": "9bbeee56193747788cbebd997b6244ee",
+            "nameRu": "Чжао Цзыян",
+            "descFr": "ancien Secrétaire général du Parti communiste chinois",
+            "modified": "2025-09-04T12:43:57.109Z",
+            "nameJa": "趙紫陽",
+            "descRu": "китайский политический и партийный деятель",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9bbeee56193747788cbebd997b6244ee.jpg",
+            "nameAr": "تشاو زيانغ",
+            "nameZh": "赵紫阳",
+            "nameZhhans": "赵紫阳",
+            "nameEn": "Zhao Ziyang",
+            "protectedLevel": "9",
+            "nameKo": "자오쯔양",
+            "descEn": "former General Secretary of the Chinese Communist Party (CCP)",
+            "nationality": "Republic of China",
+            "descZh": "前中华人民共和国国务院总理、中国共产党中央委员会总书记",
+            "relationCount": 6,
+            "descKo": "중화인민공화국의 제3대 총리 (1919–2005)"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "赵五军",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "赵紫阳的儿子",
+            "gender": "male",
+            "nameZhhans": "赵五军",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhao Wujun",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%B4%AB%E9%98%B3",
+            "protectedLevel": "99",
+            "uid": "5eea85f81e384b14b247e8365aa747e9",
+            "descEn": "Zhao Ziyang's son",
+            "createDateUTC": "2025-04-02T11:03:48.048Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:22.892Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "赵大军",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "赵紫阳的长子",
+            "gender": "male",
+            "nameZhhans": "赵大军",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhao Dajun",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%B4%AB%E9%98%B3",
+            "protectedLevel": "99",
+            "uid": "b8915d453cf247489ec2f8d46993af80",
+            "descEn": "Zhao Ziyang's eldest son",
+            "createDateUTC": "2025-04-02T10:31:26.574Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:23.774Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "赵四军",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "赵紫阳的儿子",
+            "gender": "male",
+            "nameZhhans": "赵四军",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhao Sijun",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%B4%AB%E9%98%B3",
+            "protectedLevel": "99",
+            "uid": "6cec40c6de0249f6bb97c2dfd7e438ac",
+            "descEn": "Zhao Ziyang's son",
+            "createDateUTC": "2025-04-02T10:28:21.134Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:24.688Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1954-01-01T00:00:00Z",
+            "nativeName": "王雁南",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-02/王雁南_40279.jpg",
+            "descZhhans": "赵紫阳之女",
+            "gender": "female",
+            "nameZh": "王雁南",
+            "nameZhhans": "王雁南",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Yannan",
+            "oid": "Q28868432",
+            "source": "https://www.wikidata.org/wiki/Q28868432",
+            "protectedLevel": "99",
+            "uid": "38a7a44de50a48b9aec8a1ecfc516397",
+            "descEn": "daughter of Zhao Ziyang",
+            "nationality": "People's Republic of China",
+            "descZh": "赵紫阳之女",
+            "modified": "2025-04-02T10:24:42.045Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3e02c22cf0a94fb393e6295dda9205c3.jpg",
+            "nativeName": "",
+            "descZhhans": "赵紫阳之子",
+            "gender": "male",
+            "nameZh": "赵二军",
+            "nameZhhans": "赵二军",
+            "nameFr": "Zhao Erjun",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhao Erjun",
+            "oid": "Q13380850",
+            "source": "https://www.wikidata.org/wiki/Q13380850",
+            "protectedLevel": "1",
+            "uid": "3e02c22cf0a94fb393e6295dda9205c3",
+            "descEn": "son of Zhao Ziyang",
+            "nationality": "Singapore",
+            "descZh": "赵紫阳之子",
+            "modified": "2025-09-04T12:47:26.292Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1918-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-02/梁伯琪_8880367.jpg",
+            "nativeName": "梁伯琪",
+            "descZhhans": "赵紫阳之妻",
+            "gender": "female",
+            "nameZh": "梁伯琪",
+            "nameZhhans": "梁伯琪",
+            "nameFr": "Liang Boqi",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liang Boqi",
+            "oid": "Q9297279",
+            "source": "https://www.wikidata.org/wiki/Q9297279",
+            "protectedLevel": "99",
+            "uid": "2f2b415db6c4484f86f1505c725f55cf",
+            "descEn": "Chinese politician, wife of Zhao Ziyang",
+            "nationality": "Republic of China",
+            "descFr": "femme politique",
+            "descZh": "赵紫阳之妻",
+            "modified": "2025-04-02T10:24:40.367Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250402/1743591324016_8398.jpg",
+            "nativeName": "赵可可",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "赵紫阳的孙女",
+            "gender": "female",
+            "nameZhhans": "赵可可",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhao Keke",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%B4%AB%E9%98%B3",
+            "protectedLevel": "99",
+            "uid": "d15c7b1d7f5b4c92a93368b7c3fd7991",
+            "descEn": "Zhao Ziyang's granddaughter",
+            "createDateUTC": "2025-04-02T10:54:41.232Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:25.608Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "赵致远",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "赵紫阳的孙子",
+            "gender": "male",
+            "nameZhhans": "赵致远",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhao Zhiyuan",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%B4%AB%E9%98%B3",
+            "protectedLevel": "99",
+            "uid": "82b8c2bc82ef457981aeaa5c92123b79",
+            "descEn": "Zhao Ziyang's grandson",
+            "createDateUTC": "2025-04-02T10:52:01.290Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:26.528Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王小蔼",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张紫阳的长儿媳",
+            "gender": "female",
+            "nameZhhans": "王小蔼",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Xiaoai",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%B4%AB%E9%98%B3",
+            "protectedLevel": "99",
+            "uid": "41a18af333c144dbb3cc11838d207f41",
+            "descEn": "Zhang Ziyang's eldest daughter-in-law",
+            "createDateUTC": "2025-04-02T10:42:59.448Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:27.529Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-02/任克英_5265022.jpg",
+            "nativeName": "任克英",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "美银美林中国区行政总裁暨主席",
+            "gender": "",
+            "nameZhhans": "任克英",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Margaret Ren",
+            "source": "https://baike.baidu.com/item/任克英/5265022",
+            "protectedLevel": "99",
+            "uid": "c3502ba17b9a48d2bb0eb1523971cdca",
+            "descEn": "Chairman and CEO of Bank of America Merrill Lynch China",
+            "nationality": "",
+            "createDateUTC": "2025-04-02T10:24:45.575Z",
+            "modified": "2025-07-11T09:18:50.471Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王志华",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "赵紫阳的女婿",
+            "gender": "male",
+            "nameZhhans": "王志华",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Zhihua",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%B4%AB%E9%98%B3",
+            "protectedLevel": "99",
+            "uid": "4c2c3c8c6d214df7b402f06ba793b1ec",
+            "descEn": "Zhao Ziyang's son-in-law",
+            "createDateUTC": "2025-04-02T11:02:18.333Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:28.453Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "朱嘉盈",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "赵紫阳的孙媳妇",
+            "gender": "female",
+            "nameZhhans": "朱嘉盈",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhu Jiaying",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%B4%AB%E9%98%B3",
+            "protectedLevel": "99",
+            "uid": "5eb28fe713f94b05b7f4f4ddca6c8442",
+            "descEn": "Zhao Ziyang's granddaughter-in-law",
+            "createDateUTC": "2025-04-02T10:53:27.343Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:29.371Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1918-3",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王玄",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "广东省广州市原副市长",
+            "gender": "",
+            "nameZhhans": "王玄",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Xuan",
+            "source": "https://baike.baidu.com/item/王玄/24300735",
+            "protectedLevel": "99",
+            "uid": "3d6dc861955d409fb3cb9101802e766c",
+            "descEn": "Former Vice Mayor of Guangzhou City, Guangdong Province",
+            "createDateUTC": "2025-04-02T10:24:48.301Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:30.168Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1914-09-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-02/任仲夷_5636081.jpg",
+            "nativeName": "任仲夷",
+            "descZhhans": "原中顾委委员、广东省委原第一书记",
+            "gender": "male",
+            "nameZh": "任仲夷",
+            "nameZhhans": "任仲夷",
+            "nameFr": "Ren Zhongyi",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ren Zhongyi",
+            "descAr": "سياسي صيني",
+            "oid": "Q3424697",
+            "source": "https://www.wikidata.org/wiki/Q3424697",
+            "protectedLevel": "99",
+            "nameKo": "런중이",
+            "uid": "15c19726bfcc48619abd9cb11249e3a8",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descFr": "homme politique chinois",
+            "descZh": "中国政治人物（1914－2005）",
+            "modified": "2025-04-02T10:24:47.465Z",
+            "relationCount": 3,
+            "descKo": "중국 정치인"
+        },
+        {
+            "birthday": "+1950-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-02/任克雷_8760796.jpg",
+            "nativeName": "任克雷",
+            "descZhhans": "华侨城集团有限公司原总经理、首席顾问",
+            "gender": "male",
+            "nameZh": "任克雷",
+            "nameZhhans": "任克雷",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ren Kelei",
+            "oid": "Q9102940",
+            "source": "https://www.wikidata.org/wiki/Q9102940",
+            "protectedLevel": "99",
+            "uid": "944ddbe5d8394ba68e09c47aa8f473ab",
+            "descEn": "Former General Manager and Chief Advisor of Overseas Chinese Town Group Co., Ltd.",
+            "nationality": "People's Republic of China",
+            "modified": "2025-07-11T09:12:30.986Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "9bbeee56193747788cbebd997b6244ee",
+            "target": "5eea85f81e384b14b247e8365aa747e9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9bbeee56193747788cbebd997b6244ee",
+            "target": "b8915d453cf247489ec2f8d46993af80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9bbeee56193747788cbebd997b6244ee",
+            "target": "6cec40c6de0249f6bb97c2dfd7e438ac",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9bbeee56193747788cbebd997b6244ee",
+            "target": "38a7a44de50a48b9aec8a1ecfc516397",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9bbeee56193747788cbebd997b6244ee",
+            "target": "3e02c22cf0a94fb393e6295dda9205c3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9bbeee56193747788cbebd997b6244ee",
+            "target": "2f2b415db6c4484f86f1505c725f55cf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2f2b415db6c4484f86f1505c725f55cf",
+            "target": "5eea85f81e384b14b247e8365aa747e9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b8915d453cf247489ec2f8d46993af80",
+            "target": "d15c7b1d7f5b4c92a93368b7c3fd7991",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b8915d453cf247489ec2f8d46993af80",
+            "target": "82b8c2bc82ef457981aeaa5c92123b79",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b8915d453cf247489ec2f8d46993af80",
+            "target": "41a18af333c144dbb3cc11838d207f41",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2f2b415db6c4484f86f1505c725f55cf",
+            "target": "b8915d453cf247489ec2f8d46993af80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6cec40c6de0249f6bb97c2dfd7e438ac",
+            "target": "c3502ba17b9a48d2bb0eb1523971cdca",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2f2b415db6c4484f86f1505c725f55cf",
+            "target": "6cec40c6de0249f6bb97c2dfd7e438ac",
+            "relation": "CHILD"
+        },
+        {
+            "source": "38a7a44de50a48b9aec8a1ecfc516397",
+            "target": "4c2c3c8c6d214df7b402f06ba793b1ec",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2f2b415db6c4484f86f1505c725f55cf",
+            "target": "38a7a44de50a48b9aec8a1ecfc516397",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2f2b415db6c4484f86f1505c725f55cf",
+            "target": "3e02c22cf0a94fb393e6295dda9205c3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2f2b415db6c4484f86f1505c725f55cf",
+            "target": "9bbeee56193747788cbebd997b6244ee",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "41a18af333c144dbb3cc11838d207f41",
+            "target": "d15c7b1d7f5b4c92a93368b7c3fd7991",
+            "relation": "CHILD"
+        },
+        {
+            "source": "82b8c2bc82ef457981aeaa5c92123b79",
+            "target": "5eb28fe713f94b05b7f4f4ddca6c8442",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "41a18af333c144dbb3cc11838d207f41",
+            "target": "82b8c2bc82ef457981aeaa5c92123b79",
+            "relation": "CHILD"
+        },
+        {
+            "source": "41a18af333c144dbb3cc11838d207f41",
+            "target": "b8915d453cf247489ec2f8d46993af80",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3d6dc861955d409fb3cb9101802e766c",
+            "target": "c3502ba17b9a48d2bb0eb1523971cdca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c3502ba17b9a48d2bb0eb1523971cdca",
+            "target": "6cec40c6de0249f6bb97c2dfd7e438ac",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "15c19726bfcc48619abd9cb11249e3a8",
+            "target": "c3502ba17b9a48d2bb0eb1523971cdca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4c2c3c8c6d214df7b402f06ba793b1ec",
+            "target": "38a7a44de50a48b9aec8a1ecfc516397",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3d6dc861955d409fb3cb9101802e766c",
+            "target": "944ddbe5d8394ba68e09c47aa8f473ab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3d6dc861955d409fb3cb9101802e766c",
+            "target": "15c19726bfcc48619abd9cb11249e3a8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "15c19726bfcc48619abd9cb11249e3a8",
+            "target": "944ddbe5d8394ba68e09c47aa8f473ab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15c19726bfcc48619abd9cb11249e3a8",
+            "target": "3d6dc861955d409fb3cb9101802e766c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5eb28fe713f94b05b7f4f4ddca6c8442",
+            "target": "82b8c2bc82ef457981aeaa5c92123b79",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

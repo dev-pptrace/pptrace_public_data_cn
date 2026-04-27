@@ -1,0 +1,209 @@
+{
+    "nodes": [
+        {
+            "birthday": "1986-11-02",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340247734_9107.jpg",
+            "nativeName": "Layla",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国大陆女模特",
+            "gender": "female",
+            "nameZhhans": "许婧",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%AE%B8%E5%A9%A7/1517314",
+            "nameEn": "Xu Jing",
+            "protectedLevel": 99,
+            "uid": "495c544ca78149a58ebf04084b5fd686",
+            "descEn": "Mainland Chinese female model",
+            "createDateUTC": "2025-10-13T07:24:08.785Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:49.473Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1985-11-09",
+            "nativeName": "陳赫",
+            "descZhhans": "中国男演员",
+            "gender": "male",
+            "nameFr": "Chen He",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q9370539",
+            "source": "https://www.wikidata.org/wiki/Q9370539",
+            "uid": "795977c1feee4873826fb33e824b969b",
+            "nameRu": "Майкл Чэнь",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-13T07:22:58.638Z",
+            "nameJa": "陳赫",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340177622_8482.jpg",
+            "nameAr": "تشن هي",
+            "nameZh": "陳赫",
+            "nameZhhans": "陈赫",
+            "nameEn": "Chen He",
+            "protectedLevel": 99,
+            "nameKo": "천허",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中國男演員",
+            "relationCount": 6,
+            "descKo": "중국의 남자 배우"
+        },
+        {
+            "birthday": "1984-02-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340261803_6228.jpg",
+            "nativeName": "Zi-xuan Zhang[60]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员、平面模特",
+            "gender": "female",
+            "nameZhhans": "张子萱",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%AD%90%E8%90%B1/152750",
+            "nameEn": "Zhang Zixuan",
+            "protectedLevel": 99,
+            "uid": "1f13b77dbfbb4111a27f81dd06fb4821",
+            "descEn": "Mainland Chinese actress and fashion model",
+            "createDateUTC": "2025-10-13T07:24:22.605Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:50.256Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340258544_5463.jpg",
+            "nativeName": "Zu Zhao Chen",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员陈赫的父亲，国家高级艺术管理师",
+            "gender": "male",
+            "nameZhhans": "陈祖昭",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E7%A5%96%E6%98%AD/56226026",
+            "nameEn": "Chen Zuzhao",
+            "protectedLevel": 99,
+            "uid": "f83a8734fb0840dbbb440eff4cad92fd",
+            "descEn": "Chen He’s father is a senior national art administrator.",
+            "createDateUTC": "2025-10-13T07:24:19.377Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:51.050Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1954-07-12",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340255426_7457.jpg",
+            "nativeName": "胡小玲",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "一级演员、原福建人民艺术剧院院长、演员陈赫的母亲",
+            "gender": "female",
+            "nameZhhans": "胡小玲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hu Xiaoling",
+            "source": "https://baike.baidu.com/item/%E8%83%A1%E5%B0%8F%E7%8E%B2/34448",
+            "protectedLevel": 99,
+            "uid": "6e4ad84523674c13a879a76f417aafea",
+            "descEn": "The mother of Chen He, a first-level actor, former director of the Fujian People's Art Theatre, and actor.",
+            "createDateUTC": "2025-10-13T07:24:16.266Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:51.810Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2016-10-23",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340252047_4755.jpg",
+            "nativeName": "ANAN",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈赫女儿",
+            "gender": "female",
+            "nameZhhans": "ANAN",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anan",
+            "source": "https://baike.baidu.com/item/ANAN/20462934",
+            "protectedLevel": 99,
+            "uid": "d9ec75a85a61488d8f9d05c13fb05379",
+            "descEn": "Chen He’s daughter",
+            "createDateUTC": "2025-10-13T07:24:12.906Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:52.615Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340265123_3716.jpg",
+            "nativeName": "杨一柳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地男演员",
+            "gender": "male",
+            "nameZhhans": "杨一柳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Yiliu",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E4%B8%80%E6%9F%B3/16657199",
+            "protectedLevel": 99,
+            "uid": "ea6b4a8ab4444ffa90633eea50331f3f",
+            "descEn": "Mainland Chinese male actor",
+            "createDateUTC": "2025-10-13T07:24:25.910Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:53.413Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "495c544ca78149a58ebf04084b5fd686",
+            "target": "795977c1feee4873826fb33e824b969b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "795977c1feee4873826fb33e824b969b",
+            "target": "1f13b77dbfbb4111a27f81dd06fb4821",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f83a8734fb0840dbbb440eff4cad92fd",
+            "target": "795977c1feee4873826fb33e824b969b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6e4ad84523674c13a879a76f417aafea",
+            "target": "795977c1feee4873826fb33e824b969b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "795977c1feee4873826fb33e824b969b",
+            "target": "d9ec75a85a61488d8f9d05c13fb05379",
+            "relation": "CHILD"
+        },
+        {
+            "source": "795977c1feee4873826fb33e824b969b",
+            "target": "495c544ca78149a58ebf04084b5fd686",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1f13b77dbfbb4111a27f81dd06fb4821",
+            "target": "d9ec75a85a61488d8f9d05c13fb05379",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6e4ad84523674c13a879a76f417aafea",
+            "target": "f83a8734fb0840dbbb440eff4cad92fd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f83a8734fb0840dbbb440eff4cad92fd",
+            "target": "6e4ad84523674c13a879a76f417aafea",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1f13b77dbfbb4111a27f81dd06fb4821",
+            "target": "ea6b4a8ab4444ffa90633eea50331f3f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1f13b77dbfbb4111a27f81dd06fb4821",
+            "target": "795977c1feee4873826fb33e824b969b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ea6b4a8ab4444ffa90633eea50331f3f",
+            "target": "1f13b77dbfbb4111a27f81dd06fb4821",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

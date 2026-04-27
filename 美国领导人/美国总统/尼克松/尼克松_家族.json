@@ -1,0 +1,2725 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1913-01-09T00:00:00Z",
+            "nativeName": "Richard Nixon",
+            "descJa": "アメリカ合衆国の第37代大統領",
+            "descZhhans": "美国第37任总统（1969年－1974年在任）",
+            "gender": "male",
+            "nameFr": "Richard Nixon",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q9588",
+            "source": "https://www.wikidata.org/wiki/Q9588",
+            "descAr": "رئيس أمريكي سابق",
+            "uid": "647e9f0aa1964c5d8e3c1cab605cfbf5",
+            "nameRu": "Ричард Никсон",
+            "descFr": "président des États-Unis de 1969 à 1974",
+            "modified": "2025-11-17T06:44:33.514Z",
+            "nameJa": "リチャード・ニクソン",
+            "descRu": "37-й президент США (1969–1974)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/647e9f0aa1964c5d8e3c1cab605cfbf5.webp",
+            "nameAr": "ريتشارد نيكسون",
+            "nameZh": "理查德·尼克松",
+            "nameZhhans": "尼克松",
+            "nameEn": "Richard Nixon",
+            "protectedLevel": 99,
+            "nameKo": "리처드 닉슨",
+            "descEn": "President of the United States from 1969 to 1974",
+            "nationality": "United States of America",
+            "descZh": "美國第37任總統（1969年－1974年在任）",
+            "relationCount": 5,
+            "descKo": "미국의 37대 대통령 (1913–1994)"
+        },
+        {
+            "birthday": "+1946-02-21T00:00:00Z",
+            "nativeName": "Tricia Nixon Cox",
+            "descJa": "リチャード・ニクソンの娘",
+            "descZhhans": "理查德·尼克松的长女",
+            "gender": "female",
+            "nameFr": "Tricia Nixon Cox",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q7841119",
+            "source": "https://www.wikidata.org/wiki/Q7841119",
+            "descAr": "بنت ريتشارد نيكسون",
+            "uid": "b1afeed6a1a34eb6b2dcffa0a90828b3",
+            "descFr": "femme politique américaine",
+            "modified": "2025-11-19T06:57:14.736Z",
+            "nameJa": "トリシア・ニクソン・コックス",
+            "image": "https://blog.pptrace.com/blogs/images/20251119/1763535433893_9845.jpg",
+            "nameAr": "تريسيا نيكسون كوكس",
+            "nameZh": "特里西婭·尼克松·考克斯",
+            "nameZhhans": "特里西娅·尼克松·考克斯",
+            "nameEn": "Tricia Nixon Cox",
+            "protectedLevel": 99,
+            "nameKo": "트리샤 닉슨 콕스",
+            "descEn": "First daughter of Richard Nixon",
+            "nationality": "United States of America",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1885-03-07T00:00:00Z",
+            "nativeName": "Hannah Milhous Nixon",
+            "descZhhans": "理查德·尼克松的母亲",
+            "gender": "female",
+            "nameFr": "Hannah Milhous Nixon",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "oid": "Q5648899",
+            "source": "https://www.wikidata.org/wiki/Q5648899",
+            "uid": "68a23e3baf5940799656204f9f078241",
+            "nameRu": "Ханна Милхауз Никсон",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:44:35.354Z",
+            "nameJa": "ハンナ・ミルハウス・ニクソン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/68a23e3baf5940799656204f9f078241.webp",
+            "nameAr": "هانا ميلهاوس نيكسون",
+            "nameZh": "汉娜·尼克松",
+            "nameZhhans": "汉娜·尼克松",
+            "nameEn": "Hannah Milhous Nixon",
+            "protectedLevel": 99,
+            "nameKo": "해나 밀하우스 닉슨",
+            "descEn": "mother of Richard Nixon",
+            "nationality": "United States of America",
+            "relationCount": 6,
+            "descKo": "리처드 닉슨의 어머니"
+        },
+        {
+            "birthday": "+1948-07-05T00:00:00Z",
+            "nativeName": "Julie Nixon Eisenhower",
+            "descJa": "リチャード・ニクソンの娘",
+            "descZhhans": "美国作家",
+            "gender": "female",
+            "nameFr": "Julie Nixon Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1770472",
+            "source": "https://www.wikidata.org/wiki/Q1770472",
+            "uid": "5e7eeef7fc044d84b48a90c0fba5d421",
+            "nameRu": "Джули Никсон",
+            "descFr": "écrivaine américaine",
+            "modified": "2025-11-17T06:44:30.862Z",
+            "nameJa": "ジュリー・ニクソン・アイゼンハワー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/5e7eeef7fc044d84b48a90c0fba5d421.webp",
+            "nameAr": "جولي نيكسون ايزنهاور",
+            "nameZh": "茱莉·尼克森·艾森豪",
+            "nameZhhans": "朱莉·尼克松·艾森豪威尔",
+            "nameEn": "Julie Nixon Eisenhower",
+            "protectedLevel": 99,
+            "nameKo": "줄리 닉슨 아이젠하워",
+            "descEn": "American author",
+            "nationality": "United States of America",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1878-12-03T00:00:00Z",
+            "nativeName": "Francis A. Nixon",
+            "descZhhans": "美国商人；美国总统理查德·尼克松的父亲",
+            "gender": "male",
+            "nameFr": "Francis A. Nixon",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q5479914",
+            "descAr": "رائد أعمال أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q5479914",
+            "uid": "1b1bf229b5e54082b16581d70afc38fe",
+            "nameRu": "Фрэнсис Никсон",
+            "modified": "2025-11-17T06:44:36.257Z",
+            "nameJa": "フランシス・A・ニクソン",
+            "descRu": "американский бизнесмен",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1b1bf229b5e54082b16581d70afc38fe.webp",
+            "nameAr": "فرنسيس أ. نيكسون",
+            "nameZh": "弗朗西斯·A·尼克松",
+            "nameZhhans": "弗朗西斯·A·尼克松",
+            "nameEn": "Francis A. Nixon",
+            "protectedLevel": 99,
+            "nameKo": "프랜시스 A. 닉슨",
+            "descEn": "American businessman; father of U.S. president Richard Nixon",
+            "nationality": "United States of America",
+            "relationCount": 6,
+            "descKo": "리처드 닉슨의 아버지"
+        },
+        {
+            "birthday": "+1912-03-16T00:00:00Z",
+            "nativeName": "Pat Nixon",
+            "descZhhans": "美国第三十七任总统尼克森的妻子",
+            "gender": "female",
+            "nameFr": "Pat Nixon",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسية أمريكية",
+            "oid": "Q158707",
+            "source": "https://www.wikidata.org/wiki/Q158707",
+            "uid": "f943bca7250e41cea014bc6851cc39f6",
+            "nameRu": "Пэт Никсон",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:44:32.601Z",
+            "nameJa": "パット・ニクソン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f943bca7250e41cea014bc6851cc39f6.webp",
+            "nameAr": "بات نيكسون",
+            "nameZh": "帕特·尼克松",
+            "nameZhhans": "帕特·尼克松",
+            "nameEn": "Pat Nixon",
+            "protectedLevel": 99,
+            "nameKo": "팻 닉슨",
+            "descEn": "First Lady of the United States from 1969 to 1974",
+            "nationality": "United States of America",
+            "descZh": "美國第三十七任總統尼克森的妻子",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1979-03-14T00:00:00Z",
+            "nativeName": "Christopher Nixon Cox",
+            "descJa": "アメリカ合衆国の法律家",
+            "descZhhans": "美国律师",
+            "gender": "male",
+            "nameFr": "Christopher Nixon Cox",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "محامي أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q5112961",
+            "oid": "Q5112961",
+            "uid": "9c2635bd6f864dc4bae25c538b403494",
+            "descFr": "avocat américain",
+            "modified": "2025-11-17T06:45:28.920Z",
+            "nameJa": "クリストファー・ニクソン・コックス",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9c2635bd6f864dc4bae25c538b403494.webp",
+            "nameAr": "كريستوفر نيكسون كوكس",
+            "nameZh": "克里斯托弗·尼克松·考克斯",
+            "nameZhhans": "克里斯托弗·尼克松·考克斯",
+            "nameEn": "Christopher Nixon Cox",
+            "protectedLevel": 99,
+            "nameKo": "크리스토퍼 닉슨 콕스",
+            "descEn": "American lawyer",
+            "nationality": "United States of America",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1946-10-02T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251119/1763535526596_6148.jpg",
+            "nativeName": "Edward F. Cox",
+            "descJa": "アメリカ合衆国の法律家",
+            "descZhhans": "美国律师",
+            "nameAr": "إدوارد إف. كوكس",
+            "gender": "male",
+            "nameZhhans": "爱德华·F·考克斯",
+            "nameFr": "Edward F. Cox",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edward F. Cox",
+            "descAr": "محامي أمريكي",
+            "oid": "Q5342827",
+            "source": "https://www.wikidata.org/wiki/Q5342827",
+            "protectedLevel": 99,
+            "nameKo": "에드워드 F. 콕스",
+            "uid": "f55732f73c8047b3bf133890927d996c",
+            "descEn": "American lawyer",
+            "nationality": "United States of America",
+            "descFr": "avocat américain",
+            "modified": "2025-11-19T06:58:47.451Z",
+            "relationCount": 4,
+            "nameJa": "エドワード・F・コックス"
+        },
+        {
+            "birthday": "+1930-05-03T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/cf1ba035c8824cb8b7b974e20ec17af7.webp",
+            "nativeName": "Edward Nixon",
+            "descZhhans": "美国商人",
+            "nameAr": "إدوارد نيكسون",
+            "gender": "male",
+            "nameZhhans": "爱德华·尼克松",
+            "nameFr": "Edward Nixon",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "رائد أعمال من الولايات المتحدة الأمريكية",
+            "nameEn": "Edward Nixon",
+            "oid": "Q5344628",
+            "source": "https://www.wikidata.org/wiki/Q5344628",
+            "protectedLevel": 99,
+            "nameKo": "에드워드 닉슨",
+            "uid": "cf1ba035c8824cb8b7b974e20ec17af7",
+            "descEn": "American businessman",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:45:30.654Z",
+            "relationCount": 2,
+            "descKo": "미국 기업인",
+            "nameJa": "エドワード・カルバート・ニクソン"
+        },
+        {
+            "birthday": "+1849-09-16T00:00:00Z",
+            "descZhhans": "(1849-1943)",
+            "gender": "female",
+            "nameZhhans": "阿尔米拉·柏德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Almira Park Burdg",
+            "oid": "Q75763378",
+            "source": "https://www.wikidata.org/wiki/Q75763378",
+            "protectedLevel": 99,
+            "uid": "69047ddb4bb04723bb00447800685d9d",
+            "descEn": "(1849-1943)",
+            "modified": "2025-11-16T10:29:39.882Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1914-11-23T00:00:00Z",
+            "nativeName": "Donald Nixon",
+            "nameAr": "دونالد نيكسون",
+            "descZhhans": "波蒂加设计工作室的建筑师（1914-1987）",
+            "gender": "male",
+            "nameZh": "唐纳德·尼克松",
+            "nameZhhans": "唐纳德·尼克松",
+            "nameFr": "Donald Nixon",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Donald Nixon",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q5294941",
+            "source": "https://www.wikidata.org/wiki/Q5294941",
+            "protectedLevel": 99,
+            "nameKo": "도널드 닉슨",
+            "uid": "e8ecdda608e24fb585913f8f424db5d9",
+            "descEn": "Architect of bottega the design studio (1914-1987)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:29:40.796Z",
+            "relationCount": 3,
+            "descKo": "리처드 닉슨의 남동생",
+            "nameJa": "フランシス・ドナルド・ニクソン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1848-11-04T00:00:00Z",
+            "descZhhans": "（1848-1919）",
+            "gender": "male",
+            "nameZhhans": "富兰克林·米尔豪斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Franklin Milhous",
+            "source": "https://www.wikidata.org/wiki/Q75763379",
+            "oid": "Q75763379",
+            "protectedLevel": 99,
+            "nameKo": "프랭클린 밀하우스",
+            "uid": "7f51eb46253a4899b59e4c1c12ba7c8c",
+            "descEn": "(1848-1919)",
+            "modified": "2025-11-16T10:29:41.723Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1984-00-00T00:00:00Z",
+            "descJa": "研究員",
+            "nativeName": "Melanie Eisenhower",
+            "descZhhans": "研究者",
+            "gender": "female",
+            "nameZhhans": "梅拉妮·艾森豪威尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Melanie Eisenhower",
+            "oid": "Q104739832",
+            "source": "https://www.wikidata.org/wiki/Q104739832",
+            "protectedLevel": 99,
+            "uid": "0d5fca6bfbe845329c29a1bccb08e259",
+            "nameRu": "Мелани Эйзенхауэр",
+            "descEn": "researcher",
+            "descFr": "chercheur",
+            "nationality": "United States of America",
+            "descZh": "研究者",
+            "modified": "2025-11-16T08:58:49.229Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1980-00-00T00:00:00Z",
+            "descZhhans": "美国总统理查德·尼克松的孙子和美国总统德怀特·艾森豪威尔的曾孙",
+            "gender": "male",
+            "nameZhhans": "亚历克斯·艾森豪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alex Eisenhower",
+            "source": "https://www.wikidata.org/wiki/Q105108420",
+            "oid": "Q105108420",
+            "protectedLevel": 99,
+            "uid": "7b148dc350e74e6ba163427686b4085b",
+            "descEn": "grandson of U.S. president Richard Nixon and great-grandson of U.S. president Dwight Eisenhower",
+            "modified": "2025-11-16T10:27:44.782Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1978-08-15T00:00:00Z",
+            "nativeName": "Jennie Elizabeth Eisenhower",
+            "descZhhans": "美国女演员",
+            "nameAr": "جيني أيزنهاور",
+            "gender": "female",
+            "nameZhhans": "珍妮·伊丽莎白·艾森豪威尔",
+            "nameFr": "Jennie Elizabeth Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jennie Elizabeth Eisenhower",
+            "oid": "Q6177971",
+            "source": "https://www.wikidata.org/wiki/Q6177971",
+            "descAr": "ممثلة أفلام أمريكية",
+            "protectedLevel": 99,
+            "nameKo": "제니 아이젠하워",
+            "uid": "62f004f9136c41c1a72d3c46956b173c",
+            "nameRu": "Дженни Эйзенхауэр",
+            "descEn": "American actress",
+            "nationality": "United States of America",
+            "descFr": "actrice américaine",
+            "modified": "2025-11-16T10:27:45.639Z",
+            "relationCount": 2,
+            "nameJa": "ジェニー・アイゼンハウアー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1948-03-31T00:00:00Z",
+            "nativeName": "David Eisenhower",
+            "descJa": "アメリカ合衆国の作家",
+            "descZhhans": "美国作家（出生于1948年）",
+            "gender": "male",
+            "nameFr": "David Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "كاتب أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q3368157",
+            "oid": "Q3368157",
+            "uid": "8c80411602814827b4a51258265b3075",
+            "nameRu": "Дэвид Эйзенхауэр",
+            "descFr": "écrivain américain",
+            "modified": "2025-11-19T06:54:52.656Z",
+            "nameJa": "デヴィッド・アイゼンハワー",
+            "image": "https://blog.pptrace.com/blogs/images/20251119/1763535291814_9669.jpg",
+            "nameAr": "ديفيد أيزنهاور",
+            "nameZh": "大卫·艾森豪威尔",
+            "nameZhhans": "大卫·艾森豪威尔",
+            "nameEn": "David Eisenhower",
+            "protectedLevel": 99,
+            "nameKo": "데이비드 아이젠하워",
+            "descEn": "American writer (born 1948)",
+            "nationality": "United States of America",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1852-10-15T00:00:00Z",
+            "descZhhans": "美国总统理查德·尼克松的祖母",
+            "gender": "female",
+            "nameZhhans": "莎拉·安·沃茨沃斯·尼克森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Ann Wadsworth Nixon",
+            "oid": "Q61774727",
+            "source": "https://www.wikidata.org/wiki/Q61774727",
+            "protectedLevel": 99,
+            "uid": "ed2548665bf5432899e3648628d80956",
+            "descEn": "Paternal granmother of US President Richard Nixon",
+            "modified": "2025-11-16T10:29:42.697Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1847-10-09T00:00:00Z",
+            "descZhhans": "（1847-1914）",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·布拉迪·尼克松",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Brady Nixon",
+            "oid": "Q75763398",
+            "source": "https://www.wikidata.org/wiki/Q75763398",
+            "protectedLevel": 99,
+            "uid": "d0c2c83093c84791bf35cecddb67adb7",
+            "descEn": "(1847-1914)",
+            "modified": "2025-11-16T10:29:43.470Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "nativeName": "Andrea Catsimatidis",
+            "descZhhans": "美国政治人物",
+            "gender": "female",
+            "nameZhhans": "安德烈娅·卡齐马蒂迪斯",
+            "nameFr": "Andrea Catsimatidis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrea Catsimatidis",
+            "descAr": "سياسية أمريكية",
+            "oid": "Q22639329",
+            "source": "https://www.wikidata.org/wiki/Q22639329",
+            "protectedLevel": 99,
+            "uid": "baa3bc80306442118b743afb2a97d021",
+            "descEn": "American politician",
+            "descFr": "femme politique américaine",
+            "nationality": "United States of America",
+            "descZh": "美國政治人物",
+            "modified": "2025-11-16T09:04:45.014Z",
+            "relationCount": 3,
+            "nameJa": "アンドレア・カチマティディス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "美国律师爱德华·F·考克的母亲，通过婚姻关系与著名的政治及总统家族相连。",
+            "gender": "female",
+            "nameZhhans": "安妮·C·D·芬奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne C. D. Finch",
+            "source": "https://www.wikidata.org/wiki/Q116480360",
+            "oid": "Q116480360",
+            "protectedLevel": 99,
+            "uid": "a88b44f542c7483ba100207773555555",
+            "descEn": "Mother of American lawyer Edward F. Cox, connected to notable political and presidential family through marriage.",
+            "modified": "2025-11-27T11:17:32.833Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "一位退休的军官，以及一个在政治和法律界有联系的杰出美国家族的族长。",
+            "gender": "male",
+            "nameZhhans": "霍华德·艾略特·考克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Colonel Howard Elliott Cox",
+            "source": "https://www.wikidata.org/wiki/Q116480359",
+            "oid": "Q116480359",
+            "protectedLevel": 99,
+            "uid": "745834567391403a8808c8b1897250de",
+            "descEn": "A retired military officer and patriarch of a prominent American family with ties to political and legal spheres.",
+            "modified": "2025-11-27T11:17:33.601Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1824-04-30T00:00:00Z",
+            "descZhhans": "（1824-1890）",
+            "gender": "female",
+            "nameZhhans": "简·M·亨得利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane M. Hemingway",
+            "oid": "Q75763313",
+            "source": "https://www.wikidata.org/wiki/Q75763313",
+            "protectedLevel": 99,
+            "uid": "36b9d1da2981455ea2d9b9a7659b0d9d",
+            "descEn": "(1824-1890)",
+            "modified": "2025-11-16T10:29:44.215Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1821-09-28T00:00:00Z",
+            "descZhhans": "1821年至1908年",
+            "gender": "male",
+            "nameZhhans": "奥利弗·博格",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Oliver Burdg",
+            "source": "https://www.wikidata.org/wiki/Q75763281",
+            "oid": "Q75763281",
+            "protectedLevel": 99,
+            "uid": "2d25ac4ab2594bfe843b7daf56d37c76",
+            "descEn": "(1821-1908)",
+            "modified": "2025-11-16T10:29:45.103Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1946-01-01T00:00:00Z",
+            "nativeName": "Donald A. Nixon",
+            "descZhhans": "美国商人",
+            "nameAr": "دونالد أ. نيكسون",
+            "gender": "male",
+            "nameZhhans": "唐纳德·A·尼克松",
+            "nameFr": "Donald A. Nixon",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Donald A. Nixon",
+            "oid": "Q5293932",
+            "descAr": "رائد أعمال أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q5293932",
+            "protectedLevel": 99,
+            "nameKo": "도널드 A. 닉슨",
+            "uid": "5c80c9fc069748ea8c7f3964fd157daf",
+            "descEn": "American businessman",
+            "nationality": "United States of America",
+            "descFr": "militaire américain",
+            "modified": "2025-11-16T10:29:46.023Z",
+            "relationCount": 1,
+            "descKo": "미국 기업인",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1827-04-28T00:00:00Z",
+            "descZhhans": "（1827-1923）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·普莱斯·格里菲斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Price Griffith",
+            "oid": "Q75763412",
+            "source": "https://www.wikidata.org/wiki/Q75763412",
+            "protectedLevel": 99,
+            "uid": "1b727a86f40a4eaea186ec38041f6f61",
+            "descEn": "(1827-1923)",
+            "modified": "2025-11-16T10:29:46.857Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1820-12-31T00:00:00Z",
+            "descZhhans": "（1820-1893）",
+            "gender": "male",
+            "nameZhhans": "约书亚·维克斯·米尔豪斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joshua Vickers Milhous",
+            "oid": "Q75763409",
+            "source": "https://www.wikidata.org/wiki/Q75763409",
+            "protectedLevel": 99,
+            "uid": "fa223b59d54347c3ae3d6f9b57a6c22c",
+            "descEn": "(1820-1893)",
+            "modified": "2025-11-16T10:29:47.660Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1850-08-21T00:00:00Z",
+            "descZhhans": "(1850-1877)",
+            "gender": "female",
+            "nameZhhans": "莎拉·艾米莉·阿姆斯特朗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Emily Armstrong",
+            "oid": "Q75763383",
+            "source": "https://www.wikidata.org/wiki/Q75763383",
+            "protectedLevel": 99,
+            "uid": "473e330e2e634c1caf0fd65f814fa602",
+            "descEn": "(1850-1877)",
+            "modified": "2025-11-16T10:29:48.588Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1832-12-24T00:00:00Z",
+            "descZhhans": "美国总统理查德·尼克松的曾祖母",
+            "gender": "female",
+            "nameZhhans": "玛丽·路易丝·摩尔·沃兹沃斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Louise Moore Wadsworth",
+            "oid": "Q61784617",
+            "source": "https://www.wikidata.org/wiki/Q61784617",
+            "protectedLevel": 99,
+            "uid": "253ef31ef67941fdaf6418f3ead59003",
+            "descEn": "Great-grandmother of US President Richard Nixon",
+            "modified": "2025-11-16T10:29:49.511Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1826-02-10T00:00:00Z",
+            "descZhhans": "1826年-1879年",
+            "gender": "male",
+            "nameZhhans": "托马斯·威利·沃兹沃斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Wiley Wadsworth",
+            "oid": "Q75763406",
+            "source": "https://www.wikidata.org/wiki/Q75763406",
+            "protectedLevel": 99,
+            "uid": "2012ba90f5b646499dc182a207506baf",
+            "descEn": "(1826-1879)",
+            "modified": "2025-11-16T10:29:50.314Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1826-01-01T00:00:00Z",
+            "descZhhans": "1826年至1865年",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·安·特里默",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Ann Trimmer",
+            "oid": "Q75763403",
+            "source": "https://www.wikidata.org/wiki/Q75763403",
+            "protectedLevel": 99,
+            "uid": "84c0b96535c440e38e0f96ddb257fd25",
+            "descEn": "(1826-1865)",
+            "modified": "2025-11-16T10:29:51.242Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1821-01-01T00:00:00Z",
+            "descZhhans": "1821年至1863年",
+            "gender": "male",
+            "nameZhhans": "乔治·尼克森三世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Nixon III",
+            "source": "https://www.wikidata.org/wiki/Q75763400",
+            "oid": "Q75763400",
+            "protectedLevel": 99,
+            "uid": "838d714b10484a56ba04385782233416",
+            "descEn": "(1821-1863)",
+            "modified": "2025-11-16T10:29:52.109Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1922-08-03T00:00:00Z",
+            "nativeName": "John Eisenhower",
+            "descJa": "アメリカ合衆国の陸軍軍人、軍事史家",
+            "descZhhans": "美国陆军将军，军事历史学家，外交官",
+            "gender": "male",
+            "nameFr": "John Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q538633",
+            "oid": "Q538633",
+            "uid": "749713a75d3d42ecad664149f5a710e6",
+            "nameRu": "Джон Эйзенхауэр",
+            "modified": "2025-11-17T06:44:22.955Z",
+            "descRu": "американский офицер, сын президента Эйзенхауэра",
+            "nameJa": "ジョン・アイゼンハワー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/749713a75d3d42ecad664149f5a710e6.webp",
+            "nameAr": "جون ايزنهاور",
+            "nameZh": "約翰·艾森豪威爾",
+            "nameZhhans": "约翰·艾森豪威尔",
+            "nameEn": "John Eisenhower",
+            "protectedLevel": 99,
+            "nameKo": "존 아이젠하워",
+            "descEn": "United States Army general, military historian, diplomat",
+            "nationality": "United States of America",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1781-01-01T00:00:00Z",
+            "descZhhans": "1781-1841",
+            "gender": "male",
+            "nameZhhans": "安东尼·特里默",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anthony Trimmer",
+            "source": "https://www.wikidata.org/wiki/Q75763452",
+            "oid": "Q75763452",
+            "protectedLevel": 99,
+            "uid": "a7f487aa829f46419bd0e580df149e58",
+            "descEn": "(1781-1841)",
+            "modified": "2025-11-16T10:29:52.985Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1804-01-01T00:00:00Z",
+            "descZhhans": "1804-1876",
+            "nameAr": "مارغريت هنت",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·亨特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Hunt",
+            "oid": "Q75763459",
+            "source": "https://www.wikidata.org/wiki/Q75763459",
+            "protectedLevel": 99,
+            "uid": "cfba25ef9f03411e8426b216b40b05e5",
+            "descEn": "(1804-1876)",
+            "modified": "2025-11-16T10:29:53.762Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1784-01-01T00:00:00Z",
+            "descZhhans": "出生于1784年",
+            "gender": "male",
+            "nameZhhans": "乔治·尼克森二世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Nixon II",
+            "source": "https://www.wikidata.org/wiki/Q75763441",
+            "oid": "Q75763441",
+            "protectedLevel": 99,
+            "uid": "60c1cd2371f843a1b20ae18d3b0bfbe4",
+            "descEn": "(born 1784)",
+            "modified": "2025-11-16T10:29:54.510Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1790-00-00T00:00:00Z",
+            "descZhhans": "贵族身份编号=321689",
+            "gender": "female",
+            "nameZhhans": "汉娜·威尔逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Wilson",
+            "source": "https://www.wikidata.org/wiki/Q75763445",
+            "oid": "Q75763445",
+            "protectedLevel": 99,
+            "uid": "5d24bf4685f540a7aef51c5c06f3d102",
+            "descEn": "Peerage person ID=321689",
+            "modified": "2025-11-16T10:29:55.310Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1801-07-23T00:00:00Z",
+            "descZhhans": "1801-1893",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·海明威",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Hemingway",
+            "source": "https://www.wikidata.org/wiki/Q75763317",
+            "oid": "Q75763317",
+            "protectedLevel": 99,
+            "uid": "e638bba3316b4c6eb267ffdd70a63808",
+            "descEn": "(1801-1893)",
+            "modified": "2025-11-16T10:29:56.163Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1804-09-07T00:00:00Z",
+            "descZhhans": "1804-1865",
+            "gender": "female",
+            "nameZhhans": "霍普·马尔姆斯伯里",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763321",
+            "nameEn": "Hope Malmsbury",
+            "source": "https://www.wikidata.org/wiki/Q75763321",
+            "protectedLevel": 99,
+            "uid": "53435fd0ce0443138a001183441a9106",
+            "descEn": "(1804-1865)",
+            "modified": "2025-11-16T10:29:57.082Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1786-08-11T00:00:00Z",
+            "descZhhans": "（出生于1786年）",
+            "gender": "female",
+            "nameZhhans": "米丽亚姆·马修斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Miriam Matthews",
+            "oid": "Q75763310",
+            "source": "https://www.wikidata.org/wiki/Q75763310",
+            "protectedLevel": 99,
+            "uid": "daef3b0140514f8eae96618dd1081b20",
+            "descEn": "(born 1786)",
+            "modified": "2025-11-16T10:29:57.932Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1783-01-28T00:00:00Z",
+            "descZhhans": "1783-1862",
+            "gender": "male",
+            "nameZhhans": "雅各布·伯奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jacob Burdg",
+            "source": "https://www.wikidata.org/wiki/Q75763278",
+            "oid": "Q75763278",
+            "protectedLevel": 99,
+            "uid": "25b5da54a0504f5ea2d3f9e831492296",
+            "descEn": "(1783-1862)",
+            "modified": "2025-11-16T10:29:58.721Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1801-01-01T00:00:00Z",
+            "descZhhans": "1801-1873",
+            "gender": "female",
+            "nameZhhans": "伊迪丝·普莱斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763487",
+            "nameEn": "Edith Price",
+            "source": "https://www.wikidata.org/wiki/Q75763487",
+            "protectedLevel": 99,
+            "uid": "d0ea0806567d424eaab01b36c0285502",
+            "descEn": "(1801-1873)",
+            "modified": "2025-11-16T10:29:59.556Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1798-00-00T00:00:00Z",
+            "descZhhans": "（死于1871年）",
+            "gender": "male",
+            "nameZhhans": "阿莫斯·格里菲思",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Amos Griffith",
+            "source": "https://www.wikidata.org/wiki/Q75763483",
+            "oid": "Q75763483",
+            "protectedLevel": 99,
+            "uid": "8dfa325512c948a3b69950dcde9cc704",
+            "descEn": "(died 1871)",
+            "modified": "2025-11-16T10:30:00.457Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "富兰克林和乔舒亚·维克斯·米豪斯的后裔，理查德·尼克松总统的曾曾祖父。",
+            "gender": "male",
+            "nameZhhans": "杰西·格里菲斯·米尔豪斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jesse Griffith Milhous",
+            "source": "https://www.wikidata.org/wiki/Q105554301",
+            "oid": "Q105554301",
+            "protectedLevel": 99,
+            "uid": "aa03b88d721a46629ef4d04d31c62b90",
+            "descEn": "Descendant of Franklin and Joshua Vickers Milhous, and great-grandparent of President Richard Nixon.",
+            "modified": "2025-11-27T11:17:34.407Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1786-01-01T00:00:00Z",
+            "descZhhans": "（1786-1873）",
+            "gender": "female",
+            "nameZhhans": "玛莎·维克斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763481",
+            "nameEn": "Martha Vickers",
+            "source": "https://www.wikidata.org/wiki/Q75763481",
+            "protectedLevel": 99,
+            "uid": "ea46a49f4e6148ca8a15363a7f11f198",
+            "descEn": "(1786-1873)",
+            "modified": "2025-11-16T10:30:01.328Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1783-01-01T00:00:00Z",
+            "descZhhans": "1783年至1874年",
+            "gender": "male",
+            "nameZhhans": "威廉·米尔豪斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Milhous",
+            "source": "https://www.wikidata.org/wiki/Q75763476",
+            "oid": "Q75763476",
+            "protectedLevel": 99,
+            "uid": "d576310a1bba48f69caa91e88c257cf8",
+            "descEn": "(1783-1874)",
+            "modified": "2025-11-16T10:30:02.142Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1949-05-30T00:00:00Z",
+            "nativeName": "Anne Eisenhower",
+            "descZhhans": "室内设计师",
+            "nameAr": "آن أيزنهاور",
+            "gender": "female",
+            "nameZhhans": "安妮·艾森豪尔",
+            "nameFr": "Anne Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Eisenhower",
+            "oid": "Q27999332",
+            "source": "https://www.wikidata.org/wiki/Q27999332",
+            "protectedLevel": 99,
+            "uid": "59123112ca3a4cf58311118bd4b01384",
+            "descEn": "interior designer",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:27:35.976Z",
+            "relationCount": 1,
+            "nameJa": "アン・アイゼンハワー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1955-12-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/dcd15abda6b64780997c62d4d10ad216.webp",
+            "nativeName": "Mary Jean Eisenhower",
+            "descZhhans": "美国人道主义者",
+            "gender": "female",
+            "nameZhhans": "玛丽·简·艾森豪",
+            "nameFr": "Mary Jean Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Jean Eisenhower",
+            "oid": "Q6779910",
+            "source": "https://www.wikidata.org/wiki/Q6779910",
+            "protectedLevel": 99,
+            "uid": "dcd15abda6b64780997c62d4d10ad216",
+            "descEn": "American humanitarian",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:44:28.175Z",
+            "relationCount": 2,
+            "nameJa": "マリー・ジーン・アイゼンハワー"
+        },
+        {
+            "birthday": "+1951-12-31T00:00:00Z",
+            "nativeName": "Susan Eisenhower",
+            "descJa": "アメリカ合衆国の作家",
+            "descZhhans": "美国作家",
+            "gender": "female",
+            "nameFr": "Susan Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "كاتبة أمريكية",
+            "oid": "Q7647789",
+            "source": "https://www.wikidata.org/wiki/Q7647789",
+            "uid": "a48b4ae5ef324258aff7c64390920f95",
+            "nameRu": "Сьюзан Эйзенхауэр",
+            "descFr": "écrivaine américaine",
+            "modified": "2025-11-17T06:44:29.944Z",
+            "nameJa": "スーザン・アイゼンハワー",
+            "descRu": "американский консультант, эксперт по международной безопасности , космической политике , энергетике и российско-американским отношениям; внучка президента США Дуайта Эйзенхауэра",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a48b4ae5ef324258aff7c64390920f95.webp",
+            "nameZhhans": "苏珊·艾森豪尔",
+            "nameEn": "Susan Eisenhower",
+            "protectedLevel": 99,
+            "descEn": "American writer",
+            "nationality": "United States of America",
+            "descZh": "美國作家",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1890-10-14T00:00:00Z",
+            "nativeName": "Dwight D. Eisenhower",
+            "descJa": "アメリカ合衆国の第34代大統領",
+            "descZhhans": "美国将领、政治家，美国第34任总统",
+            "gender": "male",
+            "nameFr": "Dwight David Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q9916",
+            "oid": "Q9916",
+            "descAr": "رئيس الولايات المتحدة الأمريكية الأسبق",
+            "uid": "1ed0620740304c29b37416319348e9a4",
+            "nameRu": "Дуайт Дэвид Эйзенхауэр",
+            "descFr": "général américain, président des États-Unis de 1953 à 1961",
+            "modified": "2025-11-17T06:44:22.061Z",
+            "descRu": "американский государственный и военный деятель, 34-й президент США (1953-1961)",
+            "nameJa": "ドワイト・D・アイゼンハワー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1ed0620740304c29b37416319348e9a4.webp",
+            "nameAr": "دوايت أيزنهاور",
+            "nameZh": "德怀特·艾森豪威尔",
+            "nameZhhans": "德怀特·艾森豪威尔",
+            "nameEn": "Dwight D. Eisenhower",
+            "protectedLevel": 99,
+            "nameKo": "드와이트 D. 아이젠하워",
+            "descEn": "president of the United States from 1953 to 1961",
+            "nationality": "United States of America",
+            "descZh": "美国将领、政治家，美国第34任总统",
+            "relationCount": 5,
+            "descKo": "미국의 장군, 제34대 미국 대통령 (1890–1969)"
+        },
+        {
+            "birthday": "+1896-11-14T00:00:00Z",
+            "nativeName": "Mamie Eisenhower",
+            "descJa": "アメリカ合衆国のファーストレディ",
+            "descZhhans": "1953年至1961年的美国第一夫人",
+            "gender": "female",
+            "nameFr": "Mamie Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q233686",
+            "source": "https://www.wikidata.org/wiki/Q233686",
+            "descAr": "زوجة الرئيس دوايت أيزنهاور",
+            "uid": "a11792165b9642c69e3d6e6931df2406",
+            "nameRu": "Мейми Эйзенхауэр",
+            "modified": "2025-11-17T06:44:25.555Z",
+            "descRu": "жена президента США Дуайта Эйзенхауэра",
+            "nameJa": "マミー・アイゼンハワー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a11792165b9642c69e3d6e6931df2406.webp",
+            "nameAr": "مامي ايزنهاور",
+            "nameZh": "玛米·艾森豪威尔",
+            "nameZhhans": "玛米·艾森豪威尔",
+            "nameEn": "Mamie Eisenhower",
+            "protectedLevel": 99,
+            "nameKo": "메이미 아이젠하워",
+            "descEn": "First Lady of the United States from 1953 to 1961",
+            "nationality": "United States of America",
+            "relationCount": 5,
+            "descKo": "미국 제34대 영부인 (1896–1979)"
+        },
+        {
+            "birthday": "+1926-06-15T00:00:00Z",
+            "descZhhans": "出生于1926年",
+            "gender": "female",
+            "nameZhhans": "芭芭拉·简·汤普森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Barbara Jean Thompson",
+            "oid": "Q75766105",
+            "source": "https://www.wikidata.org/wiki/Q75766105",
+            "protectedLevel": 99,
+            "uid": "7242acfc7894463e834cf22f6bd845f8",
+            "descEn": "(born 1926)",
+            "modified": "2025-11-16T10:27:38.436Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1948-09-07T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/be1c0de559b64ca1862737d7aa44ba1f.webp",
+            "nativeName": "John Catsimatidis",
+            "descJa": "アメリカ合衆国の実業家",
+            "descZhhans": "美国商人",
+            "gender": "male",
+            "nameZhhans": "约翰·卡齐马蒂迪斯",
+            "nameFr": "John Catsimatidis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Catsimatidis",
+            "descAr": "سياسي أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q6225531",
+            "oid": "Q6225531",
+            "protectedLevel": 99,
+            "uid": "be1c0de559b64ca1862737d7aa44ba1f",
+            "nameRu": "Джон Кациматидис",
+            "descEn": "American businessman",
+            "nationality": "United States of America",
+            "descFr": "entrepreneur et homme politique new-yorkais",
+            "modified": "2025-11-17T06:45:31.563Z",
+            "relationCount": 3,
+            "nameJa": "ジョン・カチマティディス"
+        },
+        {
+            "nativeName": "Margo Vonderstaar Catsimatidis",
+            "descZhhans": "一位著名美国政治家的母亲，以及与美国总统历史有关的知名家族的家长。",
+            "gender": "female",
+            "nameZhhans": "玛格露·范德斯塔尔·卡茨马蒂迪斯",
+            "nameFr": "Margo Vonderstaar Catsimatidis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margo Vonderstaar Catsimatidis",
+            "oid": "Q22639334",
+            "source": "https://www.wikidata.org/wiki/Q22639334",
+            "protectedLevel": 99,
+            "uid": "9b29e3fc869b4715a7bef0cd3d4d4d1e",
+            "descEn": "Mother of a prominent American politician and matriarch of a notable family with connections to U.S. presidential history.",
+            "nationality": "United States of America",
+            "modified": "2025-11-27T11:16:12.153Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1807-03-16T00:00:00Z",
+            "descZhhans": "（1807-1886）",
+            "gender": "female",
+            "nameZhhans": "简·布朗",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763472",
+            "nameEn": "Jane Brown",
+            "source": "https://www.wikidata.org/wiki/Q75763472",
+            "protectedLevel": 99,
+            "uid": "e5fefbd0e82a4c1e9e0ed20011c8abf7",
+            "descEn": "(1807-1886)",
+            "modified": "2025-11-16T10:30:03.993Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1794-10-21T00:00:00Z",
+            "descZhhans": "(1794-1860)",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·狄金森·摩尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Dickinson Moore",
+            "oid": "Q75763468",
+            "source": "https://www.wikidata.org/wiki/Q75763468",
+            "protectedLevel": 99,
+            "uid": "745b0b7a721e4346a3b2167fc8d95ef7",
+            "descEn": "(1794-1860)",
+            "modified": "2025-11-16T10:30:04.812Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1785-11-05T00:00:00Z",
+            "descZhhans": "1785-1867",
+            "gender": "male",
+            "nameZhhans": "罗伯特·沃兹沃斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Wadsworth",
+            "source": "https://www.wikidata.org/wiki/Q75763462",
+            "oid": "Q75763462",
+            "protectedLevel": 99,
+            "uid": "f82bd3987fad45278ef7cf0d8d3101fb",
+            "descEn": "(1785-1867)",
+            "modified": "2025-11-16T10:30:05.681Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1794-08-27T00:00:00Z",
+            "descZhhans": "1794-1831",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·莱特莱",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Lytle",
+            "oid": "Q75763464",
+            "source": "https://www.wikidata.org/wiki/Q75763464",
+            "protectedLevel": 99,
+            "uid": "508258158e324dda886de4a7ed22985f",
+            "descEn": "(1794-1831)",
+            "modified": "2025-11-16T10:30:06.455Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "nativeName": "John A. Catsimatidis, Jr.",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2eb3ea5c110f492995032e1ce4c2a56f.webp",
+            "descZhhans": "美国商人",
+            "gender": "male",
+            "nameZhhans": "约翰·A·卡茨马提迪斯 Jr.",
+            "nameFr": "John A. Catsimatidis, Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John A. Catsimatidis, Jr.",
+            "oid": "Q22639333",
+            "descAr": "رائد أعمال أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q22639333",
+            "protectedLevel": 99,
+            "uid": "2eb3ea5c110f492995032e1ce4c2a56f",
+            "descEn": "American businessperson",
+            "descFr": "homme d'affaires américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:49:00.872Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1755-03-00T00:00:00Z",
+            "descZhhans": "(1755-1844)",
+            "gender": "male",
+            "nameZhhans": "威廉·马修斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Matthews",
+            "source": "https://www.wikidata.org/wiki/Q75763341",
+            "oid": "Q75763341",
+            "protectedLevel": 99,
+            "uid": "88e8f53d3c8347aca57e034feb02830a",
+            "descEn": "(1755-1844)",
+            "modified": "2025-11-16T10:30:07.320Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1754-02-01T00:00:00Z",
+            "descZhhans": "1754年至1792年",
+            "nameAr": "آن غريفيث",
+            "gender": "female",
+            "nameZhhans": "安 Griffith",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ann Griffith",
+            "oid": "Q75763342",
+            "source": "https://www.wikidata.org/wiki/Q75763342",
+            "protectedLevel": 99,
+            "uid": "66d9e58c771047b699290bd2f20771f1",
+            "descEn": "(1754-1792)",
+            "modified": "2025-11-16T10:30:08.141Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1751-05-09T00:00:00Z",
+            "descZhhans": "1751-1836",
+            "gender": "female",
+            "nameZhhans": "朱迪思·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763275",
+            "nameEn": "Judith Smith",
+            "source": "https://www.wikidata.org/wiki/Q75763275",
+            "protectedLevel": 99,
+            "uid": "b9096a3e2c2b4a438b236c082bb37238",
+            "descEn": "(1751-1836)",
+            "modified": "2025-11-16T10:30:08.913Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1743-04-05T00:00:00Z",
+            "descZhhans": "出生于1743年",
+            "gender": "male",
+            "nameZhhans": "雅各布·伯奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jacob Burdg",
+            "source": "https://www.wikidata.org/wiki/Q75763302",
+            "oid": "Q75763302",
+            "protectedLevel": 99,
+            "uid": "8227f866fd1f4ef6928b1b127de39508",
+            "descEn": "(born 1743)",
+            "modified": "2025-11-16T10:30:09.676Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "（1825年去世）",
+            "gender": "male",
+            "nameZhhans": "保罗·特里默",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Paul Trimmer",
+            "source": "https://www.wikidata.org/wiki/Q75763504",
+            "oid": "Q75763504",
+            "protectedLevel": 99,
+            "uid": "ef5608dbbd474aa38f5ab9236508b23b",
+            "descEn": "(died 1825)",
+            "modified": "2025-11-16T10:38:32.258Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1760-00-00T00:00:00Z",
+            "descZhhans": "贵族编号=321707",
+            "gender": "female",
+            "nameZhhans": "简·麦克埃尔韦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane McElwain",
+            "source": "https://www.wikidata.org/wiki/Q75763506",
+            "oid": "Q75763506",
+            "protectedLevel": 99,
+            "uid": "8f7e5116430b47579687f0aa1d456b0d",
+            "descEn": "Peerage person ID=321707",
+            "modified": "2025-11-16T10:30:10.590Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=321692",
+            "gender": "female",
+            "nameZhhans": "简·曼宁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Manning",
+            "source": "https://www.wikidata.org/wiki/Q75763456",
+            "oid": "Q75763456",
+            "protectedLevel": 99,
+            "uid": "8a66fe6c57fe44a3a83850a3bcb76ed2",
+            "descEn": "Peerage person ID=321692",
+            "modified": "2025-11-16T10:38:33.251Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1784-00-00T00:00:00Z",
+            "descZhhans": "贵族人士编号=321709",
+            "gender": "female",
+            "nameZhhans": "玛格丽特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret (?)",
+            "source": "https://www.wikidata.org/wiki/Q75763513",
+            "oid": "Q75763513",
+            "protectedLevel": 99,
+            "uid": "bf49fb0082e441c0b203402d6153f607",
+            "descEn": "Peerage person ID=321709",
+            "modified": "2025-11-16T10:30:11.401Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族编号=321708",
+            "nameAr": "ويليام هنت",
+            "gender": "male",
+            "nameZhhans": "威廉·亨特",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763509",
+            "nameEn": "William Hunt",
+            "source": "https://www.wikidata.org/wiki/Q75763509",
+            "protectedLevel": 99,
+            "uid": "0a55cb39e6b043dd96e6b213e0e4b41e",
+            "descEn": "Peerage person ID=321708",
+            "modified": "2025-11-28T20:17:44.602Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1751-01-01T00:00:00Z",
+            "descZhhans": "1751-1842",
+            "gender": "male",
+            "nameZhhans": "乔治·尼克森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Nixon",
+            "source": "https://www.wikidata.org/wiki/Q75763490",
+            "oid": "Q75763490",
+            "protectedLevel": 99,
+            "uid": "7ff481535b684f08be7606186972e5b2",
+            "descEn": "(1751-1842)",
+            "modified": "2025-11-16T10:30:12.336Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族人士编号=321703",
+            "gender": "female",
+            "nameZhhans": "莎拉·希兹",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Seeds",
+            "source": "https://www.wikidata.org/wiki/Q75763493",
+            "oid": "Q75763493",
+            "protectedLevel": 99,
+            "uid": "6b32c49e244948118c418ab810544c86",
+            "descEn": "Peerage person ID=321703",
+            "modified": "2025-11-16T10:38:34.109Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=321690",
+            "gender": "female",
+            "nameZhhans": "克里斯汀·彭斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Christine Pence",
+            "source": "https://www.wikidata.org/wiki/Q75763447",
+            "oid": "Q75763447",
+            "protectedLevel": 99,
+            "uid": "87187a60b08c4722bf2e694c5c41b62e",
+            "descEn": "Peerage person ID=321690",
+            "modified": "2025-11-16T10:38:35.019Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1764-01-01T00:00:00Z",
+            "descZhhans": "1764年至1819年",
+            "gender": "female",
+            "nameZhhans": "埃莉诺·斯科索恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eleanor Scothorn",
+            "oid": "Q75763500",
+            "source": "https://www.wikidata.org/wiki/Q75763500",
+            "protectedLevel": 99,
+            "uid": "d6744a2616294442a1f07dff815e0eee",
+            "descEn": "(1764-1819)",
+            "modified": "2025-11-16T10:30:14.068Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "拥有显赫血统的美国军事和政治名门后裔。",
+            "gender": "male",
+            "nameZhhans": "梅瑞尔·艾森豪威尔·阿特沃特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Merrill Eisenhower Atwater",
+            "source": "https://www.wikidata.org/wiki/Q111759941",
+            "oid": "Q111759941",
+            "protectedLevel": 99,
+            "uid": "6c490fb1b66147d7b8ec01888357e665",
+            "descEn": "Descendant of U.S. military and political prominent families with a distinguished lineage.",
+            "modified": "2025-11-27T11:17:30.312Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "占星师",
+            "gender": "female",
+            "nameZhhans": "劳拉·玛格达琳·艾森豪尔",
+            "nameFr": "Laura Magdelene Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Laura Magdelene Eisenhower",
+            "oid": "Q99430259",
+            "source": "https://www.wikidata.org/wiki/Q99430259",
+            "protectedLevel": 99,
+            "uid": "66dfb4a4ca334f7a831a7ac0fa67bc95",
+            "descEn": "astrologist",
+            "modified": "2025-11-16T10:38:26.644Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1932-12-26T00:00:00Z",
+            "nativeName": "Роальд Зиннур улы Сәгъдиев",
+            "descJa": "ソヴィエト出身の物理学者",
+            "descZhhans": "俄罗斯物理学家（生于1932年）",
+            "gender": "male",
+            "nameFr": "Roald Sagdeev",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q2038350",
+            "source": "https://www.wikidata.org/wiki/Q2038350",
+            "uid": "214c85304fd34b1f82b9229f0b6a3246",
+            "nameRu": "Роальд Зиннурович Сагдеев",
+            "descFr": "physicien russe",
+            "modified": "2025-11-17T06:44:31.675Z",
+            "nameJa": "ロアルド・サグディーブ",
+            "descRu": "советский и американский физик",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/214c85304fd34b1f82b9229f0b6a3246.webp",
+            "nameZh": "罗奥特·萨格捷耶夫",
+            "nameZhhans": "罗奥特·萨格捷耶夫",
+            "nameEn": "Roald Sagdeev",
+            "protectedLevel": 99,
+            "descEn": "Russian physicist (born 1932)",
+            "nationality": "Soviet Union",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1863-09-23T00:00:00Z",
+            "descZhhans": "(1863-1942)",
+            "gender": "male",
+            "nameZhhans": "大卫·雅各布·艾森豪威尔",
+            "nameFr": "David Jacob Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Jacob Eisenhower",
+            "oid": "Q20760306",
+            "source": "https://www.wikidata.org/wiki/Q20760306",
+            "protectedLevel": 99,
+            "uid": "35438dac4ef341e0ad85ba2eaebca196",
+            "nameRu": "Дэвид Джейкоб Эйзенхауэр",
+            "descEn": "(1863-1942)",
+            "modified": "2025-11-16T10:27:24.212Z",
+            "relationCount": 10,
+            "nameJa": "デイヴィッド・ジェイコブ・アイゼンハワー",
+            "descRu": "отец Дуайта Эйзенхауэра",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1917-09-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9c4fc31afa424e6490ee7d0c57f43c48.webp",
+            "nativeName": "Doud Eisenhower",
+            "descJa": "ドワイト・D・アイゼンハワーの長男",
+            "nameAr": "دود أيزنهاور",
+            "descZhhans": "德怀特·D·艾森豪威尔的家庭成员名单",
+            "gender": "male",
+            "nameZhhans": "杜德·艾森豪威尔",
+            "nameFr": "Doud Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Doud Eisenhower",
+            "source": "https://www.wikidata.org/wiki/Q5300213",
+            "oid": "Q5300213",
+            "protectedLevel": 99,
+            "nameKo": "아이젠하워가",
+            "uid": "9c4fc31afa424e6490ee7d0c57f43c48",
+            "nameRu": "Дэуд Эйзенхауэр",
+            "descEn": "list of members of the family of Dwight D. Eisenhower",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:44:23.855Z",
+            "relationCount": 2,
+            "descRu": "первый сын Дуайта Эйзенхауэра",
+            "nameJa": "ダウド・D・アイゼンハワー"
+        },
+        {
+            "birthday": "+1862-05-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d69fc2ecf2b94ab1a42182c53b795ca9.webp",
+            "nativeName": "Ida Stover Eisenhower",
+            "descZhhans": "美国和平主义者",
+            "gender": "female",
+            "nameZhhans": "艾达·斯托弗·艾森豪威尔",
+            "nameFr": "Ida Stover Eisenhower",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ida Stover Eisenhower",
+            "oid": "Q15997423",
+            "source": "https://www.wikidata.org/wiki/Q15997423",
+            "protectedLevel": 99,
+            "uid": "d69fc2ecf2b94ab1a42182c53b795ca9",
+            "nameRu": "Ида Стовер Эйзенхауэр",
+            "descEn": "American pacifist",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:44:24.710Z",
+            "relationCount": 10,
+            "nameJa": "イーダ・エリザベス・ストーバー・アイゼンハワー"
+        },
+        {
+            "birthday": "+1878-05-13T00:00:00Z",
+            "nativeName": "Elivera M. Doud",
+            "descZhhans": "艾森豪威尔家族成员",
+            "gender": "female",
+            "nameZhhans": "伊莱芙拉·M·杜德",
+            "nameFr": "Elivera M. Doud",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elivera M. Doud",
+            "oid": "Q5362017",
+            "source": "https://www.wikidata.org/wiki/Q5362017",
+            "protectedLevel": 99,
+            "uid": "6b336d94e8484cabbc12b92805a60c61",
+            "descEn": "Eisenhower family member",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:27:41.105Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1870-01-01T00:00:00Z",
+            "descZhhans": "约翰·谢尔顿·杜德（1870年11月10日出生于爱荷华州布恩，1951年6月20日去世于科罗拉多州丹佛）是一位肉类包装行业的高管，也在伊利诺伊州和爱荷华州的肉类市场进行了投资。他在36岁时退休。1870年，他与埃利维拉·马蒂尔达·卡尔森结婚。",
+            "gender": "male",
+            "nameZhhans": "约翰·谢尔登·道德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Sheldon Doud",
+            "source": "https://www.wikidata.org/wiki/Q64070583",
+            "oid": "Q64070583",
+            "protectedLevel": 99,
+            "uid": "d3888e6fd23e4addb7cc98ed8c9048b0",
+            "descEn": "John Sheldon Doud (b. November 10, 1870, Boone, Iowa-d. June 20, 1951, Denver, Colorado) was a meatpacking executive who also had investments in Illinois and Iowa stockyards. He retired at the age of 36. He married Elivera Mathilda Carlson in 18",
+            "modified": "2025-11-16T10:27:41.969Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1751-00-00T00:00:00Z",
+            "descZhhans": "贵族成员编号=321711",
+            "gender": "female",
+            "nameZhhans": "玛丽·韦利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Wiley",
+            "source": "https://www.wikidata.org/wiki/Q75763520",
+            "oid": "Q75763520",
+            "protectedLevel": 99,
+            "uid": "f9530774a0954afb9c7d74bd1d09065b",
+            "descEn": "Peerage person ID=321711",
+            "modified": "2025-11-16T10:30:14.882Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1746-03-19T00:00:00Z",
+            "descZhhans": "（出生于1746年）",
+            "gender": "male",
+            "nameZhhans": "托马斯·沃德斯沃思",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Wadsworth",
+            "source": "https://www.wikidata.org/wiki/Q75763518",
+            "oid": "Q75763518",
+            "protectedLevel": 99,
+            "uid": "a35ac1565c48418da6412f4c71bbafad",
+            "descEn": "(born 1746)",
+            "modified": "2025-11-16T10:30:15.699Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1759-00-00T00:00:00Z",
+            "descZhhans": "贵族人士编号=321714",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·麦科马斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth McComas",
+            "source": "https://www.wikidata.org/wiki/Q75763532",
+            "oid": "Q75763532",
+            "protectedLevel": 99,
+            "uid": "b6c8bf14cb8c416ba58fd2b4d52c899e",
+            "descEn": "Peerage person ID=321714",
+            "modified": "2025-11-16T10:30:16.507Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1759-01-01T00:00:00Z",
+            "descZhhans": "出生于1759年",
+            "gender": "male",
+            "nameZhhans": "乔治·莱特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Lytle",
+            "source": "https://www.wikidata.org/wiki/Q75763528",
+            "oid": "Q75763528",
+            "protectedLevel": 99,
+            "uid": "c70f5482b59e4cf381adc3ae3418cceb",
+            "descEn": "(born 1759)",
+            "modified": "2025-11-16T10:30:17.417Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1757-03-08T00:00:00Z",
+            "descZhhans": "（1757-1829）",
+            "gender": "male",
+            "nameZhhans": "托马斯·维克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Vickers",
+            "source": "https://www.wikidata.org/wiki/Q75763558",
+            "oid": "Q75763558",
+            "protectedLevel": 99,
+            "uid": "6dfb812aab5f4317913bddd274ff226c",
+            "descEn": "(1757-1829)",
+            "modified": "2025-11-16T10:30:18.236Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1757-12-09T00:00:00Z",
+            "descZhhans": "(1757-1851)",
+            "gender": "female",
+            "nameZhhans": "杰米玛·门登赫尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jemima Mendenhall",
+            "oid": "Q75763562",
+            "source": "https://www.wikidata.org/wiki/Q75763562",
+            "protectedLevel": 99,
+            "uid": "45b5771bac2a4f099f15ef3ad819449c",
+            "descEn": "(1757-1851)",
+            "modified": "2025-11-16T10:30:19.158Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "杰西·格里菲斯·米尔豪斯的女儿，弗兰克林·米尔豪斯的后裔，以及美国总统理查德·尼克松的祖先。",
+            "gender": "female",
+            "nameZhhans": "格蕾丝·安娜·米尔豪斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Grace Anna Milhous",
+            "source": "https://www.wikidata.org/wiki/Q105554300",
+            "oid": "Q105554300",
+            "protectedLevel": 99,
+            "uid": "e69195d981bb446d9e95bec05997dee1",
+            "descEn": "Daughter of Jesse Griffith Milhous, descendant of Franklin Milhous, and ancestor of U.S. President Richard Nixon.",
+            "modified": "2025-11-27T11:17:35.168Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1738-06-12T00:00:00Z",
+            "descZhhans": "1738年至1826年",
+            "gender": "male",
+            "nameZhhans": "威廉·米尔豪斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Milhous",
+            "source": "https://www.wikidata.org/wiki/Q75763552",
+            "oid": "Q75763552",
+            "protectedLevel": 99,
+            "uid": "e40f9a8e9fce46eead03fa94bf1c3def",
+            "descEn": "(1738-1826)",
+            "modified": "2025-11-16T10:30:20.025Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1748-11-04T00:00:00Z",
+            "descZhhans": "1748-1825",
+            "gender": "female",
+            "nameZhhans": "汉娜·鲍德温",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763554",
+            "nameEn": "Hannah Baldwin",
+            "source": "https://www.wikidata.org/wiki/Q75763554",
+            "protectedLevel": 99,
+            "uid": "e7eb517fe3c44251b19491f790ec498e",
+            "descEn": "(1748-1825)",
+            "modified": "2025-11-16T10:30:20.862Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1760-04-12T00:00:00Z",
+            "descZhhans": "(1760-1822)",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·海明威",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Hemingway",
+            "source": "https://www.wikidata.org/wiki/Q75763324",
+            "oid": "Q75763324",
+            "protectedLevel": 99,
+            "uid": "5425d71121ed498ea22e64104340f55b",
+            "descEn": "(1760-1822)",
+            "modified": "2025-11-16T10:30:21.683Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1757-03-17T00:00:00Z",
+            "descZhhans": "(1757-1837)",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·阿姆斯特朗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Armstrong",
+            "oid": "Q75763328",
+            "source": "https://www.wikidata.org/wiki/Q75763328",
+            "protectedLevel": 99,
+            "uid": "8813e90c39e34ebeb16dffa3694a9589",
+            "descEn": "(1757-1837)",
+            "modified": "2025-11-16T10:30:22.526Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1780-04-22T00:00:00Z",
+            "descZhhans": "1780-1853",
+            "gender": "female",
+            "nameZhhans": "简·卡特",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763418",
+            "nameEn": "Jane Cattell",
+            "source": "https://www.wikidata.org/wiki/Q75763418",
+            "protectedLevel": 99,
+            "uid": "a92e13313895460abf4fbfefa97f4678",
+            "descEn": "(1780-1853)",
+            "modified": "2025-11-16T10:30:23.511Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1779-05-06T00:00:00Z",
+            "descZhhans": "（1779-1854）",
+            "gender": "male",
+            "nameZhhans": "本杰明·马尔姆斯伯里",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Malmsbury",
+            "oid": "Q75763416",
+            "source": "https://www.wikidata.org/wiki/Q75763416",
+            "protectedLevel": 99,
+            "uid": "acde765f8dc746f2a9b68b77363420f0",
+            "descEn": "(1779-1854)",
+            "modified": "2025-11-16T10:30:24.296Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1761-10-22T00:00:00Z",
+            "descZhhans": "1761-1846",
+            "gender": "male",
+            "nameZhhans": "丹尼尔·普莱斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Daniel Price",
+            "source": "https://www.wikidata.org/wiki/Q75763573",
+            "oid": "Q75763573",
+            "protectedLevel": 99,
+            "uid": "2142118b0125460aa121e16581be91bb",
+            "descEn": "(1761-1846)",
+            "modified": "2025-11-16T10:30:25.048Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1759-11-03T00:00:00Z",
+            "descZhhans": "1759-1847",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·贺西",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Hussey",
+            "oid": "Q75763577",
+            "source": "https://www.wikidata.org/wiki/Q75763577",
+            "protectedLevel": 99,
+            "uid": "bc04e769ecac4adcb09ea45658455183",
+            "descEn": "(1759-1847)",
+            "modified": "2025-11-16T10:30:25.817Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1757-03-27T00:00:00Z",
+            "descZhhans": "1757年至1843年",
+            "gender": "female",
+            "nameZhhans": "莉迪亚·赫西",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763571",
+            "nameEn": "Lydia Hussey",
+            "source": "https://www.wikidata.org/wiki/Q75763571",
+            "protectedLevel": 99,
+            "uid": "8e89e6aad4eb4b0daa7119d9022ca77d",
+            "descEn": "(1757-1843)",
+            "modified": "2025-11-16T10:30:26.602Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1757-02-27T00:00:00Z",
+            "descZhhans": "(1757-1841)",
+            "gender": "male",
+            "nameZhhans": "雅各布·格里菲斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jacob Griffith",
+            "source": "https://www.wikidata.org/wiki/Q75763566",
+            "oid": "Q75763566",
+            "protectedLevel": 99,
+            "uid": "f8949fb3153e437fbe457592e662917a",
+            "descEn": "(1757-1841)",
+            "modified": "2025-11-16T10:30:27.361Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1771-04-16T00:00:00Z",
+            "descZhhans": "1771-1853",
+            "gender": "male",
+            "nameZhhans": "艾萨克·布朗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isaac Brown",
+            "source": "https://www.wikidata.org/wiki/Q75763542",
+            "oid": "Q75763542",
+            "protectedLevel": 99,
+            "uid": "37ea02167d4b4799a063bbcf7756884b",
+            "descEn": "(1771-1853)",
+            "modified": "2025-11-16T10:30:28.155Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1777-02-18T00:00:00Z",
+            "descZhhans": "1777年至1822年",
+            "gender": "female",
+            "nameZhhans": "玛丽·克莱顿",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763545",
+            "nameEn": "Mary Clayton",
+            "source": "https://www.wikidata.org/wiki/Q75763545",
+            "protectedLevel": 99,
+            "uid": "c730a6bbafa54e0e8b5a4a81995da74b",
+            "descEn": "(1777-1822)",
+            "modified": "2025-11-16T10:30:29.240Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1759-12-15T00:00:00Z",
+            "descZhhans": "（出生于1759年）",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·摩尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Moore",
+            "source": "https://www.wikidata.org/wiki/Q75763535",
+            "oid": "Q75763535",
+            "protectedLevel": 99,
+            "uid": "84543693ea3e4dbcb5d79052ffca7aa9",
+            "descEn": "(born 1759)",
+            "modified": "2025-11-16T10:30:30.159Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1763-03-03T00:00:00Z",
+            "descZhhans": "出生于1763年",
+            "gender": "female",
+            "nameZhhans": "玛丽·克莱姆森",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75763537",
+            "nameEn": "Mary Clemson",
+            "source": "https://www.wikidata.org/wiki/Q75763537",
+            "protectedLevel": 99,
+            "uid": "0082b3dd29e345189993098e1d165e0f",
+            "descEn": "(born 1763)",
+            "modified": "2025-11-16T10:30:30.974Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "647e9f0aa1964c5d8e3c1cab605cfbf5",
+            "target": "b1afeed6a1a34eb6b2dcffa0a90828b3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "68a23e3baf5940799656204f9f078241",
+            "target": "647e9f0aa1964c5d8e3c1cab605cfbf5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "647e9f0aa1964c5d8e3c1cab605cfbf5",
+            "target": "5e7eeef7fc044d84b48a90c0fba5d421",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b1bf229b5e54082b16581d70afc38fe",
+            "target": "647e9f0aa1964c5d8e3c1cab605cfbf5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "647e9f0aa1964c5d8e3c1cab605cfbf5",
+            "target": "f943bca7250e41cea014bc6851cc39f6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b1afeed6a1a34eb6b2dcffa0a90828b3",
+            "target": "9c2635bd6f864dc4bae25c538b403494",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f943bca7250e41cea014bc6851cc39f6",
+            "target": "b1afeed6a1a34eb6b2dcffa0a90828b3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b1afeed6a1a34eb6b2dcffa0a90828b3",
+            "target": "f55732f73c8047b3bf133890927d996c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "68a23e3baf5940799656204f9f078241",
+            "target": "cf1ba035c8824cb8b7b974e20ec17af7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "69047ddb4bb04723bb00447800685d9d",
+            "target": "68a23e3baf5940799656204f9f078241",
+            "relation": "CHILD"
+        },
+        {
+            "source": "68a23e3baf5940799656204f9f078241",
+            "target": "e8ecdda608e24fb585913f8f424db5d9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f51eb46253a4899b59e4c1c12ba7c8c",
+            "target": "68a23e3baf5940799656204f9f078241",
+            "relation": "CHILD"
+        },
+        {
+            "source": "68a23e3baf5940799656204f9f078241",
+            "target": "1b1bf229b5e54082b16581d70afc38fe",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f943bca7250e41cea014bc6851cc39f6",
+            "target": "5e7eeef7fc044d84b48a90c0fba5d421",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e7eeef7fc044d84b48a90c0fba5d421",
+            "target": "0d5fca6bfbe845329c29a1bccb08e259",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e7eeef7fc044d84b48a90c0fba5d421",
+            "target": "7b148dc350e74e6ba163427686b4085b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e7eeef7fc044d84b48a90c0fba5d421",
+            "target": "62f004f9136c41c1a72d3c46956b173c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e7eeef7fc044d84b48a90c0fba5d421",
+            "target": "8c80411602814827b4a51258265b3075",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ed2548665bf5432899e3648628d80956",
+            "target": "1b1bf229b5e54082b16581d70afc38fe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b1bf229b5e54082b16581d70afc38fe",
+            "target": "e8ecdda608e24fb585913f8f424db5d9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b1bf229b5e54082b16581d70afc38fe",
+            "target": "cf1ba035c8824cb8b7b974e20ec17af7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d0c2c83093c84791bf35cecddb67adb7",
+            "target": "1b1bf229b5e54082b16581d70afc38fe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b1bf229b5e54082b16581d70afc38fe",
+            "target": "68a23e3baf5940799656204f9f078241",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f943bca7250e41cea014bc6851cc39f6",
+            "target": "647e9f0aa1964c5d8e3c1cab605cfbf5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f55732f73c8047b3bf133890927d996c",
+            "target": "9c2635bd6f864dc4bae25c538b403494",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9c2635bd6f864dc4bae25c538b403494",
+            "target": "baa3bc80306442118b743afb2a97d021",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a88b44f542c7483ba100207773555555",
+            "target": "f55732f73c8047b3bf133890927d996c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "745834567391403a8808c8b1897250de",
+            "target": "f55732f73c8047b3bf133890927d996c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f55732f73c8047b3bf133890927d996c",
+            "target": "b1afeed6a1a34eb6b2dcffa0a90828b3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "36b9d1da2981455ea2d9b9a7659b0d9d",
+            "target": "69047ddb4bb04723bb00447800685d9d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2d25ac4ab2594bfe843b7daf56d37c76",
+            "target": "69047ddb4bb04723bb00447800685d9d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "69047ddb4bb04723bb00447800685d9d",
+            "target": "7f51eb46253a4899b59e4c1c12ba7c8c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e8ecdda608e24fb585913f8f424db5d9",
+            "target": "5c80c9fc069748ea8c7f3964fd157daf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b727a86f40a4eaea186ec38041f6f61",
+            "target": "7f51eb46253a4899b59e4c1c12ba7c8c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fa223b59d54347c3ae3d6f9b57a6c22c",
+            "target": "7f51eb46253a4899b59e4c1c12ba7c8c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f51eb46253a4899b59e4c1c12ba7c8c",
+            "target": "473e330e2e634c1caf0fd65f814fa602",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7f51eb46253a4899b59e4c1c12ba7c8c",
+            "target": "69047ddb4bb04723bb00447800685d9d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "253ef31ef67941fdaf6418f3ead59003",
+            "target": "ed2548665bf5432899e3648628d80956",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2012ba90f5b646499dc182a207506baf",
+            "target": "ed2548665bf5432899e3648628d80956",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ed2548665bf5432899e3648628d80956",
+            "target": "d0c2c83093c84791bf35cecddb67adb7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "84c0b96535c440e38e0f96ddb257fd25",
+            "target": "d0c2c83093c84791bf35cecddb67adb7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "838d714b10484a56ba04385782233416",
+            "target": "d0c2c83093c84791bf35cecddb67adb7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d0c2c83093c84791bf35cecddb67adb7",
+            "target": "ed2548665bf5432899e3648628d80956",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8c80411602814827b4a51258265b3075",
+            "target": "0d5fca6bfbe845329c29a1bccb08e259",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8c80411602814827b4a51258265b3075",
+            "target": "7b148dc350e74e6ba163427686b4085b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8c80411602814827b4a51258265b3075",
+            "target": "62f004f9136c41c1a72d3c46956b173c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "749713a75d3d42ecad664149f5a710e6",
+            "target": "8c80411602814827b4a51258265b3075",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8c80411602814827b4a51258265b3075",
+            "target": "5e7eeef7fc044d84b48a90c0fba5d421",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a7f487aa829f46419bd0e580df149e58",
+            "target": "84c0b96535c440e38e0f96ddb257fd25",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cfba25ef9f03411e8426b216b40b05e5",
+            "target": "84c0b96535c440e38e0f96ddb257fd25",
+            "relation": "CHILD"
+        },
+        {
+            "source": "84c0b96535c440e38e0f96ddb257fd25",
+            "target": "838d714b10484a56ba04385782233416",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "60c1cd2371f843a1b20ae18d3b0bfbe4",
+            "target": "838d714b10484a56ba04385782233416",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5d24bf4685f540a7aef51c5c06f3d102",
+            "target": "838d714b10484a56ba04385782233416",
+            "relation": "CHILD"
+        },
+        {
+            "source": "838d714b10484a56ba04385782233416",
+            "target": "84c0b96535c440e38e0f96ddb257fd25",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e638bba3316b4c6eb267ffdd70a63808",
+            "target": "36b9d1da2981455ea2d9b9a7659b0d9d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "53435fd0ce0443138a001183441a9106",
+            "target": "36b9d1da2981455ea2d9b9a7659b0d9d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "36b9d1da2981455ea2d9b9a7659b0d9d",
+            "target": "2d25ac4ab2594bfe843b7daf56d37c76",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "daef3b0140514f8eae96618dd1081b20",
+            "target": "2d25ac4ab2594bfe843b7daf56d37c76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "25b5da54a0504f5ea2d3f9e831492296",
+            "target": "2d25ac4ab2594bfe843b7daf56d37c76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2d25ac4ab2594bfe843b7daf56d37c76",
+            "target": "36b9d1da2981455ea2d9b9a7659b0d9d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d0ea0806567d424eaab01b36c0285502",
+            "target": "1b727a86f40a4eaea186ec38041f6f61",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8dfa325512c948a3b69950dcde9cc704",
+            "target": "1b727a86f40a4eaea186ec38041f6f61",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b727a86f40a4eaea186ec38041f6f61",
+            "target": "aa03b88d721a46629ef4d04d31c62b90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b727a86f40a4eaea186ec38041f6f61",
+            "target": "fa223b59d54347c3ae3d6f9b57a6c22c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ea46a49f4e6148ca8a15363a7f11f198",
+            "target": "fa223b59d54347c3ae3d6f9b57a6c22c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fa223b59d54347c3ae3d6f9b57a6c22c",
+            "target": "aa03b88d721a46629ef4d04d31c62b90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d576310a1bba48f69caa91e88c257cf8",
+            "target": "fa223b59d54347c3ae3d6f9b57a6c22c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fa223b59d54347c3ae3d6f9b57a6c22c",
+            "target": "1b727a86f40a4eaea186ec38041f6f61",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "473e330e2e634c1caf0fd65f814fa602",
+            "target": "7f51eb46253a4899b59e4c1c12ba7c8c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "749713a75d3d42ecad664149f5a710e6",
+            "target": "59123112ca3a4cf58311118bd4b01384",
+            "relation": "CHILD"
+        },
+        {
+            "source": "749713a75d3d42ecad664149f5a710e6",
+            "target": "dcd15abda6b64780997c62d4d10ad216",
+            "relation": "CHILD"
+        },
+        {
+            "source": "749713a75d3d42ecad664149f5a710e6",
+            "target": "a48b4ae5ef324258aff7c64390920f95",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1ed0620740304c29b37416319348e9a4",
+            "target": "749713a75d3d42ecad664149f5a710e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a11792165b9642c69e3d6e6931df2406",
+            "target": "749713a75d3d42ecad664149f5a710e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "749713a75d3d42ecad664149f5a710e6",
+            "target": "7242acfc7894463e834cf22f6bd845f8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "be1c0de559b64ca1862737d7aa44ba1f",
+            "target": "baa3bc80306442118b743afb2a97d021",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9b29e3fc869b4715a7bef0cd3d4d4d1e",
+            "target": "baa3bc80306442118b743afb2a97d021",
+            "relation": "CHILD"
+        },
+        {
+            "source": "baa3bc80306442118b743afb2a97d021",
+            "target": "9c2635bd6f864dc4bae25c538b403494",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e5fefbd0e82a4c1e9e0ed20011c8abf7",
+            "target": "253ef31ef67941fdaf6418f3ead59003",
+            "relation": "CHILD"
+        },
+        {
+            "source": "745b0b7a721e4346a3b2167fc8d95ef7",
+            "target": "253ef31ef67941fdaf6418f3ead59003",
+            "relation": "CHILD"
+        },
+        {
+            "source": "253ef31ef67941fdaf6418f3ead59003",
+            "target": "2012ba90f5b646499dc182a207506baf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f82bd3987fad45278ef7cf0d8d3101fb",
+            "target": "2012ba90f5b646499dc182a207506baf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "508258158e324dda886de4a7ed22985f",
+            "target": "2012ba90f5b646499dc182a207506baf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2012ba90f5b646499dc182a207506baf",
+            "target": "253ef31ef67941fdaf6418f3ead59003",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "be1c0de559b64ca1862737d7aa44ba1f",
+            "target": "2eb3ea5c110f492995032e1ce4c2a56f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "be1c0de559b64ca1862737d7aa44ba1f",
+            "target": "9b29e3fc869b4715a7bef0cd3d4d4d1e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9b29e3fc869b4715a7bef0cd3d4d4d1e",
+            "target": "be1c0de559b64ca1862737d7aa44ba1f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "88e8f53d3c8347aca57e034feb02830a",
+            "target": "daef3b0140514f8eae96618dd1081b20",
+            "relation": "CHILD"
+        },
+        {
+            "source": "66d9e58c771047b699290bd2f20771f1",
+            "target": "daef3b0140514f8eae96618dd1081b20",
+            "relation": "CHILD"
+        },
+        {
+            "source": "daef3b0140514f8eae96618dd1081b20",
+            "target": "25b5da54a0504f5ea2d3f9e831492296",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b9096a3e2c2b4a438b236c082bb37238",
+            "target": "25b5da54a0504f5ea2d3f9e831492296",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8227f866fd1f4ef6928b1b127de39508",
+            "target": "25b5da54a0504f5ea2d3f9e831492296",
+            "relation": "CHILD"
+        },
+        {
+            "source": "25b5da54a0504f5ea2d3f9e831492296",
+            "target": "daef3b0140514f8eae96618dd1081b20",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ef5608dbbd474aa38f5ab9236508b23b",
+            "target": "a7f487aa829f46419bd0e580df149e58",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8f7e5116430b47579687f0aa1d456b0d",
+            "target": "a7f487aa829f46419bd0e580df149e58",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7f487aa829f46419bd0e580df149e58",
+            "target": "8a66fe6c57fe44a3a83850a3bcb76ed2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a7f487aa829f46419bd0e580df149e58",
+            "target": "cfba25ef9f03411e8426b216b40b05e5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bf49fb0082e441c0b203402d6153f607",
+            "target": "cfba25ef9f03411e8426b216b40b05e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a55cb39e6b043dd96e6b213e0e4b41e",
+            "target": "cfba25ef9f03411e8426b216b40b05e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cfba25ef9f03411e8426b216b40b05e5",
+            "target": "a7f487aa829f46419bd0e580df149e58",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7ff481535b684f08be7606186972e5b2",
+            "target": "60c1cd2371f843a1b20ae18d3b0bfbe4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6b32c49e244948118c418ab810544c86",
+            "target": "60c1cd2371f843a1b20ae18d3b0bfbe4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "60c1cd2371f843a1b20ae18d3b0bfbe4",
+            "target": "87187a60b08c4722bf2e694c5c41b62e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "60c1cd2371f843a1b20ae18d3b0bfbe4",
+            "target": "5d24bf4685f540a7aef51c5c06f3d102",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d6744a2616294442a1f07dff815e0eee",
+            "target": "5d24bf4685f540a7aef51c5c06f3d102",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5d24bf4685f540a7aef51c5c06f3d102",
+            "target": "60c1cd2371f843a1b20ae18d3b0bfbe4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "dcd15abda6b64780997c62d4d10ad216",
+            "target": "6c490fb1b66147d7b8ec01888357e665",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a48b4ae5ef324258aff7c64390920f95",
+            "target": "66dfb4a4ca334f7a831a7ac0fa67bc95",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a48b4ae5ef324258aff7c64390920f95",
+            "target": "214c85304fd34b1f82b9229f0b6a3246",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "35438dac4ef341e0ad85ba2eaebca196",
+            "target": "1ed0620740304c29b37416319348e9a4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1ed0620740304c29b37416319348e9a4",
+            "target": "9c4fc31afa424e6490ee7d0c57f43c48",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d69fc2ecf2b94ab1a42182c53b795ca9",
+            "target": "1ed0620740304c29b37416319348e9a4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1ed0620740304c29b37416319348e9a4",
+            "target": "a11792165b9642c69e3d6e6931df2406",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6b336d94e8484cabbc12b92805a60c61",
+            "target": "a11792165b9642c69e3d6e6931df2406",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a11792165b9642c69e3d6e6931df2406",
+            "target": "9c4fc31afa424e6490ee7d0c57f43c48",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d3888e6fd23e4addb7cc98ed8c9048b0",
+            "target": "a11792165b9642c69e3d6e6931df2406",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a11792165b9642c69e3d6e6931df2406",
+            "target": "1ed0620740304c29b37416319348e9a4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7242acfc7894463e834cf22f6bd845f8",
+            "target": "749713a75d3d42ecad664149f5a710e6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f9530774a0954afb9c7d74bd1d09065b",
+            "target": "f82bd3987fad45278ef7cf0d8d3101fb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a35ac1565c48418da6412f4c71bbafad",
+            "target": "f82bd3987fad45278ef7cf0d8d3101fb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f82bd3987fad45278ef7cf0d8d3101fb",
+            "target": "508258158e324dda886de4a7ed22985f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b6c8bf14cb8c416ba58fd2b4d52c899e",
+            "target": "508258158e324dda886de4a7ed22985f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c70f5482b59e4cf381adc3ae3418cceb",
+            "target": "508258158e324dda886de4a7ed22985f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "508258158e324dda886de4a7ed22985f",
+            "target": "f82bd3987fad45278ef7cf0d8d3101fb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6dfb812aab5f4317913bddd274ff226c",
+            "target": "ea46a49f4e6148ca8a15363a7f11f198",
+            "relation": "CHILD"
+        },
+        {
+            "source": "45b5771bac2a4f099f15ef3ad819449c",
+            "target": "ea46a49f4e6148ca8a15363a7f11f198",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea46a49f4e6148ca8a15363a7f11f198",
+            "target": "d576310a1bba48f69caa91e88c257cf8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "aa03b88d721a46629ef4d04d31c62b90",
+            "target": "e69195d981bb446d9e95bec05997dee1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e40f9a8e9fce46eead03fa94bf1c3def",
+            "target": "d576310a1bba48f69caa91e88c257cf8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e7eb517fe3c44251b19491f790ec498e",
+            "target": "d576310a1bba48f69caa91e88c257cf8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d576310a1bba48f69caa91e88c257cf8",
+            "target": "ea46a49f4e6148ca8a15363a7f11f198",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5425d71121ed498ea22e64104340f55b",
+            "target": "e638bba3316b4c6eb267ffdd70a63808",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8813e90c39e34ebeb16dffa3694a9589",
+            "target": "e638bba3316b4c6eb267ffdd70a63808",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e638bba3316b4c6eb267ffdd70a63808",
+            "target": "53435fd0ce0443138a001183441a9106",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a92e13313895460abf4fbfefa97f4678",
+            "target": "53435fd0ce0443138a001183441a9106",
+            "relation": "CHILD"
+        },
+        {
+            "source": "acde765f8dc746f2a9b68b77363420f0",
+            "target": "53435fd0ce0443138a001183441a9106",
+            "relation": "CHILD"
+        },
+        {
+            "source": "53435fd0ce0443138a001183441a9106",
+            "target": "e638bba3316b4c6eb267ffdd70a63808",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2142118b0125460aa121e16581be91bb",
+            "target": "d0ea0806567d424eaab01b36c0285502",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bc04e769ecac4adcb09ea45658455183",
+            "target": "d0ea0806567d424eaab01b36c0285502",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d0ea0806567d424eaab01b36c0285502",
+            "target": "8dfa325512c948a3b69950dcde9cc704",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8e89e6aad4eb4b0daa7119d9022ca77d",
+            "target": "8dfa325512c948a3b69950dcde9cc704",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f8949fb3153e437fbe457592e662917a",
+            "target": "8dfa325512c948a3b69950dcde9cc704",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8dfa325512c948a3b69950dcde9cc704",
+            "target": "d0ea0806567d424eaab01b36c0285502",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "37ea02167d4b4799a063bbcf7756884b",
+            "target": "e5fefbd0e82a4c1e9e0ed20011c8abf7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c730a6bbafa54e0e8b5a4a81995da74b",
+            "target": "e5fefbd0e82a4c1e9e0ed20011c8abf7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e5fefbd0e82a4c1e9e0ed20011c8abf7",
+            "target": "745b0b7a721e4346a3b2167fc8d95ef7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "84543693ea3e4dbcb5d79052ffca7aa9",
+            "target": "745b0b7a721e4346a3b2167fc8d95ef7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0082b3dd29e345189993098e1d165e0f",
+            "target": "745b0b7a721e4346a3b2167fc8d95ef7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "745b0b7a721e4346a3b2167fc8d95ef7",
+            "target": "e5fefbd0e82a4c1e9e0ed20011c8abf7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "214c85304fd34b1f82b9229f0b6a3246",
+            "target": "a48b4ae5ef324258aff7c64390920f95",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6dfb812aab5f4317913bddd274ff226c",
+            "target": "45b5771bac2a4f099f15ef3ad819449c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b9096a3e2c2b4a438b236c082bb37238",
+            "target": "8227f866fd1f4ef6928b1b127de39508",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f8949fb3153e437fbe457592e662917a",
+            "target": "8e89e6aad4eb4b0daa7119d9022ca77d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7ff481535b684f08be7606186972e5b2",
+            "target": "6b32c49e244948118c418ab810544c86",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6b32c49e244948118c418ab810544c86",
+            "target": "7ff481535b684f08be7606186972e5b2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0082b3dd29e345189993098e1d165e0f",
+            "target": "84543693ea3e4dbcb5d79052ffca7aa9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e7eb517fe3c44251b19491f790ec498e",
+            "target": "e40f9a8e9fce46eead03fa94bf1c3def",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c730a6bbafa54e0e8b5a4a81995da74b",
+            "target": "37ea02167d4b4799a063bbcf7756884b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ef5608dbbd474aa38f5ab9236508b23b",
+            "target": "8f7e5116430b47579687f0aa1d456b0d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "45b5771bac2a4f099f15ef3ad819449c",
+            "target": "6dfb812aab5f4317913bddd274ff226c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8227f866fd1f4ef6928b1b127de39508",
+            "target": "b9096a3e2c2b4a438b236c082bb37238",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2142118b0125460aa121e16581be91bb",
+            "target": "bc04e769ecac4adcb09ea45658455183",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8a66fe6c57fe44a3a83850a3bcb76ed2",
+            "target": "a7f487aa829f46419bd0e580df149e58",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "84543693ea3e4dbcb5d79052ffca7aa9",
+            "target": "0082b3dd29e345189993098e1d165e0f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d69fc2ecf2b94ab1a42182c53b795ca9",
+            "target": "35438dac4ef341e0ad85ba2eaebca196",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a35ac1565c48418da6412f4c71bbafad",
+            "target": "f9530774a0954afb9c7d74bd1d09065b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a92e13313895460abf4fbfefa97f4678",
+            "target": "acde765f8dc746f2a9b68b77363420f0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "87187a60b08c4722bf2e694c5c41b62e",
+            "target": "60c1cd2371f843a1b20ae18d3b0bfbe4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "37ea02167d4b4799a063bbcf7756884b",
+            "target": "c730a6bbafa54e0e8b5a4a81995da74b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8f7e5116430b47579687f0aa1d456b0d",
+            "target": "ef5608dbbd474aa38f5ab9236508b23b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "acde765f8dc746f2a9b68b77363420f0",
+            "target": "a92e13313895460abf4fbfefa97f4678",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f9530774a0954afb9c7d74bd1d09065b",
+            "target": "a35ac1565c48418da6412f4c71bbafad",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8e89e6aad4eb4b0daa7119d9022ca77d",
+            "target": "f8949fb3153e437fbe457592e662917a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "35438dac4ef341e0ad85ba2eaebca196",
+            "target": "d69fc2ecf2b94ab1a42182c53b795ca9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e40f9a8e9fce46eead03fa94bf1c3def",
+            "target": "e7eb517fe3c44251b19491f790ec498e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bc04e769ecac4adcb09ea45658455183",
+            "target": "2142118b0125460aa121e16581be91bb",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

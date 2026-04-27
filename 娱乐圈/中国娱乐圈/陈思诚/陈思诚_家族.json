@@ -1,0 +1,148 @@
+{
+    "nodes": [
+        {
+            "birthday": "1983-08-08",
+            "nativeName": "佟麗婭",
+            "descJa": "中華人民共和国の女優",
+            "descZhhans": "中国内地女演员、舞者",
+            "gender": "female",
+            "nameFr": "Tong Liya",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q7820932",
+            "source": "https://www.wikidata.org/wiki/Q7820932",
+            "uid": "e4e565a711bb44628f3139109edc51b0",
+            "nameRu": "Тун Лия",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-12T23:51:29.883Z",
+            "nameJa": "トン・リーヤー",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760313088863_4960.jpg",
+            "nameZh": "佟麗婭",
+            "nameZhhans": "佟丽娅",
+            "nameEn": "Tong Liya",
+            "protectedLevel": 99,
+            "nameKo": "퉁리야",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女演员",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1955-01-01",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "佟吉生",
+            "descZhhans": "伊宁市第九中学音乐教师",
+            "gender": "male",
+            "nameZh": "佟吉生",
+            "nameZhhans": "佟吉生",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tong Jisheng",
+            "source": "https://www.wikidata.org/wiki/Q19851431",
+            "oid": "Q19851431",
+            "protectedLevel": 99,
+            "uid": "cb975ef0b73c41e7a4d1165971295cb3",
+            "descEn": "Yining Ninth Middle School Music Teacher",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-13T06:28:34.691Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2016-01-30",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "朵朵",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "佟丽娅、陈思诚儿子",
+            "gender": "male",
+            "nameZhhans": "朵朵",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9C%B5%E6%9C%B5/19327604",
+            "nameEn": "Duo Duo",
+            "protectedLevel": 99,
+            "uid": "6d3569a3554c45fb919e33c8b771f1f8",
+            "descEn": "Tong Liya and Chen Sicheng's son",
+            "createDateUTC": "2025-10-12T23:52:41.760Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:35.478Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1978-02-22",
+            "nativeName": "陈思诚",
+            "descZhhans": "中国内地男导演、演员、编剧",
+            "gender": "male",
+            "nameFr": "Chen Sicheng",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q703779",
+            "source": "https://www.wikidata.org/wiki/Q703779",
+            "uid": "d82d8c875b314129af154459170a5021",
+            "nameRu": "Чэнь Сычэн",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-12T23:51:46.104Z",
+            "nameJa": "陳思成",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760313105156_3721.jpg",
+            "nameZh": "陈思诚",
+            "nameZhhans": "陈思诚",
+            "nameEn": "Chen Sicheng",
+            "protectedLevel": 99,
+            "nameKo": "천쓰청",
+            "descEn": "Chinese actor and film director",
+            "nationality": "People's Republic of China",
+            "descZh": "中国演员",
+            "relationCount": 3,
+            "descKo": "중국 배우, 영화 감독"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈胜奇",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国电影制片人协会常务理事，陈思诚父亲",
+            "gender": "male",
+            "nameZhhans": "陈胜奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Shengqi",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E8%83%9C%E5%A5%87/63786592",
+            "protectedLevel": 99,
+            "uid": "1a95de5e58444d9abf51dfadd1d6b656",
+            "descEn": "Executive Director of the China Film Producers Association, father of Chen Sicheng",
+            "createDateUTC": "2025-10-12T23:52:43.118Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:36.226Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "cb975ef0b73c41e7a4d1165971295cb3",
+            "target": "e4e565a711bb44628f3139109edc51b0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e4e565a711bb44628f3139109edc51b0",
+            "target": "6d3569a3554c45fb919e33c8b771f1f8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e4e565a711bb44628f3139109edc51b0",
+            "target": "d82d8c875b314129af154459170a5021",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d82d8c875b314129af154459170a5021",
+            "target": "6d3569a3554c45fb919e33c8b771f1f8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1a95de5e58444d9abf51dfadd1d6b656",
+            "target": "d82d8c875b314129af154459170a5021",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d82d8c875b314129af154459170a5021",
+            "target": "e4e565a711bb44628f3139109edc51b0",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

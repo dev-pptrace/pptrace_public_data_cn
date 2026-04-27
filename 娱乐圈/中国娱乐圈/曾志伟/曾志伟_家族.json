@@ -1,0 +1,333 @@
+{
+    "nodes": [
+        {
+            "birthday": "1973-02-21",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511009831_7916.jpg",
+            "nativeName": "曾寶儀",
+            "descZhhans": "台湾和香港女演员、歌手及主持人",
+            "gender": "female",
+            "nameZh": "曾寶儀",
+            "nameZhhans": "曾宝仪",
+            "nameFr": "Bowie Tsang",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Bowie Tsang",
+            "oid": "Q4951018",
+            "source": "https://www.wikidata.org/wiki/Q4951018",
+            "protectedLevel": 99,
+            "uid": "c6954e11f77b453e82d0974c9f0fc286",
+            "nameRu": "Боуи Цанг",
+            "descEn": "Taiwanese and Hong Kong actress and singer",
+            "nationality": "Taiwan",
+            "descZh": "台灣和香港女演員、歌手及主持人",
+            "modified": "2025-10-15T06:50:11.062Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1956-01-29",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511024092_7252.jpg",
+            "nativeName": "王美華",
+            "descZhhans": "曾宝仪的母亲",
+            "gender": "female",
+            "nameZh": "王美華",
+            "nameZhhans": "王美华",
+            "nameFr": "Wang Meihua",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Wang Meihua",
+            "oid": "Q9066572",
+            "source": "https://www.wikidata.org/wiki/Q9066572",
+            "protectedLevel": 99,
+            "uid": "94501827edaa497ab2676cd0f7ab62cb",
+            "descEn": "Taiwanese actress",
+            "nationality": "Taiwan",
+            "descZh": "台湾艺人",
+            "modified": "2025-10-15T06:50:25.042Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1953-04-14",
+            "nativeName": "曾志偉",
+            "descZhhans": "中国香港男演员、导演、编剧，大湾区航空董事会成员",
+            "gender": "male",
+            "nameFr": "Eric Tsang",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q445608",
+            "source": "https://www.wikidata.org/wiki/Q445608",
+            "uid": "32fff3a1fd1441fe9e849c89abbf9541",
+            "nameRu": "Эрик Цан",
+            "descFr": "acteur et réalisateur chinois",
+            "modified": "2025-10-15T06:49:38.631Z",
+            "nameJa": "曾志偉",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510977090_8561.jpg",
+            "nameAr": "إريك تسانغ",
+            "nameZh": "曾志偉",
+            "nameZhhans": "曾志伟",
+            "nameEn": "Eric Tsang",
+            "protectedLevel": 99,
+            "nameKo": "정즈웨이",
+            "descEn": "Hong Kong actor, presenter and filmmaker",
+            "nationality": "People's Republic of China",
+            "descZh": "香港演員、導演及監製",
+            "relationCount": 6,
+            "descKo": "홍콩의 배우"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511140363_9802.jpg",
+            "nativeName": "朱锡珍",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "曾志伟夫人",
+            "gender": "female",
+            "nameZhhans": "朱锡珍",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9C%B1%E9%94%A1%E7%8F%8D/53131883",
+            "nameEn": "Zhu Xizhen",
+            "protectedLevel": 99,
+            "uid": "a75e94e8d2c64fbdaa98403d98b00dc8",
+            "descEn": "Eric Tsang's wife.",
+            "createDateUTC": "2025-10-15T06:52:21.283Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:24.725Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1979-11-08",
+            "nativeName": "曾國祥",
+            "descZhhans": "香港演员及导演",
+            "gender": "male",
+            "nameFr": "Derek Tsang",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q1321598",
+            "source": "https://www.wikidata.org/wiki/Q1321598",
+            "uid": "df728a7eba2b4a618a7ffd579513efb0",
+            "nameRu": "Цанг, Дерек",
+            "descFr": "acteur et réalisateur hong-kongais",
+            "modified": "2025-10-15T06:51:44.570Z",
+            "nameJa": "デレク・ツァン",
+            "descRu": "гонконгский актёр и режиссёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511103569_5056.jpg",
+            "nameZh": "曾國祥",
+            "nameZhhans": "曾国祥",
+            "nameEn": "Derek Tsang",
+            "protectedLevel": 99,
+            "nameKo": "정궈샹",
+            "descEn": "actor and director from Hong Kong",
+            "nationality": "People's Republic of China",
+            "descZh": "香港演員及導演",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1916-01-01",
+            "nativeName": "曾啟榮",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511082251_4471.jpg",
+            "descZhhans": "曾志伟的父亲",
+            "gender": "male",
+            "nameZh": "曾啟榮",
+            "nameZhhans": "曾启荣",
+            "nameFr": "Zeng Qirong",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Tsang Kai-wing",
+            "oid": "Q11091427",
+            "source": "https://www.wikidata.org/wiki/Q11091427",
+            "protectedLevel": 99,
+            "uid": "23346a12351f4b4d9f921178ce47fc3b",
+            "descEn": "Hong Kong police officer",
+            "descFr": "policier hongkongais",
+            "nationality": "Q8646",
+            "descZh": "香港警官",
+            "modified": "2025-10-15T06:51:23.229Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1981-01-28",
+            "nativeName": "曾國猷",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510988568_1413.jpg",
+            "descZhhans": "全天候娱乐表演平台WATTASIA创始人、CEO、曾志伟的儿子",
+            "gender": "male",
+            "nameZh": "曾國猷",
+            "nameZhhans": "曾国猷",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Mark Tsang",
+            "oid": "Q9189801",
+            "source": "https://www.wikidata.org/wiki/Q9189801",
+            "protectedLevel": 99,
+            "uid": "3a4fe0a6d7d94adb9cbc5d556f4a20db",
+            "descEn": "Hong Kong businessman",
+            "descZh": "香港商人",
+            "modified": "2025-10-15T06:49:49.583Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "1992-01-01",
+            "nativeName": "王敏奕",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511130188_2646.jpg",
+            "descZhhans": "香港女演员",
+            "gender": "female",
+            "nameZh": "王敏奕",
+            "nameZhhans": "王敏奕",
+            "nameFr": "Venus Wong",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Venus Wong",
+            "source": "https://www.wikidata.org/wiki/Q15909183",
+            "oid": "Q15909183",
+            "protectedLevel": 99,
+            "uid": "23f02124cf744428bff6c78d5c510932",
+            "descEn": "Hong Kong actress",
+            "nationality": "Q8646",
+            "descFr": "actrice hongkongaise",
+            "descZh": "香港女演員",
+            "modified": "2025-10-15T06:52:11.162Z",
+            "relationCount": 1,
+            "nameJa": "ヴィーナス・ウォン"
+        },
+        {
+            "birthday": "1980-06-18",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511148518_7997.jpg",
+            "nativeName": "Renee",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "曾志伟儿媳妇",
+            "gender": "female",
+            "nameZhhans": "张可蕙",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%8F%AF%E8%95%99/5593629",
+            "nameEn": "Zhang Kehui",
+            "protectedLevel": 99,
+            "uid": "9c5b920e8b71438b88666ea427dc2dac",
+            "descEn": "Eric Tsang's daughter-in-law.",
+            "createDateUTC": "2025-10-15T06:52:29.340Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:25.491Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511145298_1331.jpg",
+            "nativeName": "郭可蕙",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "曾志伟的小儿子曾国猷的妻子",
+            "gender": "female",
+            "nameZhhans": "郭可蕙",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%83%AD%E5%8F%AF%E8%95%99/5380930",
+            "nameEn": "Guo Kehui",
+            "protectedLevel": 99,
+            "uid": "4977d810a92545009eb988db12a3297f",
+            "descEn": "The wife of Eric Tsang's youngest son, Zeng Guoyou.",
+            "createDateUTC": "2025-10-15T06:52:26.094Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:26.266Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2012-05",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "曾诗雨",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "曾国猷与张可蕙之女",
+            "gender": "female",
+            "nameZhhans": "曾诗雨",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9B%BE%E8%AF%97%E9%9B%A8/4133575",
+            "nameEn": "Zeng Shiyu",
+            "protectedLevel": 99,
+            "uid": "633988d3a50243099b679b66bb8634b8",
+            "descEn": "The daughter of Zeng Guoyou and Zhang Kehui.",
+            "createDateUTC": "2025-10-15T06:52:22.503Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:27.053Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "94501827edaa497ab2676cd0f7ab62cb",
+            "target": "c6954e11f77b453e82d0974c9f0fc286",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32fff3a1fd1441fe9e849c89abbf9541",
+            "target": "c6954e11f77b453e82d0974c9f0fc286",
+            "relation": "CHILD"
+        },
+        {
+            "source": "94501827edaa497ab2676cd0f7ab62cb",
+            "target": "32fff3a1fd1441fe9e849c89abbf9541",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "32fff3a1fd1441fe9e849c89abbf9541",
+            "target": "a75e94e8d2c64fbdaa98403d98b00dc8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "32fff3a1fd1441fe9e849c89abbf9541",
+            "target": "df728a7eba2b4a618a7ffd579513efb0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "23346a12351f4b4d9f921178ce47fc3b",
+            "target": "32fff3a1fd1441fe9e849c89abbf9541",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32fff3a1fd1441fe9e849c89abbf9541",
+            "target": "3a4fe0a6d7d94adb9cbc5d556f4a20db",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32fff3a1fd1441fe9e849c89abbf9541",
+            "target": "94501827edaa497ab2676cd0f7ab62cb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "df728a7eba2b4a618a7ffd579513efb0",
+            "target": "23f02124cf744428bff6c78d5c510932",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a75e94e8d2c64fbdaa98403d98b00dc8",
+            "target": "df728a7eba2b4a618a7ffd579513efb0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3a4fe0a6d7d94adb9cbc5d556f4a20db",
+            "target": "9c5b920e8b71438b88666ea427dc2dac",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3a4fe0a6d7d94adb9cbc5d556f4a20db",
+            "target": "4977d810a92545009eb988db12a3297f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3a4fe0a6d7d94adb9cbc5d556f4a20db",
+            "target": "633988d3a50243099b679b66bb8634b8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a75e94e8d2c64fbdaa98403d98b00dc8",
+            "target": "3a4fe0a6d7d94adb9cbc5d556f4a20db",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a75e94e8d2c64fbdaa98403d98b00dc8",
+            "target": "32fff3a1fd1441fe9e849c89abbf9541",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "23f02124cf744428bff6c78d5c510932",
+            "target": "df728a7eba2b4a618a7ffd579513efb0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4977d810a92545009eb988db12a3297f",
+            "target": "3a4fe0a6d7d94adb9cbc5d556f4a20db",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9c5b920e8b71438b88666ea427dc2dac",
+            "target": "3a4fe0a6d7d94adb9cbc5d556f4a20db",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

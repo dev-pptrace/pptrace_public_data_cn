@@ -1,0 +1,417 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250812/1754998040793_7244.jpg",
+            "nativeName": "孙维",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱令铊中毒事件嫌疑人",
+            "gender": "female",
+            "nameZhhans": "孙释颜",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%AD%99%E9%87%8A%E9%A2%9C/8433450",
+            "nameEn": "Sun Shiyan",
+            "protectedLevel": 1,
+            "uid": "1f701bc27c4a4f83acb62d13b2ea9fa3",
+            "descEn": "Suspect in Zhu Ling's thallium poisoning case",
+            "createDateUTC": "2025-08-12T11:27:23.239Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:05.952Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "谢飞宇",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱令案嫌疑人孙释颜的丈夫",
+            "gender": "male",
+            "nameZhhans": "谢飞宇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xie Feiyu",
+            "source": "https://baike.baidu.com/item/%E8%B0%A2%E9%A3%9E%E5%AE%87/63980097",
+            "protectedLevel": 1,
+            "uid": "ea143deb2c3f45d4b090f98efb10153a",
+            "descEn": "The husband of Sun Shiyan, the suspect in the Zhu Ling case",
+            "createDateUTC": "2025-08-12T12:23:59.730Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:06.907Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250812/1754998154933_7642.jpg",
+            "nativeName": "陈懿德",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "首都医科大学附属北京朝阳医院皮肤科原主任",
+            "gender": "female",
+            "nameZhhans": "陈懿德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Yide",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E6%87%BF%E5%BE%B7/1088295",
+            "protectedLevel": 1,
+            "uid": "3d9b0d5c901b47a3ad23c67b43419a4e",
+            "descEn": "Former Director of Dermatology at Beijing Chaoyang Hospital Affiliated to Capital Medical University",
+            "createDateUTC": "2025-08-12T11:29:15.646Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:07.827Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250812/1754998091813_8669.jpg",
+            "nativeName": "孙大武",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "前全国政协常委、民革中央副主席、 孙越崎先生之子",
+            "gender": "male",
+            "nameZhhans": "孙大武",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Dawu",
+            "source": "https://baike.baidu.com/item/%E5%AD%99%E5%A4%A7%E6%AD%A6/63874646",
+            "protectedLevel": 1,
+            "uid": "454376a9991e4619bc8c3679287b8c81",
+            "descEn": "Son of Mr. Sun Yueqi, former member of the Standing Committee of the National Committee of the Chinese People's Political Consultative Conference and Vice Chairman of the Revolutionary Committee of the Chinese Kuomintang.",
+            "createDateUTC": "2025-08-12T11:28:12.579Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:08.624Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1902",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王仪孟",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "孙越崎的第二任妻子",
+            "gender": "female",
+            "nameZhhans": "王仪孟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Yimeng",
+            "source": "https://zh.wikipedia.org/wiki/%E5%AD%AB%E8%B6%8A%E5%B4%8E#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "c9f0c31e0f284c0a8dd8ddf1941f9c89",
+            "descEn": "Sun Yueqi's second wife",
+            "createDateUTC": "2025-08-12T11:38:52.550Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:09.479Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1893-10-16T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250812/1754998225814_9708.jpg",
+            "nativeName": "孫越崎",
+            "descZhhans": "全国政协常委，民革中央原副主席、名誉主席",
+            "gender": "male",
+            "nameZh": "孫越崎",
+            "nameZhhans": "孙越崎",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Yueqi",
+            "oid": "Q8272591",
+            "source": "https://www.wikidata.org/wiki/Q8272591",
+            "protectedLevel": "1",
+            "uid": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "descEn": "Chinese industrialist and political figure (1893～1995)",
+            "nationality": "People's Republic of China",
+            "modified": "2025-08-12T11:30:28.945Z",
+            "relationCount": 7,
+            "nameJa": "孫越崎"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250812/1754998359745_3220.jpg",
+            "nativeName": "孙叔涵",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "工矿泰斗孙越崎之女",
+            "gender": "female",
+            "nameZhhans": "孙叔涵",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Shuhan",
+            "source": "https://baike.baidu.com/item/%E5%AD%99%E5%8F%94%E6%B6%B5/63899320",
+            "protectedLevel": 1,
+            "uid": "ba80fdec21e84436b5a43d120f72dfeb",
+            "descEn": "Daughter of the industrial and mining pioneer Sun Yueqi",
+            "createDateUTC": "2025-08-12T11:32:40.540Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:10.265Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1916",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "孙蔚峨",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "孙越崎的长女",
+            "gender": "female",
+            "nameZhhans": "孙蔚峨",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Weie",
+            "source": "https://zh.wikipedia.org/wiki/%E5%AD%AB%E8%B6%8A%E5%B4%8E#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "db68323fbaf647a2bde744ca41cf24ca",
+            "descEn": "Sun Yueqi's eldest daughter",
+            "createDateUTC": "2025-08-12T11:37:48.574Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:11.079Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "葛采湘",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "孙越崎的第一任妻子",
+            "gender": "female",
+            "nameZhhans": "葛采湘",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ge Caixiang",
+            "source": "https://zh.wikipedia.org/wiki/%E5%AD%AB%E8%B6%8A%E5%B4%8E#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "923d9b89e35e40119ba514a155c919af",
+            "descEn": "Sun Yueqi's first wife",
+            "createDateUTC": "2025-08-12T11:36:52.159Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:11.924Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "孙延昌",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "孙越崎的父亲,一位开明的秀才",
+            "gender": "male",
+            "nameZhhans": "孙延昌",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Yanchang",
+            "source": "https://zh.wikipedia.org/wiki/%E5%AD%AB%E8%B6%8A%E5%B4%8E#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "00c91a5cbcd1499ea3ddc10f433646dd",
+            "descEn": "Sun Yueqi's father, an enlightened scholar",
+            "createDateUTC": "2025-08-12T11:36:03.339Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:12.759Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1914-10-22T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250812/1754998304513_2372.jpg",
+            "nativeName": "孙竹生",
+            "descZhhans": "机车车辆专家、教育家，西南交通大学教授",
+            "gender": "male",
+            "nameZh": "孙竹生",
+            "nameZhhans": "孙竹生",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Zhusheng",
+            "source": "https://www.wikidata.org/wiki/Q15904000",
+            "oid": "Q15904000",
+            "protectedLevel": "1",
+            "uid": "be1a71ecb380421391cda12fcd12cff2",
+            "descEn": "Locomotive and vehicle expert, educator, and professor at Southwest Jiaotong University",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:13.562Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1928-03",
+            "image": "https://blog.pptrace.com/blogs/images/20250812/1754998875189_4366.jpg",
+            "nativeName": "朱丕荣",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "孙叔涵的丈夫，原农业部国际合作司司长",
+            "gender": "male",
+            "nameZhhans": "朱丕荣",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhu Pirong",
+            "source": "https://baike.baidu.com/item/%E6%9C%B1%E4%B8%95%E8%8D%A3/63899288",
+            "protectedLevel": 1,
+            "uid": "8f721d567ef14867bb780cb1d8985c84",
+            "descEn": "Sun Shuhan's husband, former Director-General of the Department of International Cooperation at the Ministry of Agriculture.",
+            "createDateUTC": "2025-08-12T11:40:04.279Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:14.366Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "孙英坡",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "孙孚凌的父亲",
+            "gender": "male",
+            "nameZhhans": "孙英坡",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Yingpo",
+            "source": "https://zh.wikipedia.org/wiki/%E5%AD%99%E5%AD%9A%E5%87%8C#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "3b665b70bfff41289d507ac2792785f9",
+            "descEn": "Sun Fuling's father",
+            "createDateUTC": "2025-08-12T11:45:12.420Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:15.206Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1921-09-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250812/1754999198709_6928.jpg",
+            "nativeName": "孙孚凌",
+            "descZhhans": "中国企业家、第八届、九届全国政协副主席",
+            "gender": "male",
+            "nameZh": "孙孚凌",
+            "nameZhhans": "孙孚凌",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Fuling",
+            "descAr": "سياسي صيني",
+            "oid": "Q9039898",
+            "source": "https://www.wikidata.org/wiki/Q9039898",
+            "protectedLevel": "1",
+            "uid": "1eaafedfcf614dd181e58726b284a855",
+            "descEn": "Chinese politician",
+            "nationality": "Republic of China",
+            "descFr": "homme politique chinois",
+            "descZh": "中国企业家、政治人物",
+            "modified": "2025-08-12T11:46:39.990Z",
+            "relationCount": 2,
+            "nameJa": "孫孚凌"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "孙允文",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国音乐学院文学副教授",
+            "gender": "female",
+            "nameZhhans": "孙允文",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Yunwen",
+            "source": "https://baike.baidu.com/item/%E5%AD%99%E5%85%81%E6%96%87/6624311",
+            "protectedLevel": 1,
+            "uid": "fdc48dabed0945ada2c8af73548ec157",
+            "descEn": "Associate Professor of Literature at the China Conservatory of Music",
+            "createDateUTC": "2025-08-12T11:47:33.001Z",
+            "nationality": "",
+            "modified": "2025-08-14T01:27:16.016Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "1f701bc27c4a4f83acb62d13b2ea9fa3",
+            "target": "ea143deb2c3f45d4b090f98efb10153a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3d9b0d5c901b47a3ad23c67b43419a4e",
+            "target": "1f701bc27c4a4f83acb62d13b2ea9fa3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "454376a9991e4619bc8c3679287b8c81",
+            "target": "1f701bc27c4a4f83acb62d13b2ea9fa3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea143deb2c3f45d4b090f98efb10153a",
+            "target": "1f701bc27c4a4f83acb62d13b2ea9fa3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3d9b0d5c901b47a3ad23c67b43419a4e",
+            "target": "454376a9991e4619bc8c3679287b8c81",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c9f0c31e0f284c0a8dd8ddf1941f9c89",
+            "target": "454376a9991e4619bc8c3679287b8c81",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "target": "454376a9991e4619bc8c3679287b8c81",
+            "relation": "CHILD"
+        },
+        {
+            "source": "454376a9991e4619bc8c3679287b8c81",
+            "target": "3d9b0d5c901b47a3ad23c67b43419a4e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c9f0c31e0f284c0a8dd8ddf1941f9c89",
+            "target": "ba80fdec21e84436b5a43d120f72dfeb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c9f0c31e0f284c0a8dd8ddf1941f9c89",
+            "target": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "target": "c9f0c31e0f284c0a8dd8ddf1941f9c89",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "target": "db68323fbaf647a2bde744ca41cf24ca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "target": "923d9b89e35e40119ba514a155c919af",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "00c91a5cbcd1499ea3ddc10f433646dd",
+            "target": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "target": "ba80fdec21e84436b5a43d120f72dfeb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "target": "be1a71ecb380421391cda12fcd12cff2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ba80fdec21e84436b5a43d120f72dfeb",
+            "target": "8f721d567ef14867bb780cb1d8985c84",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8f721d567ef14867bb780cb1d8985c84",
+            "target": "ba80fdec21e84436b5a43d120f72dfeb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "923d9b89e35e40119ba514a155c919af",
+            "target": "db68323fbaf647a2bde744ca41cf24ca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "923d9b89e35e40119ba514a155c919af",
+            "target": "be1a71ecb380421391cda12fcd12cff2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "923d9b89e35e40119ba514a155c919af",
+            "target": "f821dacf56cc4219bd4bdf78f4a4c25a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "00c91a5cbcd1499ea3ddc10f433646dd",
+            "target": "3b665b70bfff41289d507ac2792785f9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3b665b70bfff41289d507ac2792785f9",
+            "target": "1eaafedfcf614dd181e58726b284a855",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1eaafedfcf614dd181e58726b284a855",
+            "target": "fdc48dabed0945ada2c8af73548ec157",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

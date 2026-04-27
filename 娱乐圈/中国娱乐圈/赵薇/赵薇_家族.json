@@ -1,0 +1,171 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1976-03-12T00:00:00Z",
+            "nativeName": "赵薇",
+            "descJa": "中国出身の女優、映画監督、映画プロデューサー、歌手",
+            "descZhhans": "中国女演员及導演",
+            "gender": "female",
+            "nameFr": "Zhao Wei",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q197471",
+            "source": "https://www.wikidata.org/wiki/Q197471",
+            "uid": "5a992a70a2ee4ee8943b2ba8fd5cac9b",
+            "nameRu": "Чжао Вэй",
+            "descFr": "actrice et chanteuse chinoise",
+            "modified": "2025-10-01T23:10:25.262Z",
+            "nameJa": "ヴィッキー・チャオ",
+            "descRu": "китайская актриса, певица и режиссёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360221896_4554.jpg",
+            "nameAr": "جاو واي",
+            "nameZh": "赵薇",
+            "nameZhhans": "赵薇",
+            "nameEn": "Zhao Wei",
+            "protectedLevel": "1",
+            "nameKo": "자오웨이",
+            "descEn": "Chinese actress, singer and film director",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女演员及导演",
+            "relationCount": 3
+        },
+        {
+            "birthday": "0011-08",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360209117_1178.jpg",
+            "nativeName": "魏启颖",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "小学音乐老师",
+            "gender": "female",
+            "nameZhhans": "魏启颖",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wei Qiying",
+            "source": "https://baike.baidu.com/item/%E9%AD%8F%E5%90%AF%E9%A2%96/6734942",
+            "protectedLevel": 1,
+            "uid": "aee567744cbc421db1508e630b86ed48",
+            "descEn": "Elementary school music teacher",
+            "createDateUTC": "2025-10-01T23:10:12.049Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:19.999Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2010-04-11",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360249277_3251.jpg",
+            "nativeName": "April[21]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员赵薇之女",
+            "gender": "",
+            "nameZhhans": "黄新",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%BB%84%E6%96%B0/3658001",
+            "nameEn": "Huang Xin",
+            "protectedLevel": 1,
+            "uid": "575c02f270c34105b128bfe074bc77ca",
+            "descEn": "Zhao Wei's daughter from Mainland China",
+            "createDateUTC": "2025-10-01T23:10:50.345Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:20.829Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1976-00-00T00:00:00Z",
+            "nativeName": "黄有龙",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360219645_1633.jpg",
+            "descZhhans": "中国女演员赵薇前夫，新加坡籍商人",
+            "gender": "male",
+            "nameZh": "黄有龙",
+            "nameZhhans": "黄有龙",
+            "nameFr": "Huang Youlong",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Huang Youlong",
+            "source": "https://www.wikidata.org/wiki/Q28409433",
+            "oid": "Q28409433",
+            "protectedLevel": "1",
+            "uid": "66f053ff71614ae3863df762d32e9caf",
+            "descEn": "spouse of Zhao Wei",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-01T23:10:23.395Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "赵健",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员赵薇哥哥",
+            "gender": "male",
+            "nameZhhans": "赵健",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E5%81%A5/22159182",
+            "nameEn": "Zhao Jian",
+            "protectedLevel": 1,
+            "uid": "0ccc355d17e64840b6a3d938e55a6ef5",
+            "descEn": "Actor Zhao Wei's older brother",
+            "createDateUTC": "2025-10-01T23:11:36.605Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:21.607Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1976-10-07T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360308585_4594.jpg",
+            "nativeName": "陈蓉",
+            "descZhhans": "赵薇的嫂子兼前经纪人",
+            "gender": "female",
+            "nameZh": "陳蓉",
+            "nameZhhans": "陈蓉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Rong",
+            "oid": "Q15920697",
+            "source": "https://www.wikidata.org/wiki/Q15920697",
+            "protectedLevel": "1",
+            "uid": "a6e565d87db74eeeb18fdb741e7d58c8",
+            "descEn": "Zhao Wei's sister-in-law and former manager",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:22.391Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "aee567744cbc421db1508e630b86ed48",
+            "target": "5a992a70a2ee4ee8943b2ba8fd5cac9b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a992a70a2ee4ee8943b2ba8fd5cac9b",
+            "target": "575c02f270c34105b128bfe074bc77ca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a992a70a2ee4ee8943b2ba8fd5cac9b",
+            "target": "66f053ff71614ae3863df762d32e9caf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "66f053ff71614ae3863df762d32e9caf",
+            "target": "575c02f270c34105b128bfe074bc77ca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "66f053ff71614ae3863df762d32e9caf",
+            "target": "5a992a70a2ee4ee8943b2ba8fd5cac9b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "aee567744cbc421db1508e630b86ed48",
+            "target": "0ccc355d17e64840b6a3d938e55a6ef5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0ccc355d17e64840b6a3d938e55a6ef5",
+            "target": "a6e565d87db74eeeb18fdb741e7d58c8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a6e565d87db74eeeb18fdb741e7d58c8",
+            "target": "0ccc355d17e64840b6a3d938e55a6ef5",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

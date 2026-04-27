@@ -1,0 +1,1205 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1791-04-23T00:00:00Z",
+            "nativeName": "James Buchanan",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "美国第15任总统",
+            "gender": "male",
+            "nameFr": "James Buchanan",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q12325",
+            "source": "https://www.wikidata.org/wiki/Q12325",
+            "descAr": "رئيس الولايات المتحدة الأمريكية الأسبق",
+            "uid": "ac2582f797ad4cc19c3adc6164885e98",
+            "nameRu": "Джеймс Бьюкенен",
+            "descFr": "15e président des États-Unis de 1857 à 1861 (1791-1868)",
+            "modified": "2025-11-17T06:39:52.061Z",
+            "descRu": "15-й Президент США",
+            "nameJa": "ジェームズ・ブキャナン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ac2582f797ad4cc19c3adc6164885e98.webp",
+            "nameAr": "جيمس بيوكانان",
+            "nameZh": "詹姆斯·布坎南",
+            "nameZhhans": "詹姆斯·布坎南",
+            "nameEn": "James Buchanan",
+            "protectedLevel": 99,
+            "nameKo": "제임스 뷰캐넌",
+            "descEn": "president of the United States from 1857 to 1861",
+            "nationality": "United States of America",
+            "descZh": "美国第15任总统",
+            "relationCount": 2,
+            "descKo": "미국의 15대 대통령 (1791–1868)"
+        },
+        {
+            "birthday": "+1761-00-00T00:00:00Z",
+            "nativeName": "James Buchanan, Sr.",
+            "descZhhans": "（1761-1821）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·布希肯南，老先生",
+            "nameFr": "James Buchanan",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Buchanan, Sr.",
+            "oid": "Q20767921",
+            "source": "https://www.wikidata.org/wiki/Q20767921",
+            "protectedLevel": 99,
+            "uid": "31c5392b580944aa97203bb2146c9d64",
+            "nameRu": "Джэймс Б'юкенен",
+            "descEn": "(1761-1821)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:12:21.333Z",
+            "relationCount": 13,
+            "descRu": "бацька прэзідэнта ЗША",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1767-01-01T00:00:00Z",
+            "descZhhans": "（1767-1833）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·斯皮尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Speer",
+            "oid": "Q75766592",
+            "source": "https://www.wikidata.org/wiki/Q75766592",
+            "protectedLevel": 99,
+            "uid": "81e6271ef20c40fcb8b1bb3205a80044",
+            "descEn": "(1767-1833)",
+            "modified": "2025-11-16T10:12:22.176Z",
+            "relationCount": 11,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1798-01-01T00:00:00Z",
+            "descZhhans": "1798-1825",
+            "gender": "female",
+            "nameZhhans": "莎拉·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766598",
+            "nameEn": "Sarah Buchanan",
+            "source": "https://www.wikidata.org/wiki/Q75766598",
+            "protectedLevel": 99,
+            "uid": "dc5ecf7e720944ff9790a7861e267931",
+            "descEn": "(1798-1825)",
+            "modified": "2025-11-16T10:12:22.993Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1789-00-00T00:00:00Z",
+            "descZhhans": "1789年至1791年",
+            "gender": "female",
+            "nameZhhans": "玛丽·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766594",
+            "nameEn": "Mary Buchanan",
+            "source": "https://www.wikidata.org/wiki/Q75766594",
+            "protectedLevel": 99,
+            "uid": "8196819eaab84fcfbb0f27eea49ec6fc",
+            "descEn": "(1789-1791)",
+            "modified": "2025-11-16T10:12:23.820Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1730-00-00T00:00:00Z",
+            "descZhhans": "1730年至1764年",
+            "gender": "female",
+            "nameZhhans": "简·特林德尔·拉塞尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Trindle Russell",
+            "oid": "Q76348900",
+            "source": "https://www.wikidata.org/wiki/Q76348900",
+            "protectedLevel": 99,
+            "uid": "b6c0771667ff4cf499fa955b025f9c9a",
+            "descEn": "(1730-1764)",
+            "modified": "2025-11-16T10:12:24.651Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1795-01-01T00:00:00Z",
+            "descZhhans": "1795年-1849年",
+            "gender": "female",
+            "nameZhhans": "玛丽亚·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766596",
+            "nameEn": "Maria Buchanan",
+            "source": "https://www.wikidata.org/wiki/Q75766596",
+            "protectedLevel": 99,
+            "uid": "49063c3e086f4e05859c8d416c1405cc",
+            "descEn": "(1795-1849)",
+            "modified": "2025-11-16T10:12:25.457Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1805-01-01T00:00:00Z",
+            "descZhhans": "1805年至1826年",
+            "gender": "male",
+            "nameZhhans": "威廉·斯皮尔·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Speer Buchanan",
+            "oid": "Q75766603",
+            "source": "https://www.wikidata.org/wiki/Q75766603",
+            "protectedLevel": 99,
+            "uid": "e99e7a10fc774a52aa3e67f6187ec651",
+            "descEn": "(1805-1826)",
+            "modified": "2025-11-16T10:12:26.242Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1793-01-01T00:00:00Z",
+            "descZhhans": "(1793-1839)",
+            "gender": "female",
+            "nameZhhans": "简·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766595",
+            "nameEn": "Jane Buchanan",
+            "source": "https://www.wikidata.org/wiki/Q75766595",
+            "protectedLevel": 99,
+            "uid": "7f5f00d2c107423bb973ee83c3a17a86",
+            "descEn": "(1793-1839)",
+            "modified": "2025-11-16T10:12:27.113Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1804-00-00T00:00:00Z",
+            "descZhhans": "（1804-1804）",
+            "gender": "male",
+            "nameZhhans": "约翰·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Buchanan",
+            "source": "https://www.wikidata.org/wiki/Q75766602",
+            "oid": "Q75766602",
+            "protectedLevel": 99,
+            "uid": "0425a1d6348f4ed59ffb9ae12fbf18a8",
+            "descEn": "(1804-1804)",
+            "modified": "2025-11-16T10:12:28.019Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1716-00-00T00:00:00Z",
+            "descZhhans": "（1716-1802）",
+            "gender": "male",
+            "nameZhhans": "约翰·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Buchanan",
+            "source": "https://www.wikidata.org/wiki/Q76348870",
+            "oid": "Q76348870",
+            "protectedLevel": 99,
+            "uid": "256c3d851b64436397bdaf2bf1aee016",
+            "descEn": "(1716-1802)",
+            "modified": "2025-11-16T10:12:28.789Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1800-00-00T00:00:00Z",
+            "descZhhans": "1800年至1801年",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Buchanan",
+            "oid": "Q75766599",
+            "source": "https://www.wikidata.org/wiki/Q75766599",
+            "protectedLevel": 99,
+            "uid": "06791449caf84010a6b0f586be037da8",
+            "descEn": "(1800-1801)",
+            "modified": "2025-11-16T10:12:29.550Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1802-01-01T00:00:00Z",
+            "descZhhans": "（1802-1840）",
+            "gender": "female",
+            "nameZhhans": "哈丽雅特·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Harriet Buchanan",
+            "oid": "Q75766600",
+            "source": "https://www.wikidata.org/wiki/Q75766600",
+            "protectedLevel": 99,
+            "uid": "cc318b07e69d4c079f480239a53a32ec",
+            "descEn": "(1802-1840)",
+            "modified": "2025-11-16T10:12:30.361Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1811-05-30T00:00:00Z",
+            "nativeName": "Edward Young Buchanan",
+            "descZhhans": "牧师，美国总统詹姆斯·布坎南（1811-1895）的兄弟",
+            "gender": "male",
+            "nameZhhans": "爱德华·杨·布坎南",
+            "nameFr": "Edward Young Buchanan",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edward Young Buchanan",
+            "oid": "Q21403361",
+            "descAr": "كاهن من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q21403361",
+            "protectedLevel": 99,
+            "uid": "c40baf06e3df48c89ac37f4be02df137",
+            "descEn": "clergyman, brother of US President James Buchanan (1811-1895)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:12:31.188Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1808-01-01T00:00:00Z",
+            "descZhhans": "1808年至1832年",
+            "gender": "male",
+            "nameZhhans": "乔治·华盛顿·布坎南",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Washington Buchanan",
+            "oid": "Q75766604",
+            "source": "https://www.wikidata.org/wiki/Q75766604",
+            "protectedLevel": 99,
+            "uid": "7aef2083059843599a32860b543ca7af",
+            "descEn": "(1808-1832)",
+            "modified": "2025-11-16T10:12:32.020Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1703-00-00T00:00:00Z",
+            "descZhhans": "(1703-1773)",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·拉塞尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Russell",
+            "source": "https://www.wikidata.org/wiki/Q76348899",
+            "oid": "Q76348899",
+            "protectedLevel": 99,
+            "uid": "78f480e8bf1841e5a96dae567423e25f",
+            "descEn": "(1703-1773)",
+            "modified": "2025-11-16T10:12:32.853Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1707-00-00T00:00:00Z",
+            "descZhhans": "1707-1763",
+            "gender": "female",
+            "nameZhhans": "玛丽·沃特",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q76004804",
+            "nameEn": "Mary Watt",
+            "source": "https://www.wikidata.org/wiki/Q76004804",
+            "protectedLevel": 99,
+            "uid": "bb09f911fb60455c8335d7be11479a47",
+            "descEn": "(1707-1763)",
+            "modified": "2025-11-16T10:12:33.678Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1830-05-09T00:00:00Z",
+            "nativeName": "Harriet Lane",
+            "descZhhans": "1857年至1861年的美國第一夫人",
+            "gender": "female",
+            "nameFr": "Harriet Lane",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q444550",
+            "source": "https://www.wikidata.org/wiki/Q444550",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "uid": "549ef163ccae4411921c372b6039af44",
+            "nameRu": "Харриет Лэйн",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:39:52.915Z",
+            "nameJa": "ハリエット・レーン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/549ef163ccae4411921c372b6039af44.webp",
+            "nameAr": "هارييت لين",
+            "nameZh": "哈丽特·莱恩",
+            "nameZhhans": "哈丽特·莱恩",
+            "nameEn": "Harriet Lane",
+            "protectedLevel": 99,
+            "nameKo": "해리엇 레인",
+            "descEn": "First Lady of the United States from 1857 to 1861",
+            "nationality": "United States of America",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1790-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/09d0830d89854d5ea2a3c4462ffd5e33.webp",
+            "nativeName": "Elliott Toll Lane",
+            "descZhhans": "(1790年至1840年)",
+            "gender": "male",
+            "nameZhhans": "艾略特·托尔莱恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elliott Toll Lane",
+            "oid": "Q75766606",
+            "source": "https://www.wikidata.org/wiki/Q75766606",
+            "protectedLevel": 99,
+            "uid": "09d0830d89854d5ea2a3c4462ffd5e33",
+            "descEn": "(1790-1840)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:53.699Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1847-00-00T00:00:00Z",
+            "nativeName": "Marie Lois Buchanan Cassatt",
+            "descZhhans": "詹姆斯·布坎南的侄女；斯蒂芬·福斯特的侄女；玛丽·卡萨特的姻亲姐妹",
+            "gender": "female",
+            "nameZhhans": "玛丽·洛伊丝·布坎南·卡萨特",
+            "nameFr": "Marie Lois Buchanan Cassatt",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Marie Lois Buchanan Cassatt",
+            "oid": "Q21403413",
+            "source": "https://www.wikidata.org/wiki/Q21403413",
+            "protectedLevel": 99,
+            "uid": "944985759b404a1c873ee71586a3f9c1",
+            "descEn": "niece of James Buchanan; niece of Stephen Foster; sister-in-law of Mary Cassatt",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:12:36.067Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1812-01-12T00:00:00Z",
+            "nativeName": "Anne Eliza Foster Buchanan",
+            "descZhhans": "斯蒂芬·福斯特的妹妹；詹姆斯·布坎南的弟媳",
+            "gender": "female",
+            "nameZhhans": "安妮·伊丽莎·福斯特·布坎南",
+            "nameFr": "Anne Eliza Foster Buchanan",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Eliza Foster Buchanan",
+            "oid": "Q21403394",
+            "source": "https://www.wikidata.org/wiki/Q21403394",
+            "protectedLevel": 99,
+            "uid": "46121e4be12e46b6a3148c2127111b67",
+            "descEn": "sister of Stephen Foster; sister-in-law of James Buchanan",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:12:36.833Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1869-08-23T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/df7bef28f860466a9a5a495e4eb3c262.webp",
+            "nativeName": "Edward B. Cassatt",
+            "descZhhans": "美国陆军军官（1869–1922）",
+            "gender": "male",
+            "nameZhhans": "爱德华·B·卡萨特",
+            "nameFr": "Edward B. Cassatt",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edward B. Cassatt",
+            "source": "https://www.wikidata.org/wiki/Q5341664",
+            "oid": "Q5341664",
+            "protectedLevel": 99,
+            "uid": "df7bef28f860466a9a5a495e4eb3c262",
+            "descEn": "American Army officer (1869–1922)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:54.485Z",
+            "relationCount": 2,
+            "nameJa": "エドワード・B・カサット"
+        },
+        {
+            "birthday": "+1871-07-30T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/75b43386804441be857ecd935c54eb82.webp",
+            "descZhhans": "（1871-1905）",
+            "gender": "female",
+            "nameZhhans": "凯瑟琳·凯尔索·卡萨特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Katherine Kelso Cassatt",
+            "oid": "Q77736782",
+            "source": "https://www.wikidata.org/wiki/Q77736782",
+            "protectedLevel": 99,
+            "uid": "75b43386804441be857ecd935c54eb82",
+            "descEn": "(1871-1905)",
+            "modified": "2025-11-17T06:39:55.282Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1875-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/5e32f7bf7b7148fdbad42d2ef5534a6a.webp",
+            "nativeName": "Elsie Foster Cassatt",
+            "descZhhans": "美国运动员和名媛",
+            "gender": "female",
+            "nameZhhans": "埃尔希·福斯特·卡萨特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elsie Foster Cassatt",
+            "oid": "Q65435672",
+            "source": "https://www.wikidata.org/wiki/Q65435672",
+            "protectedLevel": 99,
+            "uid": "5e32f7bf7b7148fdbad42d2ef5534a6a",
+            "descEn": "American sportswoman and socialite",
+            "descFr": "golfeuse américaine",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:56.099Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1839-12-08T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d4267564c2b24ca293d0df6d8b8c5717.webp",
+            "nativeName": "Alexander Cassatt",
+            "descZhhans": "宾夕法尼亚铁路第七任总统",
+            "gender": "male",
+            "nameZh": "亚历山大·卡萨特",
+            "nameZhhans": "亚历山大·卡萨特",
+            "nameFr": "Alexander Cassatt",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alexander Cassatt",
+            "oid": "Q4718545",
+            "source": "https://www.wikidata.org/wiki/Q4718545",
+            "protectedLevel": 99,
+            "uid": "d4267564c2b24ca293d0df6d8b8c5717",
+            "descEn": "seventh president of the Pennsylvania Railroad",
+            "nationality": "United States of America",
+            "descFr": "septième président de la Pennsylvania Railroad",
+            "modified": "2025-11-17T06:39:56.877Z",
+            "relationCount": 6,
+            "nameJa": "アレクサンダー・カサット"
+        },
+        {
+            "birthday": "+1788-01-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/011e49316b764fdeb4fd6c63bcf2d89e.webp",
+            "nativeName": "Eliza Clayland Tomlinson Foster",
+            "descZhhans": "斯蒂芬·福斯特的母亲",
+            "gender": "female",
+            "nameZh": "艾莉莎·福斯特",
+            "nameZhhans": "艾莉莎·福斯特",
+            "nameFr": "Eliza Clayland Tomlinson Foster",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eliza Clayland Tomlinson Foster",
+            "oid": "Q21482838",
+            "source": "https://www.wikidata.org/wiki/Q21482838",
+            "protectedLevel": 99,
+            "uid": "011e49316b764fdeb4fd6c63bcf2d89e",
+            "descEn": "mother of Stephen Foster",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:57.655Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1779-09-07T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f6319c93623641cc8f35218e092a9a55.webp",
+            "nativeName": "William B. Foster",
+            "descZhhans": "美国政治家，斯蒂芬·福斯特（1779-1855）的父亲",
+            "nameAr": "ويليام باركلي فوستر",
+            "gender": "male",
+            "nameZh": "威廉·福斯特",
+            "nameZhhans": "威廉·福斯特",
+            "nameFr": "William B. Foster",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William B. Foster",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q21010523",
+            "source": "https://www.wikidata.org/wiki/Q21010523",
+            "protectedLevel": 99,
+            "uid": "f6319c93623641cc8f35218e092a9a55",
+            "descEn": "American politician, father of Stephen Foster (1779-1855)",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:39:58.457Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1660-00-00T00:00:00Z",
+            "descZhhans": "贵族身份编号=705421",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·瓦特",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q76348903",
+            "nameEn": "James Watt",
+            "source": "https://www.wikidata.org/wiki/Q76348903",
+            "protectedLevel": 99,
+            "uid": "7c3e0430992c48dfa1dc9a81dfca36dc",
+            "descEn": "Peerage person ID=705421",
+            "modified": "2025-11-16T10:12:42.384Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1705-00-00T00:00:00Z",
+            "descZhhans": "(1705-1761)",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·瓦特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Watt",
+            "source": "https://www.wikidata.org/wiki/Q76348896",
+            "oid": "Q76348896",
+            "protectedLevel": 99,
+            "uid": "ab760fbfe7354bf08b340ec0077914eb",
+            "descEn": "(1705-1761)",
+            "modified": "2025-11-16T10:12:43.233Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1826-07-04T00:00:00Z",
+            "nativeName": "Stephen Foster",
+            "descJa": "アメリカ合衆国の作曲家",
+            "descZhhans": "2美国音乐家",
+            "gender": "male",
+            "nameFr": "Stephen Foster",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q305202",
+            "source": "https://www.wikidata.org/wiki/Q305202",
+            "uid": "beedebef164341b4aa183ae8c38829cf",
+            "nameRu": "Стивен Фостер",
+            "descFr": "compositeur américain",
+            "modified": "2025-11-17T06:39:59.279Z",
+            "nameJa": "スティーブン・フォスター",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/beedebef164341b4aa183ae8c38829cf.webp",
+            "nameAr": "ستيفن فوستر",
+            "nameZh": "史蒂芬·福斯特",
+            "nameZhhans": "史蒂芬·福斯特",
+            "nameEn": "Stephen Foster",
+            "protectedLevel": 99,
+            "nameKo": "스티븐 포스터",
+            "descEn": "American songwriter (1826-1864)",
+            "nationality": "United States of America",
+            "descZh": "美國音樂家",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1823-06-10T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/927b98a4f22444c7be1f1491e51da556.webp",
+            "nativeName": "Morrison Foster",
+            "descZhhans": "斯蒂芬·福斯特（1823-1904）之兄",
+            "gender": "male",
+            "nameZhhans": "莫里森·福斯特",
+            "nameFr": "Morrison Foster",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Morrison Foster",
+            "oid": "Q21198572",
+            "source": "https://www.wikidata.org/wiki/Q21198572",
+            "protectedLevel": 99,
+            "uid": "927b98a4f22444c7be1f1491e51da556",
+            "descEn": "brother of Stephen Foster (1823-1904)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:40:00.119Z",
+            "relationCount": 2
+        },
+        {
+            "descZhhans": "她是埃尔西·福斯特·卡萨特的女儿，詹姆斯·布坎南的孙女，属于一个著名的美国家族，具有重要的社会和历史联系。",
+            "gender": "female",
+            "nameZhhans": "凯瑟琳·凯尔索·史都华",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Katharine Kelso Stewart",
+            "source": "https://www.wikidata.org/wiki/Q130017820",
+            "oid": "Q130017820",
+            "protectedLevel": 99,
+            "uid": "ee7acdab0b464745a8b076b143914637",
+            "descEn": "Daughter of Elsie Foster Cassatt and granddaughter of James Buchanan, she is part of a prominent American family with notable social and historical ties.",
+            "modified": "2025-11-27T11:16:57.827Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1878-01-04T00:00:00Z",
+            "nativeName": "William Plunket Stewart",
+            "descZhhans": "美国银行家",
+            "gender": "male",
+            "nameZhhans": "威廉·普朗克特·斯图尔特",
+            "nameFr": "William Plunkett Stewart",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Plunket Stewart",
+            "oid": "Q111660789",
+            "source": "https://www.wikidata.org/wiki/Q111660789",
+            "protectedLevel": 99,
+            "uid": "96e55a3e484546eea14ac099d46566c8",
+            "descEn": "American banker",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:12:44.905Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1806-07-23T00:00:00Z",
+            "nativeName": "Robert S. Cassatt",
+            "descZhhans": "美国银行家、政客、商人",
+            "gender": "male",
+            "nameZhhans": "罗伯特·S·卡萨特",
+            "nameFr": "Robert S. Cassatt",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert S. Cassatt",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q21031097",
+            "source": "https://www.wikidata.org/wiki/Q21031097",
+            "protectedLevel": 99,
+            "uid": "b65d899ee0b943398f0accf22d144d9d",
+            "descEn": "US banker, politician, businessman",
+            "descFr": "banquier, politicien et homme d'affaires américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:12:45.709Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1816-10-08T00:00:00Z",
+            "descZhhans": "1816-1895",
+            "gender": "female",
+            "nameZhhans": "凯瑟琳·凯尔索·卡萨特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Katherine Kelso Cassatt",
+            "oid": "Q77730949",
+            "source": "https://www.wikidata.org/wiki/Q77730949",
+            "protectedLevel": 99,
+            "uid": "1e228a34569d49e2a15178e824611f7a",
+            "descEn": "(1816-1895)",
+            "modified": "2025-11-16T10:12:46.473Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1750-00-00T00:00:00Z",
+            "descZhhans": "（1750-1826）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·沃特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Watt",
+            "source": "https://www.wikidata.org/wiki/Q76348855",
+            "oid": "Q76348855",
+            "protectedLevel": 99,
+            "uid": "81d6a587029b42dba65b46dcedf258cf",
+            "descEn": "(1750-1826)",
+            "modified": "2025-11-28T20:12:24.081Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1933-03-28T00:00:00Z",
+            "gender": "male",
+            "nameZhhans": "吉约姆·韦尔纳·德·斯波尔贝尔",
+            "nameFr": "Guillaume-Werner de Spoelberch",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Guillaume-Werner de Spoelberch",
+            "oid": "Q56394895",
+            "source": "https://www.wikidata.org/wiki/Q56394895",
+            "protectedLevel": 99,
+            "uid": "dda88cda6c1346ebabd51c31f515d505",
+            "nationality": "Belgium",
+            "modified": "2025-11-28T19:59:05.102Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1828-07-16T00:00:00Z",
+            "descZhhans": "1828年7月16日－1900年8月13日",
+            "gender": "male",
+            "nameZhhans": "查尔斯·莫顿·斯图尔特, 斯 Senior",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Morton Stewart, Sr.",
+            "source": "https://www.wikidata.org/wiki/Q111907620",
+            "oid": "Q111907620",
+            "protectedLevel": 99,
+            "uid": "0863eac7c9bc4aada3f3504574e03ede",
+            "descEn": "16 Jul 1828 - 13 Aug 1900",
+            "modified": "2025-11-28T20:12:25.126Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1889-12-17T00:00:00Z",
+            "nativeName": "Carol Averell Harriman",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/fcb304c743434c178a835125dc1bfea6.webp",
+            "descZhhans": "美国名媛",
+            "gender": "female",
+            "nameZhhans": "卡罗尔·艾弗雷尔·哈里曼",
+            "nameFr": "Carol Averell Harriman",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Carol Averell Harriman",
+            "oid": "Q111660770",
+            "source": "https://www.wikidata.org/wiki/Q111660770",
+            "protectedLevel": 99,
+            "uid": "fcb304c743434c178a835125dc1bfea6",
+            "descEn": "American socialite",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:22.040Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1851-04-18T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6b831c89ca9343deb9265fae09d3ae08.webp",
+            "descZhhans": "教育家和作曲家",
+            "gender": "female",
+            "nameZh": "玛丽昂·福斯特",
+            "nameZhhans": "玛丽昂·福斯特",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q27996534",
+            "nameEn": "Marion Foster",
+            "source": "https://www.wikidata.org/wiki/Q27996534",
+            "protectedLevel": 99,
+            "uid": "6b831c89ca9343deb9265fae09d3ae08",
+            "descEn": "Educator and composer",
+            "modified": "2025-11-29T01:00:22.900Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1829-12-10T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/5ceaa60da2a64d27a47f9bd29aebaf7b.webp",
+            "descZhhans": "斯蒂芬·福斯特（1829-1903）的妻子",
+            "gender": "female",
+            "nameZh": "简·麦克道威尔·福斯特·威利",
+            "nameZhhans": "简·麦克道威尔·福斯特·威利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane McDowell Foster Wiley",
+            "source": "https://www.wikidata.org/wiki/Q21664422",
+            "oid": "Q21664422",
+            "protectedLevel": 99,
+            "uid": "5ceaa60da2a64d27a47f9bd29aebaf7b",
+            "descEn": "Wife of Stephen Foster (1829-1903)",
+            "modified": "2025-11-29T01:00:23.768Z",
+            "relationCount": 2,
+            "nameJa": "ジェニー"
+        },
+        {
+            "uid": "81cac9fc71e94d83a702ce3f562670aa",
+            "gender": "male",
+            "nameZhhans": "丹尼斯·科萨尔",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:03:48.422Z",
+            "relationCount": 3,
+            "nameEn": "Denis Cossart",
+            "source": "https://www.wikidata.org/wiki/Q130017292",
+            "oid": "Q130017292",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1837-07-23T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2ce5a71b37164a6a8360f1e3bf460a70.webp",
+            "descZhhans": "玛丽·卡萨特（1837-1882）的姐妹",
+            "gender": "female",
+            "nameZhhans": "莉迪亚·卡萨特",
+            "nameFr": "Lydia Cassatt",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lydia Cassatt",
+            "oid": "Q17871570",
+            "source": "https://www.wikidata.org/wiki/Q17871570",
+            "protectedLevel": 99,
+            "uid": "2ce5a71b37164a6a8360f1e3bf460a70",
+            "descEn": "sister of Mary Cassatt (1837-1882)",
+            "descFr": "sœur de Mary Cassatt",
+            "modified": "2025-11-29T01:00:24.706Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1844-05-22T00:00:00Z",
+            "nativeName": "Mary Cassatt",
+            "descJa": "1844-1926, アメリカの画家・版画家。",
+            "descZhhans": "美国印象派画家",
+            "gender": "female",
+            "nameFr": "Mary Cassatt",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q173223",
+            "source": "https://www.wikidata.org/wiki/Q173223",
+            "uid": "23d5f3c5042d438a96960d9c6ef12187",
+            "nameRu": "Мэри Стивенсон Кэссэтт",
+            "descFr": "artiste peintre américaine",
+            "modified": "2025-11-29T01:00:25.563Z",
+            "nameJa": "メアリー・カサット",
+            "descRu": "американская художница и график, писавшая в стиле импрессионизма",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/23d5f3c5042d438a96960d9c6ef12187.webp",
+            "nameAr": "ماري كاسات",
+            "nameZh": "玛丽·卡萨特",
+            "nameZhhans": "玛丽·卡萨特",
+            "nameEn": "Mary Cassatt",
+            "protectedLevel": 99,
+            "nameKo": "메리 카사트",
+            "descEn": "American painter and printmaker (1844—1926)",
+            "nationality": "United States of America",
+            "descZh": "美國印象派畫家",
+            "relationCount": 2,
+            "descKo": "미국의 화가, 판화 제작자"
+        }
+    ],
+    "edges": [
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "ac2582f797ad4cc19c3adc6164885e98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "ac2582f797ad4cc19c3adc6164885e98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "dc5ecf7e720944ff9790a7861e267931",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "8196819eaab84fcfbb0f27eea49ec6fc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b6c0771667ff4cf499fa955b025f9c9a",
+            "target": "31c5392b580944aa97203bb2146c9d64",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "49063c3e086f4e05859c8d416c1405cc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "e99e7a10fc774a52aa3e67f6187ec651",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "7f5f00d2c107423bb973ee83c3a17a86",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "0425a1d6348f4ed59ffb9ae12fbf18a8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "256c3d851b64436397bdaf2bf1aee016",
+            "target": "31c5392b580944aa97203bb2146c9d64",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "06791449caf84010a6b0f586be037da8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "cc318b07e69d4c079f480239a53a32ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "c40baf06e3df48c89ac37f4be02df137",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31c5392b580944aa97203bb2146c9d64",
+            "target": "7aef2083059843599a32860b543ca7af",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "49063c3e086f4e05859c8d416c1405cc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "8196819eaab84fcfbb0f27eea49ec6fc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "c40baf06e3df48c89ac37f4be02df137",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "dc5ecf7e720944ff9790a7861e267931",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "7aef2083059843599a32860b543ca7af",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "0425a1d6348f4ed59ffb9ae12fbf18a8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "7f5f00d2c107423bb973ee83c3a17a86",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "06791449caf84010a6b0f586be037da8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "cc318b07e69d4c079f480239a53a32ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81e6271ef20c40fcb8b1bb3205a80044",
+            "target": "e99e7a10fc774a52aa3e67f6187ec651",
+            "relation": "CHILD"
+        },
+        {
+            "source": "78f480e8bf1841e5a96dae567423e25f",
+            "target": "b6c0771667ff4cf499fa955b025f9c9a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bb09f911fb60455c8335d7be11479a47",
+            "target": "b6c0771667ff4cf499fa955b025f9c9a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b6c0771667ff4cf499fa955b025f9c9a",
+            "target": "256c3d851b64436397bdaf2bf1aee016",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7f5f00d2c107423bb973ee83c3a17a86",
+            "target": "549ef163ccae4411921c372b6039af44",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f5f00d2c107423bb973ee83c3a17a86",
+            "target": "09d0830d89854d5ea2a3c4462ffd5e33",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "256c3d851b64436397bdaf2bf1aee016",
+            "target": "b6c0771667ff4cf499fa955b025f9c9a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c40baf06e3df48c89ac37f4be02df137",
+            "target": "944985759b404a1c873ee71586a3f9c1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c40baf06e3df48c89ac37f4be02df137",
+            "target": "46121e4be12e46b6a3148c2127111b67",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "944985759b404a1c873ee71586a3f9c1",
+            "target": "df7bef28f860466a9a5a495e4eb3c262",
+            "relation": "CHILD"
+        },
+        {
+            "source": "944985759b404a1c873ee71586a3f9c1",
+            "target": "75b43386804441be857ecd935c54eb82",
+            "relation": "CHILD"
+        },
+        {
+            "source": "46121e4be12e46b6a3148c2127111b67",
+            "target": "944985759b404a1c873ee71586a3f9c1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "944985759b404a1c873ee71586a3f9c1",
+            "target": "5e32f7bf7b7148fdbad42d2ef5534a6a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "944985759b404a1c873ee71586a3f9c1",
+            "target": "d4267564c2b24ca293d0df6d8b8c5717",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "011e49316b764fdeb4fd6c63bcf2d89e",
+            "target": "46121e4be12e46b6a3148c2127111b67",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f6319c93623641cc8f35218e092a9a55",
+            "target": "46121e4be12e46b6a3148c2127111b67",
+            "relation": "CHILD"
+        },
+        {
+            "source": "46121e4be12e46b6a3148c2127111b67",
+            "target": "c40baf06e3df48c89ac37f4be02df137",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "78f480e8bf1841e5a96dae567423e25f",
+            "target": "bb09f911fb60455c8335d7be11479a47",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7c3e0430992c48dfa1dc9a81dfca36dc",
+            "target": "bb09f911fb60455c8335d7be11479a47",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bb09f911fb60455c8335d7be11479a47",
+            "target": "78f480e8bf1841e5a96dae567423e25f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "09d0830d89854d5ea2a3c4462ffd5e33",
+            "target": "549ef163ccae4411921c372b6039af44",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09d0830d89854d5ea2a3c4462ffd5e33",
+            "target": "7f5f00d2c107423bb973ee83c3a17a86",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7c3e0430992c48dfa1dc9a81dfca36dc",
+            "target": "ab760fbfe7354bf08b340ec0077914eb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "011e49316b764fdeb4fd6c63bcf2d89e",
+            "target": "beedebef164341b4aa183ae8c38829cf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "011e49316b764fdeb4fd6c63bcf2d89e",
+            "target": "927b98a4f22444c7be1f1491e51da556",
+            "relation": "CHILD"
+        },
+        {
+            "source": "011e49316b764fdeb4fd6c63bcf2d89e",
+            "target": "f6319c93623641cc8f35218e092a9a55",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f6319c93623641cc8f35218e092a9a55",
+            "target": "beedebef164341b4aa183ae8c38829cf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f6319c93623641cc8f35218e092a9a55",
+            "target": "927b98a4f22444c7be1f1491e51da556",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f6319c93623641cc8f35218e092a9a55",
+            "target": "011e49316b764fdeb4fd6c63bcf2d89e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d4267564c2b24ca293d0df6d8b8c5717",
+            "target": "df7bef28f860466a9a5a495e4eb3c262",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4267564c2b24ca293d0df6d8b8c5717",
+            "target": "75b43386804441be857ecd935c54eb82",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e32f7bf7b7148fdbad42d2ef5534a6a",
+            "target": "ee7acdab0b464745a8b076b143914637",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4267564c2b24ca293d0df6d8b8c5717",
+            "target": "5e32f7bf7b7148fdbad42d2ef5534a6a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e32f7bf7b7148fdbad42d2ef5534a6a",
+            "target": "96e55a3e484546eea14ac099d46566c8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b65d899ee0b943398f0accf22d144d9d",
+            "target": "d4267564c2b24ca293d0df6d8b8c5717",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1e228a34569d49e2a15178e824611f7a",
+            "target": "d4267564c2b24ca293d0df6d8b8c5717",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4267564c2b24ca293d0df6d8b8c5717",
+            "target": "944985759b404a1c873ee71586a3f9c1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ab760fbfe7354bf08b340ec0077914eb",
+            "target": "81d6a587029b42dba65b46dcedf258cf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "96e55a3e484546eea14ac099d46566c8",
+            "target": "ee7acdab0b464745a8b076b143914637",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ee7acdab0b464745a8b076b143914637",
+            "target": "dda88cda6c1346ebabd51c31f515d505",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0863eac7c9bc4aada3f3504574e03ede",
+            "target": "96e55a3e484546eea14ac099d46566c8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "96e55a3e484546eea14ac099d46566c8",
+            "target": "fcb304c743434c178a835125dc1bfea6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "96e55a3e484546eea14ac099d46566c8",
+            "target": "5e32f7bf7b7148fdbad42d2ef5534a6a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "beedebef164341b4aa183ae8c38829cf",
+            "target": "6b831c89ca9343deb9265fae09d3ae08",
+            "relation": "CHILD"
+        },
+        {
+            "source": "beedebef164341b4aa183ae8c38829cf",
+            "target": "5ceaa60da2a64d27a47f9bd29aebaf7b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "81cac9fc71e94d83a702ce3f562670aa",
+            "target": "b65d899ee0b943398f0accf22d144d9d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b65d899ee0b943398f0accf22d144d9d",
+            "target": "2ce5a71b37164a6a8360f1e3bf460a70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b65d899ee0b943398f0accf22d144d9d",
+            "target": "23d5f3c5042d438a96960d9c6ef12187",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b65d899ee0b943398f0accf22d144d9d",
+            "target": "1e228a34569d49e2a15178e824611f7a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1e228a34569d49e2a15178e824611f7a",
+            "target": "2ce5a71b37164a6a8360f1e3bf460a70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1e228a34569d49e2a15178e824611f7a",
+            "target": "23d5f3c5042d438a96960d9c6ef12187",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1e228a34569d49e2a15178e824611f7a",
+            "target": "b65d899ee0b943398f0accf22d144d9d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fcb304c743434c178a835125dc1bfea6",
+            "target": "96e55a3e484546eea14ac099d46566c8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5ceaa60da2a64d27a47f9bd29aebaf7b",
+            "target": "6b831c89ca9343deb9265fae09d3ae08",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5ceaa60da2a64d27a47f9bd29aebaf7b",
+            "target": "beedebef164341b4aa183ae8c38829cf",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

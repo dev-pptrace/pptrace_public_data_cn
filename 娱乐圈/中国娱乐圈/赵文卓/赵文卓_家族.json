@@ -1,0 +1,152 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333676320_5968.jpg",
+            "nativeName": "赵子龙",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "赵文卓与张丹露的独子",
+            "gender": "male",
+            "nameZhhans": "赵子龙",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhao Zilong",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E5%AD%90%E9%BE%99/15897870",
+            "protectedLevel": 99,
+            "uid": "5c1251c1104e467dac45dc0aa4759ad4",
+            "descEn": "Zhao Wenzhuo and Zhang Danlu's only son",
+            "createDateUTC": "2025-10-13T05:34:37.300Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:31.031Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1980-02-28",
+            "nativeName": "Danlu Zhang[17]",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333688688_9173.jpg",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZhhans": "张丹露",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Danlu",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E4%B8%B9%E9%9C%B2/5483521",
+            "protectedLevel": 99,
+            "uid": "3ca6a876f83345d09289481ee609acc3",
+            "descEn": "Mainland Chinese actress",
+            "createDateUTC": "2025-10-13T05:34:49.464Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:31.793Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1972-04-10",
+            "descJa": "中国出身の俳優",
+            "nativeName": "赵文卓",
+            "descZhhans": "中国内地男演员、武术家、北京体育大学教练",
+            "gender": "male",
+            "nameFr": "Vincent Zhao",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q708480",
+            "source": "https://www.wikidata.org/wiki/Q708480",
+            "uid": "cfe16a7661fd4fa2bbf63b4e22c35fd7",
+            "nameRu": "Винсент Чжао",
+            "descFr": "acteur",
+            "modified": "2025-10-13T05:33:44.945Z",
+            "nameJa": "チウ・マンチェク",
+            "descRu": "китайский актёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333623939_5990.jpg",
+            "nameAr": "فنسنت تشاو",
+            "nameZh": "趙文卓",
+            "nameZhhans": "赵文卓",
+            "nameEn": "Vincent Zhao",
+            "protectedLevel": 99,
+            "nameKo": "자오원줘",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中國男演員",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2007-09-24",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333683356_6778.jpg",
+            "nativeName": "赵子仪",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "赵文卓与张丹露的大女儿",
+            "gender": "female",
+            "nameZhhans": "赵子仪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhao Ziyi",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E5%AD%90%E4%BB%AA/60639771",
+            "protectedLevel": 99,
+            "uid": "524c30f6ef9a4331b8488d3af3a7ea44",
+            "descEn": "Zhao Wenzhuo's and Zhang Danlu's eldest daughter",
+            "createDateUTC": "2025-10-13T05:34:44.172Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:32.567Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333679625_7733.jpg",
+            "nativeName": "luna",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "赵文卓与张丹露的第三个女儿",
+            "gender": "female",
+            "nameZhhans": "luna",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Luna",
+            "source": "https://baike.baidu.com/item/luna/20226265",
+            "protectedLevel": 99,
+            "uid": "f70a101d765845009b183d23511e03d6",
+            "descEn": "Zhao Wenzhuo and Zhang Danlu's third daughter",
+            "createDateUTC": "2025-10-13T05:34:40.435Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:33.303Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "3ca6a876f83345d09289481ee609acc3",
+            "target": "5c1251c1104e467dac45dc0aa4759ad4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cfe16a7661fd4fa2bbf63b4e22c35fd7",
+            "target": "5c1251c1104e467dac45dc0aa4759ad4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cfe16a7661fd4fa2bbf63b4e22c35fd7",
+            "target": "3ca6a876f83345d09289481ee609acc3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cfe16a7661fd4fa2bbf63b4e22c35fd7",
+            "target": "524c30f6ef9a4331b8488d3af3a7ea44",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cfe16a7661fd4fa2bbf63b4e22c35fd7",
+            "target": "f70a101d765845009b183d23511e03d6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3ca6a876f83345d09289481ee609acc3",
+            "target": "f70a101d765845009b183d23511e03d6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3ca6a876f83345d09289481ee609acc3",
+            "target": "524c30f6ef9a4331b8488d3af3a7ea44",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3ca6a876f83345d09289481ee609acc3",
+            "target": "cfe16a7661fd4fa2bbf63b4e22c35fd7",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

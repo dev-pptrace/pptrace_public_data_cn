@@ -1,0 +1,2471 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1829-10-05T00:00:00Z",
+            "nativeName": "Chester A. Arthur",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "美国第21任总统，1881年至1885年在任",
+            "gender": "male",
+            "nameFr": "Chester Alan Arthur",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q35498",
+            "oid": "Q35498",
+            "descAr": "رئيس الولايات المتحدة الأمريكية الأسبق",
+            "uid": "a6c5309c820349adbd10aaa945230be7",
+            "nameRu": "Честер Алан Артур",
+            "descFr": "président des États-Unis de 1881 à 1885",
+            "modified": "2025-11-17T06:41:11.203Z",
+            "descRu": "21-й президент США (1881—1885), 20-й вице-президент США (1881)",
+            "nameJa": "チェスター・A・アーサー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a6c5309c820349adbd10aaa945230be7.webp",
+            "nameAr": "تشستر آرثر",
+            "nameZh": "切斯特·艾伦·阿瑟",
+            "nameZhhans": "切斯特·艾伦·阿瑟",
+            "nameEn": "Chester A. Arthur",
+            "protectedLevel": 99,
+            "nameKo": "체스터 A. 아서",
+            "descEn": "president of the United States from 1881 to 1885",
+            "nationality": "United States of America",
+            "descZh": "美國第21任總統，1881年至1885年在任",
+            "relationCount": 6,
+            "descKo": "미국의 21대 대통령"
+        },
+        {
+            "birthday": "+1864-07-25T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0ed80e88f3c944bc85b59b324ca6c0fb.webp",
+            "nativeName": "Chester Alan Arthur II",
+            "descZhhans": "美国运动员和艺术鉴赏家（1864–1937）",
+            "nameAr": "تشيستر آلان آرثر الثاني",
+            "gender": "male",
+            "nameZhhans": "切斯特·艾伦·亚瑟二世",
+            "nameFr": "Chester Alan Arthur II",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chester Alan Arthur II",
+            "source": "https://www.wikidata.org/wiki/Q13534548",
+            "oid": "Q13534548",
+            "protectedLevel": 99,
+            "uid": "0ed80e88f3c944bc85b59b324ca6c0fb",
+            "descEn": "American sportsman and art connoisseur (1864–1937)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:11.997Z",
+            "relationCount": 5,
+            "nameJa": "チェスター・A・アーサー2世"
+        },
+        {
+            "birthday": "+1802-01-01T00:00:00Z",
+            "descZhhans": "（1802-1869）",
+            "gender": "female",
+            "nameZhhans": "玛尔维娜·斯通",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766655",
+            "nameEn": "Malvina Stone",
+            "source": "https://www.wikidata.org/wiki/Q75766655",
+            "protectedLevel": 99,
+            "uid": "cf3b0b5d55754498a8d066b20b131128",
+            "descEn": "(1802-1869)",
+            "modified": "2025-11-16T10:17:29.988Z",
+            "relationCount": 11,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1860-12-10T00:00:00Z",
+            "descZhhans": "1860年至1863年",
+            "gender": "male",
+            "nameZhhans": "威廉·路易斯·赫恩顿·阿瑟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Lewis Herndon Arthur",
+            "oid": "Q75766648",
+            "source": "https://www.wikidata.org/wiki/Q75766648",
+            "protectedLevel": 99,
+            "uid": "faf154a5c8a2404294bf4da1bb2e3eb7",
+            "descEn": "(1860-1863)",
+            "modified": "2025-11-16T10:17:30.774Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1871-11-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c8fa52ef94304bedb6e6c7e3d9e441b8.webp",
+            "descZhhans": "切斯特·A·阿瑟的女儿",
+            "gender": "female",
+            "nameZhhans": "艾伦·赫恩顿·亚瑟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ellen Herndon Arthur",
+            "oid": "Q75766650",
+            "source": "https://www.wikidata.org/wiki/Q75766650",
+            "protectedLevel": 99,
+            "uid": "c8fa52ef94304bedb6e6c7e3d9e441b8",
+            "descEn": "daughter of Chester A. Arthur",
+            "modified": "2025-11-17T06:41:12.753Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1796-12-05T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2e9ee532568643b483bfc267336d508c.webp",
+            "nativeName": "William Arthur",
+            "descZhhans": "美国总统亚瑟·A·切斯特的父亲（1796-1875）",
+            "gender": "male",
+            "nameZhhans": "威廉·阿瑟",
+            "nameFr": "William Arthur",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Arthur",
+            "oid": "Q20768012",
+            "source": "https://www.wikidata.org/wiki/Q20768012",
+            "protectedLevel": 99,
+            "uid": "2e9ee532568643b483bfc267336d508c",
+            "nameRu": "Уильям Артур",
+            "descEn": "father of U.S. president Chester A. Arthur (1796-1875)",
+            "nationality": "Q215530",
+            "modified": "2025-11-17T06:41:13.518Z",
+            "relationCount": 11
+        },
+        {
+            "birthday": "+1837-08-30T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9d8406a2ce5341edbcc65751d96272a8.webp",
+            "nativeName": "Ellen Lewis Herndon Arthur",
+            "descZhhans": "美国总统切斯特·A·阿瑟的妻子",
+            "nameAr": "إلين لويس هيرندون آرثر",
+            "gender": "female",
+            "nameZh": "爱伦·刘易丝·赫恩登·亚瑟",
+            "nameZhhans": "爱伦·刘易丝·赫恩登·亚瑟",
+            "nameFr": "Ellen Lewis Herndon Arthur",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ellen Lewis Herndon Arthur",
+            "oid": "Q2306099",
+            "source": "https://www.wikidata.org/wiki/Q2306099",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "9d8406a2ce5341edbcc65751d96272a8",
+            "nameRu": "Эллен Льюис Хёрндон Артур",
+            "descEn": "wife of U.S. president Chester A. Arthur",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:14.300Z",
+            "relationCount": 6,
+            "nameJa": "エレン・アーサー"
+        },
+        {
+            "birthday": "+1901-03-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ce5cb1464f6c401da4135a1af7496a5c.webp",
+            "nativeName": "Gavin Arthur",
+            "nameAr": "غافين آرثر",
+            "descZhhans": "美国占星家和性学家（1901年至1972年）",
+            "gender": "male",
+            "nameZhhans": "加文·亚瑟",
+            "nameFr": "Gavin Arthur",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Gavin Arthur",
+            "descAr": "منجم من الولايات المتحدة الأمريكية",
+            "oid": "Q13534542",
+            "source": "https://www.wikidata.org/wiki/Q13534542",
+            "protectedLevel": 99,
+            "uid": "ce5cb1464f6c401da4135a1af7496a5c",
+            "descEn": "American astrologer and sexologist (1901–1972)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:15.196Z",
+            "relationCount": 3,
+            "nameJa": "ギャヴィン・アーサー"
+        },
+        {
+            "birthday": "+1870-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6f67ace0e9e74720b78cc52375bfd12f.webp",
+            "nativeName": "Myra Townsend Fithian",
+            "descZhhans": "（1870-1935）",
+            "gender": "female",
+            "nameZhhans": "迈拉·汤森德·菲迪安",
+            "nameFr": "Myra Fithian",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Myra Townsend Fithian",
+            "oid": "Q75766651",
+            "source": "https://www.wikidata.org/wiki/Q75766651",
+            "protectedLevel": 99,
+            "uid": "6f67ace0e9e74720b78cc52375bfd12f",
+            "descEn": "(1870-1935)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:16.145Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1894-11-08T00:00:00Z",
+            "descZhhans": "（1894-1937）",
+            "gender": "female",
+            "nameZhhans": "罗韦娜·格雷夫斯·达什伍德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Rowena Graves Dashwood",
+            "oid": "Q75766652",
+            "source": "https://www.wikidata.org/wiki/Q75766652",
+            "protectedLevel": 99,
+            "uid": "d34411c10be14c3f9233c164e1577553",
+            "descEn": "(1894-1937)",
+            "modified": "2025-11-16T10:17:35.622Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族人士编号=323347",
+            "gender": "female",
+            "nameZhhans": "安·伊丽莎·阿瑟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ann Eliza Arthur",
+            "source": "https://www.wikidata.org/wiki/Q75766661",
+            "oid": "Q75766661",
+            "protectedLevel": 99,
+            "uid": "3fe1bc3174494c7da32169ec5b13b00d",
+            "descEn": "Peerage person ID=323347",
+            "modified": "2025-11-16T10:37:54.876Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1777-02-23T00:00:00Z",
+            "descZhhans": "1777年2月23日 新罕布什尔州皮尔蒙特 — 1854年1月12日 加拿大魁北克达纳姆",
+            "gender": "male",
+            "nameZhhans": "乔治·华盛顿·斯通",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Washington Stone",
+            "source": "https://www.wikidata.org/wiki/Q96198940",
+            "oid": "Q96198940",
+            "protectedLevel": 99,
+            "uid": "08651a5f0bd04f18ac51a46f31086f76",
+            "descEn": "23 Feb 1777 Piermont, New Hampshire - 12 Jan 1854 Dunham, Quebec, Canada",
+            "modified": "2025-11-16T10:17:36.456Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1836-05-24T00:00:00Z",
+            "descZhhans": "贵族人士编号=323350",
+            "gender": "male",
+            "nameZhhans": "乔治·阿瑟",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766665",
+            "nameEn": "George Arthur",
+            "source": "https://www.wikidata.org/wiki/Q75766665",
+            "protectedLevel": 99,
+            "uid": "117d93edf6bd49c9984e6ded70829361",
+            "descEn": "Peerage person ID=323350",
+            "modified": "2025-11-16T10:17:37.276Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1832-04-05T00:00:00Z",
+            "descZhhans": "贵族身份编号=323348",
+            "gender": "female",
+            "nameZhhans": "马尔维纳·阿瑟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Malvina Arthur",
+            "source": "https://www.wikidata.org/wiki/Q75766662",
+            "oid": "Q75766662",
+            "protectedLevel": 99,
+            "uid": "71e902658e4b4c61ad64bc776b2da196",
+            "descEn": "Peerage person ID=323348",
+            "modified": "2025-11-16T10:17:38.103Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1771-01-01T00:00:00Z",
+            "descZhhans": "1771年10月26日，弗吉尼亚州纽伯里 – 1855年12月28日，加拿大魁北克敦纳姆",
+            "gender": "female",
+            "nameZhhans": "朱迪思·史蒂文斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Judith Stevens",
+            "oid": "Q96198954",
+            "source": "https://www.wikidata.org/wiki/Q96198954",
+            "protectedLevel": 99,
+            "uid": "44c8490a6e8e43dbb875f9d534a8e09f",
+            "descEn": "26 Oct 1771 Newbury, Vermont - 28 Dec 1855 Dunham, Quebec, Canada",
+            "modified": "2025-11-16T10:17:38.934Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=323344",
+            "gender": "female",
+            "nameZhhans": "瑞金娜·阿瑟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Regina Arthur",
+            "source": "https://www.wikidata.org/wiki/Q75766657",
+            "oid": "Q75766657",
+            "protectedLevel": 99,
+            "uid": "a7d7065927b24429a4d5313e2590b35a",
+            "descEn": "Peerage person ID=323344",
+            "modified": "2025-11-16T10:37:55.801Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1841-07-05T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/086e8fe94f4846328724c98968179006.webp",
+            "nativeName": "Mary Arthur McElroy",
+            "nameAr": "ماري مسيلروي",
+            "descZhhans": "美国第一夫人（1841-1917）",
+            "gender": "female",
+            "nameZh": "玛丽·亚瑟·麦克罗伊",
+            "nameZhhans": "玛丽·亚瑟·麦克罗伊",
+            "nameFr": "Mary Arthur McElroy",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Arthur McElroy",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "oid": "Q254488",
+            "source": "https://www.wikidata.org/wiki/Q254488",
+            "protectedLevel": 99,
+            "uid": "086e8fe94f4846328724c98968179006",
+            "nameRu": "Мэри Макэлрой",
+            "descEn": "First Lady of the United States (1841-1917)",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:41:17.064Z",
+            "relationCount": 2,
+            "nameJa": "メアリー・マッケルロイ"
+        },
+        {
+            "birthday": "+1834-01-01T00:00:00Z",
+            "descZhhans": "（1834-1915）",
+            "gender": "male",
+            "nameZhhans": "威廉·亚瑟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Arthur",
+            "source": "https://www.wikidata.org/wiki/Q75766663",
+            "oid": "Q75766663",
+            "protectedLevel": 99,
+            "uid": "da9a4acb2fc64d3dae1bdd62201ae7b2",
+            "descEn": "(1834-1915)",
+            "modified": "2025-11-16T10:17:40.542Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=323346",
+            "gender": "female",
+            "nameZhhans": "阿尔梅达·阿瑟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Almeda Arthur",
+            "source": "https://www.wikidata.org/wiki/Q75766659",
+            "oid": "Q75766659",
+            "protectedLevel": 99,
+            "uid": "67e90d1bc80b4409b5b53a1d466282a5",
+            "descEn": "Peerage person ID=323346",
+            "modified": "2025-11-16T10:37:56.643Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1824-03-14T00:00:00Z",
+            "descZhhans": "贵族身份编号=323345",
+            "gender": "female",
+            "nameZhhans": "简·亚瑟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Arthur",
+            "source": "https://www.wikidata.org/wiki/Q75766658",
+            "oid": "Q75766658",
+            "protectedLevel": 99,
+            "uid": "eb5875932b874c80aa2867979bb9cbd4",
+            "descEn": "Peerage person ID=323345",
+            "modified": "2025-11-16T10:17:41.314Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1871-07-02T00:00:00Z",
+            "descZhhans": "1871-1974",
+            "gender": "male",
+            "nameZhhans": "查尔斯·平克顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Pinkerton",
+            "source": "https://www.wikidata.org/wiki/Q75766654",
+            "oid": "Q75766654",
+            "protectedLevel": 99,
+            "uid": "1827975cfe0b4a15bfe6722177638a25",
+            "descEn": "(1871-1974)",
+            "modified": "2025-11-16T10:17:42.082Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1800-00-00T00:00:00Z",
+            "descZhhans": "美国总统切斯特·A·阿瑟的祖父",
+            "gender": "male",
+            "nameZhhans": "艾伦·亚瑟",
+            "nameFr": "Alan Arthur",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alan Arthur",
+            "source": "https://www.wikidata.org/wiki/Q106731169",
+            "oid": "Q106731169",
+            "protectedLevel": 99,
+            "uid": "238a56f7bc42430490375a61a67a8d39",
+            "descEn": "grandfather of U.S. president Chester A. Arthur",
+            "nationality": "Q215530",
+            "modified": "2025-11-16T10:17:42.857Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "美国总统切斯特·A·阿瑟的祖母（父系）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎·麦克赫格",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eliza MacHerg",
+            "oid": "Q114769721",
+            "source": "https://www.wikidata.org/wiki/Q114769721",
+            "protectedLevel": 99,
+            "uid": "0325727eafbe4875b1503a766c4e9252",
+            "descEn": "paternal grandmother of U.S. president Chester A. Arthur",
+            "modified": "2025-11-16T10:37:57.496Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1817-10-12T00:00:00Z",
+            "descZhhans": "（1817-1878）",
+            "gender": "female",
+            "nameZhhans": "弗朗西丝·伊丽莎白·汉斯布鲁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frances Elizabeth Hansbrough",
+            "oid": "Q96322067",
+            "source": "https://www.wikidata.org/wiki/Q96322067",
+            "protectedLevel": 99,
+            "uid": "585c5fbb01b44994a0bf4143a3afbf0a",
+            "descEn": "(1817-1878)",
+            "modified": "2025-11-16T10:17:43.619Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1813-10-25T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/70e1fc44bb664a149dacf75ca5265709.webp",
+            "nativeName": "William Lewis Herndon",
+            "descZhhans": "美国探险家",
+            "nameAr": "ويليام لويس هيرندون",
+            "gender": "male",
+            "nameZh": "威廉·劉易斯·赫恩登",
+            "nameZhhans": "威廉·刘易斯·赫恩登",
+            "nameFr": "William Lewis Herndon",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Lewis Herndon",
+            "descAr": "مستكشف أمريكي",
+            "oid": "Q8014559",
+            "source": "https://www.wikidata.org/wiki/Q8014559",
+            "protectedLevel": 99,
+            "uid": "70e1fc44bb664a149dacf75ca5265709",
+            "descEn": "American explorer",
+            "nationality": "United States of America",
+            "descFr": "explorateur américain",
+            "modified": "2025-11-17T06:41:17.916Z",
+            "relationCount": 2,
+            "nameJa": "ウィリアム・ルイス・ハーンドン"
+        },
+        {
+            "birthday": "+1744-12-01T00:00:00Z",
+            "descZhhans": "1744年12月1日 马萨诸塞州哈弗希尔 - 1807年4月7日 新罕布什尔州皮尔蒙特",
+            "gender": "male",
+            "nameZhhans": "乌赖亚·斯通",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Uriah Stone",
+            "source": "https://www.wikidata.org/wiki/Q96198941",
+            "oid": "Q96198941",
+            "protectedLevel": 99,
+            "uid": "8dc5332d970a405b828c0f36c9925c59",
+            "descEn": "1 Dec 1744 Haverhill, MA - 7 Apr 1807 Piermont, New Hampshire",
+            "modified": "2025-11-16T10:17:45.216Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1744-01-01T00:00:00Z",
+            "descZhhans": "1744年7月25日，美贝里，马萨诸塞州——1832年5月4日，伯克希尔东部，佛蒙特州",
+            "gender": "female",
+            "nameZhhans": "赫彼炸·哈德利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hepzibah Hadley",
+            "oid": "Q96198942",
+            "source": "https://www.wikidata.org/wiki/Q96198942",
+            "protectedLevel": 99,
+            "uid": "a662d36d31cf4438b2371b3b7b1ccd47",
+            "descEn": "25 Jul 1744 Amebury MA - 4 May 1832 East Berkshire, Vermont",
+            "modified": "2025-11-16T10:17:46.059Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1735-04-29T00:00:00Z",
+            "descZhhans": "1735年4月29日，汉普顿，新罕布什尔州——1788年7月6日，纽伯里，佛蒙特州",
+            "gender": "male",
+            "nameZhhans": "西缅·史蒂文斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Simeon Stevens",
+            "source": "https://www.wikidata.org/wiki/Q96198955",
+            "oid": "Q96198955",
+            "protectedLevel": 99,
+            "uid": "bca5b7f1d5b4495a9566c95917ea351f",
+            "descEn": "29 Apr 1735 Hampton, New Hampshire - 6 Jul 1788 Newbury, Vermont",
+            "modified": "2025-11-16T10:17:46.900Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1735-01-01T00:00:00Z",
+            "descZhhans": "1735年2月13日 / 1736年2月13日 阿姆斯伯里 马萨诸塞州 – 1799年11月2日 佛蒙特州纽伯里",
+            "gender": "female",
+            "nameZhhans": "莎拉·哈德利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Hadley",
+            "oid": "Q96198956",
+            "source": "https://www.wikidata.org/wiki/Q96198956",
+            "protectedLevel": 99,
+            "uid": "7b9c9fae0abc4a3ea0bbd2498a50cb1c",
+            "descEn": "13 Feb 1735/36 Amesbury MA - 2 Nov 1799 Newbury, Vermont",
+            "modified": "2025-11-16T10:17:47.732Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1897-10-22T00:00:00Z",
+            "nativeName": "Esther Murphy Strachey",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c9b2726bd02946c7b6c1d0251857a273.webp",
+            "descZhhans": "美国学者、历史学家和社交名媛（1897-1962）",
+            "gender": "female",
+            "nameZhhans": "艾丝特·墨菲·斯特拉奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Esther Murphy Strachey",
+            "oid": "Q47201951",
+            "source": "https://www.wikidata.org/wiki/Q47201951",
+            "protectedLevel": 99,
+            "uid": "c9b2726bd02946c7b6c1d0251857a273",
+            "descEn": "American academic, historian, and socialite (1897-1962)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:18.753Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1839-04-03T00:00:00Z",
+            "nativeName": "Joel Adams Fithian",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/bbf9a125cf004c7384bbc9ee1a21043d.webp",
+            "descZhhans": "（1839-1898）",
+            "gender": "male",
+            "nameZhhans": "乔尔·艾德马斯·菲西亚恩",
+            "nameFr": "Joel Adams Fithian",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joel Adams Fithian",
+            "oid": "Q115973785",
+            "source": "https://www.wikidata.org/wiki/Q115973785",
+            "protectedLevel": 99,
+            "uid": "bbf9a125cf004c7384bbc9ee1a21043d",
+            "descEn": "(1839-1898)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:19.581Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1890-10-14T00:00:00Z",
+            "descZhhans": "美国作家（1890-1959）",
+            "gender": "male",
+            "nameZhhans": "洛林·安德鲁斯",
+            "nameFr": "Loring Andrews",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Loring Andrews",
+            "descAr": "كاتب أمريكي (1890-1959)",
+            "oid": "Q115973948",
+            "source": "https://www.wikidata.org/wiki/Q115973948",
+            "protectedLevel": 99,
+            "uid": "073610e30606407dbc01738e2f6c278d",
+            "descEn": "American writer (1890-1959)",
+            "descFr": "écrivain américain",
+            "modified": "2025-11-16T10:17:50.192Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1849-03-03T00:00:00Z",
+            "nativeName": "Fanny Barrett Conolly",
+            "descZhhans": "（1849-1901）",
+            "gender": "female",
+            "nameZhhans": "范妮·巴雷特·康诺莉",
+            "nameFr": "Fanny Barrett Conolly",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Fanny Barrett Conolly",
+            "oid": "Q115973922",
+            "source": "https://www.wikidata.org/wiki/Q115973922",
+            "protectedLevel": 99,
+            "uid": "fefb6a21bb6147bfac09ebf1aaa3a35d",
+            "descEn": "(1849-1901)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:17:50.953Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1783-04-18T00:00:00Z",
+            "descZhhans": "1783-1824",
+            "gender": "male",
+            "nameZhhans": "达布尼·赫恩顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dabney Herndon",
+            "source": "https://www.wikidata.org/wiki/Q106532722",
+            "oid": "Q106532722",
+            "protectedLevel": 99,
+            "uid": "d2d0aac776c142d295690a131caf2a09",
+            "descEn": "(1783-1824)",
+            "modified": "2025-11-16T10:17:51.709Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1713-12-11T00:00:00Z",
+            "descZhhans": "1713年12月11日 - 1750年以后",
+            "gender": "male",
+            "nameZhhans": "本杰明·斯通，斯尼尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Stone, Sr.",
+            "source": "https://www.wikidata.org/wiki/Q115915533",
+            "oid": "Q115915533",
+            "protectedLevel": 99,
+            "uid": "0f4bbf5df0c541efb30c57cd6ae9bb2a",
+            "descEn": "11 Dec 1713 - after 1750",
+            "modified": "2025-11-16T10:17:52.477Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1710-01-01T00:00:00Z",
+            "descZhhans": "1710/1711年2月4日，马萨诸塞州埃姆斯伯里 – 1751年8月20日后，新罕布什尔州汉普斯特德",
+            "gender": "female",
+            "nameZhhans": "朱迪思·弗兰德斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Judith Flanders",
+            "oid": "Q96198953",
+            "source": "https://www.wikidata.org/wiki/Q96198953",
+            "protectedLevel": 99,
+            "uid": "be01b84ce94944839995683f6c8bde07",
+            "descEn": "4 Feb 1710/1711 Amesbury, MA - Aft 20 Aug 1751 Hampstead, New Hampshire",
+            "modified": "2025-11-16T10:17:53.254Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1707-01-01T00:00:00Z",
+            "descZhhans": "1707年5月5日，马萨诸塞州艾姆斯伯里——1761年3月3日，新罕布什尔州汉普斯特德",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·哈德利三世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Hadley III",
+            "source": "https://www.wikidata.org/wiki/Q96198943",
+            "oid": "Q96198943",
+            "protectedLevel": 99,
+            "uid": "9a5d443241dc48bd8741b37bb474da90",
+            "descEn": "5 May 1707 Amesbury, MA - 3 Mar 1761 Hampstead, New Hampshire",
+            "modified": "2025-11-16T10:17:54.069Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1874-02-27T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/59f9f8394c0e4ced9ab2e6fdc7c3b858.webp",
+            "nativeName": "Joel Remington Fithian",
+            "descZhhans": "1874-1936",
+            "gender": "male",
+            "nameZhhans": "乔尔·雷明顿·菲西安",
+            "nameFr": "Joel Remington Fithian",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joel Remington Fithian",
+            "oid": "Q115973815",
+            "source": "https://www.wikidata.org/wiki/Q115973815",
+            "protectedLevel": 99,
+            "uid": "59f9f8394c0e4ced9ab2e6fdc7c3b858",
+            "descEn": "(1874-1936)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:20.416Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1878-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/266614f635a44f7a96e0e5113734147a.webp",
+            "descZhhans": "乔尔·亚当斯·费蒂安和迈拉·汤森·费蒂安的女儿，与前美国总统切斯特·A·阿瑟有显著的家族联系。",
+            "gender": "female",
+            "nameZhhans": "范妮·费蒂恩",
+            "nameFr": "Fanny Fithian",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q74058601",
+            "nameEn": "Fanny Fithian",
+            "source": "https://www.wikidata.org/wiki/Q74058601",
+            "protectedLevel": 99,
+            "uid": "266614f635a44f7a96e0e5113734147a",
+            "descEn": "Daughter of Joel Adams Fithian and Myra Townsend Fithian, with notable family ties to former U.S. President Chester A. Arthur.",
+            "modified": "2025-11-27T11:14:49.808Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1925-01-01T00:00:00Z",
+            "descJa": "アメリカの彫刻家、教育者",
+            "nativeName": "Oliver Andrews",
+            "descZhhans": "美国雕塑家和教育家",
+            "gender": "male",
+            "nameZhhans": "奥利弗·安德鲁斯",
+            "nameFr": "Oliver Andrews",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q106443337",
+            "nameEn": "Oliver Andrews",
+            "source": "https://www.wikidata.org/wiki/Q106443337",
+            "protectedLevel": 99,
+            "uid": "e1c4b328fbad429f9959d95a3dd89d5e",
+            "descEn": "American sculptor and educator",
+            "descFr": "sculpteur et éducateur américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:17:55.739Z",
+            "relationCount": 1,
+            "nameJa": "オリバー・アンドリュース",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1810-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/81730003c18c47dc829ba735f851accf.webp",
+            "nativeName": "Richard B. Connolly",
+            "descZhhans": "美国政治人物",
+            "nameAr": "ريتشارد بي. كونولي",
+            "gender": "male",
+            "nameZh": "理查德·康諾利",
+            "nameZhhans": "理查德·康诺利",
+            "nameFr": "Richard B. Connolly",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard B. Connolly",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q7323845",
+            "source": "https://www.wikidata.org/wiki/Q7323845",
+            "protectedLevel": 99,
+            "uid": "81730003c18c47dc829ba735f851accf",
+            "descEn": "American politician",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "descZh": "美國政治人物",
+            "modified": "2025-11-17T06:41:21.992Z",
+            "relationCount": 1
+        },
+        {
+            "descZhhans": "达布尼·赫恩登的母亲，也是威廉·路易斯·赫恩登的祖母。",
+            "gender": "female",
+            "nameZhhans": "玛丽·安·赫恩顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Ann Herndon",
+            "source": "https://www.wikidata.org/wiki/Q130363539",
+            "oid": "Q130363539",
+            "protectedLevel": 99,
+            "uid": "f1f89425cf8c491d9397fa90c4621a64",
+            "descEn": "Mother of Dabney Herndon and grandmother of William Lewis Herndon.",
+            "modified": "2025-11-27T11:17:10.728Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "达布尼·赫恩登的女儿，與威廉·路易斯·赫恩登有關聯，並與總統切斯特·A·亞瑟的妻子埃倫·路易斯·赫恩登·亞瑟有聯繫。",
+            "gender": "female",
+            "nameZhhans": "安·赫尔·莫瑞",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ann Hull Maury",
+            "source": "https://www.wikidata.org/wiki/Q130363536",
+            "oid": "Q130363536",
+            "protectedLevel": 99,
+            "uid": "366f2ce4880142b78d278655abded189",
+            "descEn": "Daughter of Dabney Herndon, related to William Lewis Herndon, and connected to Ellen Lewis Herndon Arthur, wife of President Chester A. Arthur.",
+            "modified": "2025-11-27T11:17:11.508Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "达布尼·赫恩顿的女儿，探险家威廉·刘易斯·赫恩顿的孙女，和美国总统切斯特·A·亚瑟的妻子。",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·赫尔·莫瑞",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Hull Maury",
+            "source": "https://www.wikidata.org/wiki/Q109399035",
+            "oid": "Q109399035",
+            "protectedLevel": 99,
+            "uid": "548fd74e6aaa449bb5a0626031e8dcd9",
+            "descEn": "Daughter of Dabney Herndon, granddaughter of explorer William Lewis Herndon, and wife of U.S. President Chester A. Arthur.",
+            "modified": "2025-11-27T11:17:12.348Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1737-00-00T00:00:00Z",
+            "descZhhans": "1737-1810",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·赫恩登",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Herndon",
+            "source": "https://www.wikidata.org/wiki/Q106532724",
+            "oid": "Q106532724",
+            "protectedLevel": 99,
+            "uid": "4a705809119b4d1b9017f1f82cdbfb37",
+            "descEn": "(1737-1810)",
+            "modified": "2025-11-16T10:17:56.574Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1702-00-00T00:00:00Z",
+            "descZhhans": "1702-1771",
+            "gender": "male",
+            "nameZhhans": "奥索·史蒂文斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ens. Otho Stevens",
+            "source": "https://www.wikidata.org/wiki/Q99767624",
+            "oid": "Q99767624",
+            "protectedLevel": 99,
+            "uid": "ee033e941c1644beb9d5d8433764dec9",
+            "descEn": "(1702-1771)",
+            "modified": "2025-11-16T10:17:57.354Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族人士编号=706858",
+            "gender": "male",
+            "nameZhhans": "帕特里克·弗朗西斯·墨菲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Patrick Francis Murphy",
+            "source": "https://www.wikidata.org/wiki/Q76351628",
+            "oid": "Q76351628",
+            "protectedLevel": 99,
+            "uid": "fd2d73a9d2574cefbe5b1e57c4b23012",
+            "descEn": "Peerage person ID=706858",
+            "modified": "2025-11-16T10:37:58.679Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1901-10-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f36e581faf404e499c4d0e6c8e4cbd99.webp",
+            "nativeName": "John Strachey",
+            "descZhhans": "英国政治家和作家（1901-1963）",
+            "gender": "male",
+            "nameZh": "約翰·斯特雷奇",
+            "nameZhhans": "约翰·斯特雷奇",
+            "nameFr": "John Strachey",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Strachey",
+            "oid": "Q334116",
+            "source": "https://www.wikidata.org/wiki/Q334116",
+            "protectedLevel": 99,
+            "nameKo": "이블린 존 스트레이치",
+            "uid": "f36e581faf404e499c4d0e6c8e4cbd99",
+            "nameRu": "Джон Стрейчи",
+            "descEn": "British politician and writer (1901-1963)",
+            "nationality": "United Kingdom",
+            "descFr": "politicien britannique",
+            "modified": "2025-11-17T06:41:22.756Z",
+            "relationCount": 6,
+            "nameJa": "ジョン・ストレイチー (政治家)"
+        },
+        {
+            "birthday": "+1682-08-03T00:00:00Z",
+            "descZhhans": "1682年8月3日 - 不确定",
+            "gender": "male",
+            "nameZhhans": "休·斯通",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hugh Stone, Jr.",
+            "source": "https://www.wikidata.org/wiki/Q115915543",
+            "oid": "Q115915543",
+            "protectedLevel": 99,
+            "uid": "1765694dc3cd4585b975c6bb400dff13",
+            "descEn": "3 Aug 1682 - uncertain",
+            "modified": "2025-11-16T10:17:58.934Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "早期美洲和加拿大血统的祖先后裔，与美国总统切斯特·A·亚瑟有关联。",
+            "gender": "male",
+            "nameZhhans": "奥索·史蒂文斯 Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Otho Stevens, Jr.",
+            "source": "https://www.wikidata.org/wiki/Q130260514",
+            "oid": "Q130260514",
+            "protectedLevel": 99,
+            "uid": "5185286673e64e68b59e72b2dc6d0f37",
+            "descEn": "Ancestral descendant of early American and Canadian lineage, connected to U.S. President Chester A. Arthur.",
+            "modified": "2025-11-27T11:17:13.200Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1650-02-03T00:00:00Z",
+            "descZhhans": "（1650-1725）",
+            "gender": "female",
+            "nameZhhans": "玛丽·史蒂文斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q99767625",
+            "nameEn": "Mary Stevens",
+            "source": "https://www.wikidata.org/wiki/Q99767625",
+            "protectedLevel": 99,
+            "uid": "b9ae77f27066488eb1a0dac3989eb9be",
+            "descEn": "(1650-1725)",
+            "modified": "2025-11-16T10:17:59.766Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1899-01-18T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/bc146f9ba1a74449bbb0c47125d55226.webp",
+            "descZhhans": "法妮·菲思安的儿子，通过祖父乔尔·亚当斯·菲思安以及亲戚切斯特·艾伦·亚瑟二世和迈拉·汤普森·菲思安，与美国名门世族有联系。",
+            "gender": "male",
+            "nameZhhans": "盖伊·德加布里亚克",
+            "nameFr": "Guy de Gabriac",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Guy de Gabriac",
+            "oid": "Q48651276",
+            "source": "https://www.wikidata.org/wiki/Q48651276",
+            "protectedLevel": 99,
+            "uid": "bc146f9ba1a74449bbb0c47125d55226",
+            "descEn": "Son of Fanny Fithian, connected to prominent American family lineage through grandfather Joel Adams Fithian and relatives Chester Alan Arthur II and Myra Townsend Fithian.",
+            "modified": "2025-11-27T11:14:50.657Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1867-01-27T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c1bd45c7617d45dd932e8763e6e586b9.webp",
+            "nativeName": "Arthur de Gabriac",
+            "descZhhans": "美国运动员和艺术鉴赏家，切斯特·A·亚瑟总统的后裔，通过家庭关系与著名政治和社会人物相连。",
+            "gender": "male",
+            "nameZhhans": "阿瑟·德加布里亚克",
+            "nameFr": "Arthur de Gabriac",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Arthur de Gabriac",
+            "descAr": "مغني فرنسي",
+            "oid": "Q17621531",
+            "source": "https://www.wikidata.org/wiki/Q17621531",
+            "protectedLevel": 99,
+            "uid": "c1bd45c7617d45dd932e8763e6e586b9",
+            "descEn": "American sportsman and art connoisseur, descendant of President Chester A. Arthur, connected through family ties to prominent political and social figures.",
+            "descFr": "mélomane et mécène français",
+            "nationality": "France",
+            "modified": "2025-11-27T11:14:51.452Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1707-06-22T00:00:00Z",
+            "descZhhans": "1707-1754",
+            "gender": "male",
+            "nameZhhans": "约翰·迈诺尔上校",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Col. John Minor",
+            "source": "https://www.wikidata.org/wiki/Q104006926",
+            "oid": "Q104006926",
+            "protectedLevel": 99,
+            "uid": "be985db0802742728bc6d705a979b05b",
+            "descEn": "(1707-1754)",
+            "modified": "2025-11-16T10:18:00.537Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1840-10-09T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d2f59b5d2c3f4190ab53fc9b97676f80.webp",
+            "nativeName": "Richard L. Maury",
+            "descZhhans": "美国律师与南方联盟士兵",
+            "gender": "male",
+            "nameZhhans": "理查德·L·莫瑞",
+            "nameFr": "Richard Launcelot Maury",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard L. Maury",
+            "source": "https://www.wikidata.org/wiki/Q18911299",
+            "oid": "Q18911299",
+            "descAr": "محامي من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "d2f59b5d2c3f4190ab53fc9b97676f80",
+            "descEn": "American lawyer and confederate soldier",
+            "descFr": "avocat américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:25.063Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1837-06-25T00:00:00Z",
+            "descJa": "アメリカ合衆国の著作家",
+            "nativeName": "Diana Fontaine Maury Corbin",
+            "descZhhans": "美国作家",
+            "gender": "female",
+            "nameZhhans": "黛安娜·丰坦·莫里·科尔宾",
+            "nameFr": "Diana Fontaine Maury Corbin",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Diana Fontaine Maury Corbin",
+            "descAr": "كاتبة أمريكية",
+            "oid": "Q18342469",
+            "source": "https://www.wikidata.org/wiki/Q18342469",
+            "protectedLevel": 99,
+            "uid": "7c745f0280874e5b8050fe5dbf61b357",
+            "descEn": "American writer",
+            "descFr": "écrivaine américaine",
+            "nationality": "United States of America",
+            "descZh": "美國作家",
+            "modified": "2025-11-16T08:50:01.594Z",
+            "relationCount": 2,
+            "descKo": "미국의 작가",
+            "descRu": "американская писательница",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1822-05-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0d0e5dad30414112a1967a179568895c.webp",
+            "nativeName": "Dabney H. Maury",
+            "nameAr": "دابني إتش موري",
+            "descZhhans": "南方联盟军将军（1822-1900）",
+            "gender": "male",
+            "nameZhhans": "达布尼·H·莫里",
+            "nameFr": "Dabney H. Maury",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dabney H. Maury",
+            "oid": "Q1156571",
+            "descAr": "دبلوماسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q1156571",
+            "protectedLevel": 99,
+            "uid": "0d0e5dad30414112a1967a179568895c",
+            "descEn": "Confederate Army general (1822-1900)",
+            "nationality": "United States of America",
+            "descFr": "diplomate américain",
+            "modified": "2025-11-17T06:41:25.922Z",
+            "relationCount": 2,
+            "nameJa": "ダブニー・モーリー"
+        },
+        {
+            "birthday": "+1702-00-00T00:00:00Z",
+            "descZhhans": "1702年至1759年",
+            "gender": "male",
+            "nameZhhans": "爱德华·赫恩登",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edward Herndon, Jr.",
+            "oid": "Q106532725",
+            "source": "https://www.wikidata.org/wiki/Q106532725",
+            "protectedLevel": 99,
+            "uid": "94b8653a8c8f46d9bbd915e20e657d5a",
+            "descEn": "(1702-1759)",
+            "modified": "2025-11-16T10:18:02.799Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1677-01-01T00:00:00Z",
+            "descZhhans": "1677年6月15日，罗利，马萨诸塞州——1756年5月18日，埃姆斯伯里，马萨诸塞州",
+            "gender": "female",
+            "nameZhhans": "多萝西·科尔比",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dorothy Colby",
+            "oid": "Q96198950",
+            "source": "https://www.wikidata.org/wiki/Q96198950",
+            "protectedLevel": 99,
+            "uid": "e9efdb23dc8b4635ab1b0a5eee47ada6",
+            "descEn": "15 Jun 1677 Rowley, MA - 18 May 1756 Amesbury, MA",
+            "modified": "2025-11-16T10:18:03.550Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1677-01-01T00:00:00Z",
+            "descZhhans": "美国马萨诸塞州阿姆斯伯里，1677年，1747年12月20日阿姆斯伯里",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·哈德利 Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Hadley Jr.",
+            "source": "https://www.wikidata.org/wiki/Q96198944",
+            "oid": "Q96198944",
+            "protectedLevel": 99,
+            "uid": "58133731a0e44ece955f755c92c1f14c",
+            "descEn": "1677 Amesbury, MA - 20 Dec 1747 Amesbury",
+            "modified": "2025-11-16T10:18:04.338Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1884-09-04T00:00:00Z",
+            "nativeName": "Frederic Timothy Murphy",
+            "descZhhans": "美国士兵",
+            "gender": "male",
+            "nameZhhans": "弗雷德里克·蒂莫西·墨菲",
+            "nameFr": "Frederic Timothy Murphy",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frederic Timothy Murphy",
+            "descAr": "جندي أمريكي",
+            "oid": "Q47091822",
+            "source": "https://www.wikidata.org/wiki/Q47091822",
+            "protectedLevel": 99,
+            "uid": "d97005ee863d406aa63b0236620340ba",
+            "descEn": "American soldier",
+            "descFr": "militaire américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:18:05.154Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1888-03-26T00:00:00Z",
+            "nativeName": "Gerald Murphy",
+            "descJa": "アメリカ合衆国の画家、写真家 (1888-1964)",
+            "descZhhans": "美国社会名媛和画家",
+            "gender": "male",
+            "nameZhhans": "杰拉尔德·墨菲",
+            "nameFr": "Gerald Murphy",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Gerald Murphy",
+            "oid": "Q15525738",
+            "source": "https://www.wikidata.org/wiki/Q15525738",
+            "descAr": "رسام من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "47b85415cd024a53b4b5d7d3e052e2e5",
+            "descEn": "American socialite and painter",
+            "nationality": "United States of America",
+            "descFr": "peintre américain",
+            "modified": "2025-11-16T10:18:06.076Z",
+            "relationCount": 2,
+            "nameJa": "ジェラルド・マーフィー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1866-01-01T00:00:00Z",
+            "descZhhans": "1866年至1957年",
+            "gender": "female",
+            "nameZhhans": "艾米·斯特拉奇",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q76120825",
+            "nameEn": "Amy Strachey",
+            "source": "https://www.wikidata.org/wiki/Q76120825",
+            "protectedLevel": 99,
+            "uid": "10251f32625a4401adf146ce8611fdd8",
+            "descEn": "(1866-1957)",
+            "modified": "2025-11-16T10:18:06.934Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1934-06-20T00:00:00Z",
+            "descZhhans": "贵族人士编号=706528",
+            "gender": "male",
+            "nameZhhans": "查尔斯·斯特拉奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Strachey",
+            "oid": "Q76351036",
+            "source": "https://www.wikidata.org/wiki/Q76351036",
+            "protectedLevel": 99,
+            "uid": "789bbfe3a2e046e48330923fbf58f2ca",
+            "descEn": "Peerage person ID=706528",
+            "modified": "2025-11-16T10:18:07.746Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1936-05-13T00:00:00Z",
+            "descZhhans": "贵族人物编号=706860",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·斯特拉奇",
+            "nameFr": "Elizabeth Strachey",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Strachey",
+            "oid": "Q76351633",
+            "source": "https://www.wikidata.org/wiki/Q76351633",
+            "protectedLevel": 99,
+            "uid": "c19d2b1f90bf45f4a1743e222cf97da8",
+            "descEn": "Peerage person ID=706860",
+            "modified": "2025-11-16T10:18:08.552Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1860-02-09T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2ac5048a15ff4a9eb54775b3adc527fa.webp",
+            "nativeName": "John Strachey",
+            "descZhhans": "英国记者",
+            "gender": "male",
+            "nameZhhans": "约翰·斯特拉奇",
+            "nameFr": "John St Loe Strachey",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "صحفي بريطاني",
+            "oid": "Q6191755",
+            "nameEn": "John Strachey",
+            "source": "https://www.wikidata.org/wiki/Q6191755",
+            "protectedLevel": 99,
+            "uid": "2ac5048a15ff4a9eb54775b3adc527fa",
+            "descEn": "British journalist",
+            "nationality": "United Kingdom",
+            "descFr": "journaliste britannique",
+            "modified": "2025-11-17T06:41:26.758Z",
+            "relationCount": 6,
+            "nameJa": "ジョン・ストレイチー"
+        },
+        {
+            "birthday": "+1900-01-01T00:00:00Z",
+            "descZhhans": "贵族人士编号=706859",
+            "gender": "female",
+            "nameZhhans": "西莉亚·辛普森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Celia Simpson",
+            "source": "https://www.wikidata.org/wiki/Q76351629",
+            "oid": "Q76351629",
+            "protectedLevel": 99,
+            "uid": "76634d2ac92948b48e573a2bbd4c4718",
+            "descEn": "Peerage person ID=706859",
+            "modified": "2025-11-16T10:18:10.228Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1807-01-14T00:00:00Z",
+            "nativeName": "Matthew-Fontaine Maury",
+            "descZhhans": "美国海军军官",
+            "gender": "male",
+            "nameFr": "Matthew Fontaine Maury",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q114385",
+            "descAr": "ماثيو فونتين موري ‏ هو عالم فلك، وضابط بحري ‏، وجغرافي، وعالم محيطات، وعالم أرصاد جوية، ورسام الخرائط، ومربي، ومؤرخ من الولايات المتحدة الأمريكية. ولد في مقاطعة سبوتسيلفانيا. وكان عضواً في الأكاديمية الروسية للعلوم . توفي في كسينغتون، عن عمر يناهز 66",
+            "source": "https://www.wikidata.org/wiki/Q114385",
+            "uid": "b7a4ad56cbda4497a3be4a4ffa2a8d67",
+            "nameRu": "Мэтью Фонтей Мори",
+            "modified": "2025-11-29T01:00:42.760Z",
+            "descRu": "американский морской офицер",
+            "nameJa": "マシュー・フォンテーン・モーリー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/b7a4ad56cbda4497a3be4a4ffa2a8d67.webp",
+            "nameAr": "ماثيو فونتين موري",
+            "nameZh": "馬修·方丹·莫里",
+            "nameZhhans": "马修·莫里",
+            "nameEn": "Matthew Fontaine Maury",
+            "protectedLevel": 99,
+            "descEn": "United States Navy officer",
+            "nationality": "United States of America",
+            "descZh": "美國海軍軍官",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1795-01-01T00:00:00Z",
+            "descZhhans": "美国海军军官",
+            "gender": "male",
+            "nameZhhans": "约翰·迈诺·莫瑞",
+            "nameFr": "John Minor Maury",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Minor Maury",
+            "source": "https://www.wikidata.org/wiki/Q6248950",
+            "oid": "Q6248950",
+            "protectedLevel": 99,
+            "uid": "e43d00f2e3934dd08b910b3c4b189975",
+            "descEn": "US Navy officer",
+            "modified": "2025-11-28T20:13:10.145Z",
+            "relationCount": 3,
+            "nameJa": "ジョン・マイナー・モーリー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1895-12-25T00:00:00Z",
+            "nativeName": "Noël Haskins Murphy",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/858cd34ebccd4dcdbfd9f90b78ecb665.webp",
+            "descZhhans": "American heiress, singer, and actress known for her artistic pursuits, wartime resilience, and notable romantic relationships in Paris.",
+            "gender": "female",
+            "nameZhhans": "诺埃尔·哈斯金斯·墨菲",
+            "nameFr": "Noël Haskins Murphy",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Noël Haskins Murphy",
+            "oid": "Q46840692",
+            "source": "https://www.wikidata.org/wiki/Q46840692",
+            "protectedLevel": 99,
+            "uid": "858cd34ebccd4dcdbfd9f90b78ecb665",
+            "descEn": "American heiress, singer, and actress known for her artistic pursuits, wartime resilience, and notable romantic relationships in Paris.",
+            "modified": "2025-11-29T12:03:09.232Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1886-11-07T00:00:00Z",
+            "nativeName": "Sara Murphy",
+            "descZhhans": "美国艺术赞助人",
+            "gender": "female",
+            "nameZhhans": "莎拉·墨菲",
+            "nameFr": "Sara Murphy",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q15525751",
+            "nameEn": "Sara Murphy",
+            "source": "https://www.wikidata.org/wiki/Q15525751",
+            "protectedLevel": 99,
+            "uid": "4026807169cc4a05b86477c87aa6ea98",
+            "descEn": "American art patron",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:13:11.086Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1888-09-09T00:00:00Z",
+            "descZhhans": "（1888-1907）",
+            "gender": "male",
+            "nameZhhans": "托马斯·克莱夫·斯崔奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Clive Strachey",
+            "oid": "Q76351625",
+            "source": "https://www.wikidata.org/wiki/Q76351625",
+            "protectedLevel": 99,
+            "uid": "dbc05f7e3d6c4ad0b66c2e3b38bc922b",
+            "descEn": "(1888-1907)",
+            "modified": "2025-11-28T20:13:11.979Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1894-05-10T00:00:00Z",
+            "nativeName": "Amabel Williams-Ellis",
+            "descZhhans": "英语作家与评论家",
+            "gender": "female",
+            "nameZhhans": "艾美贝尔·威廉姆斯-埃利斯",
+            "nameFr": "Amabel Williams-Ellis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Amabel Williams-Ellis",
+            "oid": "Q47880339",
+            "source": "https://www.wikidata.org/wiki/Q47880339",
+            "protectedLevel": 99,
+            "uid": "17244f44565b4347ac3cb0e76333dd1e",
+            "descEn": "English writer and critic",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-28T20:13:12.830Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=706855",
+            "gender": "male",
+            "nameZhhans": "查尔斯·特纳·辛普森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Turner Simpson",
+            "source": "https://www.wikidata.org/wiki/Q76351624",
+            "oid": "Q76351624",
+            "protectedLevel": 99,
+            "uid": "3dd8321964be46ecae0c5c6bb96855ef",
+            "descEn": "Peerage person ID=706855",
+            "modified": "2025-11-28T20:17:34.195Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1825-00-00T00:00:00Z",
+            "nativeName": "Mary Charlotte Mair Senior",
+            "descZhhans": "英国小说家",
+            "gender": "female",
+            "nameZhhans": "玛丽·夏洛特·迈尔Senior",
+            "nameFr": "Mary Charlotte Mair Senior",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Charlotte Mair Senior",
+            "descAr": "روائية بريطانية",
+            "oid": "Q26789427",
+            "source": "https://www.wikidata.org/wiki/Q26789427",
+            "protectedLevel": 99,
+            "uid": "4903ffe64dd24baf9df74f59ce575a1f",
+            "descEn": "British novelist",
+            "descFr": "romancière britannique",
+            "nationality": "United Kingdom of Great Britain and Ireland",
+            "modified": "2025-11-28T20:13:13.609Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1975-00-00T00:00:00Z",
+            "descZhhans": "贵族人士编号=706531",
+            "gender": "female",
+            "nameZhhans": "简·艾丽斯·斯特拉奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Alice Strachey",
+            "oid": "Q76351040",
+            "source": "https://www.wikidata.org/wiki/Q76351040",
+            "protectedLevel": 99,
+            "uid": "4ecbe6d38a4d409c9a36d11e309175ea",
+            "descEn": "Peerage person ID=706531",
+            "modified": "2025-11-28T20:13:14.472Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族人士编号=706529",
+            "gender": "female",
+            "nameZhhans": "珍妮特·梅根·米勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Janet Megan Miller",
+            "oid": "Q76351037",
+            "source": "https://www.wikidata.org/wiki/Q76351037",
+            "protectedLevel": 99,
+            "uid": "967ee608ff244808a08fe521265a8be3",
+            "descEn": "Peerage person ID=706529",
+            "modified": "2025-11-28T20:17:34.969Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1962-00-00T00:00:00Z",
+            "descZhhans": "贵族身份编号=706864",
+            "gender": "female",
+            "nameZhhans": "汉娜·阿尔夸迪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Al Quadhi",
+            "source": "https://www.wikidata.org/wiki/Q76351640",
+            "oid": "Q76351640",
+            "protectedLevel": 99,
+            "uid": "2c9a8790d696414d88d11d96779dc2d1",
+            "descEn": "Peerage person ID=706864",
+            "modified": "2025-11-28T20:13:15.403Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1959-06-10T00:00:00Z",
+            "descZhhans": "贵族人士编号=706862",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·艾尔奎迪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Al Quadhi",
+            "oid": "Q76351637",
+            "source": "https://www.wikidata.org/wiki/Q76351637",
+            "protectedLevel": 99,
+            "uid": "650ba93c18504abb884d2ec963e5554e",
+            "descEn": "Peerage person ID=706862",
+            "modified": "2025-11-28T20:13:16.187Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1964-07-15T00:00:00Z",
+            "descZhhans": "贵族身份编号=706863",
+            "gender": "female",
+            "nameZhhans": "萨米娅·阿尔奎迪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samia Al Quadhi",
+            "source": "https://www.wikidata.org/wiki/Q76351638",
+            "oid": "Q76351638",
+            "protectedLevel": 99,
+            "uid": "4d7b92c572004d468edb2f90eaa09f7e",
+            "descEn": "Peerage person ID=706863",
+            "modified": "2025-11-28T20:13:17.083Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族人士编号=706861",
+            "gender": "male",
+            "nameZhhans": "哈米德·阿尔库达伊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hamid Al Quadhi",
+            "oid": "Q76351635",
+            "source": "https://www.wikidata.org/wiki/Q76351635",
+            "protectedLevel": 99,
+            "uid": "8dc92b6a746448ea99e55c9301f6ee01",
+            "descEn": "Peerage person ID=706861",
+            "modified": "2025-11-28T20:17:35.887Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1836-01-01T00:00:00Z",
+            "descZhhans": "（卒于1883年）",
+            "gender": "female",
+            "nameZhhans": "玛丽·伊莎贝拉·辛德斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Isabella Symonds",
+            "oid": "Q76120824",
+            "source": "https://www.wikidata.org/wiki/Q76120824",
+            "protectedLevel": 99,
+            "uid": "98f6d6f8227f4b849789532fa3ddf867",
+            "descEn": "(died 1883)",
+            "modified": "2025-11-28T20:13:17.894Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1812-01-01T00:00:00Z",
+            "nativeName": "Edward Strachey",
+            "descZhhans": "文学家（1812-1901）",
+            "gender": "male",
+            "nameZhhans": "爱德华·斯特拉奇",
+            "nameFr": "Edward Strachey",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edward Strachey",
+            "oid": "Q15712121",
+            "source": "https://www.wikidata.org/wiki/Q15712121",
+            "protectedLevel": 99,
+            "uid": "f68fe761add24e82aa460827ad82f409",
+            "nameRu": "Эдуард Страчей",
+            "descEn": "English man of letters (1812-1901)",
+            "descFr": "homme de lettres anglais (1812-1901)",
+            "nationality": "United Kingdom of Great Britain and Ireland",
+            "modified": "2025-11-28T20:13:18.762Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族编号=275208",
+            "gender": "male",
+            "nameZhhans": "亚瑟·休姆·辛普森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Arthur Hume Simpson",
+            "source": "https://www.wikidata.org/wiki/Q75654918",
+            "oid": "Q75654918",
+            "protectedLevel": 99,
+            "uid": "2e8571d26acc43cf861a2c26101a2167",
+            "descEn": "Peerage person ID=275208",
+            "modified": "2025-11-28T20:17:36.707Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "96b10f4d2f9343f58416d13731251c99",
+            "gender": "male",
+            "nameZhhans": "西麦恩·史蒂文斯",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:04:01.968Z",
+            "relationCount": 2,
+            "nameEn": "Simeon Stevens",
+            "source": "https://www.wikidata.org/wiki/Q130260512",
+            "oid": "Q130260512",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1618-01-01T00:00:00Z",
+            "descZhhans": "(1618-1670)",
+            "gender": "male",
+            "nameZhhans": "阿奎拉·蔡斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Aquila Chase",
+            "source": "https://www.wikidata.org/wiki/Q96322946",
+            "oid": "Q96322946",
+            "protectedLevel": 99,
+            "uid": "d2614108215f4d4e80e5fac13b262d82",
+            "descEn": "(1618-1670)",
+            "modified": "2025-11-28T20:13:19.703Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "大约1620年至1687年",
+            "gender": "female",
+            "nameZhhans": "安妮·惠勒",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96322947",
+            "nameEn": "Anne Wheeler",
+            "source": "https://www.wikidata.org/wiki/Q96322947",
+            "protectedLevel": 99,
+            "uid": "4915c8b3b97e465da310d8f9b5803acb",
+            "descEn": "Abt 1620 - 1687",
+            "modified": "2025-11-28T20:17:37.635Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "(1679-1721)",
+            "gender": "male",
+            "nameZhhans": "加雷特·迈尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Garrett Minor",
+            "source": "https://www.wikidata.org/wiki/Q104006929",
+            "oid": "Q104006929",
+            "protectedLevel": 99,
+            "uid": "6403e71281bb44f69fb18187d5dbf8bd",
+            "descEn": "(1679-1721)",
+            "modified": "2025-11-28T20:17:38.452Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1735-11-18T00:00:00Z",
+            "descZhhans": "1735-1800",
+            "gender": "male",
+            "nameZhhans": "约翰·迈诺尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Minor",
+            "source": "https://www.wikidata.org/wiki/Q104006925",
+            "oid": "Q104006925",
+            "protectedLevel": 99,
+            "uid": "472d539d68504c1abf86634483ca821c",
+            "descEn": "(1735-1800)",
+            "modified": "2025-11-28T20:13:20.581Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1640-07-06T00:00:00Z",
+            "descZhhans": "1640-1684",
+            "gender": "male",
+            "nameZhhans": "以萨克·科尔比",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isaac Colby",
+            "source": "https://www.wikidata.org/wiki/Q96198951",
+            "oid": "Q96198951",
+            "protectedLevel": 99,
+            "uid": "8e79d46d24c3480bbbea4e4504cd3c76",
+            "descEn": "(1640-1684)",
+            "modified": "2025-11-28T20:13:21.430Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "0eedea7b711a41ed8f4183e255347093",
+            "gender": "female",
+            "nameZhhans": "玛莎·朱伊特",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:04:04.776Z",
+            "relationCount": 1,
+            "nameEn": "Martha Jewett",
+            "source": "https://www.wikidata.org/wiki/Q96198952",
+            "oid": "Q96198952",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1656-11-02T00:00:00Z",
+            "descZhhans": "1656年11月2日，美国马萨诸塞州艾姆斯伯里 – 1704年之后，马萨诸塞州艾姆斯伯里",
+            "gender": "female",
+            "nameZhhans": "简·马丁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Martin",
+            "oid": "Q96198946",
+            "source": "https://www.wikidata.org/wiki/Q96198946",
+            "protectedLevel": 99,
+            "uid": "a475eafff86b4a5dbe5ee690158284a2",
+            "descEn": "2 Nov 1656 Amesbury, MA - Aft 1704 Amesbury, MA",
+            "modified": "2025-11-28T20:13:22.371Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1652-00-00T00:00:00Z",
+            "descZhhans": "大约1655年，马萨诸塞州伊普斯威奇；1745年12月14日，马萨诸塞州艾姆斯伯里",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·哈德利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Hadley",
+            "source": "https://www.wikidata.org/wiki/Q96198945",
+            "oid": "Q96198945",
+            "protectedLevel": 99,
+            "uid": "6ab99260eb0b4544ab168698da7aa740",
+            "descEn": "Abt 1655 Ipswich, MA - 14 Dec 1745 Amesbury, MA",
+            "modified": "2025-11-28T20:13:23.229Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1640-05-03T00:00:00Z",
+            "descZhhans": "1640年5月3日 - 1689年4月20日",
+            "gender": "female",
+            "nameZhhans": "汉娜·斯通",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Stone",
+            "source": "https://www.wikidata.org/wiki/Q115915545",
+            "oid": "Q115915545",
+            "protectedLevel": 99,
+            "uid": "89bb1af4efed4f91b1f51f42eb8a1d8c",
+            "descEn": "3 May 1640 - 20 Apr 1689",
+            "modified": "2025-11-28T20:13:24.193Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1678-05-23T00:00:00Z",
+            "descZhhans": "1678年5月23日 - 1758年3月9日",
+            "gender": "male",
+            "nameZhhans": "爱德华·赫恩顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edward Herndon I",
+            "source": "https://www.wikidata.org/wiki/Q113957950",
+            "oid": "Q113957950",
+            "protectedLevel": 99,
+            "uid": "b4dd7f974c8b432e893feb6111075484",
+            "descEn": "23 May 1678 - certain 9 Mar 1758",
+            "modified": "2025-11-28T20:13:25.124Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1722-00-00T00:00:00Z",
+            "descZhhans": "1722 - 估计于1783年11月17日",
+            "gender": "male",
+            "nameZhhans": "约翰·赫恩顿",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q119001179",
+            "nameEn": "John Herndon",
+            "source": "https://www.wikidata.org/wiki/Q119001179",
+            "protectedLevel": 99,
+            "uid": "88f4d92e8f7141a491019b6a74888985",
+            "descEn": "1722 - est. 17 Nov 1783",
+            "modified": "2025-11-28T20:13:25.961Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1730-03-05T00:00:00Z",
+            "descZhhans": "1730年3月5日 - 1799年3月4日",
+            "gender": "male",
+            "nameZhhans": "爱德华·赫恩顿",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q106532820",
+            "nameEn": "Edward Herndon",
+            "source": "https://www.wikidata.org/wiki/Q106532820",
+            "protectedLevel": 99,
+            "uid": "cb0d218be903485e95eeac9ebf405e0f",
+            "descEn": "5 Mar 1730 - certain 4 Mar 1799",
+            "modified": "2025-11-28T20:13:26.855Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1909-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0ce9b07dcab34558b682fe86a3fc4cf4.webp",
+            "gender": "female",
+            "nameZhhans": "丹妮丝·古宁",
+            "nameFr": "Denise Goüin",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q56722644",
+            "nameEn": "Denise Goüin",
+            "source": "https://www.wikidata.org/wiki/Q56722644",
+            "protectedLevel": 99,
+            "uid": "0ce9b07dcab34558b682fe86a3fc4cf4",
+            "modified": "2025-11-29T01:00:44.500Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1830-08-14T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d2ff8272c4c0456dbcb68252bdee8d56.webp",
+            "nativeName": "Joseph de Cadoine de Gabriac",
+            "descZhhans": "法国外交家（1830-1903）",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·朱尔斯·德卡多因·德加布赖",
+            "nameFr": "Joseph de Cadoine de Gabriac",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Jules de Cadoine de Gabriac",
+            "descAr": "دبلوماسي فرنسي",
+            "source": "https://www.wikidata.org/wiki/Q7124040",
+            "oid": "Q7124040",
+            "protectedLevel": 99,
+            "uid": "d2ff8272c4c0456dbcb68252bdee8d56",
+            "descEn": "French diplomat (1830-1903)",
+            "descFr": "diplomate français",
+            "nationality": "France",
+            "modified": "2025-11-29T01:00:45.280Z",
+            "relationCount": 4
+        }
+    ],
+    "edges": [
+        {
+            "source": "a6c5309c820349adbd10aaa945230be7",
+            "target": "0ed80e88f3c944bc85b59b324ca6c0fb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cf3b0b5d55754498a8d066b20b131128",
+            "target": "a6c5309c820349adbd10aaa945230be7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a6c5309c820349adbd10aaa945230be7",
+            "target": "faf154a5c8a2404294bf4da1bb2e3eb7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a6c5309c820349adbd10aaa945230be7",
+            "target": "c8fa52ef94304bedb6e6c7e3d9e441b8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e9ee532568643b483bfc267336d508c",
+            "target": "a6c5309c820349adbd10aaa945230be7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a6c5309c820349adbd10aaa945230be7",
+            "target": "9d8406a2ce5341edbcc65751d96272a8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0ed80e88f3c944bc85b59b324ca6c0fb",
+            "target": "ce5cb1464f6c401da4135a1af7496a5c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9d8406a2ce5341edbcc65751d96272a8",
+            "target": "0ed80e88f3c944bc85b59b324ca6c0fb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0ed80e88f3c944bc85b59b324ca6c0fb",
+            "target": "6f67ace0e9e74720b78cc52375bfd12f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0ed80e88f3c944bc85b59b324ca6c0fb",
+            "target": "d34411c10be14c3f9233c164e1577553",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cf3b0b5d55754498a8d066b20b131128",
+            "target": "3fe1bc3174494c7da32169ec5b13b00d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "08651a5f0bd04f18ac51a46f31086f76",
+            "target": "cf3b0b5d55754498a8d066b20b131128",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cf3b0b5d55754498a8d066b20b131128",
+            "target": "117d93edf6bd49c9984e6ded70829361",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cf3b0b5d55754498a8d066b20b131128",
+            "target": "71e902658e4b4c61ad64bc776b2da196",
+            "relation": "CHILD"
+        },
+        {
+            "source": "44c8490a6e8e43dbb875f9d534a8e09f",
+            "target": "cf3b0b5d55754498a8d066b20b131128",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cf3b0b5d55754498a8d066b20b131128",
+            "target": "a7d7065927b24429a4d5313e2590b35a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cf3b0b5d55754498a8d066b20b131128",
+            "target": "086e8fe94f4846328724c98968179006",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cf3b0b5d55754498a8d066b20b131128",
+            "target": "da9a4acb2fc64d3dae1bdd62201ae7b2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cf3b0b5d55754498a8d066b20b131128",
+            "target": "67e90d1bc80b4409b5b53a1d466282a5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cf3b0b5d55754498a8d066b20b131128",
+            "target": "eb5875932b874c80aa2867979bb9cbd4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9d8406a2ce5341edbcc65751d96272a8",
+            "target": "faf154a5c8a2404294bf4da1bb2e3eb7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9d8406a2ce5341edbcc65751d96272a8",
+            "target": "c8fa52ef94304bedb6e6c7e3d9e441b8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c8fa52ef94304bedb6e6c7e3d9e441b8",
+            "target": "1827975cfe0b4a15bfe6722177638a25",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2e9ee532568643b483bfc267336d508c",
+            "target": "a7d7065927b24429a4d5313e2590b35a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e9ee532568643b483bfc267336d508c",
+            "target": "117d93edf6bd49c9984e6ded70829361",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e9ee532568643b483bfc267336d508c",
+            "target": "3fe1bc3174494c7da32169ec5b13b00d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e9ee532568643b483bfc267336d508c",
+            "target": "67e90d1bc80b4409b5b53a1d466282a5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e9ee532568643b483bfc267336d508c",
+            "target": "086e8fe94f4846328724c98968179006",
+            "relation": "CHILD"
+        },
+        {
+            "source": "238a56f7bc42430490375a61a67a8d39",
+            "target": "2e9ee532568643b483bfc267336d508c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e9ee532568643b483bfc267336d508c",
+            "target": "eb5875932b874c80aa2867979bb9cbd4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e9ee532568643b483bfc267336d508c",
+            "target": "da9a4acb2fc64d3dae1bdd62201ae7b2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0325727eafbe4875b1503a766c4e9252",
+            "target": "2e9ee532568643b483bfc267336d508c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e9ee532568643b483bfc267336d508c",
+            "target": "71e902658e4b4c61ad64bc776b2da196",
+            "relation": "CHILD"
+        },
+        {
+            "source": "585c5fbb01b44994a0bf4143a3afbf0a",
+            "target": "9d8406a2ce5341edbcc65751d96272a8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "70e1fc44bb664a149dacf75ca5265709",
+            "target": "9d8406a2ce5341edbcc65751d96272a8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9d8406a2ce5341edbcc65751d96272a8",
+            "target": "a6c5309c820349adbd10aaa945230be7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8dc5332d970a405b828c0f36c9925c59",
+            "target": "08651a5f0bd04f18ac51a46f31086f76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a662d36d31cf4438b2371b3b7b1ccd47",
+            "target": "08651a5f0bd04f18ac51a46f31086f76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bca5b7f1d5b4495a9566c95917ea351f",
+            "target": "44c8490a6e8e43dbb875f9d534a8e09f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b9c9fae0abc4a3ea0bbd2498a50cb1c",
+            "target": "44c8490a6e8e43dbb875f9d534a8e09f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1827975cfe0b4a15bfe6722177638a25",
+            "target": "c8fa52ef94304bedb6e6c7e3d9e441b8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6f67ace0e9e74720b78cc52375bfd12f",
+            "target": "ce5cb1464f6c401da4135a1af7496a5c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ce5cb1464f6c401da4135a1af7496a5c",
+            "target": "c9b2726bd02946c7b6c1d0251857a273",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bbf9a125cf004c7384bbc9ee1a21043d",
+            "target": "6f67ace0e9e74720b78cc52375bfd12f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6f67ace0e9e74720b78cc52375bfd12f",
+            "target": "073610e30606407dbc01738e2f6c278d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fefb6a21bb6147bfac09ebf1aaa3a35d",
+            "target": "6f67ace0e9e74720b78cc52375bfd12f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6f67ace0e9e74720b78cc52375bfd12f",
+            "target": "0ed80e88f3c944bc85b59b324ca6c0fb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d34411c10be14c3f9233c164e1577553",
+            "target": "0ed80e88f3c944bc85b59b324ca6c0fb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d2d0aac776c142d295690a131caf2a09",
+            "target": "70e1fc44bb664a149dacf75ca5265709",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0f4bbf5df0c541efb30c57cd6ae9bb2a",
+            "target": "8dc5332d970a405b828c0f36c9925c59",
+            "relation": "CHILD"
+        },
+        {
+            "source": "be01b84ce94944839995683f6c8bde07",
+            "target": "a662d36d31cf4438b2371b3b7b1ccd47",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9a5d443241dc48bd8741b37bb474da90",
+            "target": "a662d36d31cf4438b2371b3b7b1ccd47",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bbf9a125cf004c7384bbc9ee1a21043d",
+            "target": "59f9f8394c0e4ced9ab2e6fdc7c3b858",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bbf9a125cf004c7384bbc9ee1a21043d",
+            "target": "266614f635a44f7a96e0e5113734147a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bbf9a125cf004c7384bbc9ee1a21043d",
+            "target": "fefb6a21bb6147bfac09ebf1aaa3a35d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "073610e30606407dbc01738e2f6c278d",
+            "target": "e1c4b328fbad429f9959d95a3dd89d5e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fefb6a21bb6147bfac09ebf1aaa3a35d",
+            "target": "59f9f8394c0e4ced9ab2e6fdc7c3b858",
+            "relation": "CHILD"
+        },
+        {
+            "source": "81730003c18c47dc829ba735f851accf",
+            "target": "fefb6a21bb6147bfac09ebf1aaa3a35d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fefb6a21bb6147bfac09ebf1aaa3a35d",
+            "target": "266614f635a44f7a96e0e5113734147a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fefb6a21bb6147bfac09ebf1aaa3a35d",
+            "target": "bbf9a125cf004c7384bbc9ee1a21043d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f1f89425cf8c491d9397fa90c4621a64",
+            "target": "d2d0aac776c142d295690a131caf2a09",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d2d0aac776c142d295690a131caf2a09",
+            "target": "366f2ce4880142b78d278655abded189",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d2d0aac776c142d295690a131caf2a09",
+            "target": "548fd74e6aaa449bb5a0626031e8dcd9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a705809119b4d1b9017f1f82cdbfb37",
+            "target": "d2d0aac776c142d295690a131caf2a09",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ee033e941c1644beb9d5d8433764dec9",
+            "target": "bca5b7f1d5b4495a9566c95917ea351f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "be01b84ce94944839995683f6c8bde07",
+            "target": "7b9c9fae0abc4a3ea0bbd2498a50cb1c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9a5d443241dc48bd8741b37bb474da90",
+            "target": "7b9c9fae0abc4a3ea0bbd2498a50cb1c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fd2d73a9d2574cefbe5b1e57c4b23012",
+            "target": "c9b2726bd02946c7b6c1d0251857a273",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c9b2726bd02946c7b6c1d0251857a273",
+            "target": "ce5cb1464f6c401da4135a1af7496a5c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c9b2726bd02946c7b6c1d0251857a273",
+            "target": "f36e581faf404e499c4d0e6c8e4cbd99",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1765694dc3cd4585b975c6bb400dff13",
+            "target": "0f4bbf5df0c541efb30c57cd6ae9bb2a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ee033e941c1644beb9d5d8433764dec9",
+            "target": "5185286673e64e68b59e72b2dc6d0f37",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b9ae77f27066488eb1a0dac3989eb9be",
+            "target": "ee033e941c1644beb9d5d8433764dec9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "266614f635a44f7a96e0e5113734147a",
+            "target": "bc146f9ba1a74449bbb0c47125d55226",
+            "relation": "CHILD"
+        },
+        {
+            "source": "266614f635a44f7a96e0e5113734147a",
+            "target": "c1bd45c7617d45dd932e8763e6e586b9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "be985db0802742728bc6d705a979b05b",
+            "target": "f1f89425cf8c491d9397fa90c4621a64",
+            "relation": "CHILD"
+        },
+        {
+            "source": "366f2ce4880142b78d278655abded189",
+            "target": "d2f59b5d2c3f4190ab53fc9b97676f80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "366f2ce4880142b78d278655abded189",
+            "target": "7c745f0280874e5b8050fe5dbf61b357",
+            "relation": "CHILD"
+        },
+        {
+            "source": "548fd74e6aaa449bb5a0626031e8dcd9",
+            "target": "0d0e5dad30414112a1967a179568895c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "94b8653a8c8f46d9bbd915e20e657d5a",
+            "target": "4a705809119b4d1b9017f1f82cdbfb37",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e9efdb23dc8b4635ab1b0a5eee47ada6",
+            "target": "9a5d443241dc48bd8741b37bb474da90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58133731a0e44ece955f755c92c1f14c",
+            "target": "9a5d443241dc48bd8741b37bb474da90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fd2d73a9d2574cefbe5b1e57c4b23012",
+            "target": "d97005ee863d406aa63b0236620340ba",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fd2d73a9d2574cefbe5b1e57c4b23012",
+            "target": "47b85415cd024a53b4b5d7d3e052e2e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10251f32625a4401adf146ce8611fdd8",
+            "target": "f36e581faf404e499c4d0e6c8e4cbd99",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f36e581faf404e499c4d0e6c8e4cbd99",
+            "target": "789bbfe3a2e046e48330923fbf58f2ca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f36e581faf404e499c4d0e6c8e4cbd99",
+            "target": "c19d2b1f90bf45f4a1743e222cf97da8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2ac5048a15ff4a9eb54775b3adc527fa",
+            "target": "f36e581faf404e499c4d0e6c8e4cbd99",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f36e581faf404e499c4d0e6c8e4cbd99",
+            "target": "76634d2ac92948b48e573a2bbd4c4718",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f36e581faf404e499c4d0e6c8e4cbd99",
+            "target": "c9b2726bd02946c7b6c1d0251857a273",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b7a4ad56cbda4497a3be4a4ffa2a8d67",
+            "target": "d2f59b5d2c3f4190ab53fc9b97676f80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b7a4ad56cbda4497a3be4a4ffa2a8d67",
+            "target": "7c745f0280874e5b8050fe5dbf61b357",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e43d00f2e3934dd08b910b3c4b189975",
+            "target": "0d0e5dad30414112a1967a179568895c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d97005ee863d406aa63b0236620340ba",
+            "target": "858cd34ebccd4dcdbfd9f90b78ecb665",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "47b85415cd024a53b4b5d7d3e052e2e5",
+            "target": "4026807169cc4a05b86477c87aa6ea98",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "10251f32625a4401adf146ce8611fdd8",
+            "target": "dbc05f7e3d6c4ad0b66c2e3b38bc922b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10251f32625a4401adf146ce8611fdd8",
+            "target": "17244f44565b4347ac3cb0e76333dd1e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3dd8321964be46ecae0c5c6bb96855ef",
+            "target": "10251f32625a4401adf146ce8611fdd8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4903ffe64dd24baf9df74f59ce575a1f",
+            "target": "10251f32625a4401adf146ce8611fdd8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10251f32625a4401adf146ce8611fdd8",
+            "target": "2ac5048a15ff4a9eb54775b3adc527fa",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "76634d2ac92948b48e573a2bbd4c4718",
+            "target": "789bbfe3a2e046e48330923fbf58f2ca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "789bbfe3a2e046e48330923fbf58f2ca",
+            "target": "4ecbe6d38a4d409c9a36d11e309175ea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "789bbfe3a2e046e48330923fbf58f2ca",
+            "target": "967ee608ff244808a08fe521265a8be3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c19d2b1f90bf45f4a1743e222cf97da8",
+            "target": "2c9a8790d696414d88d11d96779dc2d1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c19d2b1f90bf45f4a1743e222cf97da8",
+            "target": "650ba93c18504abb884d2ec963e5554e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c19d2b1f90bf45f4a1743e222cf97da8",
+            "target": "4d7b92c572004d468edb2f90eaa09f7e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "76634d2ac92948b48e573a2bbd4c4718",
+            "target": "c19d2b1f90bf45f4a1743e222cf97da8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c19d2b1f90bf45f4a1743e222cf97da8",
+            "target": "8dc92b6a746448ea99e55c9301f6ee01",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2ac5048a15ff4a9eb54775b3adc527fa",
+            "target": "17244f44565b4347ac3cb0e76333dd1e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98f6d6f8227f4b849789532fa3ddf867",
+            "target": "2ac5048a15ff4a9eb54775b3adc527fa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2ac5048a15ff4a9eb54775b3adc527fa",
+            "target": "dbc05f7e3d6c4ad0b66c2e3b38bc922b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f68fe761add24e82aa460827ad82f409",
+            "target": "2ac5048a15ff4a9eb54775b3adc527fa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2ac5048a15ff4a9eb54775b3adc527fa",
+            "target": "10251f32625a4401adf146ce8611fdd8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2e8571d26acc43cf861a2c26101a2167",
+            "target": "76634d2ac92948b48e573a2bbd4c4718",
+            "relation": "CHILD"
+        },
+        {
+            "source": "76634d2ac92948b48e573a2bbd4c4718",
+            "target": "f36e581faf404e499c4d0e6c8e4cbd99",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5185286673e64e68b59e72b2dc6d0f37",
+            "target": "96b10f4d2f9343f58416d13731251c99",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d2614108215f4d4e80e5fac13b262d82",
+            "target": "b9ae77f27066488eb1a0dac3989eb9be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4915c8b3b97e465da310d8f9b5803acb",
+            "target": "b9ae77f27066488eb1a0dac3989eb9be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6403e71281bb44f69fb18187d5dbf8bd",
+            "target": "be985db0802742728bc6d705a979b05b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "be985db0802742728bc6d705a979b05b",
+            "target": "472d539d68504c1abf86634483ca821c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e79d46d24c3480bbbea4e4504cd3c76",
+            "target": "e9efdb23dc8b4635ab1b0a5eee47ada6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0eedea7b711a41ed8f4183e255347093",
+            "target": "e9efdb23dc8b4635ab1b0a5eee47ada6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a475eafff86b4a5dbe5ee690158284a2",
+            "target": "58133731a0e44ece955f755c92c1f14c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6ab99260eb0b4544ab168698da7aa740",
+            "target": "58133731a0e44ece955f755c92c1f14c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "89bb1af4efed4f91b1f51f42eb8a1d8c",
+            "target": "1765694dc3cd4585b975c6bb400dff13",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b4dd7f974c8b432e893feb6111075484",
+            "target": "94b8653a8c8f46d9bbd915e20e657d5a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "94b8653a8c8f46d9bbd915e20e657d5a",
+            "target": "88f4d92e8f7141a491019b6a74888985",
+            "relation": "CHILD"
+        },
+        {
+            "source": "94b8653a8c8f46d9bbd915e20e657d5a",
+            "target": "cb0d218be903485e95eeac9ebf405e0f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c1bd45c7617d45dd932e8763e6e586b9",
+            "target": "bc146f9ba1a74449bbb0c47125d55226",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bc146f9ba1a74449bbb0c47125d55226",
+            "target": "0ce9b07dcab34558b682fe86a3fc4cf4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d2ff8272c4c0456dbcb68252bdee8d56",
+            "target": "c1bd45c7617d45dd932e8763e6e586b9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c1bd45c7617d45dd932e8763e6e586b9",
+            "target": "266614f635a44f7a96e0e5113734147a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4026807169cc4a05b86477c87aa6ea98",
+            "target": "47b85415cd024a53b4b5d7d3e052e2e5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0ce9b07dcab34558b682fe86a3fc4cf4",
+            "target": "bc146f9ba1a74449bbb0c47125d55226",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8dc92b6a746448ea99e55c9301f6ee01",
+            "target": "2c9a8790d696414d88d11d96779dc2d1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8dc92b6a746448ea99e55c9301f6ee01",
+            "target": "650ba93c18504abb884d2ec963e5554e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8dc92b6a746448ea99e55c9301f6ee01",
+            "target": "4d7b92c572004d468edb2f90eaa09f7e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8dc92b6a746448ea99e55c9301f6ee01",
+            "target": "c19d2b1f90bf45f4a1743e222cf97da8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "967ee608ff244808a08fe521265a8be3",
+            "target": "4ecbe6d38a4d409c9a36d11e309175ea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "967ee608ff244808a08fe521265a8be3",
+            "target": "789bbfe3a2e046e48330923fbf58f2ca",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3dd8321964be46ecae0c5c6bb96855ef",
+            "target": "4903ffe64dd24baf9df74f59ce575a1f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4903ffe64dd24baf9df74f59ce575a1f",
+            "target": "3dd8321964be46ecae0c5c6bb96855ef",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "858cd34ebccd4dcdbfd9f90b78ecb665",
+            "target": "d97005ee863d406aa63b0236620340ba",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "98f6d6f8227f4b849789532fa3ddf867",
+            "target": "f68fe761add24e82aa460827ad82f409",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f68fe761add24e82aa460827ad82f409",
+            "target": "98f6d6f8227f4b849789532fa3ddf867",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

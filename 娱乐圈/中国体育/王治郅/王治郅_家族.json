@@ -1,0 +1,140 @@
+{
+    "nodes": [
+        {
+            "birthday": "1979-07-08",
+            "nativeName": "王治郅",
+            "descZhhans": "中国职业篮球运动员、教练",
+            "gender": "male",
+            "nameFr": "Wang Zhizhi",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "لاعب كرة سلة صيني",
+            "oid": "Q647405",
+            "source": "https://www.wikidata.org/wiki/Q647405",
+            "uid": "32fc11cdcc8743668a42785da8487ca6",
+            "nameRu": "Ван Чжичжи",
+            "descFr": "joueur de basket-ball chinois",
+            "modified": "2025-10-13T02:05:22.921Z",
+            "nameJa": "王治郅",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321119130_7729.jpg",
+            "nameAr": "وانغ تشيتشي",
+            "nameZh": "王治郅",
+            "nameZhhans": "王治郅",
+            "nameEn": "Wang Zhizhi",
+            "protectedLevel": 99,
+            "nameKo": "왕즈즈",
+            "descEn": "Chinese basketball player",
+            "nationality": "People's Republic of China",
+            "descZh": "中國職業籃球運動員、教練",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321198032_7395.jpg",
+            "nativeName": "宋杨",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国篮球运动员王治郅的前妻",
+            "gender": "female",
+            "nameZhhans": "宋杨",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%AE%8B%E6%9D%A8/3158845",
+            "nameEn": "Song Yang",
+            "protectedLevel": 99,
+            "uid": "dd1aa7d40037416695fbe21f6e68a4fa",
+            "descEn": "The ex-wife of Chinese basketball player Wang Zhi Zhi",
+            "createDateUTC": "2025-10-13T02:06:38.958Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:57.406Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321195030_5389.jpg",
+            "nativeName": "周蕾",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女主持人",
+            "gender": "female",
+            "nameZhhans": "周蕾",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%91%A8%E8%95%BE/22828578",
+            "nameEn": "Zhou Lei",
+            "protectedLevel": 99,
+            "uid": "c6bc93093aa046278eaf11d9f92d1b78",
+            "descEn": "Mainland Chinese female host",
+            "createDateUTC": "2025-10-13T02:06:35.839Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:58.166Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2004-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321191625_2707.jpg",
+            "nativeName": "TerryWang",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "篮球运动员王治郅儿子",
+            "gender": "male",
+            "nameZhhans": "王熙麟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Xilin",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E7%86%99%E9%BA%9F/10238037",
+            "protectedLevel": 99,
+            "uid": "eb9d6ad870a04bae93eb49b2bb886a54",
+            "descEn": "The son of basketball player Wang Zhizhi",
+            "createDateUTC": "2025-10-13T02:06:32.616Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:58.927Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321185401_4053.jpg",
+            "nativeName": "任焕贞",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "原国家女篮中锋",
+            "gender": "female",
+            "nameZhhans": "任焕贞",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ren Huanzhen",
+            "source": "https://baike.baidu.com/item/%E4%BB%BB%E7%84%95%E8%B4%9E/10026327",
+            "protectedLevel": 99,
+            "uid": "c1f112806a144ddeacd359d86733b116",
+            "descEn": "Former national women's basketball team center",
+            "createDateUTC": "2025-10-13T02:06:28.559Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:59.664Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "32fc11cdcc8743668a42785da8487ca6",
+            "target": "dd1aa7d40037416695fbe21f6e68a4fa",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "32fc11cdcc8743668a42785da8487ca6",
+            "target": "c6bc93093aa046278eaf11d9f92d1b78",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "32fc11cdcc8743668a42785da8487ca6",
+            "target": "eb9d6ad870a04bae93eb49b2bb886a54",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c1f112806a144ddeacd359d86733b116",
+            "target": "32fc11cdcc8743668a42785da8487ca6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c6bc93093aa046278eaf11d9f92d1b78",
+            "target": "32fc11cdcc8743668a42785da8487ca6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "dd1aa7d40037416695fbe21f6e68a4fa",
+            "target": "32fc11cdcc8743668a42785da8487ca6",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

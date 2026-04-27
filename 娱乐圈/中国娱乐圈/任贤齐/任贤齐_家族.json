@@ -1,0 +1,144 @@
+{
+    "nodes": [
+        {
+            "birthday": "1966-06-23",
+            "nativeName": "任賢齊",
+            "descJa": "台湾の男性歌手、俳優",
+            "descZhhans": "台湾男歌手、演员",
+            "gender": "male",
+            "nameFr": "Richie Ren",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q1200110",
+            "source": "https://www.wikidata.org/wiki/Q1200110",
+            "uid": "ed0444b2a19f456dba6320ebdeb4d6b0",
+            "nameRu": "Ричи Рен",
+            "modified": "2025-10-13T05:31:34.729Z",
+            "nameJa": "リッチー・レン",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333493400_8977.jpg",
+            "nameAr": "ريتشي جين",
+            "nameZh": "任賢齊",
+            "nameZhhans": "任贤齐",
+            "nameEn": "Richie Jen",
+            "protectedLevel": 99,
+            "nameKo": "임현제",
+            "descEn": "Taiwanese actor-singer",
+            "nationality": "Taiwan",
+            "descZh": "臺灣男歌手、演員",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333534986_3660.jpg",
+            "nativeName": "TINA",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "任贤齐的妻子",
+            "gender": "female",
+            "nameZhhans": "TINA",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tina",
+            "source": "https://baike.baidu.com/item/TINA/20190954",
+            "protectedLevel": 99,
+            "uid": "00cd294a429a40b48b77230b0785a107",
+            "descEn": "Ricky Chan's wife",
+            "createDateUTC": "2025-10-13T05:32:15.775Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:28.020Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "任文祥",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "任贤齐的父亲",
+            "gender": "male",
+            "nameZhhans": "任文祥",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ren Wenxiang",
+            "source": "https://baike.baidu.com/item/%E4%BB%BB%E6%96%87%E7%A5%A5/65702768",
+            "protectedLevel": 99,
+            "uid": "211dda45668b49929a15dbe936003c3a",
+            "descEn": "The father of Richie Ren (Ren Xianqi).",
+            "createDateUTC": "2025-10-13T05:32:12.457Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:28.769Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2005-05-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333530232_8324.jpg",
+            "nativeName": "Rati[1]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "任贤齐的女儿",
+            "gender": "female",
+            "nameZhhans": "Rati",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Rati",
+            "source": "https://baike.baidu.com/item/Rati/17052631",
+            "protectedLevel": 99,
+            "uid": "27306ea81d6744a4bbe390e21397464a",
+            "descEn": "Ronald's daughter",
+            "createDateUTC": "2025-10-13T05:32:11.019Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:29.519Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333526455_2637.jpg",
+            "nativeName": "CODY",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "任贤齐的儿子",
+            "gender": "male",
+            "nameZhhans": "CODY",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cody",
+            "source": "https://baike.baidu.com/item/CODY/17052630",
+            "protectedLevel": 99,
+            "uid": "7d8ae07bf33b4d3eaaccfcc0e2fa2c48",
+            "descEn": "Ronan Kwan's son",
+            "createDateUTC": "2025-10-13T05:32:07.537Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:30.270Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "ed0444b2a19f456dba6320ebdeb4d6b0",
+            "target": "00cd294a429a40b48b77230b0785a107",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "211dda45668b49929a15dbe936003c3a",
+            "target": "ed0444b2a19f456dba6320ebdeb4d6b0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ed0444b2a19f456dba6320ebdeb4d6b0",
+            "target": "27306ea81d6744a4bbe390e21397464a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ed0444b2a19f456dba6320ebdeb4d6b0",
+            "target": "7d8ae07bf33b4d3eaaccfcc0e2fa2c48",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00cd294a429a40b48b77230b0785a107",
+            "target": "7d8ae07bf33b4d3eaaccfcc0e2fa2c48",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00cd294a429a40b48b77230b0785a107",
+            "target": "27306ea81d6744a4bbe390e21397464a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00cd294a429a40b48b77230b0785a107",
+            "target": "ed0444b2a19f456dba6320ebdeb4d6b0",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

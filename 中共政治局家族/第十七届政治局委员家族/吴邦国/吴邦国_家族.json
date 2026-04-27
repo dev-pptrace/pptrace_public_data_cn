@@ -1,0 +1,300 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1941-07-22T00:00:00Z",
+            "nativeName": "吴邦国",
+            "descJa": "中国の政治家、第8代全人代常務委員長 (1941-2024)",
+            "descZhhans": "前全国人民代表大会常务委员会委员长",
+            "gender": "male",
+            "nameFr": "Wu Bangguo",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q360563",
+            "source": "https://www.wikidata.org/wiki/Q360563",
+            "uid": "4f81a9ced8f1453b8450459340ac0855",
+            "nameRu": "У Банго",
+            "descFr": "personnalité politique chinoise",
+            "modified": "2025-09-04T12:43:20.910Z",
+            "nameJa": "呉邦国",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4f81a9ced8f1453b8450459340ac0855.jpg",
+            "nameAr": "وو بانغ قوه",
+            "nameZh": "吴邦国",
+            "nameZhhans": "吴邦国",
+            "nameEn": "Wu Bangguo",
+            "protectedLevel": "1",
+            "nameKo": "우방궈",
+            "descEn": "former Chairman of the Standing Committee of the National People's Congress (1941–2024)",
+            "nationality": "Republic of China",
+            "descZh": "中共第十六、十七届中央政治局常委，第十、十一届全国人大常委会委员长",
+            "relationCount": 5,
+            "descKo": "중화인민공화국의 정치인 (1941–2024)"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251119/1763535939105_4505.jpg",
+            "nativeName": "章砚",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中银基金管理有限公司董事长",
+            "gender": "female",
+            "nameZhhans": "章砚",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%AB%A0%E7%A0%9A/23772957",
+            "nameEn": "Zhang Yan",
+            "protectedLevel": 99,
+            "uid": "4b6736875be5428e9579b704efaa9376",
+            "descEn": "Chairman of Bank of China Fund Management Co., Ltd.",
+            "createDateUTC": "2025-06-13T08:58:17.695Z",
+            "nationality": "",
+            "modified": "2025-11-19T07:05:39.929Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1977-07",
+            "nativeName": "吴磊",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749804935274_7063.jpg",
+            "descZhhans": "上海电气集团股份有限公司党委书记、董事长",
+            "gender": "male",
+            "nameZh": "吴磊",
+            "nameZhhans": "吴磊",
+            "nameFr": "Wu Lei",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Lei",
+            "oid": "Q16336618",
+            "source": "https://www.wikidata.org/wiki/Q16336618",
+            "protectedLevel": "1",
+            "uid": "5a77b76148144f1bb0bb15031227aba1",
+            "descEn": "Chinese official",
+            "nationality": "People's Republic of China",
+            "descZh": "上海电气集团董事长",
+            "modified": "2025-06-13T08:56:57.742Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1912",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749804490669_7377.jpg",
+            "nativeName": "吴家琪",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国测绘制图学家吴忠性妻子",
+            "gender": "female",
+            "nameZhhans": "吴家琪",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wu Jiaqi",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E5%AE%B6%E7%90%AA/64984919",
+            "protectedLevel": 1,
+            "uid": "603c527dc8ec427689b0f9eeefaf5401",
+            "descEn": "Wu Zhongxing's wife, a Chinese surveyor and cartographer",
+            "createDateUTC": "2025-06-13T08:48:11.573Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:10:51.434Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749804402230_9621.jpg",
+            "nativeName": "章瑞珍",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "吴邦国同志夫人",
+            "gender": "female",
+            "nameZhhans": "章瑞珍",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Ruizhen",
+            "source": "https://baike.baidu.com/item/%E7%AB%A0%E7%91%9E%E7%8F%8D/9926719",
+            "protectedLevel": 1,
+            "uid": "4076acad54184181b6cf2de9934320e9",
+            "descEn": "Comrade Wu Bangguo's wife",
+            "createDateUTC": "2025-06-13T08:46:44.965Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:10:52.228Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1912-03-26T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749804451990_6614.jpg",
+            "nativeName": "吳忠性",
+            "descZhhans": "中国人民解放军信息工程大学测绘学院教授、地图学教育家",
+            "gender": "male",
+            "nameZh": "吳忠性",
+            "nameZhhans": "吴忠性",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Zhongxing",
+            "source": "https://www.wikidata.org/wiki/Q109178175",
+            "oid": "Q109178175",
+            "protectedLevel": "1",
+            "uid": "485488948c0a4c48bd985264d593390e",
+            "descEn": "Chinese cartographer (1912-1999)",
+            "nationality": "People's Republic of China",
+            "descZh": "中国测绘学家",
+            "modified": "2025-06-13T08:56:05.382Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "1955",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "吴慧文",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "地图学教育家吴忠性女儿",
+            "gender": "female",
+            "nameZhhans": "吴慧文",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wu Huiwen",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E6%85%A7%E6%96%87/64989038",
+            "protectedLevel": 1,
+            "uid": "a6f0d94f41f340acb5c62c3da92b2490",
+            "descEn": "Wu Zhongxing, daughter of a cartography educationist",
+            "createDateUTC": "2025-06-13T08:50:52.468Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:10:53.028Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749804555468_1540.jpg",
+            "nativeName": "吴邦杰",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "上海开文投资管理有限公司原董事长、亚太健康协会副理事长",
+            "gender": "male",
+            "nameZhhans": "吴邦杰",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wu Bangjie",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E9%82%A6%E6%9D%B0/77565",
+            "protectedLevel": 1,
+            "uid": "990570329acc447fa604680964df2efa",
+            "descEn": "Former Chairman of Shanghai Kaiwen Investment Management Co., Ltd., and Vice President of the Asia-Pacific Health Association.",
+            "createDateUTC": "2025-06-13T08:49:16.313Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:10:53.957Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "吴邦胜",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "吴邦国弟弟",
+            "gender": "male",
+            "nameZhhans": "吴邦胜",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wu Bangsheng",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E9%82%A6%E8%83%9C/64980561",
+            "protectedLevel": 1,
+            "uid": "ecf81ae14dab4fa393d4ab4d20a4c20d",
+            "descEn": "Wu Bangguo's younger brother",
+            "createDateUTC": "2025-06-13T08:49:55.701Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:10:54.888Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1970",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749805845952_4156.jpg",
+            "nativeName": "冯绍东",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中广核产业投资基金总裁,美林证券投资银行业务主席",
+            "gender": "male",
+            "nameZhhans": "冯绍东",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Feng Shaodong",
+            "source": "https://baike.baidu.com/item/%E5%86%AF%E7%BB%8D%E4%B8%9C/6463625",
+            "protectedLevel": 1,
+            "uid": "09a26985ab39491f8d09009a27c9a495",
+            "descEn": "President of China General Nuclear Industry Investment Fund, Chairman of Merrill Lynch Securities Investment Banking Division",
+            "createDateUTC": "2025-06-13T09:10:48.929Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:10:56.068Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "4f81a9ced8f1453b8450459340ac0855",
+            "target": "4b6736875be5428e9579b704efaa9376",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4f81a9ced8f1453b8450459340ac0855",
+            "target": "5a77b76148144f1bb0bb15031227aba1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "603c527dc8ec427689b0f9eeefaf5401",
+            "target": "4f81a9ced8f1453b8450459340ac0855",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4f81a9ced8f1453b8450459340ac0855",
+            "target": "4076acad54184181b6cf2de9934320e9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "485488948c0a4c48bd985264d593390e",
+            "target": "4f81a9ced8f1453b8450459340ac0855",
+            "relation": "CHILD"
+        },
+        {
+            "source": "603c527dc8ec427689b0f9eeefaf5401",
+            "target": "a6f0d94f41f340acb5c62c3da92b2490",
+            "relation": "CHILD"
+        },
+        {
+            "source": "603c527dc8ec427689b0f9eeefaf5401",
+            "target": "990570329acc447fa604680964df2efa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "603c527dc8ec427689b0f9eeefaf5401",
+            "target": "ecf81ae14dab4fa393d4ab4d20a4c20d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "603c527dc8ec427689b0f9eeefaf5401",
+            "target": "485488948c0a4c48bd985264d593390e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4076acad54184181b6cf2de9934320e9",
+            "target": "4b6736875be5428e9579b704efaa9376",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4076acad54184181b6cf2de9934320e9",
+            "target": "5a77b76148144f1bb0bb15031227aba1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4076acad54184181b6cf2de9934320e9",
+            "target": "4f81a9ced8f1453b8450459340ac0855",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "485488948c0a4c48bd985264d593390e",
+            "target": "a6f0d94f41f340acb5c62c3da92b2490",
+            "relation": "CHILD"
+        },
+        {
+            "source": "485488948c0a4c48bd985264d593390e",
+            "target": "ecf81ae14dab4fa393d4ab4d20a4c20d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "485488948c0a4c48bd985264d593390e",
+            "target": "990570329acc447fa604680964df2efa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "485488948c0a4c48bd985264d593390e",
+            "target": "603c527dc8ec427689b0f9eeefaf5401",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4b6736875be5428e9579b704efaa9376",
+            "target": "09a26985ab39491f8d09009a27c9a495",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "09a26985ab39491f8d09009a27c9a495",
+            "target": "4b6736875be5428e9579b704efaa9376",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

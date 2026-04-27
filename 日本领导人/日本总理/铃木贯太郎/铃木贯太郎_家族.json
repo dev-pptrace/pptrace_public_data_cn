@@ -1,0 +1,63 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1868-01-18T00:00:00Z",
+            "nativeName": "鈴木 貫太郎",
+            "descJa": "日本の第42代内閣総理大臣 (1868-1948)",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Kantarō Suzuki",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q335198",
+            "oid": "Q335198",
+            "descAr": "رئيس وزراء اليابان",
+            "uid": "f48b15c78a924a239f5520ebdca6d478",
+            "nameRu": "Кантаро Судзуки",
+            "descFr": "militaire et homme d'État japonais (1868-1948)",
+            "modified": "2025-11-17T10:09:13.089Z",
+            "nameJa": "鈴木貫太郎",
+            "descRu": "японский премьер-министр, адмирал",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f48b15c78a924a239f5520ebdca6d478.webp",
+            "nameAr": "كانتارو سوزوكي",
+            "nameZh": "鈴木貫太郎",
+            "nameZhhans": "铃木贯太郎",
+            "nameEn": "Kantarō Suzuki",
+            "protectedLevel": 99,
+            "nameKo": "스즈키 간타로",
+            "descEn": "29th Prime Minister of Japan (1868-1948)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제42대 내각총리대신, 군인 (1868-1948)"
+        },
+        {
+            "birthday": "+1833-01-01T00:00:00Z",
+            "nativeName": "鈴木由哲",
+            "descZhhans": "政治家",
+            "gender": "male",
+            "nameZh": "鈴木由哲",
+            "nameZhhans": "铃木由哲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Suzuki Yūtetsu",
+            "source": "https://www.wikidata.org/wiki/Q11649082",
+            "oid": "Q11649082",
+            "protectedLevel": 99,
+            "uid": "3415f51fd11e4cc4a2dde19d03c0722c",
+            "descEn": "politician",
+            "descFr": "homme politique japonais",
+            "nationality": "Japan",
+            "modified": "2025-11-17T09:49:28.130Z",
+            "relationCount": 1,
+            "nameJa": "鈴木由哲",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "3415f51fd11e4cc4a2dde19d03c0722c",
+            "target": "f48b15c78a924a239f5520ebdca6d478",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

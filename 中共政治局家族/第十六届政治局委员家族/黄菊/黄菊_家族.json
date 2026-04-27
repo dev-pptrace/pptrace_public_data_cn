@@ -1,0 +1,353 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1938-09-28T00:00:00Z",
+            "nativeName": "黄菊",
+            "descZhhans": "中共第十六届中央政治局常委，中华人民共和国国务院原副总理",
+            "gender": "male",
+            "nameFr": "Huang Ju",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q505710",
+            "source": "https://www.wikidata.org/wiki/Q505710",
+            "uid": "5da5ad30db9c4e2a878a634b96e35215",
+            "nameRu": "Хуан Цзюй",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:43:48.229Z",
+            "nameJa": "黄菊",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/5da5ad30db9c4e2a878a634b96e35215.jpg",
+            "nameAr": "هوانغ يو",
+            "nameZh": "黄菊",
+            "nameZhhans": "黄菊",
+            "nameEn": "Huang Ju",
+            "protectedLevel": "1",
+            "nameKo": "황쥐",
+            "descEn": "Chinese politician (1938–2007)",
+            "nationality": "People's Republic of China",
+            "descZh": "中共第十六届中央政治局常委，中华人民共和国国务院原副总理",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "金静默",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "黄菊母亲",
+            "gender": "female",
+            "nameZhhans": "金静默",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Jin Jingmo",
+            "source": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%8F%8A#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": "99",
+            "uid": "c5220327d4f446e0a1772627113a2911",
+            "descEn": "Mother of Huang Ju",
+            "createDateUTC": "2025-04-30T07:20:54.264Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:57.468Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "1909",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "黄凤池",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "黄菊父亲",
+            "gender": "male",
+            "nameZhhans": "黄凤池",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Huang Fengchi",
+            "source": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%8F%8A#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": "99",
+            "uid": "7db4a982169a4c7398a7854a4d789166",
+            "descEn": "Huang Ju's father",
+            "createDateUTC": "2025-04-30T07:19:35.809Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:58.368Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250430/1745997247172_6124.jpg",
+            "nativeName": "余慧文",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "黄菊夫人",
+            "gender": "female",
+            "nameZhhans": "余慧文",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Yu Huiwen",
+            "source": "https://baike.baidu.com/item/%E4%BD%99%E6%85%A7%E6%96%87/56976611",
+            "protectedLevel": "99",
+            "uid": "1d730b52afcd4d21b26e3ea58347d83a",
+            "descEn": "Madam Huang Ju",
+            "createDateUTC": "2025-04-30T07:14:08.070Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:59.208Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250430/1745998356780_2393.jpg",
+            "nativeName": "黄凡",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "黄菊的女儿",
+            "gender": "female",
+            "nameZhhans": "黄凡",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%8F%8A#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Huang Fan",
+            "protectedLevel": "99",
+            "uid": "f997c333fec34fa4b08b3be46c530c98",
+            "descEn": "Huang Ju's daughter",
+            "createDateUTC": "2025-04-30T07:12:59.071Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:00.108Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "黄德钟",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "黄菊大哥",
+            "gender": "male",
+            "nameZhhans": "黄德钟",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Huang Dezhong",
+            "source": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%8F%8A#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": "99",
+            "uid": "57aa6bec37594dabbe411c9e0e52551e",
+            "descEn": "Brother Huang Ju",
+            "createDateUTC": "2025-04-30T07:21:25.831Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:00.876Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "黄德锓",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "黄菊三弟",
+            "gender": "male",
+            "nameZhhans": "黄德锓",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Huang Deqin",
+            "source": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%8F%8A#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": "99",
+            "uid": "bc31ed1338db4af6b7b7baf8f95f4943",
+            "descEn": "Huang Ju's third brother",
+            "createDateUTC": "2025-04-30T07:21:51.191Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:01.655Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "黄正",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "黄菊五弟",
+            "gender": "male",
+            "nameZhhans": "黄正",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%8F%8A#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Huang Zheng",
+            "protectedLevel": "99",
+            "uid": "0771e4dae8b745769304484d94e13ee3",
+            "descEn": "Huang Jiu's Fifth Younger Brother",
+            "createDateUTC": "2025-04-30T07:22:41.289Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:02.594Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "黄昔",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "黄菊四弟",
+            "gender": "male",
+            "nameZhhans": "黄昔",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%8F%8A#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Huang Xi",
+            "protectedLevel": "99",
+            "uid": "61cb2b122ec44d378f0b620dac0eb20c",
+            "descEn": "Huang Ju's fourth younger brother",
+            "createDateUTC": "2025-04-30T07:23:02.313Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:03.468Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1961",
+            "image": "https://blog.pptrace.com/blogs/images/20250430/1745997387332_4822.jpg",
+            "nativeName": "方以伟",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "黄菊女婿",
+            "gender": "male",
+            "nameZhhans": "方以伟",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Fang Yiwei",
+            "source": "https://baike.baidu.com/item/%E6%96%B9%E4%BB%A5%E4%BC%9F/18184678",
+            "protectedLevel": "99",
+            "uid": "fc4db83641ad4807966402f7587f9ed6",
+            "descEn": "Huang Ju's son-in-law",
+            "createDateUTC": "2025-04-30T07:16:28.151Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:04.348Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1935-04-04",
+            "nativeName": "方李邦琴",
+            "image": "https://blog.pptrace.com/blogs/images/20250430/1745997500237_6389.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "方氏报业帝国掌门人",
+            "gender": "female",
+            "nameZhhans": "方李邦琴",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Fang Libangqin",
+            "source": "https://baike.baidu.com/item/%E6%96%B9%E6%9D%8E%E9%82%A6%E7%90%B4/1462198",
+            "protectedLevel": "99",
+            "uid": "117378b0d9fb450bb7e26d24ed4d3998",
+            "descEn": "The leader of the Fang Newspaper Empire",
+            "createDateUTC": "2025-04-30T07:18:21.191Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:05.228Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1926",
+            "image": "https://blog.pptrace.com/blogs/images/20250430/1745998517138_6545.jpg",
+            "nativeName": "方大川",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "美国知名侨领",
+            "gender": "male",
+            "nameZhhans": "方大川",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Fang Dachuan",
+            "source": "https://baike.baidu.com/item/%E6%96%B9%E5%A4%A7%E5%B7%9D/4097643",
+            "protectedLevel": "99",
+            "uid": "f3d32568790140058ec38b287d1a0177",
+            "descEn": "Well-known Chinese-American community leader",
+            "createDateUTC": "2025-04-30T07:17:32.480Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:06.128Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "c5220327d4f446e0a1772627113a2911",
+            "target": "5da5ad30db9c4e2a878a634b96e35215",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7db4a982169a4c7398a7854a4d789166",
+            "target": "5da5ad30db9c4e2a878a634b96e35215",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5da5ad30db9c4e2a878a634b96e35215",
+            "target": "1d730b52afcd4d21b26e3ea58347d83a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5da5ad30db9c4e2a878a634b96e35215",
+            "target": "f997c333fec34fa4b08b3be46c530c98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c5220327d4f446e0a1772627113a2911",
+            "target": "57aa6bec37594dabbe411c9e0e52551e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c5220327d4f446e0a1772627113a2911",
+            "target": "bc31ed1338db4af6b7b7baf8f95f4943",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c5220327d4f446e0a1772627113a2911",
+            "target": "0771e4dae8b745769304484d94e13ee3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c5220327d4f446e0a1772627113a2911",
+            "target": "61cb2b122ec44d378f0b620dac0eb20c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c5220327d4f446e0a1772627113a2911",
+            "target": "7db4a982169a4c7398a7854a4d789166",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7db4a982169a4c7398a7854a4d789166",
+            "target": "61cb2b122ec44d378f0b620dac0eb20c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7db4a982169a4c7398a7854a4d789166",
+            "target": "0771e4dae8b745769304484d94e13ee3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7db4a982169a4c7398a7854a4d789166",
+            "target": "bc31ed1338db4af6b7b7baf8f95f4943",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7db4a982169a4c7398a7854a4d789166",
+            "target": "57aa6bec37594dabbe411c9e0e52551e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7db4a982169a4c7398a7854a4d789166",
+            "target": "c5220327d4f446e0a1772627113a2911",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1d730b52afcd4d21b26e3ea58347d83a",
+            "target": "f997c333fec34fa4b08b3be46c530c98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1d730b52afcd4d21b26e3ea58347d83a",
+            "target": "5da5ad30db9c4e2a878a634b96e35215",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f997c333fec34fa4b08b3be46c530c98",
+            "target": "fc4db83641ad4807966402f7587f9ed6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "117378b0d9fb450bb7e26d24ed4d3998",
+            "target": "fc4db83641ad4807966402f7587f9ed6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f3d32568790140058ec38b287d1a0177",
+            "target": "fc4db83641ad4807966402f7587f9ed6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fc4db83641ad4807966402f7587f9ed6",
+            "target": "f997c333fec34fa4b08b3be46c530c98",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "117378b0d9fb450bb7e26d24ed4d3998",
+            "target": "f3d32568790140058ec38b287d1a0177",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f3d32568790140058ec38b287d1a0177",
+            "target": "117378b0d9fb450bb7e26d24ed4d3998",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

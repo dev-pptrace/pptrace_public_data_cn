@@ -1,0 +1,25 @@
+{
+    "nodes": [
+        {
+            "birthday": "1956-10",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749853654923_1004.jpg",
+            "nativeName": "李希",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中共中央政治局常委、中央纪律检查委员会书记",
+            "gender": "male",
+            "nameZhhans": "李希",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Xi",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%B8%8C",
+            "protectedLevel": 1,
+            "uid": "f3af5cbf17dc461cba0fcae27767481d",
+            "descEn": "Member of the Standing Committee of the Political Bureau of the CPC Central Committee and Secretary of the Central Discipline Inspection Commission",
+            "createDateUTC": "2025-06-13T22:27:37.509Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:56.673Z",
+            "relationCount": 0
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

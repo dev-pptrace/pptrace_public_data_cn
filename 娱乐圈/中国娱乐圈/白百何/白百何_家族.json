@@ -1,0 +1,126 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1984-02-28T00:00:00Z",
+            "descJa": "中国の女優",
+            "nativeName": "白百何",
+            "descZhhans": "中国女演员",
+            "gender": "female",
+            "nameFr": "Bai Baihe",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q8924905",
+            "source": "https://www.wikidata.org/wiki/Q8924905",
+            "uid": "9c9eea20e3d544209f1d309bfecf6e01",
+            "nameRu": "Бай Байхе",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-01T23:15:00.561Z",
+            "nameJa": "白百何",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360499285_8933.jpg",
+            "nameZh": "白百何",
+            "nameZhhans": "白百何",
+            "nameEn": "Bai Baihe",
+            "protectedLevel": "1",
+            "nameKo": "바이바이허",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中國女演員",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360522880_1267.jpg",
+            "nativeName": "张思麟",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地男导演、演员",
+            "gender": "male",
+            "nameZhhans": "张思麟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Silin",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E6%80%9D%E9%BA%9F/19544335",
+            "protectedLevel": 1,
+            "uid": "41a4b198572a43e3aa0af7d3924693a9",
+            "descEn": "Mainland Chinese male director and actor",
+            "createDateUTC": "2025-10-01T23:15:23.696Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:23.170Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2008",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360519091_9053.jpg",
+            "nativeName": "陈盛桐",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈羽凡和白百何的儿子",
+            "gender": "",
+            "nameZhhans": "陈盛桐",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Shengtong",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E7%9B%9B%E6%A1%90/1600090",
+            "protectedLevel": 1,
+            "uid": "a907fdefa92e4a6a92dbfbd9ee3429d6",
+            "descEn": "Chen Yufan and Bai Baihe's son",
+            "createDateUTC": "2025-10-01T23:15:20.007Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:23.951Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1975-11-18T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759360502536_4932.jpg",
+            "nativeName": "陈羽凡",
+            "descZhhans": "中国歌手",
+            "gender": "male",
+            "nameZh": "陈羽凡",
+            "nameZhhans": "陈羽凡",
+            "nameFr": "Chen Yufan",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chen Yufan",
+            "descAr": "مغني صيني",
+            "oid": "Q9365569",
+            "source": "https://www.wikidata.org/wiki/Q9365569",
+            "protectedLevel": "1",
+            "uid": "80243d1cdf834094b428e067a71f9786",
+            "descEn": "Chinese singer",
+            "nationality": "People's Republic of China",
+            "descFr": "chanteur chinois",
+            "descZh": "中国歌手",
+            "modified": "2025-10-01T23:15:03.587Z",
+            "relationCount": 2,
+            "nameJa": "陳羽凡"
+        }
+    ],
+    "edges": [
+        {
+            "source": "9c9eea20e3d544209f1d309bfecf6e01",
+            "target": "41a4b198572a43e3aa0af7d3924693a9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9c9eea20e3d544209f1d309bfecf6e01",
+            "target": "a907fdefa92e4a6a92dbfbd9ee3429d6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9c9eea20e3d544209f1d309bfecf6e01",
+            "target": "80243d1cdf834094b428e067a71f9786",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "80243d1cdf834094b428e067a71f9786",
+            "target": "a907fdefa92e4a6a92dbfbd9ee3429d6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "80243d1cdf834094b428e067a71f9786",
+            "target": "9c9eea20e3d544209f1d309bfecf6e01",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "41a4b198572a43e3aa0af7d3924693a9",
+            "target": "9c9eea20e3d544209f1d309bfecf6e01",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

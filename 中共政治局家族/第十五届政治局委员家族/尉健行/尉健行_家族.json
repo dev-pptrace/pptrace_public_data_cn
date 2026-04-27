@@ -1,0 +1,32 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1931-01-02T00:00:00Z",
+            "nativeName": "尉健行",
+            "descZhhans": "前中国共产党中央政治局常委和中纪委书记 (1931-2015)",
+            "gender": "male",
+            "nameFr": "Wei Jianxing",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q1133559",
+            "source": "https://www.wikidata.org/wiki/Q1133559",
+            "uid": "aed76a63a0394cbabfabda602e2a3fae",
+            "nameRu": "Вэй Цзяньсин",
+            "descFr": "homme politique chinois (1931-2015)",
+            "modified": "2025-09-04T12:43:52.189Z",
+            "nameJa": "尉健行",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/aed76a63a0394cbabfabda602e2a3fae.jpg",
+            "nameZh": "尉健行",
+            "nameZhhans": "尉健行",
+            "nameEn": "Wei Jianxing",
+            "protectedLevel": "1",
+            "nameKo": "웨이젠싱",
+            "descEn": "former Politburo Standing Committee member of the Chinese Communist Party (1931-2015)",
+            "nationality": "People's Republic of China",
+            "descZh": "前中国共产党中央政治局常委和中纪委书记 (1931-2015)",
+            "relationCount": 0
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

@@ -1,0 +1,63 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1866-03-21T00:00:00Z",
+            "nativeName": "若槻 礼次郎",
+            "descJa": "日本の第25・28代内閣総理大臣（1866-1949）",
+            "descZhhans": "前日本内阁总理大臣",
+            "gender": "male",
+            "nameFr": "Wakatsuki Reijirō",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q335177",
+            "oid": "Q335177",
+            "uid": "7bd2576995ae4e25a1567d60112534cb",
+            "nameRu": "Вакацуки Рэйдзиро",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:08:37.909Z",
+            "nameJa": "若槻禮次郎",
+            "descRu": "Японский политический и государственный деятель, 25-й и 28-й Премьер-министр Японии",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7bd2576995ae4e25a1567d60112534cb.webp",
+            "nameAr": "واكاتسوكي ريجيرو",
+            "nameZh": "若槻禮次郎",
+            "nameZhhans": "若槻礼次郎",
+            "nameEn": "Wakatsuki Reijirō",
+            "protectedLevel": 99,
+            "nameKo": "와카쓰키 레이지로",
+            "descEn": "Japanese politician",
+            "nationality": "Japan",
+            "descZh": "前日本內閣總理大臣",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제25·28대 내각총리대신 (1866-1949)"
+        },
+        {
+            "birthday": "+1897-03-13T00:00:00Z",
+            "nativeName": "若槻 有格",
+            "descZhhans": "商人（1897-1971）",
+            "gender": "male",
+            "nameZhhans": "若槻有訓",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Arinori Wakatsuki",
+            "oid": "Q11616570",
+            "descAr": "رجل أعمال ياباني",
+            "source": "https://www.wikidata.org/wiki/Q11616570",
+            "protectedLevel": 99,
+            "uid": "a1bb927da3524a8f9858f418e63752e8",
+            "nameRu": "Аринори Вакацуки",
+            "descEn": "businessman (1897-1971)",
+            "nationality": "Japan",
+            "modified": "2025-11-17T09:48:51.649Z",
+            "relationCount": 1,
+            "nameJa": "若槻有格",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "7bd2576995ae4e25a1567d60112534cb",
+            "target": "a1bb927da3524a8f9858f418e63752e8",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

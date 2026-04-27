@@ -1,0 +1,256 @@
+{
+    "nodes": [
+        {
+            "birthday": "1997-02-07",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333861934_1979.jpg",
+            "nativeName": "赵一楠",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地男演员、导演，赵本山次子",
+            "gender": "male",
+            "nameZhhans": "赵一楠",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhao Yinan",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E4%B8%80%E6%A5%A0/3561305",
+            "protectedLevel": 99,
+            "uid": "8dac6e2ffe004a8ca318885ce0a0f912",
+            "descEn": "Mainland Chinese male actor and director, son of Zhao Benshan.",
+            "createDateUTC": "2025-10-13T05:37:42.984Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:34.046Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1965-10-28",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333877074_2268.jpg",
+            "nativeName": "马丽娟",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "辽宁戏曲学校教师、赵本山的妻子",
+            "gender": "female",
+            "nameZhhans": "马丽娟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ma Lijuan",
+            "source": "https://baike.baidu.com/item/%E9%A9%AC%E4%B8%BD%E5%A8%9F/536",
+            "protectedLevel": 99,
+            "uid": "f5edff7d544c455aadce52cad497b9dd",
+            "descEn": "Teacher at Liaoning Opera School, Zhao Benshan's wife",
+            "createDateUTC": "2025-10-13T05:37:57.875Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:34.798Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1957-10-02",
+            "nativeName": "赵本山",
+            "descZhhans": "中国内地男演员、导演、一级演员",
+            "gender": "male",
+            "nameFr": "Zhao Benshan",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q197424",
+            "source": "https://www.wikidata.org/wiki/Q197424",
+            "uid": "ce6216c0f97349e687588ea4351d9036",
+            "nameRu": "Бэньшань Жао",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-13T05:37:25.902Z",
+            "nameJa": "趙本山",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333844777_1058.jpg",
+            "nameAr": "تشاو بنشان",
+            "nameZh": "赵本山",
+            "nameZhhans": "赵本山",
+            "nameEn": "Zhao Benshan",
+            "protectedLevel": 99,
+            "nameKo": "자오번산",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中國小品表演者",
+            "relationCount": 7
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "赵德仁",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "赵本山的父亲，享年82岁",
+            "gender": "male",
+            "nameZhhans": "赵德仁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhao Deren",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E5%BE%B7%E4%BB%81/9876077",
+            "protectedLevel": 99,
+            "uid": "cb96e656bdcf4a92821d2b471b18ecba",
+            "descEn": "Zhao Benshan's father passed away at the age of 82.",
+            "createDateUTC": "2025-10-13T05:37:54.742Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:35.547Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1997-02-07",
+            "nativeName": "Yihan Zhao[27]",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333872772_1189.jpg",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZhhans": "赵珈萱",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhao Jiaxuan",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E7%8F%88%E8%90%B1/19776643",
+            "protectedLevel": 99,
+            "uid": "026f57bc6ffd472e8e6898d815283b78",
+            "descEn": "Mainland Chinese actress",
+            "createDateUTC": "2025-10-13T05:37:53.622Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:36.311Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333866306_2329.jpg",
+            "nativeName": "葛淑珍",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "个体户老板、赵本山的前妻",
+            "gender": "female",
+            "nameZhhans": "葛淑珍",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Shuzhen Ge",
+            "source": "https://baike.baidu.com/item/%E8%91%9B%E6%B7%91%E7%8F%8D/2456310",
+            "protectedLevel": 99,
+            "uid": "a61189ddb25a43f8bb835d43910bfb18",
+            "descEn": "The individual business owner and Zhao Benshan's ex-wife.",
+            "createDateUTC": "2025-10-13T05:37:47.120Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:37.346Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1979-08-21",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333869851_5522.jpg",
+            "nativeName": "赵玉芳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "本山艺术学院工作人员、赵本山的大女儿",
+            "gender": "female",
+            "nameZhhans": "赵玉芳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhao Yufang",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E7%8E%89%E8%8A%B3/43892",
+            "protectedLevel": 99,
+            "uid": "f31b9d771b6e4e3fac3f9f162d7c067b",
+            "descEn": "Staff member at Benshan Art College, Zhao Benshan's eldest daughter",
+            "createDateUTC": "2025-10-13T05:37:50.649Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:38.137Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1982",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "赵铁蛋",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "赵本山的大儿子",
+            "gender": "male",
+            "nameZhhans": "赵铁蛋",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhao Tiedan",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E9%93%81%E8%9B%8B/10970550",
+            "protectedLevel": 99,
+            "uid": "86f34f145d97438c8778ca033cfa88dd",
+            "descEn": "Zhao Benshan's eldest son",
+            "createDateUTC": "2025-10-13T05:37:44.165Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:38.889Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2024-01-08",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "小陈皮儿",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员赵珈萱的儿子",
+            "gender": "male",
+            "nameZhhans": "小陈皮儿",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%B0%8F%E9%99%88%E7%9A%AE%E5%84%BF/63937945",
+            "nameEn": "Little Chen Pi",
+            "protectedLevel": 99,
+            "uid": "fa1e051abccd485c91ba50ba14cbd55f",
+            "descEn": "Actor Zhao Jiaxuan's son",
+            "createDateUTC": "2025-10-13T05:37:59.161Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:39.633Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "f5edff7d544c455aadce52cad497b9dd",
+            "target": "8dac6e2ffe004a8ca318885ce0a0f912",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ce6216c0f97349e687588ea4351d9036",
+            "target": "8dac6e2ffe004a8ca318885ce0a0f912",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ce6216c0f97349e687588ea4351d9036",
+            "target": "f5edff7d544c455aadce52cad497b9dd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cb96e656bdcf4a92821d2b471b18ecba",
+            "target": "ce6216c0f97349e687588ea4351d9036",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ce6216c0f97349e687588ea4351d9036",
+            "target": "026f57bc6ffd472e8e6898d815283b78",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ce6216c0f97349e687588ea4351d9036",
+            "target": "a61189ddb25a43f8bb835d43910bfb18",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ce6216c0f97349e687588ea4351d9036",
+            "target": "f31b9d771b6e4e3fac3f9f162d7c067b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ce6216c0f97349e687588ea4351d9036",
+            "target": "86f34f145d97438c8778ca033cfa88dd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a61189ddb25a43f8bb835d43910bfb18",
+            "target": "86f34f145d97438c8778ca033cfa88dd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a61189ddb25a43f8bb835d43910bfb18",
+            "target": "ce6216c0f97349e687588ea4351d9036",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a61189ddb25a43f8bb835d43910bfb18",
+            "target": "f31b9d771b6e4e3fac3f9f162d7c067b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "026f57bc6ffd472e8e6898d815283b78",
+            "target": "fa1e051abccd485c91ba50ba14cbd55f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f5edff7d544c455aadce52cad497b9dd",
+            "target": "026f57bc6ffd472e8e6898d815283b78",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f5edff7d544c455aadce52cad497b9dd",
+            "target": "ce6216c0f97349e687588ea4351d9036",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

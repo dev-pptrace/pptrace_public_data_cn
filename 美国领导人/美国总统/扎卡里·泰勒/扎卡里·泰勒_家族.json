@@ -1,0 +1,2638 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1784-11-24T00:00:00Z",
+            "nativeName": "Zachary Taylor",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "第12任美国总统",
+            "gender": "male",
+            "nameFr": "Zachary Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q11896",
+            "source": "https://www.wikidata.org/wiki/Q11896",
+            "descAr": "رئيس الولايات المتحدة الأمريكية الأسبق",
+            "uid": "da081383a5bf480db8dba30e9c1bc43a",
+            "nameRu": "Закари Тейлор",
+            "descFr": "militaire, planteur esclavagiste et 12e président des États-Unis de 1849 à 1850 (1784-1850)",
+            "modified": "2025-11-17T06:39:15.577Z",
+            "nameJa": "ザカリー・テイラー",
+            "descRu": "американский политик, президент США (1849–1850)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/da081383a5bf480db8dba30e9c1bc43a.webp",
+            "nameAr": "زكاري تايلور",
+            "nameZh": "扎卡里·泰勒",
+            "nameZhhans": "扎卡里·泰勒",
+            "nameEn": "Zachary Taylor",
+            "protectedLevel": 99,
+            "nameKo": "재커리 테일러",
+            "descEn": "president of the United States from 1849 to 1850",
+            "nationality": "United States of America",
+            "descZh": "第12任美国总统",
+            "relationCount": 9,
+            "descKo": "미국의 제12대 대통령 (1784–1850)"
+        },
+        {
+            "birthday": "+1760-01-01T00:00:00Z",
+            "descZhhans": "美国总统扎卡里·泰勒（1760-1822）的母亲",
+            "gender": "female",
+            "nameZhhans": "莎拉·达布尼·斯特罗瑟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Dabney Strother",
+            "oid": "Q75766563",
+            "source": "https://www.wikidata.org/wiki/Q75766563",
+            "protectedLevel": 99,
+            "uid": "09c505a60d774932b35b1aa377207114",
+            "descEn": "mother of US President Zachary Taylor (1760-1822)",
+            "modified": "2025-11-16T10:09:18.913Z",
+            "relationCount": 12,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1816-08-16T00:00:00Z",
+            "nativeName": "Octavia Taylor",
+            "descZhhans": "美国总统扎卡里·泰勒的女儿",
+            "gender": "female",
+            "nameZhhans": "奥克塔维娅·泰勒",
+            "nameFr": "Octavia Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Octavia Taylor",
+            "source": "https://www.wikidata.org/wiki/Q48474011",
+            "oid": "Q48474011",
+            "protectedLevel": 99,
+            "uid": "495374c3a8944963a29fee6a8bc4c7f2",
+            "descEn": "daughter of U.S. President Zachary Taylor",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:09:19.832Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1824-04-20T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/296be17d485a4aeeb8c34bd4512a598a.webp",
+            "descZhhans": "美国第一夫人（1824-1909）",
+            "gender": "female",
+            "nameZhhans": "玛丽·伊丽莎白·布利斯",
+            "nameFr": "Mary Elizabeth Bliss",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Elizabeth Bliss",
+            "oid": "Q6779402",
+            "source": "https://www.wikidata.org/wiki/Q6779402",
+            "protectedLevel": 99,
+            "uid": "296be17d485a4aeeb8c34bd4512a598a",
+            "descEn": "American first lady (1824-1909)",
+            "modified": "2025-11-17T06:39:16.390Z",
+            "relationCount": 4,
+            "nameJa": "メアリー・エリザベス・ブリス"
+        },
+        {
+            "birthday": "+1819-07-27T00:00:00Z",
+            "descZhhans": "1819年至1820年",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·史密斯·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Smith Taylor",
+            "oid": "Q75766554",
+            "source": "https://www.wikidata.org/wiki/Q75766554",
+            "protectedLevel": 99,
+            "uid": "2178eaeffe8a46098313df83a7ea0d7b",
+            "descEn": "(1819-1820)",
+            "modified": "2025-11-16T10:09:21.555Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1811-04-09T00:00:00Z",
+            "nativeName": "Ann Mackall Taylor",
+            "descZhhans": "美国总统扎卡里·泰勒（1811-1875）女儿",
+            "gender": "female",
+            "nameZhhans": "安妮·麦凯尔·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ann Mackall Taylor",
+            "oid": "Q52843822",
+            "source": "https://www.wikidata.org/wiki/Q52843822",
+            "protectedLevel": 99,
+            "uid": "1c1e4e394f6a48faabbf186db76a825e",
+            "descEn": "daughter of US President Zachary Taylor (1811-1875)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:09:22.361Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1744-04-03T00:00:00Z",
+            "nativeName": "Richard Taylor",
+            "nameAr": "ريتشارد تايلور",
+            "descZhhans": "美国独立战争中的军官（1744-1829）",
+            "gender": "male",
+            "nameZhhans": "理查德·泰勒",
+            "nameFr": "Richard Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Taylor",
+            "descAr": "ضابط من الولايات المتحدة الأمريكية",
+            "oid": "Q7329408",
+            "source": "https://www.wikidata.org/wiki/Q7329408",
+            "protectedLevel": 99,
+            "uid": "39710b37e2c64839bf69faf18005c764",
+            "descEn": "officer in the American Revolutionary War (1744-1829)",
+            "nationality": "United States of America",
+            "descFr": "officier de l'armée continentale, né en 1744",
+            "modified": "2025-11-16T10:09:23.259Z",
+            "relationCount": 12,
+            "nameJa": "リチャード・テイラー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1814-03-06T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/8dcfe121888346b18f5ffb40ea937474.webp",
+            "nativeName": "Sarah Knox Taylor",
+            "descZhhans": "美国总统扎卡里·泰勒的女儿，南北联盟（1814-1835）总统的妻子",
+            "nameAr": "سارة نوكس تايلور",
+            "gender": "female",
+            "nameZh": "莎拉·娜克斯·泰勒",
+            "nameZhhans": "莎拉·娜克斯·泰勒",
+            "nameFr": "Sarah Knox Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Knox Taylor",
+            "oid": "Q458286",
+            "source": "https://www.wikidata.org/wiki/Q458286",
+            "protectedLevel": 99,
+            "uid": "8dcfe121888346b18f5ffb40ea937474",
+            "nameRu": "Сара Нокс Тейлор",
+            "descEn": "daughter of US President Zachary Taylor, wife of the President of the Confederate States of America (1814-1835)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:17.197Z",
+            "relationCount": 3,
+            "nameJa": "サラ・ノックス・テイラー"
+        },
+        {
+            "birthday": "+1826-01-27T00:00:00Z",
+            "nativeName": "Richard Taylor",
+            "descZhhans": "美国内战中的同盟将军",
+            "gender": "male",
+            "nameFr": "Richard Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1967771",
+            "source": "https://www.wikidata.org/wiki/Q1967771",
+            "uid": "ea8d94bfae704b6b9b1d544ebb80a344",
+            "nameRu": "Ричард Тейлор",
+            "descFr": "politicien américain",
+            "modified": "2025-11-17T06:39:17.964Z",
+            "nameJa": "リチャード・テイラー",
+            "descRu": "американский плантатор и генерал армии КША в годы Гражданской войны США (1861—1865)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ea8d94bfae704b6b9b1d544ebb80a344.webp",
+            "nameAr": "ريتشارد تايلور",
+            "nameZh": "理查德·泰勒",
+            "nameZhhans": "理查德·泰勒",
+            "nameEn": "Richard Taylor",
+            "protectedLevel": 99,
+            "descEn": "Confederate general in the American Civil War (1826-1879)",
+            "nationality": "United States of America",
+            "descZh": "美國內戰中的同盟將軍",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1788-09-21T00:00:00Z",
+            "nativeName": "Margaret Taylor",
+            "descJa": "第12代アメリカ合衆国大統領夫人",
+            "descZhhans": "1849年至1850年的美國第一夫人",
+            "gender": "female",
+            "nameFr": "Margaret Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q234302",
+            "source": "https://www.wikidata.org/wiki/Q234302",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "uid": "0830ce431d6840bba51f86edb02b8dc8",
+            "nameRu": "Маргарет Тейлор",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:39:18.724Z",
+            "nameJa": "マーガレット・テイラー",
+            "descRu": "первая леди США (1894-1850)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0830ce431d6840bba51f86edb02b8dc8.webp",
+            "nameAr": "مارغريت تايلور",
+            "nameZh": "玛格丽特·泰勒",
+            "nameZhhans": "玛格丽特·泰勒",
+            "nameEn": "Margaret Taylor",
+            "protectedLevel": 99,
+            "descEn": "First Lady of the United States from 1849 to 1850",
+            "nationality": "United States of America",
+            "relationCount": 7
+        },
+        {
+            "descZhhans": "贵族身份编号=323281",
+            "gender": "male",
+            "nameZhhans": "理查德·斯特罗瑟·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Strother Taylor",
+            "source": "https://www.wikidata.org/wiki/Q75766569",
+            "oid": "Q75766569",
+            "protectedLevel": 99,
+            "uid": "62bb9a7d4b3b4c69bfe5a0223248bd81",
+            "descEn": "Peerage person ID=323281",
+            "modified": "2025-11-16T10:37:07.574Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1720-00-00T00:00:00Z",
+            "descZhhans": "（约于1720年－1774年12月22日去世）",
+            "gender": "female",
+            "nameZhhans": "莎拉·贝利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Bayly",
+            "oid": "Q96199589",
+            "source": "https://www.wikidata.org/wiki/Q96199589",
+            "protectedLevel": 99,
+            "uid": "714e06e37f554f5eb5b125133f148c70",
+            "descEn": "(est. 1720 - certain 22 Dec 1774)",
+            "modified": "2025-11-16T10:09:25.556Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1790-01-01T00:00:00Z",
+            "descZhhans": "美国总统扎卡里·泰勒（179-1829）的兄弟",
+            "gender": "male",
+            "nameZhhans": "乔治·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Taylor",
+            "source": "https://www.wikidata.org/wiki/Q75766571",
+            "oid": "Q75766571",
+            "protectedLevel": 99,
+            "uid": "295cb4a5bfd24a788816280ddb0d4b7a",
+            "descEn": "brother of U.S. president Zachary Taylor (179_-1829)",
+            "modified": "2025-11-16T10:09:26.307Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1781-01-01T00:00:00Z",
+            "descZhhans": "1781-1841",
+            "gender": "male",
+            "nameZhhans": "汉考克·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hancock Taylor",
+            "source": "https://www.wikidata.org/wiki/Q75766565",
+            "oid": "Q75766565",
+            "protectedLevel": 99,
+            "uid": "015cba9dec68485694c40b05af3b0dd9",
+            "descEn": "(1781-1841)",
+            "modified": "2025-11-16T10:09:27.058Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1782-01-01T00:00:00Z",
+            "descZhhans": "贵族成员编号=323280",
+            "gender": "male",
+            "nameZhhans": "威廉·达布尼·斯特拉特·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Dabney Strother Taylor",
+            "source": "https://www.wikidata.org/wiki/Q75766568",
+            "oid": "Q75766568",
+            "protectedLevel": 99,
+            "uid": "958f1d4de4084662bd9180157142210c",
+            "descEn": "Peerage person ID=323280",
+            "modified": "2025-11-16T10:09:27.823Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1792-01-01T00:00:00Z",
+            "descZhhans": "1792-1845",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·李·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Lee Taylor",
+            "oid": "Q75766574",
+            "source": "https://www.wikidata.org/wiki/Q75766574",
+            "protectedLevel": 99,
+            "uid": "76c2f708920f4ec194197a4ca1001b49",
+            "descEn": "(1792-1845)",
+            "modified": "2025-11-16T10:09:28.652Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1726-04-30T00:00:00Z",
+            "descZhhans": "（1726年4月30日－1808年11月25日）",
+            "gender": "male",
+            "nameZhhans": "威廉·斯特拉瑟",
+            "nameFr": "William Strother",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Strother",
+            "oid": "Q87891184",
+            "source": "https://www.wikidata.org/wiki/Q87891184",
+            "protectedLevel": 99,
+            "uid": "da9436d101bb4f2a8733fb1e41d5b6c5",
+            "descEn": "(30 Apr 1726 - certain 25 Nov 1808)",
+            "modified": "2025-11-16T10:09:29.608Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1801-01-01T00:00:00Z",
+            "descZhhans": "出生于1801年",
+            "gender": "female",
+            "nameZhhans": "艾米丽·理查德·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Emily Richard Taylor",
+            "oid": "Q75766577",
+            "source": "https://www.wikidata.org/wiki/Q75766577",
+            "protectedLevel": 99,
+            "uid": "c5fdb91779204c84bc890f238f1ab566",
+            "descEn": "(born 1801)",
+            "modified": "2025-11-16T10:09:30.420Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1796-05-04T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/59d9d476cb5b49f4b1f7cefb308bdf2d.webp",
+            "nativeName": "Joseph Pannell Taylor",
+            "descZhhans": "联合美国陆军将军（1796-1864）",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·潘内尔·泰勒",
+            "nameFr": "Joseph Pannell Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Pannell Taylor",
+            "oid": "Q3185446",
+            "descAr": "ضابط من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q3185446",
+            "protectedLevel": 99,
+            "uid": "59d9d476cb5b49f4b1f7cefb308bdf2d",
+            "descEn": "Union United States Army general (1796-1864)",
+            "descFr": "général américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:19.481Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1799-01-01T00:00:00Z",
+            "descZhhans": "出生于1799年",
+            "gender": "female",
+            "nameZhhans": "莎拉 贝利 泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Bailey Taylor",
+            "oid": "Q75766576",
+            "source": "https://www.wikidata.org/wiki/Q75766576",
+            "protectedLevel": 99,
+            "uid": "ede4123a6303408da8b4e33766ffc4a5",
+            "descEn": "(born 1799)",
+            "modified": "2025-11-16T10:09:32.042Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1815-08-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/87a16b1180224dcbbd216322c264cb25.webp",
+            "nativeName": "William Wallace Smith Bliss",
+            "descZhhans": "美国陆军军官兼数学家（1815-1853）",
+            "nameAr": "وليام والاس سميث بليس",
+            "gender": "male",
+            "nameZhhans": "威廉·华莱士·史密斯·布利斯",
+            "nameFr": "William Wallace Smith Bliss",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Wallace Smith Bliss",
+            "descAr": "ضابط من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q2580961",
+            "oid": "Q2580961",
+            "protectedLevel": 99,
+            "uid": "87a16b1180224dcbbd216322c264cb25",
+            "descEn": "American army officer and mathematician (1815-1853)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:20.298Z",
+            "relationCount": 2,
+            "nameJa": "ウィリアム・ウォレス・スミス・ブリス"
+        },
+        {
+            "birthday": "+1817-00-00T00:00:00Z",
+            "descZhhans": "贵族身份编号=323275",
+            "gender": "male",
+            "nameZhhans": "菲利普·潘德尔顿·丹德里奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Philip Pendleton Dandridge",
+            "source": "https://www.wikidata.org/wiki/Q75766559",
+            "oid": "Q75766559",
+            "protectedLevel": 99,
+            "uid": "f725190be4184f2684b14698cd872cf0",
+            "descEn": "Peerage person ID=323275",
+            "modified": "2025-11-16T10:09:33.713Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1830-08-13T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a9efd68b19af4e7baddde61f544d648f.webp",
+            "nativeName": "John Taylor Wood",
+            "descZhhans": "邦联海军军官（1830-1904）",
+            "gender": "male",
+            "nameZhhans": "约翰·泰勒·伍德",
+            "nameFr": "John Taylor Wood",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Taylor Wood",
+            "source": "https://www.wikidata.org/wiki/Q2729720",
+            "oid": "Q2729720",
+            "protectedLevel": 99,
+            "uid": "a9efd68b19af4e7baddde61f544d648f",
+            "descEn": "Confederate Navy officer (1830-1904)",
+            "descFr": "officier naval américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:21.127Z",
+            "relationCount": 5,
+            "nameJa": "ジョン・テイラー・ウッド"
+        },
+        {
+            "birthday": "+1832-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/29f171a498b04706bd01e89a7a83eca2.webp",
+            "nativeName": "Robert C. Wood",
+            "descZhhans": "1832-1900",
+            "gender": "male",
+            "nameZhhans": "罗伯特·C·伍德",
+            "nameFr": "Robert C. Wood",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert C. Wood",
+            "source": "https://www.wikidata.org/wiki/Q117030514",
+            "oid": "Q117030514",
+            "protectedLevel": 99,
+            "uid": "29f171a498b04706bd01e89a7a83eca2",
+            "descEn": "1832-1900",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:21.941Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1801-09-23T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/fca6ff2c815643e8b5d7921ec90b5004.webp",
+            "nativeName": "Robert Crooke Wood",
+            "descZhhans": "美國聯邦軍軍醫",
+            "gender": "male",
+            "nameZhhans": "罗伯特·克鲁克·伍德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Crooke Wood",
+            "oid": "Q75766557",
+            "source": "https://www.wikidata.org/wiki/Q75766557",
+            "protectedLevel": 99,
+            "uid": "fca6ff2c815643e8b5d7921ec90b5004",
+            "descEn": "American Union Army surgeon",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:22.757Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1707-01-01T00:00:00Z",
+            "descZhhans": "美国总统扎卡里·泰勒的祖父 (1707-1768)",
+            "gender": "male",
+            "nameZhhans": "扎卡里·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zachary Taylor",
+            "source": "https://www.wikidata.org/wiki/Q84472465",
+            "oid": "Q84472465",
+            "protectedLevel": 99,
+            "uid": "8fda7f8659894c49a9231496e36900b5",
+            "descEn": "grandfather of U.S. president Zachary Taylor (1707-1768)",
+            "modified": "2025-11-16T10:03:54.518Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1709-05-25T00:00:00Z",
+            "nativeName": "Elizabeth Lee",
+            "descZhhans": "美国人（1709-1753）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·李",
+            "nameFr": "Elizabeth Lee",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q47087579",
+            "nameEn": "Elizabeth Lee",
+            "source": "https://www.wikidata.org/wiki/Q47087579",
+            "protectedLevel": 99,
+            "uid": "8806abf78f9e460d9706dfc05b2f8a8b",
+            "descEn": "American (1709-1753)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:09:36.778Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1808-06-03T00:00:00Z",
+            "nativeName": "Jefferson Davis",
+            "descJa": "アメリカ連合国大統領",
+            "descZhhans": "1861年至1865年美利坚联盟国总统",
+            "gender": "male",
+            "nameFr": "Jefferson Davis",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q162269",
+            "oid": "Q162269",
+            "uid": "99651bd782f8474fa9d08e1b55a939a0",
+            "nameRu": "Джефферсон Дэвис",
+            "descFr": "planteur esclavagiste et président des États confédérés",
+            "modified": "2025-11-17T06:39:23.606Z",
+            "descRu": "американский военный и политический деятель, первый и единственный президент КША (1861-1865)",
+            "nameJa": "ジェファーソン・デイヴィス",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/99651bd782f8474fa9d08e1b55a939a0.webp",
+            "nameAr": "جيفيرسون ديفيس",
+            "nameZh": "傑佛遜·戴維斯",
+            "nameZhhans": "杰斐逊·戴维斯",
+            "nameEn": "Jefferson Davis",
+            "protectedLevel": 99,
+            "nameKo": "제퍼슨 데이비스",
+            "descEn": "President of the Confederate States from 1861 to 1865",
+            "nationality": "United States of America",
+            "descZh": "1861年至1865年美利坚联盟国总统",
+            "relationCount": 6,
+            "descKo": "아메리카 연합국의 대통령"
+        },
+        {
+            "birthday": "+1854-00-00T00:00:00Z",
+            "descZhhans": "美国总统扎卡里·泰勒（1854-1936）的孙女",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·迈尔丝·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Myrthe Taylor",
+            "oid": "Q105109363",
+            "source": "https://www.wikidata.org/wiki/Q105109363",
+            "protectedLevel": 99,
+            "uid": "d6deec3f10ac4d0ca68bd61468e2d34a",
+            "descEn": "granddaughter of U.S. president Zachary Taylor (1854-1936)",
+            "modified": "2025-11-16T10:09:37.580Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1858-00-00T00:00:00Z",
+            "descZhhans": "美国总统扎卡里·泰勒的孙子",
+            "gender": "male",
+            "nameZhhans": "扎克·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zachary Taylor",
+            "source": "https://www.wikidata.org/wiki/Q100157985",
+            "oid": "Q100157985",
+            "protectedLevel": 99,
+            "uid": "5fa507710e064ef78bd7cb251ffb1002",
+            "descEn": "grandson of U.S. president Zachary Taylor",
+            "modified": "2025-11-16T10:09:38.413Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1864-11-29T00:00:00Z",
+            "nativeName": "Myrthe Bianca Taylor Stauffer",
+            "descZhhans": "美国总统扎卡里·泰勒的孙女",
+            "gender": "female",
+            "nameZhhans": "米尔瑟·比安卡·泰勒·斯陶弗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Myrthe Bianca Taylor Stauffer",
+            "oid": "Q100158027",
+            "source": "https://www.wikidata.org/wiki/Q100158027",
+            "protectedLevel": 99,
+            "uid": "ee75c2e61e3240c7a00c47c812c8406d",
+            "descEn": "granddaughter of U.S. president Zachary Taylor",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:09:39.238Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "去世于1875年",
+            "gender": "female",
+            "nameZhhans": "路易丝·玛丽·米尔特·布林杰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Louise Marie Myrthe Bringier",
+            "oid": "Q75766561",
+            "source": "https://www.wikidata.org/wiki/Q75766561",
+            "protectedLevel": 99,
+            "uid": "01c71c7acbfc446290d459106b317c40",
+            "descEn": "(died 1875)",
+            "modified": "2025-11-16T10:37:08.321Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "（估计于1760年－1845年10月3日）",
+            "gender": "female",
+            "nameZhhans": "简·库克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Cooke",
+            "source": "https://www.wikidata.org/wiki/Q102227536",
+            "oid": "Q102227536",
+            "protectedLevel": 99,
+            "uid": "4e061a1ee7ad4026a56aee0544af3789",
+            "nameRu": "Джейн Кук",
+            "descEn": "(est. 1760 - certain 3 Oct 1845)",
+            "modified": "2025-11-16T10:37:09.110Z",
+            "relationCount": 4,
+            "descRu": "мать Джефферсона Дэвиса",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1855-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0f73271824f044398a4b6b98b8ba277c.webp",
+            "nativeName": "Margaret Howell Davis Hayes",
+            "descZhhans": "南方联盟总统夫妇的子女，杰斐逊·戴维斯",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·豪威尔·戴维斯·海斯",
+            "nameFr": "Margaret Howell Davis Hayes",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Howell Davis Hayes",
+            "oid": "Q94354169",
+            "source": "https://www.wikidata.org/wiki/Q94354169",
+            "protectedLevel": 99,
+            "uid": "0f73271824f044398a4b6b98b8ba277c",
+            "descEn": "child of President of the Confederate States & Mrs. Jefferson Davis",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:24.497Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1864-06-27T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/14c2c72151fc4a8cb640618a3e318514.webp",
+            "nativeName": "Varina Anne Davis",
+            "descZhhans": "美国作家（1864-1898）",
+            "gender": "female",
+            "nameZhhans": "瓦里娜·安·“溫妮”·戴維斯",
+            "nameFr": "Varina Anne Davis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Varina Anne Davis",
+            "descAr": "كاتبة أمريكية",
+            "oid": "Q1693370",
+            "source": "https://www.wikidata.org/wiki/Q1693370",
+            "protectedLevel": 99,
+            "uid": "14c2c72151fc4a8cb640618a3e318514",
+            "nameRu": "Варина Анна Дэвис",
+            "descEn": "American writer (1864-1898)",
+            "nationality": "United States of America",
+            "descFr": "écrivaine américaine",
+            "modified": "2025-11-17T06:39:25.345Z",
+            "relationCount": 2,
+            "descRu": "американская писательница, дочь президента КША Джефферсона Дэвиса"
+        },
+        {
+            "birthday": "+1756-00-00T00:00:00Z",
+            "descZhhans": "费城 - 密西西比州沃伦县 1824年",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·艾默里·戴维斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Emory Davis",
+            "source": "https://www.wikidata.org/wiki/Q102227535",
+            "oid": "Q102227535",
+            "protectedLevel": 99,
+            "uid": "33089230181c439fa736ba4c03e3d736",
+            "descEn": "in Philadelphia - 1824 Warren County, Mississippi",
+            "modified": "2025-11-16T10:09:41.792Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1826-05-07T00:00:00Z",
+            "nativeName": "Varina Davis",
+            "descZhhans": "杰佛逊·戴维斯第二任妻子、美利坚联盟国第一夫人",
+            "gender": "female",
+            "nameFr": "Varina Davis",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسية أمريكية",
+            "oid": "Q457993",
+            "source": "https://www.wikidata.org/wiki/Q457993",
+            "uid": "bb2f5786702e4385a9efa91bcaa52a2f",
+            "nameRu": "Варина Дэвис",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:39:26.157Z",
+            "descRu": "американская писательница, журналистка",
+            "nameJa": "ヴァリナ・デイヴィス",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/bb2f5786702e4385a9efa91bcaa52a2f.webp",
+            "nameAr": "فارينا دافيس",
+            "nameZh": "瓦里纳·戴维斯",
+            "nameZhhans": "瓦里纳·戴维斯",
+            "nameEn": "Varina Davis",
+            "protectedLevel": 99,
+            "descEn": "Second wife of President Jefferson Davis and First Lady of the Confederate States",
+            "nationality": "United States of America",
+            "descZh": "傑佛遜·戴维斯第二任妻子、美利堅聯盟國第一夫人",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1860-11-11T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c7c24c310b7c4bdb85c4531e8f959316.webp",
+            "nativeName": "Zachary Taylor Wood",
+            "descZhhans": "加拿大皇家骑警专员",
+            "gender": "male",
+            "nameZhhans": "扎查瑞·泰勒·伍德",
+            "nameFr": "Zachary Taylor Wood",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zachary Taylor Wood",
+            "oid": "Q4128226",
+            "source": "https://www.wikidata.org/wiki/Q4128226",
+            "protectedLevel": 99,
+            "uid": "c7c24c310b7c4bdb85c4531e8f959316",
+            "nameRu": "Вуд, Закари Тейлор",
+            "descEn": "Commissioner of the RCMP",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:27.003Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1876-03-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/cb2f3c62b230421c9d21d3177e0cee29.webp",
+            "nativeName": "Charles Carroll Wood",
+            "descZhhans": "加拿大军官",
+            "nameAr": "تشارلز كارول وود",
+            "gender": "male",
+            "nameZhhans": "查尔斯·卡罗尔·伍德",
+            "nameFr": "Charles Carroll Wood",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Carroll Wood",
+            "descAr": "ضابط كندي",
+            "oid": "Q5076123",
+            "source": "https://www.wikidata.org/wiki/Q5076123",
+            "protectedLevel": 99,
+            "uid": "cb2f3c62b230421c9d21d3177e0cee29",
+            "descEn": "Canadian army officer",
+            "nationality": "Canada",
+            "modified": "2025-11-17T06:39:27.786Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1837-00-00T00:00:00Z",
+            "descZhhans": "贵族人物ID=322112",
+            "gender": "female",
+            "nameZhhans": "洛拉·麦库宾",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lola Mackubin",
+            "source": "https://www.wikidata.org/wiki/Q75764448",
+            "oid": "Q75764448",
+            "protectedLevel": 99,
+            "uid": "2eb6cd2ab99b4795953facf3f0c2064d",
+            "descEn": "Peerage person ID=322112",
+            "modified": "2025-11-16T10:09:44.452Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1868-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ba6f0c61036245e9ba7e046b796f4760.webp",
+            "nativeName": "Trist Wood",
+            "descZhhans": "美国艺术家",
+            "gender": "male",
+            "nameZhhans": "特里斯特·伍德",
+            "nameFr": "Trist Wood",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Trist Wood",
+            "descAr": "فنان أمريكي",
+            "oid": "Q117089786",
+            "source": "https://www.wikidata.org/wiki/Q117089786",
+            "protectedLevel": 99,
+            "uid": "ba6f0c61036245e9ba7e046b796f4760",
+            "descEn": "American artist",
+            "descFr": "Etats-Unis (1868, Nouvelle-Orléans, Etats-Unis - après 1893); peinture",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:28.597Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1836-01-26T00:00:00Z",
+            "descZhhans": "联邦军军官",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·H·泰勒",
+            "nameFr": "Joseph H Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph H. Taylor",
+            "oid": "Q59692791",
+            "source": "https://www.wikidata.org/wiki/Q59692791",
+            "protectedLevel": 99,
+            "uid": "fa0ca20938184f78a009de38f2af3fd3",
+            "descEn": "Union Army officer",
+            "modified": "2025-11-16T10:09:46.012Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1809-01-01T00:00:00Z",
+            "descZhhans": "1809-1887",
+            "gender": "female",
+            "nameZhhans": "伊芙琳·奥丽拉·麦克莱恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Evelyn Aurilla McLean",
+            "oid": "Q96083146",
+            "source": "https://www.wikidata.org/wiki/Q96083146",
+            "protectedLevel": 99,
+            "uid": "fe962e880b8e4c3c8491a71356162dd9",
+            "descEn": "(1809-1887)",
+            "modified": "2025-11-16T10:09:46.766Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1675-03-14T00:00:00Z",
+            "descZhhans": "1675-1729",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Taylor",
+            "source": "https://www.wikidata.org/wiki/Q84472187",
+            "oid": "Q84472187",
+            "protectedLevel": 99,
+            "uid": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "descEn": "(1675-1729)",
+            "modified": "2025-11-16T10:03:24.451Z",
+            "relationCount": 10,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1739-00-00T00:00:00Z",
+            "descZhhans": "1739 - 1795年10月4日之后",
+            "gender": "female",
+            "nameZhhans": "伊莎贝拉 \"贝尔\" 儿柯姆（泰勒）",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q104425451",
+            "nameEn": "Isabella \"Belle\" Yocum (Taylor)",
+            "source": "https://www.wikidata.org/wiki/Q104425451",
+            "protectedLevel": 99,
+            "uid": "c81272540da442d8a901a11a83c9e644",
+            "descEn": "1739 - after 4 Oct 1795",
+            "modified": "2025-11-16T10:09:47.553Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1679-01-01T00:00:00Z",
+            "descZhhans": "（1679-1762）",
+            "gender": "female",
+            "nameZhhans": "玛莎·汤普森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Thompson",
+            "oid": "Q96083112",
+            "source": "https://www.wikidata.org/wiki/Q96083112",
+            "protectedLevel": 99,
+            "uid": "6cdb92af042c4a1999718570821db9df",
+            "descEn": "(1679-1762)",
+            "modified": "2025-11-16T10:03:23.666Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1822-06-23T00:00:00Z",
+            "descZhhans": "1822年6月23日 - 1866年8月10日",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·莎拉·斯皮尔曼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Sarah Spilman",
+            "oid": "Q108095354",
+            "source": "https://www.wikidata.org/wiki/Q108095354",
+            "protectedLevel": 99,
+            "uid": "80ea9a9c2b4c48dab8f737ea2505a0e2",
+            "descEn": "23 Jun 1822 - 10 Aug 1866",
+            "modified": "2025-11-16T10:09:48.452Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1806-07-08T00:00:00Z",
+            "descZhhans": "1806-1891",
+            "gender": "male",
+            "nameZhhans": "威廉·达比·斯特拉瑟 Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Dabney Strother Taylor",
+            "oid": "Q105590888",
+            "source": "https://www.wikidata.org/wiki/Q105590888",
+            "protectedLevel": 99,
+            "uid": "5fc7633d0e7f4ab18947d147d7918d34",
+            "descEn": "(1806-1891)",
+            "modified": "2025-11-16T10:09:49.270Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1670-00-00T00:00:00Z",
+            "nativeName": "Sarah Allerton",
+            "descZhhans": "(1670-1731)",
+            "gender": "female",
+            "nameZhhans": "莎拉·阿勒顿",
+            "nameFr": "Sarah Allerton",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Allerton",
+            "oid": "Q47087615",
+            "source": "https://www.wikidata.org/wiki/Q47087615",
+            "protectedLevel": 99,
+            "uid": "c950fb1ca36b40ffaf6da50f2b4f7732",
+            "descEn": "(1670-1731)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:04:00.511Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1653-01-01T00:00:00Z",
+            "descZhhans": "弗吉尼亚政治家",
+            "gender": "male",
+            "nameZhhans": "汉考克·李",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q35043186",
+            "nameEn": "Hancock Lee",
+            "source": "https://www.wikidata.org/wiki/Q35043186",
+            "protectedLevel": 99,
+            "uid": "b81caf481624434b86caa53aaf97b044",
+            "descEn": "Virginian politician",
+            "modified": "2025-11-16T10:09:50.072Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1785-09-02T00:00:00Z",
+            "descZhhans": "1785年9月2日 - 1822年12月6日",
+            "gender": "male",
+            "nameZhhans": "约翰·布利斯上尉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Capt. John Bliss",
+            "oid": "Q121879933",
+            "source": "https://www.wikidata.org/wiki/Q121879933",
+            "protectedLevel": 99,
+            "uid": "0d32a033e0d143318281304b2b42a06e",
+            "descEn": "2 Sep 1785 - 6 Dec 1822",
+            "modified": "2025-11-16T10:09:50.892Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1782-12-05T00:00:00Z",
+            "descZhhans": "1782年12月5日 - 1821年11月20日",
+            "gender": "male",
+            "nameZhhans": "亚当·史蒂芬·丹德里奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Adam Stephen Dandridge, I",
+            "source": "https://www.wikidata.org/wiki/Q114770283",
+            "oid": "Q114770283",
+            "protectedLevel": 99,
+            "uid": "0aed1bcdede24e8988ceaee21da484ed",
+            "descEn": "5 Dec 1782 - certain 20 Nov 1821",
+            "modified": "2025-11-16T10:09:51.698Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1785-06-18T00:00:00Z",
+            "descZhhans": "1785年6月18日 - 某日 1855年3月13日",
+            "gender": "female",
+            "nameZhhans": "莎拉·丹德里奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Dandridge",
+            "oid": "Q114770286",
+            "source": "https://www.wikidata.org/wiki/Q114770286",
+            "protectedLevel": 99,
+            "uid": "b0e9e45a080b463f8107e9bfce1e3312",
+            "descEn": "18 Jun 1785 - certain 13 Mar 1855",
+            "modified": "2025-11-16T10:09:52.493Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1700-01-01T00:00:00Z",
+            "descZhhans": "(1695-1752)",
+            "gender": "male",
+            "nameZhhans": "弗朗西斯·斯特罗瑟",
+            "nameFr": "Francis Strother",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Francis Strother",
+            "source": "https://www.wikidata.org/wiki/Q87891186",
+            "oid": "Q87891186",
+            "protectedLevel": 99,
+            "uid": "cca63712007d452ebd002f95c201bd17",
+            "descEn": "(1695-1752)",
+            "modified": "2025-11-16T10:09:53.318Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1692-00-00T00:00:00Z",
+            "descZhhans": "(1692-1752)",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·达比",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susannah Dabney",
+            "oid": "Q96199584",
+            "source": "https://www.wikidata.org/wiki/Q96199584",
+            "protectedLevel": 99,
+            "uid": "af53dd04b4f440fa99cbeb5da7151110",
+            "descEn": "(1692-1752)",
+            "modified": "2025-11-16T10:09:54.215Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1789-12-06T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/622cb29e41884392b62277ed0341929a.webp",
+            "descZhhans": "1789年12月6日 - 1847年3月13日",
+            "gender": "male",
+            "nameZhhans": "米歇尔·多拉杜·布林耶",
+            "nameFr": "Michel Doradou Bringier",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Michel Doradou Bringier",
+            "oid": "Q117090020",
+            "source": "https://www.wikidata.org/wiki/Q117090020",
+            "protectedLevel": 99,
+            "uid": "622cb29e41884392b62277ed0341929a",
+            "descEn": "6 Dec 1789 - 13 Mar 1847",
+            "modified": "2025-11-17T06:39:29.357Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1753-08-01T00:00:00Z",
+            "descZhhans": "1753年8月1日 - 1785年4月1日",
+            "gender": "male",
+            "nameZhhans": "亚历山大·斯波茨伍德·丹德里奇",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alexander Spotswood Dandridge",
+            "source": "https://www.wikidata.org/wiki/Q114770284",
+            "oid": "Q114770284",
+            "protectedLevel": 99,
+            "uid": "366dff3974174500b13638b66c415e1a",
+            "descEn": "1 Aug 1753 - certain 1 Apr 1785",
+            "modified": "2025-11-16T10:09:55.830Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1814-12-13T00:00:00Z",
+            "descZhhans": "1814年12月13日 - 1894年1月4日",
+            "gender": "male",
+            "nameZhhans": "亚当·斯蒂芬·丹德里奇 Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Adam Stephen Dandridge, Jr.,",
+            "source": "https://www.wikidata.org/wiki/Q114770282",
+            "oid": "Q114770282",
+            "protectedLevel": 99,
+            "uid": "a68d11db4695490db1be3eeadc6accf0",
+            "descEn": "13 Dec 1814 - 4 Jan 1894",
+            "modified": "2025-11-16T10:09:56.679Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1752-01-01T00:00:00Z",
+            "nativeName": "Philip Pendleton",
+            "descZhhans": "美国政治人物",
+            "gender": "male",
+            "nameZhhans": "菲利普·潘德尔顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Philip Pendleton",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q60787617",
+            "source": "https://www.wikidata.org/wiki/Q60787617",
+            "protectedLevel": 99,
+            "uid": "5a06cd4f3c3e4da89f1d8deac492447a",
+            "descEn": "American politician",
+            "descFr": "homme politique américain",
+            "nationality": "United States of America",
+            "descZh": "美國政治人物",
+            "modified": "2025-11-16T08:42:30.015Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1784-12-10T00:00:00Z",
+            "descZhhans": "美国律师",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·埃莫里·戴维斯",
+            "nameFr": "Joseph Emory Davis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Emory Davis",
+            "descAr": "محامي أمريكي",
+            "oid": "Q16065635",
+            "source": "https://www.wikidata.org/wiki/Q16065635",
+            "protectedLevel": 99,
+            "uid": "39e656901619499facaee88403b4ff84",
+            "descEn": "American lawyer",
+            "descFr": "avocat américain",
+            "modified": "2025-11-16T10:09:57.422Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "塞缪尔·埃默里·戴维斯的女儿，与杰斐逊·戴维斯和扎卡里·泰勒总统在家族世系上有血缘关系。",
+            "gender": "female",
+            "nameZhhans": "玛丽·艾伦·戴维斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Ellen Davis",
+            "source": "https://www.wikidata.org/wiki/Q106497907",
+            "oid": "Q106497907",
+            "protectedLevel": 99,
+            "uid": "921c92609b7e4e28a3c994f48b0c6b8a",
+            "descEn": "Daughter of Samuel Emory Davis, with familial ties to Jefferson Davis and President Zachary Taylor through historical lineage.",
+            "modified": "2025-11-27T11:16:50.767Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1879-03-12T00:00:00Z",
+            "nativeName": "Varina Hayes",
+            "descZhhans": "1879-1934",
+            "gender": "female",
+            "nameZhhans": "瓦琳娜 海耶斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q120460734",
+            "nameEn": "Varina Hayes",
+            "source": "https://www.wikidata.org/wiki/Q120460734",
+            "protectedLevel": 99,
+            "uid": "d75934946e6d480c87197ff6fafc3277",
+            "descEn": "(1879-1934)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:09:58.204Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1848-03-04T00:00:00Z",
+            "nativeName": "Joel Addison Hayes",
+            "descZhhans": "美国银行家（1848-1919）",
+            "gender": "male",
+            "nameZhhans": "乔尔·艾迪生·海斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joel Addison Hayes",
+            "oid": "Q120459003",
+            "source": "https://www.wikidata.org/wiki/Q120459003",
+            "protectedLevel": 99,
+            "uid": "caf5610b9781482db1d8a3eca3bffbfa",
+            "descEn": "American banker (1848-1919)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:09:58.962Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1797-02-22T00:00:00Z",
+            "descZhhans": "1796-1863",
+            "gender": "male",
+            "nameZhhans": "威廉·伯尔·豪威尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Burr Howell",
+            "oid": "Q96083153",
+            "source": "https://www.wikidata.org/wiki/Q96083153",
+            "protectedLevel": 99,
+            "uid": "1b8e1a0082e44698ae239cfebb3452ca",
+            "descEn": "(1796-1863)",
+            "modified": "2025-11-16T10:09:59.718Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1807-01-01T00:00:00Z",
+            "descZhhans": "(1806-1867)",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·路易莎·肯普",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Louisa Kempe",
+            "oid": "Q96083154",
+            "source": "https://www.wikidata.org/wiki/Q96083154",
+            "protectedLevel": 99,
+            "uid": "39d74c601b2447d2a9b14acb5b0a19f1",
+            "descEn": "(1806-1867)",
+            "modified": "2025-11-16T10:10:00.529Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1702年10月25日 - 1739年9月3日之后",
+            "gender": "female",
+            "nameZhhans": "安娜·幼安丝",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q121888408",
+            "nameEn": "Anna “the younger” Eustace",
+            "source": "https://www.wikidata.org/wiki/Q121888408",
+            "protectedLevel": 99,
+            "uid": "9e8b252136a440a2bfd28ca1173a45df",
+            "descEn": "25 Oct 1702 - aft. 3 Sep 1739",
+            "modified": "2025-11-16T10:37:10.028Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1635-01-01T00:00:00Z",
+            "descZhhans": "(1635-1672)",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·威洛比",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Willoughby",
+            "oid": "Q96083106",
+            "source": "https://www.wikidata.org/wiki/Q96083106",
+            "protectedLevel": 99,
+            "uid": "7f0d051d4602425597d7d93a4ec658dd",
+            "descEn": "(1635-1672)",
+            "modified": "2025-11-16T10:10:01.332Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1709-05-18T00:00:00Z",
+            "descZhhans": "1709年5月25日 - 估计1789年1月1日",
+            "gender": "male",
+            "nameZhhans": "汉考克·李",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96083128",
+            "nameEn": "Hancock Lee",
+            "source": "https://www.wikidata.org/wiki/Q96083128",
+            "protectedLevel": 99,
+            "uid": "acf7bdb6ae8c4b1caa4b6aa497957237",
+            "descEn": "25 May 1709 - est. 1 Jan 1789",
+            "modified": "2025-11-16T10:03:36.769Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1627-00-00T00:00:00Z",
+            "nativeName": "Isaac Allerton, Jr.",
+            "descZhhans": "美国政治家（1627–1702）",
+            "gender": "male",
+            "nameZhhans": "艾萨克·奥尔顿 Jr.",
+            "nameFr": "Isaac Allerton",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isaac Allerton, Jr.",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q6075841",
+            "source": "https://www.wikidata.org/wiki/Q6075841",
+            "protectedLevel": 99,
+            "uid": "c7ed1ff5a8f64ab484bb20fa53881c9d",
+            "descEn": "American politician (1627–1702)",
+            "descFr": "personnalité politique américaine",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:10:02.166Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1617-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/081c1b2d66ad499ca47cb8a24acebc11.webp",
+            "nativeName": "Richard Lee I",
+            "descZhhans": "美国政治家",
+            "nameAr": "ريتشارد لي الأول",
+            "gender": "male",
+            "nameZhhans": "李瑞奇",
+            "nameFr": "Richard Lee I",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Lee I",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q7327313",
+            "source": "https://www.wikidata.org/wiki/Q7327313",
+            "protectedLevel": 99,
+            "uid": "081c1b2d66ad499ca47cb8a24acebc11",
+            "descEn": "American politician",
+            "nationality": "Kingdom of England",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:39:30.104Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1681-01-05T00:00:00Z",
+            "descZhhans": "(1681-1754)",
+            "gender": "female",
+            "nameZhhans": "安娜·尤斯塔斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q104603756",
+            "nameEn": "Anna Eustace",
+            "source": "https://www.wikidata.org/wiki/Q104603756",
+            "protectedLevel": 99,
+            "uid": "e575dfa15f394ba1b561e58540a9fc38",
+            "descEn": "(1681-1754)",
+            "modified": "2025-11-16T10:10:03.811Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1763-00-00T00:00:00Z",
+            "descZhhans": "1763-1824",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·李",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q104425445",
+            "nameEn": "Elizabeth Lee",
+            "source": "https://www.wikidata.org/wiki/Q104425445",
+            "protectedLevel": 99,
+            "uid": "1caf9e9cc25f48d1bf9b579bd4809a64",
+            "descEn": "(1763-1824)",
+            "modified": "2025-11-16T10:10:05.392Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1865-01-13T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1fc90fb2332d45528891520b084abda0.webp",
+            "descZhhans": "美国第十四步兵队长",
+            "gender": "male",
+            "nameZhhans": "约翰·R·M·泰勒",
+            "nameFr": "John R. M. Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John R. M. Taylor",
+            "oid": "Q6253916",
+            "source": "https://www.wikidata.org/wiki/Q6253916",
+            "protectedLevel": 99,
+            "uid": "1fc90fb2332d45528891520b084abda0",
+            "descEn": "Captain of the US 14th Infantry",
+            "modified": "2025-11-17T06:39:30.937Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1869-10-13T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f2c03da346714517beee4e8af94e92c5.webp",
+            "nativeName": "Montgomery M. Taylor",
+            "descZhhans": "美国海军将军",
+            "nameAr": "مونتجومري إم. تايلور",
+            "gender": "male",
+            "nameZh": "蒙哥馬利·M·泰勒",
+            "nameZhhans": "蒙哥马利·M·泰勒",
+            "nameFr": "Montgomery M. Taylor",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Montgomery M. Taylor",
+            "oid": "Q6905748",
+            "descAr": "ضابط من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q6905748",
+            "protectedLevel": 99,
+            "uid": "f2c03da346714517beee4e8af94e92c5",
+            "descEn": "United States Navy admiral",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:31.705Z",
+            "relationCount": 2,
+            "nameJa": "テイラー"
+        },
+        {
+            "uid": "e028f8d29f9145cd85b9998c3c53aab9",
+            "gender": "female",
+            "nameZhhans": "伊夫林·普赖斯",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:03:39.351Z",
+            "relationCount": 3,
+            "nameEn": "Evelyn Price",
+            "source": "https://www.wikidata.org/wiki/Q124721300",
+            "oid": "Q124721300",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1843-08-22T00:00:00Z",
+            "descZhhans": "军人家庭的女家长",
+            "gender": "female",
+            "nameZhhans": "玛丽·蒙哥马利·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Montgomery Taylor",
+            "oid": "Q109007476",
+            "source": "https://www.wikidata.org/wiki/Q109007476",
+            "protectedLevel": 99,
+            "uid": "8cd9c060ed5544189c047bb687552f41",
+            "descEn": "military family matriarch",
+            "modified": "2025-11-16T10:10:07.673Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1785-03-11T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7bbb436c2d844e3bb9a8248c5159c220.webp",
+            "nativeName": "John McLean",
+            "nameAr": "جون ماكلين",
+            "descZhhans": "美国法学家和政治家（1785-1861）",
+            "gender": "male",
+            "nameZh": "约翰·麦克里恩",
+            "nameZhhans": "约翰·麦克里恩",
+            "nameFr": "John McLean",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John McLean",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1371498",
+            "source": "https://www.wikidata.org/wiki/Q1371498",
+            "protectedLevel": 99,
+            "uid": "7bbb436c2d844e3bb9a8248c5159c220",
+            "descEn": "American jurist and politician (1785-1861)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-17T06:39:32.483Z",
+            "relationCount": 2,
+            "nameJa": "ジョン・マクレーン"
+        },
+        {
+            "birthday": "+1715-09-05T00:00:00Z",
+            "descZhhans": "(1715-1794)",
+            "gender": "male",
+            "nameZhhans": "埃拉斯穆斯·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Erasmus Taylor",
+            "source": "https://www.wikidata.org/wiki/Q103949196",
+            "oid": "Q103949196",
+            "protectedLevel": 99,
+            "uid": "538e97128f1d4953a73371fbc5bdcc7c",
+            "descEn": "(1715-1794)",
+            "modified": "2025-11-16T10:03:56.082Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1711-01-01T00:00:00Z",
+            "descZhhans": "1711-1792",
+            "gender": "male",
+            "nameZhhans": "乔治·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Taylor",
+            "source": "https://www.wikidata.org/wiki/Q96083151",
+            "oid": "Q96083151",
+            "protectedLevel": 99,
+            "uid": "f8c84ad3de594ac19621b05ada776fd4",
+            "descEn": "(1711-1792)",
+            "modified": "2025-11-16T10:03:53.769Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1718-03-15T00:00:00Z",
+            "descZhhans": "1718年3月15日 - 估计1797年",
+            "gender": "female",
+            "nameZhhans": "汉娜·巴泰尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Battaile",
+            "source": "https://www.wikidata.org/wiki/Q121919442",
+            "oid": "Q121919442",
+            "protectedLevel": 99,
+            "uid": "4bc4fa5253544046bfc7e59fe1f1e28a",
+            "descEn": "15 Mar 1718 - est. 1797",
+            "modified": "2025-11-16T10:03:55.290Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1703-03-20T00:00:00Z",
+            "descZhhans": "1703-1784",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·泰勒三世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Taylor, III",
+            "oid": "Q107147054",
+            "source": "https://www.wikidata.org/wiki/Q107147054",
+            "protectedLevel": 99,
+            "uid": "1f29c97efe6d42a8a0282c8ecb0e8841",
+            "descEn": "(1703-1784)",
+            "modified": "2025-11-16T10:03:52.951Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1700-08-20T00:00:00Z",
+            "descZhhans": "(1700-1761)",
+            "gender": "female",
+            "nameZhhans": "弗朗西斯·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q84471742",
+            "nameEn": "Frances Taylor",
+            "source": "https://www.wikidata.org/wiki/Q84471742",
+            "protectedLevel": 99,
+            "uid": "f195b907e3684426aae0df0d04810b72",
+            "descEn": "(1700-1761)",
+            "modified": "2025-11-16T10:03:12.371Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1640-00-00T00:00:00Z",
+            "descZhhans": "（估计于1640年－确定于1680年9月22日）",
+            "gender": "female",
+            "nameZhhans": "弗朗西斯·沃克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Francis Walker",
+            "oid": "Q96199540",
+            "source": "https://www.wikidata.org/wiki/Q96199540",
+            "protectedLevel": 99,
+            "uid": "6071aee5a1964a518bd24ea488016319",
+            "descEn": "(est. 1640 - certain 22 Sep 1680)",
+            "modified": "2025-11-16T10:03:57.676Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "军官及家庭族长，已故美国总统扎查瑞·泰勒的祖先。",
+            "gender": "male",
+            "nameZhhans": "威廉·汤普森上校",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Colonel William Thompson",
+            "source": "https://www.wikidata.org/wiki/Q96199544",
+            "oid": "Q96199544",
+            "protectedLevel": 99,
+            "uid": "bdee8c70e8f94ce1bf7604f7f9ec46f0",
+            "descEn": "Military officer and family patriarch, ancestor of U.S. President Zachary Taylor.",
+            "modified": "2025-11-27T11:16:30.260Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1889-10-17T00:00:00Z",
+            "nativeName": "Stuart Wood",
+            "descZhhans": "皇家骑警专员",
+            "gender": "male",
+            "nameZhhans": "伍德",
+            "nameFr": "Stuart Wood",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Stuart Wood",
+            "source": "https://www.wikidata.org/wiki/Q7627259",
+            "oid": "Q7627259",
+            "protectedLevel": 99,
+            "uid": "e9aa712895484180bd7758da733efc6f",
+            "descEn": "RCMP commissioner",
+            "nationality": "Canada",
+            "modified": "2025-11-28T20:12:02.278Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1795-05-11T00:00:00Z",
+            "nativeName": "Eleanor Maccubbin Mackubin",
+            "descZhhans": "1795-1858",
+            "gender": "female",
+            "nameZhhans": "埃莉诺·麦克卡宾",
+            "nameFr": "Eleanor Maccubbin Mackubin",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eleanor Maccubbin Mackubin",
+            "oid": "Q98271114",
+            "source": "https://www.wikidata.org/wiki/Q98271114",
+            "protectedLevel": 99,
+            "uid": "704bbadedd984dc6a62853d7fda352a6",
+            "descEn": "(1795-1858)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:10:09.172Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1789-03-09T00:00:00Z",
+            "nativeName": "George Mackubin",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/70ce41bab2354e7db055ca301ac259cd.webp",
+            "descZhhans": "马里兰州西岸财务主管（1826-1843年）",
+            "gender": "male",
+            "nameZhhans": "乔治·麦库宾",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Mackubin",
+            "oid": "Q75764374",
+            "source": "https://www.wikidata.org/wiki/Q75764374",
+            "protectedLevel": 99,
+            "uid": "70ce41bab2354e7db055ca301ac259cd",
+            "descEn": "Treasurer of the Western Shore of Maryland (1826-1843)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:33.257Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1856-02-16T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/54fc406efbd74abc983ebd8aab515be3.webp",
+            "nativeName": "Byrd Spilman Dewey",
+            "descZhhans": "作家",
+            "gender": "female",
+            "nameZhhans": "伯德·斯皮尔曼·杜威",
+            "nameFr": "Byrd Spilman Dewey",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Byrd Spilman Dewey",
+            "oid": "Q15996235",
+            "descAr": "روائية من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q15996235",
+            "protectedLevel": 99,
+            "uid": "54fc406efbd74abc983ebd8aab515be3",
+            "descEn": "writer",
+            "descFr": "romancière américaine",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:34.037Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1796-07-02T00:00:00Z",
+            "descZhhans": "1796年7月2日 – 1881年8月9日",
+            "gender": "female",
+            "nameZhhans": "安娜·霍恩斯比·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Annah Hornsby Taylor",
+            "oid": "Q108095418",
+            "source": "https://www.wikidata.org/wiki/Q108095418",
+            "protectedLevel": 99,
+            "uid": "a37d6457345b4b08936312b539846066",
+            "descEn": "2 Jul 1796 - certain 9 Aug 1881",
+            "modified": "2025-11-16T10:10:11.477Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1839-01-00T00:00:00Z",
+            "descZhhans": "（成立于1839年1月，确切去世时间为1925年12月19日）",
+            "gender": "male",
+            "nameZhhans": "汉考克·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hancock Taylor",
+            "source": "https://www.wikidata.org/wiki/Q105590809",
+            "oid": "Q105590809",
+            "protectedLevel": 99,
+            "uid": "a9b4aef7529548919279f3c2791731f9",
+            "descEn": "(est. Jan 1839 - certain 19 Dec 1925)",
+            "modified": "2025-11-16T10:10:12.492Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1678-00-00T00:00:00Z",
+            "descZhhans": "(1678-1727)",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·桑顿",
+            "nameFr": "Margaret Thornton",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Thornton",
+            "oid": "Q90058078",
+            "source": "https://www.wikidata.org/wiki/Q90058078",
+            "protectedLevel": 99,
+            "uid": "101c645da7d24ae79b9154942c556fa8",
+            "descEn": "(1678-1727)",
+            "modified": "2025-11-16T10:10:13.438Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1723-00-00T00:00:00Z",
+            "descZhhans": "成立于1723年-）",
+            "gender": "male",
+            "nameZhhans": "乔治 斯特罗德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Strother",
+            "source": "https://www.wikidata.org/wiki/Q97042918",
+            "oid": "Q97042918",
+            "protectedLevel": 99,
+            "uid": "005cf379c0704f8e8a502e7ebce1bfea",
+            "descEn": "(est. 1723 - )",
+            "modified": "2025-11-16T10:10:14.252Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1721-12-31T00:00:00Z",
+            "descZhhans": "1721年12月31日－1795年4月",
+            "gender": "male",
+            "nameZhhans": "约翰·达布尼·斯特勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Dabney Strother",
+            "source": "https://www.wikidata.org/wiki/Q107126226",
+            "oid": "Q107126226",
+            "protectedLevel": 99,
+            "uid": "f1cf242da4c844149ad2db970dfdb200",
+            "descEn": "31 Dec 1721 - Apr 1795",
+            "modified": "2025-11-16T10:10:15.072Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1745-01-00T00:00:00Z",
+            "descZhhans": "1745-1820",
+            "gender": "female",
+            "nameZhhans": "安·斯特罗瑟",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96290919",
+            "nameEn": "Ann Strother",
+            "source": "https://www.wikidata.org/wiki/Q96290919",
+            "protectedLevel": 99,
+            "uid": "785e5b7b551f4f0caf082c2c264d869f",
+            "descEn": "(1745-1820)",
+            "modified": "2025-11-16T10:10:15.877Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1652-00-00T00:00:00Z",
+            "descZhhans": "(1652-1726)",
+            "gender": "male",
+            "nameZhhans": "威廉·斯托瑟 Jr.",
+            "nameFr": "William Strother Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Strother Jr.",
+            "oid": "Q87891183",
+            "source": "https://www.wikidata.org/wiki/Q87891183",
+            "protectedLevel": 99,
+            "uid": "19c6c53066a6411e9eec6b0b0eeacda6",
+            "descEn": "(1652-1726)",
+            "modified": "2025-11-16T10:10:16.752Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1735-00-00T00:00:00Z",
+            "descZhhans": "（约1735年－不详1791年）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·盖恩斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Gaines",
+            "source": "https://www.wikidata.org/wiki/Q103943255",
+            "oid": "Q103943255",
+            "protectedLevel": 99,
+            "uid": "292e72502fc84f31a7e9291f1ecd92c5",
+            "descEn": "(est. 1735 - uncertain 1791)",
+            "modified": "2025-11-16T10:10:17.575Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1739-06-06T00:00:00Z",
+            "descZhhans": "1739年6月6日 - 1810年5月10日",
+            "gender": "male",
+            "nameZhhans": "依比尼泽·布利斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q121879935",
+            "nameEn": "Ebenezer Bliss",
+            "source": "https://www.wikidata.org/wiki/Q121879935",
+            "protectedLevel": 99,
+            "uid": "5d2ca9a029d84eddb94a28a6acd711f6",
+            "descEn": "6 Jun 1739 - 10 May 1810",
+            "modified": "2025-11-28T20:12:03.101Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1828-02-04T00:00:00Z",
+            "nativeName": "Louis Amédée Bringier",
+            "descZhhans": "南方联盟军上校",
+            "gender": "male",
+            "nameZhhans": "路易斯·阿米迪·布林耶",
+            "nameFr": "Louis Amédée Bringier",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Louis Amédée Bringier",
+            "oid": "Q117096824",
+            "source": "https://www.wikidata.org/wiki/Q117096824",
+            "protectedLevel": 99,
+            "uid": "05f93efb201b4d5f978aa85fd7d3c22c",
+            "descEn": "Confederate Army colonel",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:10:18.375Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1839-01-01T00:00:00Z",
+            "descZhhans": "1839年1月1日 - 1917年11月20日",
+            "gender": "female",
+            "nameZhhans": "奥克塔维·布林杰尔·托马斯",
+            "nameFr": "Octavie Bringier Thomas",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Octavie Bringier Thomas",
+            "oid": "Q117089979",
+            "source": "https://www.wikidata.org/wiki/Q117089979",
+            "protectedLevel": 99,
+            "uid": "940e2cc7ee04459ebdca39f18ec45ef0",
+            "descEn": "1 Jan 1839 - 20 Nov 1917",
+            "modified": "2025-11-16T10:10:19.255Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1752-01-01T00:00:00Z",
+            "descZhhans": "(1752-1820)",
+            "gender": "male",
+            "nameZhhans": "埃马纽埃尔·马里乌斯·庞斯·布兰热",
+            "nameFr": "Emannuel Marius Pons Bringier",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Emannuel Marius Pons Bringier",
+            "oid": "Q117090031",
+            "source": "https://www.wikidata.org/wiki/Q117090031",
+            "protectedLevel": 99,
+            "uid": "40ab1b9b244a4cdb8d419f487af028fa",
+            "descEn": "(1752-1820)",
+            "modified": "2025-11-16T10:10:19.996Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "da081383a5bf480db8dba30e9c1bc43a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da081383a5bf480db8dba30e9c1bc43a",
+            "target": "495374c3a8944963a29fee6a8bc4c7f2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da081383a5bf480db8dba30e9c1bc43a",
+            "target": "296be17d485a4aeeb8c34bd4512a598a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da081383a5bf480db8dba30e9c1bc43a",
+            "target": "2178eaeffe8a46098313df83a7ea0d7b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da081383a5bf480db8dba30e9c1bc43a",
+            "target": "1c1e4e394f6a48faabbf186db76a825e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "da081383a5bf480db8dba30e9c1bc43a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da081383a5bf480db8dba30e9c1bc43a",
+            "target": "8dcfe121888346b18f5ffb40ea937474",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da081383a5bf480db8dba30e9c1bc43a",
+            "target": "ea8d94bfae704b6b9b1d544ebb80a344",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da081383a5bf480db8dba30e9c1bc43a",
+            "target": "0830ce431d6840bba51f86edb02b8dc8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "62bb9a7d4b3b4c69bfe5a0223248bd81",
+            "relation": "CHILD"
+        },
+        {
+            "source": "714e06e37f554f5eb5b125133f148c70",
+            "target": "09c505a60d774932b35b1aa377207114",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "295cb4a5bfd24a788816280ddb0d4b7a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "015cba9dec68485694c40b05af3b0dd9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "958f1d4de4084662bd9180157142210c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "76c2f708920f4ec194197a4ca1001b49",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da9436d101bb4f2a8733fb1e41d5b6c5",
+            "target": "09c505a60d774932b35b1aa377207114",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "c5fdb91779204c84bc890f238f1ab566",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "59d9d476cb5b49f4b1f7cefb308bdf2d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "ede4123a6303408da8b4e33766ffc4a5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09c505a60d774932b35b1aa377207114",
+            "target": "39710b37e2c64839bf69faf18005c764",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0830ce431d6840bba51f86edb02b8dc8",
+            "target": "495374c3a8944963a29fee6a8bc4c7f2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0830ce431d6840bba51f86edb02b8dc8",
+            "target": "296be17d485a4aeeb8c34bd4512a598a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "296be17d485a4aeeb8c34bd4512a598a",
+            "target": "87a16b1180224dcbbd216322c264cb25",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "296be17d485a4aeeb8c34bd4512a598a",
+            "target": "f725190be4184f2684b14698cd872cf0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0830ce431d6840bba51f86edb02b8dc8",
+            "target": "2178eaeffe8a46098313df83a7ea0d7b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c1e4e394f6a48faabbf186db76a825e",
+            "target": "a9efd68b19af4e7baddde61f544d648f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c1e4e394f6a48faabbf186db76a825e",
+            "target": "29f171a498b04706bd01e89a7a83eca2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0830ce431d6840bba51f86edb02b8dc8",
+            "target": "1c1e4e394f6a48faabbf186db76a825e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c1e4e394f6a48faabbf186db76a825e",
+            "target": "fca6ff2c815643e8b5d7921ec90b5004",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "c5fdb91779204c84bc890f238f1ab566",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "59d9d476cb5b49f4b1f7cefb308bdf2d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "ede4123a6303408da8b4e33766ffc4a5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "76c2f708920f4ec194197a4ca1001b49",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8fda7f8659894c49a9231496e36900b5",
+            "target": "39710b37e2c64839bf69faf18005c764",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "958f1d4de4084662bd9180157142210c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "62bb9a7d4b3b4c69bfe5a0223248bd81",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "015cba9dec68485694c40b05af3b0dd9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8806abf78f9e460d9706dfc05b2f8a8b",
+            "target": "39710b37e2c64839bf69faf18005c764",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "295cb4a5bfd24a788816280ddb0d4b7a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39710b37e2c64839bf69faf18005c764",
+            "target": "09c505a60d774932b35b1aa377207114",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0830ce431d6840bba51f86edb02b8dc8",
+            "target": "8dcfe121888346b18f5ffb40ea937474",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8dcfe121888346b18f5ffb40ea937474",
+            "target": "99651bd782f8474fa9d08e1b55a939a0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ea8d94bfae704b6b9b1d544ebb80a344",
+            "target": "d6deec3f10ac4d0ca68bd61468e2d34a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea8d94bfae704b6b9b1d544ebb80a344",
+            "target": "5fa507710e064ef78bd7cb251ffb1002",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea8d94bfae704b6b9b1d544ebb80a344",
+            "target": "ee75c2e61e3240c7a00c47c812c8406d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0830ce431d6840bba51f86edb02b8dc8",
+            "target": "ea8d94bfae704b6b9b1d544ebb80a344",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea8d94bfae704b6b9b1d544ebb80a344",
+            "target": "01c71c7acbfc446290d459106b317c40",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0830ce431d6840bba51f86edb02b8dc8",
+            "target": "da081383a5bf480db8dba30e9c1bc43a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4e061a1ee7ad4026a56aee0544af3789",
+            "target": "99651bd782f8474fa9d08e1b55a939a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "99651bd782f8474fa9d08e1b55a939a0",
+            "target": "0f73271824f044398a4b6b98b8ba277c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "99651bd782f8474fa9d08e1b55a939a0",
+            "target": "14c2c72151fc4a8cb640618a3e318514",
+            "relation": "CHILD"
+        },
+        {
+            "source": "33089230181c439fa736ba4c03e3d736",
+            "target": "99651bd782f8474fa9d08e1b55a939a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "99651bd782f8474fa9d08e1b55a939a0",
+            "target": "bb2f5786702e4385a9efa91bcaa52a2f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "99651bd782f8474fa9d08e1b55a939a0",
+            "target": "8dcfe121888346b18f5ffb40ea937474",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a9efd68b19af4e7baddde61f544d648f",
+            "target": "c7c24c310b7c4bdb85c4531e8f959316",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fca6ff2c815643e8b5d7921ec90b5004",
+            "target": "a9efd68b19af4e7baddde61f544d648f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a9efd68b19af4e7baddde61f544d648f",
+            "target": "cb2f3c62b230421c9d21d3177e0cee29",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a9efd68b19af4e7baddde61f544d648f",
+            "target": "2eb6cd2ab99b4795953facf3f0c2064d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fca6ff2c815643e8b5d7921ec90b5004",
+            "target": "29f171a498b04706bd01e89a7a83eca2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "29f171a498b04706bd01e89a7a83eca2",
+            "target": "ba6f0c61036245e9ba7e046b796f4760",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fca6ff2c815643e8b5d7921ec90b5004",
+            "target": "1c1e4e394f6a48faabbf186db76a825e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "59d9d476cb5b49f4b1f7cefb308bdf2d",
+            "target": "fa0ca20938184f78a009de38f2af3fd3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "59d9d476cb5b49f4b1f7cefb308bdf2d",
+            "target": "fe962e880b8e4c3c8491a71356162dd9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "target": "8fda7f8659894c49a9231496e36900b5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8fda7f8659894c49a9231496e36900b5",
+            "target": "c81272540da442d8a901a11a83c9e644",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6cdb92af042c4a1999718570821db9df",
+            "target": "8fda7f8659894c49a9231496e36900b5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8fda7f8659894c49a9231496e36900b5",
+            "target": "8806abf78f9e460d9706dfc05b2f8a8b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "015cba9dec68485694c40b05af3b0dd9",
+            "target": "80ea9a9c2b4c48dab8f737ea2505a0e2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "015cba9dec68485694c40b05af3b0dd9",
+            "target": "5fc7633d0e7f4ab18947d147d7918d34",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c950fb1ca36b40ffaf6da50f2b4f7732",
+            "target": "8806abf78f9e460d9706dfc05b2f8a8b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b81caf481624434b86caa53aaf97b044",
+            "target": "8806abf78f9e460d9706dfc05b2f8a8b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8806abf78f9e460d9706dfc05b2f8a8b",
+            "target": "c81272540da442d8a901a11a83c9e644",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8806abf78f9e460d9706dfc05b2f8a8b",
+            "target": "8fda7f8659894c49a9231496e36900b5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0d32a033e0d143318281304b2b42a06e",
+            "target": "87a16b1180224dcbbd216322c264cb25",
+            "relation": "CHILD"
+        },
+        {
+            "source": "87a16b1180224dcbbd216322c264cb25",
+            "target": "296be17d485a4aeeb8c34bd4512a598a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0aed1bcdede24e8988ceaee21da484ed",
+            "target": "f725190be4184f2684b14698cd872cf0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b0e9e45a080b463f8107e9bfce1e3312",
+            "target": "f725190be4184f2684b14698cd872cf0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f725190be4184f2684b14698cd872cf0",
+            "target": "296be17d485a4aeeb8c34bd4512a598a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cca63712007d452ebd002f95c201bd17",
+            "target": "da9436d101bb4f2a8733fb1e41d5b6c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af53dd04b4f440fa99cbeb5da7151110",
+            "target": "da9436d101bb4f2a8733fb1e41d5b6c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01c71c7acbfc446290d459106b317c40",
+            "target": "d6deec3f10ac4d0ca68bd61468e2d34a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01c71c7acbfc446290d459106b317c40",
+            "target": "5fa507710e064ef78bd7cb251ffb1002",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01c71c7acbfc446290d459106b317c40",
+            "target": "ee75c2e61e3240c7a00c47c812c8406d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "622cb29e41884392b62277ed0341929a",
+            "target": "01c71c7acbfc446290d459106b317c40",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01c71c7acbfc446290d459106b317c40",
+            "target": "ea8d94bfae704b6b9b1d544ebb80a344",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "366dff3974174500b13638b66c415e1a",
+            "target": "0aed1bcdede24e8988ceaee21da484ed",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0aed1bcdede24e8988ceaee21da484ed",
+            "target": "a68d11db4695490db1be3eeadc6accf0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a06cd4f3c3e4da89f1d8deac492447a",
+            "target": "b0e9e45a080b463f8107e9bfce1e3312",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b0e9e45a080b463f8107e9bfce1e3312",
+            "target": "a68d11db4695490db1be3eeadc6accf0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4e061a1ee7ad4026a56aee0544af3789",
+            "target": "33089230181c439fa736ba4c03e3d736",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4e061a1ee7ad4026a56aee0544af3789",
+            "target": "39e656901619499facaee88403b4ff84",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4e061a1ee7ad4026a56aee0544af3789",
+            "target": "921c92609b7e4e28a3c994f48b0c6b8a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0f73271824f044398a4b6b98b8ba277c",
+            "target": "d75934946e6d480c87197ff6fafc3277",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bb2f5786702e4385a9efa91bcaa52a2f",
+            "target": "0f73271824f044398a4b6b98b8ba277c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0f73271824f044398a4b6b98b8ba277c",
+            "target": "caf5610b9781482db1d8a3eca3bffbfa",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bb2f5786702e4385a9efa91bcaa52a2f",
+            "target": "14c2c72151fc4a8cb640618a3e318514",
+            "relation": "CHILD"
+        },
+        {
+            "source": "33089230181c439fa736ba4c03e3d736",
+            "target": "4e061a1ee7ad4026a56aee0544af3789",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "33089230181c439fa736ba4c03e3d736",
+            "target": "39e656901619499facaee88403b4ff84",
+            "relation": "CHILD"
+        },
+        {
+            "source": "33089230181c439fa736ba4c03e3d736",
+            "target": "921c92609b7e4e28a3c994f48b0c6b8a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b8e1a0082e44698ae239cfebb3452ca",
+            "target": "bb2f5786702e4385a9efa91bcaa52a2f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39d74c601b2447d2a9b14acb5b0a19f1",
+            "target": "bb2f5786702e4385a9efa91bcaa52a2f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bb2f5786702e4385a9efa91bcaa52a2f",
+            "target": "99651bd782f8474fa9d08e1b55a939a0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c950fb1ca36b40ffaf6da50f2b4f7732",
+            "target": "9e8b252136a440a2bfd28ca1173a45df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f0d051d4602425597d7d93a4ec658dd",
+            "target": "c950fb1ca36b40ffaf6da50f2b4f7732",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c950fb1ca36b40ffaf6da50f2b4f7732",
+            "target": "acf7bdb6ae8c4b1caa4b6aa497957237",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c7ed1ff5a8f64ab484bb20fa53881c9d",
+            "target": "c950fb1ca36b40ffaf6da50f2b4f7732",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c950fb1ca36b40ffaf6da50f2b4f7732",
+            "target": "b81caf481624434b86caa53aaf97b044",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "081c1b2d66ad499ca47cb8a24acebc11",
+            "target": "b81caf481624434b86caa53aaf97b044",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b81caf481624434b86caa53aaf97b044",
+            "target": "acf7bdb6ae8c4b1caa4b6aa497957237",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b81caf481624434b86caa53aaf97b044",
+            "target": "9e8b252136a440a2bfd28ca1173a45df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b81caf481624434b86caa53aaf97b044",
+            "target": "e575dfa15f394ba1b561e58540a9fc38",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b81caf481624434b86caa53aaf97b044",
+            "target": "c950fb1ca36b40ffaf6da50f2b4f7732",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c81272540da442d8a901a11a83c9e644",
+            "target": "1caf9e9cc25f48d1bf9b579bd4809a64",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fa0ca20938184f78a009de38f2af3fd3",
+            "target": "1fc90fb2332d45528891520b084abda0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fa0ca20938184f78a009de38f2af3fd3",
+            "target": "f2c03da346714517beee4e8af94e92c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fa0ca20938184f78a009de38f2af3fd3",
+            "target": "e028f8d29f9145cd85b9998c3c53aab9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fe962e880b8e4c3c8491a71356162dd9",
+            "target": "fa0ca20938184f78a009de38f2af3fd3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fa0ca20938184f78a009de38f2af3fd3",
+            "target": "8cd9c060ed5544189c047bb687552f41",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7bbb436c2d844e3bb9a8248c5159c220",
+            "target": "fe962e880b8e4c3c8491a71356162dd9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fe962e880b8e4c3c8491a71356162dd9",
+            "target": "59d9d476cb5b49f4b1f7cefb308bdf2d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "target": "538e97128f1d4953a73371fbc5bdcc7c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "target": "f8c84ad3de594ac19621b05ada776fd4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "target": "4bc4fa5253544046bfc7e59fe1f1e28a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "target": "1f29c97efe6d42a8a0282c8ecb0e8841",
+            "relation": "CHILD"
+        },
+        {
+            "source": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "target": "f195b907e3684426aae0df0d04810b72",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6071aee5a1964a518bd24ea488016319",
+            "target": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "target": "6cdb92af042c4a1999718570821db9df",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6cdb92af042c4a1999718570821db9df",
+            "target": "1f29c97efe6d42a8a0282c8ecb0e8841",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6cdb92af042c4a1999718570821db9df",
+            "target": "f195b907e3684426aae0df0d04810b72",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bdee8c70e8f94ce1bf7604f7f9ec46f0",
+            "target": "6cdb92af042c4a1999718570821db9df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6cdb92af042c4a1999718570821db9df",
+            "target": "f8c84ad3de594ac19621b05ada776fd4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6cdb92af042c4a1999718570821db9df",
+            "target": "4bc4fa5253544046bfc7e59fe1f1e28a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6cdb92af042c4a1999718570821db9df",
+            "target": "968e1c878e8046e7b5b3c2bb92f73fdc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2eb6cd2ab99b4795953facf3f0c2064d",
+            "target": "c7c24c310b7c4bdb85c4531e8f959316",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c7c24c310b7c4bdb85c4531e8f959316",
+            "target": "e9aa712895484180bd7758da733efc6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2eb6cd2ab99b4795953facf3f0c2064d",
+            "target": "cb2f3c62b230421c9d21d3177e0cee29",
+            "relation": "CHILD"
+        },
+        {
+            "source": "704bbadedd984dc6a62853d7fda352a6",
+            "target": "2eb6cd2ab99b4795953facf3f0c2064d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "70ce41bab2354e7db055ca301ac259cd",
+            "target": "2eb6cd2ab99b4795953facf3f0c2064d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2eb6cd2ab99b4795953facf3f0c2064d",
+            "target": "a9efd68b19af4e7baddde61f544d648f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "80ea9a9c2b4c48dab8f737ea2505a0e2",
+            "target": "54fc406efbd74abc983ebd8aab515be3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a37d6457345b4b08936312b539846066",
+            "target": "80ea9a9c2b4c48dab8f737ea2505a0e2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5fc7633d0e7f4ab18947d147d7918d34",
+            "target": "a9b4aef7529548919279f3c2791731f9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "101c645da7d24ae79b9154942c556fa8",
+            "target": "cca63712007d452ebd002f95c201bd17",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cca63712007d452ebd002f95c201bd17",
+            "target": "005cf379c0704f8e8a502e7ebce1bfea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cca63712007d452ebd002f95c201bd17",
+            "target": "f1cf242da4c844149ad2db970dfdb200",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cca63712007d452ebd002f95c201bd17",
+            "target": "785e5b7b551f4f0caf082c2c264d869f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "19c6c53066a6411e9eec6b0b0eeacda6",
+            "target": "cca63712007d452ebd002f95c201bd17",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cca63712007d452ebd002f95c201bd17",
+            "target": "292e72502fc84f31a7e9291f1ecd92c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af53dd04b4f440fa99cbeb5da7151110",
+            "target": "005cf379c0704f8e8a502e7ebce1bfea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af53dd04b4f440fa99cbeb5da7151110",
+            "target": "292e72502fc84f31a7e9291f1ecd92c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af53dd04b4f440fa99cbeb5da7151110",
+            "target": "785e5b7b551f4f0caf082c2c264d869f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af53dd04b4f440fa99cbeb5da7151110",
+            "target": "f1cf242da4c844149ad2db970dfdb200",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5d2ca9a029d84eddb94a28a6acd711f6",
+            "target": "0d32a033e0d143318281304b2b42a06e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "622cb29e41884392b62277ed0341929a",
+            "target": "05f93efb201b4d5f978aa85fd7d3c22c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "622cb29e41884392b62277ed0341929a",
+            "target": "940e2cc7ee04459ebdca39f18ec45ef0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40ab1b9b244a4cdb8d419f487af028fa",
+            "target": "622cb29e41884392b62277ed0341929a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "caf5610b9781482db1d8a3eca3bffbfa",
+            "target": "d75934946e6d480c87197ff6fafc3277",
+            "relation": "CHILD"
+        },
+        {
+            "source": "caf5610b9781482db1d8a3eca3bffbfa",
+            "target": "0f73271824f044398a4b6b98b8ba277c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8cd9c060ed5544189c047bb687552f41",
+            "target": "1fc90fb2332d45528891520b084abda0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8cd9c060ed5544189c047bb687552f41",
+            "target": "f2c03da346714517beee4e8af94e92c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "704bbadedd984dc6a62853d7fda352a6",
+            "target": "70ce41bab2354e7db055ca301ac259cd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7f0d051d4602425597d7d93a4ec658dd",
+            "target": "c7ed1ff5a8f64ab484bb20fa53881c9d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "70ce41bab2354e7db055ca301ac259cd",
+            "target": "704bbadedd984dc6a62853d7fda352a6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "39d74c601b2447d2a9b14acb5b0a19f1",
+            "target": "1b8e1a0082e44698ae239cfebb3452ca",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c7ed1ff5a8f64ab484bb20fa53881c9d",
+            "target": "7f0d051d4602425597d7d93a4ec658dd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8cd9c060ed5544189c047bb687552f41",
+            "target": "e028f8d29f9145cd85b9998c3c53aab9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8cd9c060ed5544189c047bb687552f41",
+            "target": "fa0ca20938184f78a009de38f2af3fd3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1b8e1a0082e44698ae239cfebb3452ca",
+            "target": "39d74c601b2447d2a9b14acb5b0a19f1",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

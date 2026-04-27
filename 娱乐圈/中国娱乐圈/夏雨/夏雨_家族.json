@@ -1,0 +1,124 @@
+{
+    "nodes": [
+        {
+            "birthday": "1976-10-28",
+            "descJa": "中国の俳優 (1978-)",
+            "nativeName": "夏雨",
+            "descZhhans": "中国内地男演员",
+            "gender": "male",
+            "nameFr": "Xia Yu",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q697237",
+            "source": "https://www.wikidata.org/wiki/Q697237",
+            "uid": "8ee81733fab443feac9d1c631a549c74",
+            "nameRu": "Ю Ся",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-13T23:56:28.759Z",
+            "nameJa": "夏雨",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760399787785_1393.jpg",
+            "nameAr": "يو شيا",
+            "nameZh": "夏雨",
+            "nameZhhans": "夏雨",
+            "nameEn": "Xia Yu",
+            "protectedLevel": 99,
+            "nameKo": "샤위",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国大陆演员",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760415380032_6984.jpg",
+            "nativeName": "秦生",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "旅日华人画家，工笔画艺术家",
+            "gender": "male",
+            "nameZhhans": "秦生",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%A7%A6%E7%94%9F/62405772",
+            "nameEn": "Qin Sheng",
+            "protectedLevel": 99,
+            "uid": "a3e698fb53034f019d0cea671e44f398",
+            "descEn": "Chinese painter living in Japan, specializing in meticulous (gongbi) painting.",
+            "createDateUTC": "2025-10-14T04:16:21.024Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:59:00.375Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2010-03-31",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760415371228_7531.jpg",
+            "nativeName": "夏哈哈",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "袁泉与夏雨的女儿",
+            "gender": "female",
+            "nameZhhans": "夏哈哈",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xia Haha",
+            "source": "https://baike.baidu.com/item/%E5%A4%8F%E5%93%88%E5%93%88/19172438",
+            "protectedLevel": 99,
+            "uid": "437f235b2ab34f1e84ed24628b366801",
+            "descEn": "Yuan Quan and Xia Yu's daughter",
+            "createDateUTC": "2025-10-14T04:16:14.286Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:59:01.169Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1977-10-16",
+            "nativeName": "袁泉",
+            "descZhhans": "中国内地影视女演员、歌手",
+            "gender": "female",
+            "nameFr": "Yuan Quan",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q6170442",
+            "source": "https://www.wikidata.org/wiki/Q6170442",
+            "uid": "9f8d0d617b1e4e7598fab6a50c08435d",
+            "nameRu": "Рэнь Юан",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-13T23:56:43.658Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760399802245_7126.jpg",
+            "nameZh": "袁泉",
+            "nameZhhans": "袁泉",
+            "nameEn": "Yuan Quan",
+            "protectedLevel": 99,
+            "nameKo": "위안취안",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女演员",
+            "relationCount": 2,
+            "descKo": "중국 배우"
+        }
+    ],
+    "edges": [
+        {
+            "source": "a3e698fb53034f019d0cea671e44f398",
+            "target": "8ee81733fab443feac9d1c631a549c74",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8ee81733fab443feac9d1c631a549c74",
+            "target": "437f235b2ab34f1e84ed24628b366801",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8ee81733fab443feac9d1c631a549c74",
+            "target": "9f8d0d617b1e4e7598fab6a50c08435d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9f8d0d617b1e4e7598fab6a50c08435d",
+            "target": "437f235b2ab34f1e84ed24628b366801",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9f8d0d617b1e4e7598fab6a50c08435d",
+            "target": "8ee81733fab443feac9d1c631a549c74",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,245 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "Wu Feiyuan",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴奇隆父亲",
+            "gender": "male",
+            "nameZhhans": "吴飞元",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E9%A3%9E%E5%85%83/19465660",
+            "nameEn": "Wu Feiyuan",
+            "protectedLevel": 99,
+            "uid": "e8266c677aaa4acbaa39b2eb211a10dc",
+            "descEn": "Wu Qilun's father",
+            "createDateUTC": "2025-10-12T23:47:13.660Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:31.693Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1970-10-31",
+            "descJa": "台湾人俳優",
+            "nativeName": "吳奇隆",
+            "descZhhans": "华语影视男演员、流行乐歌手、制片人、出品人",
+            "gender": "male",
+            "nameFr": "Nicky Wu",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q706667",
+            "source": "https://www.wikidata.org/wiki/Q706667",
+            "uid": "140c42e5979e48809fb776a03ff22d01",
+            "nameRu": "Никки Ву",
+            "modified": "2025-10-12T23:45:24.156Z",
+            "nameJa": "ニッキー・ウー",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312723060_7799.jpg",
+            "nameAr": "نيكي وو",
+            "nameZh": "吳奇隆",
+            "nameZhhans": "吴奇隆",
+            "nameEn": "Nicky Wu",
+            "protectedLevel": 99,
+            "nameKo": "우치룽",
+            "descEn": "Taiwanese actor, singer",
+            "nationality": "Taiwan",
+            "descZh": "臺灣男演員",
+            "relationCount": 4,
+            "descKo": "대만의 배우"
+        },
+        {
+            "birthday": "2019-04-27",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312836458_4736.jpg",
+            "nativeName": "步步",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴奇隆与刘诗诗之子",
+            "gender": "male",
+            "nameZhhans": "步步",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Bubu",
+            "source": "https://baike.baidu.com/item/%E6%AD%A5%E6%AD%A5/23558441",
+            "protectedLevel": 99,
+            "uid": "79c8ebd2741642638197adfa81ddcc6f",
+            "descEn": "Wu Qilong and Liu Shishi's son",
+            "createDateUTC": "2025-10-12T23:47:17.399Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:32.451Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1977-03-24",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312739159_4507.jpg",
+            "nativeName": "馬雅舒",
+            "descZhhans": "中国女演员",
+            "gender": "female",
+            "nameZh": "馬雅舒",
+            "nameZhhans": "马雅舒",
+            "nameFr": "Ma Yashu",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Ma Yashu",
+            "descAr": "ممثلة صينية",
+            "oid": "Q9003351",
+            "source": "https://www.wikidata.org/wiki/Q9003351",
+            "protectedLevel": 99,
+            "uid": "3198d4c7176d4cf4954881666b51ebdc",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice chinoise",
+            "descZh": "中国女演员",
+            "modified": "2025-10-12T23:45:40.092Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1987-03-10",
+            "nativeName": "劉詩詩",
+            "descZhhans": "中国内地影视女演员、影视出品人",
+            "gender": "female",
+            "nameFr": "Liu Shishi",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q703714",
+            "source": "https://www.wikidata.org/wiki/Q703714",
+            "uid": "f2684e7fce9c4883b0900e10d8ad34b1",
+            "nameRu": "Лю Шиши",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-12T23:45:55.451Z",
+            "nameJa": "劉詩詩",
+            "descRu": "китайская актриса",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312754477_2848.jpg",
+            "nameAr": "ليو شيشي",
+            "nameZh": "劉詩詩",
+            "nameZhhans": "刘诗诗",
+            "nameEn": "Liu Shishi",
+            "protectedLevel": 99,
+            "nameKo": "유시시",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中国大陆女演员",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312845926_1058.jpg",
+            "nativeName": "詹姆斯·罗伯特·海耶斯",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "游戏开发公司CEO",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·罗伯特·海耶斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Robert Hayes",
+            "source": "https://baike.baidu.com/item/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E7%BD%97%E4%BC%AF%E7%89%B9%C2%B7%E6%B5%B7%E8%80%B6%E6%96%AF/5844686",
+            "protectedLevel": 99,
+            "uid": "71fe41bdd1264ed6b2c4a9462fe4d137",
+            "descEn": "Ma Yashu's husband",
+            "createDateUTC": "2025-10-12T23:47:26.716Z",
+            "nationality": "",
+            "modified": "2025-10-12T23:50:28.448Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2013-11",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312842654_3739.jpg",
+            "nativeName": "米雅",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "马雅舒女儿",
+            "gender": "female",
+            "nameZhhans": "米雅",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mia",
+            "source": "https://baike.baidu.com/item/%E7%B1%B3%E9%9B%85/20592972",
+            "protectedLevel": 99,
+            "uid": "0b9c7c16946f40439f531351bacd4827",
+            "descEn": "Ma Yashu's daughter",
+            "createDateUTC": "2025-10-12T23:47:23.491Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:33.186Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312839668_8740.jpg",
+            "nativeName": "爱登",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "马雅舒之子，《妈妈是超人》第二季嘉宾",
+            "gender": "male",
+            "nameZhhans": "爱登",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Aiden",
+            "source": "https://baike.baidu.com/item/%E7%88%B1%E7%99%BB/20592026",
+            "protectedLevel": 99,
+            "uid": "ebc1688f2d7b4bad88b2f55bbb1e6153",
+            "descEn": "Maya Shou's son, guest on Season 2 of \"Mom is a Superhero.\"",
+            "createDateUTC": "2025-10-12T23:47:20.471Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:33.928Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "e8266c677aaa4acbaa39b2eb211a10dc",
+            "target": "140c42e5979e48809fb776a03ff22d01",
+            "relation": "CHILD"
+        },
+        {
+            "source": "140c42e5979e48809fb776a03ff22d01",
+            "target": "79c8ebd2741642638197adfa81ddcc6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "140c42e5979e48809fb776a03ff22d01",
+            "target": "3198d4c7176d4cf4954881666b51ebdc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "140c42e5979e48809fb776a03ff22d01",
+            "target": "f2684e7fce9c4883b0900e10d8ad34b1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f2684e7fce9c4883b0900e10d8ad34b1",
+            "target": "79c8ebd2741642638197adfa81ddcc6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3198d4c7176d4cf4954881666b51ebdc",
+            "target": "71fe41bdd1264ed6b2c4a9462fe4d137",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3198d4c7176d4cf4954881666b51ebdc",
+            "target": "0b9c7c16946f40439f531351bacd4827",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3198d4c7176d4cf4954881666b51ebdc",
+            "target": "ebc1688f2d7b4bad88b2f55bbb1e6153",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3198d4c7176d4cf4954881666b51ebdc",
+            "target": "140c42e5979e48809fb776a03ff22d01",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "71fe41bdd1264ed6b2c4a9462fe4d137",
+            "target": "ebc1688f2d7b4bad88b2f55bbb1e6153",
+            "relation": "CHILD"
+        },
+        {
+            "source": "71fe41bdd1264ed6b2c4a9462fe4d137",
+            "target": "0b9c7c16946f40439f531351bacd4827",
+            "relation": "CHILD"
+        },
+        {
+            "source": "71fe41bdd1264ed6b2c4a9462fe4d137",
+            "target": "3198d4c7176d4cf4954881666b51ebdc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f2684e7fce9c4883b0900e10d8ad34b1",
+            "target": "140c42e5979e48809fb776a03ff22d01",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

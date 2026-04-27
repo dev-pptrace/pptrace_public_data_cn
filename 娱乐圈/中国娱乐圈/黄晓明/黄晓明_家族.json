@@ -1,0 +1,158 @@
+{
+    "nodes": [
+        {
+            "birthday": "1989-02-28",
+            "nativeName": "楊穎",
+            "descJa": "中国の女性モデル",
+            "descZhhans": "中国大陆女演员、模特",
+            "gender": "female",
+            "nameFr": "Angelababy",
+            "lastModifier": "ken@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q2568122",
+            "oid": "Q2568122",
+            "uid": "0c9176f4b4794d0fb708ca3bfd146cb2",
+            "nameRu": "Анджелабейби",
+            "descFr": "actrice et mannequin chinoise",
+            "modified": "2025-10-12T23:28:10.164Z",
+            "nameJa": "アンジェラベイビー",
+            "descRu": "китайская модель и актриса",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311688771_5052.jpg",
+            "nameAr": "أنجيلابابي",
+            "nameZh": "楊穎",
+            "nameZhhans": "Angelababy",
+            "nameEn": "Angelababy",
+            "protectedLevel": 99,
+            "nameKo": "안젤라베이비",
+            "descEn": "Chinese model and actress",
+            "nationality": "Q8646",
+            "descZh": "中国大陆女演员",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2017-01-17",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311704373_7024.jpg",
+            "nativeName": "小海绵",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "黄晓明与杨颖的儿子",
+            "gender": "male",
+            "nameZhhans": "小海绵",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Little Sponge",
+            "source": "https://baike.baidu.com/item/%E5%B0%8F%E6%B5%B7%E7%BB%B5/1653380",
+            "protectedLevel": 99,
+            "uid": "cd5a32e948cf4ed0b03488d3a3ac8350",
+            "descEn": "Huang Xiaoming and Angelababy's son",
+            "createDateUTC": "2025-10-12T23:28:27.270Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:18.034Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1977-11-13",
+            "nativeName": "黃曉明",
+            "descZhhans": "中国内地男演员、流行乐歌手",
+            "gender": "male",
+            "nameFr": "Huang Xiaoming",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q701194",
+            "source": "https://www.wikidata.org/wiki/Q701194",
+            "uid": "16c3dd32e18c42d09a086d5f6b2184cc",
+            "nameRu": "Хуан Сяомин",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-12T23:27:41.621Z",
+            "nameJa": "黄暁明",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311658032_8789.jpg",
+            "nameAr": "هوانغ شياو مينغ",
+            "nameZh": "黃曉明",
+            "nameZhhans": "黄晓明",
+            "nameEn": "Huang Xiaoming",
+            "protectedLevel": 99,
+            "nameKo": "황효명",
+            "descEn": "Chinese actor and singer",
+            "nationality": "People's Republic of China",
+            "descZh": "中国大陆男演员",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311712851_4049.jpg",
+            "nativeName": "黄境清",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国男演员黄晓明的父亲",
+            "gender": "male",
+            "nameZhhans": "黄境清",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Huang Jingqing",
+            "source": "https://baike.baidu.com/item/%E9%BB%84%E5%A2%83%E6%B8%85/18747184",
+            "protectedLevel": 99,
+            "uid": "a81df8e59a9f4bc3aa21f5fab2a033b3",
+            "descEn": "The father of Chinese actor Huang Xiaoming",
+            "createDateUTC": "2025-10-12T23:28:33.651Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:18.813Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "0004-23",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311709922_3889.jpg",
+            "nativeName": "张素霞",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国男演员黄晓明的母亲",
+            "gender": "female",
+            "nameZhhans": "张素霞",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Suxia",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E7%B4%A0%E9%9C%9E/18727843",
+            "protectedLevel": 99,
+            "uid": "d80221b387ad4e88acc7ad524bc1eeed",
+            "descEn": "The mother of Chinese actor Huang Xiaoming",
+            "createDateUTC": "2025-10-12T23:28:30.736Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:19.572Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "0c9176f4b4794d0fb708ca3bfd146cb2",
+            "target": "cd5a32e948cf4ed0b03488d3a3ac8350",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0c9176f4b4794d0fb708ca3bfd146cb2",
+            "target": "16c3dd32e18c42d09a086d5f6b2184cc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "16c3dd32e18c42d09a086d5f6b2184cc",
+            "target": "cd5a32e948cf4ed0b03488d3a3ac8350",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a81df8e59a9f4bc3aa21f5fab2a033b3",
+            "target": "16c3dd32e18c42d09a086d5f6b2184cc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d80221b387ad4e88acc7ad524bc1eeed",
+            "target": "16c3dd32e18c42d09a086d5f6b2184cc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "16c3dd32e18c42d09a086d5f6b2184cc",
+            "target": "0c9176f4b4794d0fb708ca3bfd146cb2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d80221b387ad4e88acc7ad524bc1eeed",
+            "target": "a81df8e59a9f4bc3aa21f5fab2a033b3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a81df8e59a9f4bc3aa21f5fab2a033b3",
+            "target": "d80221b387ad4e88acc7ad524bc1eeed",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

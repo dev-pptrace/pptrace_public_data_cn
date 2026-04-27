@@ -1,0 +1,148 @@
+{
+    "nodes": [
+        {
+            "birthday": "2018-06-19",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "Asher",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "香港歌手吴雨霏和洪立熙的长子",
+            "gender": "male",
+            "nameZhhans": "Asher",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Asher",
+            "source": "https://baike.baidu.com/item/Asher/22682087",
+            "protectedLevel": 99,
+            "uid": "c61457c1b6124e82ade01ee5d8f34754",
+            "descEn": "Hong Kong singer Wu Yufei and Hong Li Xi's eldest son",
+            "createDateUTC": "2025-10-12T08:03:08.315Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:20.692Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1986-06-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256151848_2949.jpg",
+            "descJa": "香港の歌手、女優",
+            "nativeName": "吳雨霏",
+            "descZhhans": "香港歌手、演员",
+            "gender": "female",
+            "nameZh": "吳雨霏",
+            "nameZhhans": "吴雨霏",
+            "nameFr": "Kary Ng",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Kary Ng",
+            "oid": "Q698494",
+            "source": "https://www.wikidata.org/wiki/Q698494",
+            "protectedLevel": 99,
+            "nameKo": "오우비",
+            "uid": "15637b9e5b73453a849de29b7b9e6fd1",
+            "nameRu": "Кари Нг",
+            "descEn": "Hong Kong singer",
+            "nationality": "People's Republic of China",
+            "descZh": "香港歌手、演員",
+            "modified": "2025-10-12T08:02:35.651Z",
+            "relationCount": 4,
+            "nameJa": "キャリー・ン"
+        },
+        {
+            "birthday": "1985-08-27",
+            "nativeName": "洪立熙",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256181769_6869.jpg",
+            "descZhhans": "香港网球运动员",
+            "gender": "male",
+            "nameZh": "洪立熙",
+            "nameZhhans": "洪立熙",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Brian Lap Hei HUNG",
+            "oid": "Q7222888",
+            "source": "https://www.wikidata.org/wiki/Q7222888",
+            "protectedLevel": 99,
+            "uid": "1aa76e2b4314439393334e0e33bfcca6",
+            "descEn": "Hong Kong tennis player (1985-)",
+            "descZh": "香港網球運動員",
+            "modified": "2025-10-12T08:03:03.231Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2019-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256196039_8118.jpg",
+            "nativeName": "Galilee",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴雨霏与洪立熙之女",
+            "gender": "female",
+            "nameZhhans": "galilee",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Galilee",
+            "source": "https://baike.baidu.com/item/galilee/63789862",
+            "protectedLevel": 99,
+            "uid": "12b7850c3900433a9bcfd0b55c0ffd5a",
+            "descEn": "Wu Yufei and Hung Lik-Hei's daughter",
+            "createDateUTC": "2025-10-12T08:03:16.934Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:21.466Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2022-06-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256192324_1433.jpg",
+            "nativeName": "Noa",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴雨霏与洪立熙的第三个孩子",
+            "gender": "female",
+            "nameZhhans": "Noa",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Noa",
+            "source": "https://baike.baidu.com/item/Noa/63788365",
+            "protectedLevel": 99,
+            "uid": "6030ce57846343158398d94c542e12c2",
+            "descEn": "Wu Yufei and Hong Lixi's third child",
+            "createDateUTC": "2025-10-12T08:03:13.265Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:22.226Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "15637b9e5b73453a849de29b7b9e6fd1",
+            "target": "c61457c1b6124e82ade01ee5d8f34754",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1aa76e2b4314439393334e0e33bfcca6",
+            "target": "c61457c1b6124e82ade01ee5d8f34754",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1aa76e2b4314439393334e0e33bfcca6",
+            "target": "12b7850c3900433a9bcfd0b55c0ffd5a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1aa76e2b4314439393334e0e33bfcca6",
+            "target": "6030ce57846343158398d94c542e12c2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1aa76e2b4314439393334e0e33bfcca6",
+            "target": "15637b9e5b73453a849de29b7b9e6fd1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "15637b9e5b73453a849de29b7b9e6fd1",
+            "target": "12b7850c3900433a9bcfd0b55c0ffd5a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15637b9e5b73453a849de29b7b9e6fd1",
+            "target": "6030ce57846343158398d94c542e12c2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15637b9e5b73453a849de29b7b9e6fd1",
+            "target": "1aa76e2b4314439393334e0e33bfcca6",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

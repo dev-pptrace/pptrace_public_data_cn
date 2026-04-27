@@ -1,0 +1,158 @@
+{
+    "nodes": [
+        {
+            "birthday": "2004-10-15",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514356077_2083.jpg",
+            "nativeName": "高兴",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "高峰和那英的儿子",
+            "gender": "male",
+            "nameZhhans": "高兴",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%AB%98%E5%85%B4/18675963",
+            "nameEn": "Gao Xing",
+            "protectedLevel": 99,
+            "uid": "4075c5f094db4a929617ed2f045b1bcb",
+            "descEn": "Gao Feng and Na Ying's son.",
+            "createDateUTC": "2025-10-15T07:45:59.219Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:34.766Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1971-04-22",
+            "descJa": "中国のサッカー選手",
+            "nativeName": "高峰",
+            "descZhhans": "中国前男子职业足球运动员",
+            "gender": "male",
+            "nameFr": "Gao Feng",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "لاعب كرة قدم صيني",
+            "oid": "Q3095227",
+            "source": "https://www.wikidata.org/wiki/Q3095227",
+            "uid": "822034dbeb964c48aba89d5b60f984ed",
+            "descFr": "footballeur chinois",
+            "modified": "2025-10-15T07:45:41.960Z",
+            "nameJa": "高峰",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514341037_1606.jpg",
+            "nameAr": "قاو فينغ",
+            "nameZh": "高峰",
+            "nameZhhans": "高峰",
+            "nameEn": "Gao Feng",
+            "protectedLevel": 99,
+            "nameKo": "가오펑",
+            "descEn": "Chinese footballer",
+            "nationality": "People's Republic of China",
+            "descZh": "中国足球运动员",
+            "relationCount": 3,
+            "descKo": "중국 축구 선수"
+        },
+        {
+            "birthday": "1967-11-27",
+            "nativeName": "那英",
+            "descZhhans": "华语流行乐女歌手、影视演员、作词人",
+            "gender": "female",
+            "nameFr": "Na Ying",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q708923",
+            "source": "https://www.wikidata.org/wiki/Q708923",
+            "uid": "74c9b19c090d4a0e8f46bd19351728bc",
+            "nameRu": "На Ин",
+            "modified": "2025-10-15T07:45:00.527Z",
+            "nameJa": "那英",
+            "descRu": "Певица, киноактриса китайского происхождения",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514299546_8389.jpg",
+            "nameZh": "那英",
+            "nameZhhans": "那英",
+            "nameEn": "Na Ying",
+            "protectedLevel": 99,
+            "nameKo": "나잉",
+            "descEn": "Chinese female singer",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女歌手",
+            "relationCount": 3,
+            "descKo": "중국 가수"
+        },
+        {
+            "birthday": "1967-05-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514361852_7679.jpg",
+            "nativeName": "MengTong",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "北京酒吧老板、那英的丈夫",
+            "gender": "male",
+            "nameZhhans": "孟桐",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%AD%9F%E6%A1%90/3397222",
+            "nameEn": "Meng Tong",
+            "protectedLevel": 99,
+            "uid": "c712078f23ac4c78857fbbe36cb0e580",
+            "descEn": "Beijing bar owner and husband of Na Ying.",
+            "createDateUTC": "2025-10-15T07:46:02.672Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:35.525Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514365058_1193.jpg",
+            "nativeName": "范春玲",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国足球运动员",
+            "gender": "female",
+            "nameZhhans": "范春玲",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%8C%83%E6%98%A5%E7%8E%B2/13007240",
+            "nameEn": "Fan Chunling",
+            "protectedLevel": 99,
+            "uid": "e0dcd2b0d1a24516a435f760261463e4",
+            "descEn": "Chinese football player",
+            "createDateUTC": "2025-10-15T07:46:05.850Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:36.286Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "822034dbeb964c48aba89d5b60f984ed",
+            "target": "4075c5f094db4a929617ed2f045b1bcb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "74c9b19c090d4a0e8f46bd19351728bc",
+            "target": "4075c5f094db4a929617ed2f045b1bcb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "74c9b19c090d4a0e8f46bd19351728bc",
+            "target": "c712078f23ac4c78857fbbe36cb0e580",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "74c9b19c090d4a0e8f46bd19351728bc",
+            "target": "822034dbeb964c48aba89d5b60f984ed",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c712078f23ac4c78857fbbe36cb0e580",
+            "target": "74c9b19c090d4a0e8f46bd19351728bc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "822034dbeb964c48aba89d5b60f984ed",
+            "target": "e0dcd2b0d1a24516a435f760261463e4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "822034dbeb964c48aba89d5b60f984ed",
+            "target": "74c9b19c090d4a0e8f46bd19351728bc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e0dcd2b0d1a24516a435f760261463e4",
+            "target": "822034dbeb964c48aba89d5b60f984ed",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

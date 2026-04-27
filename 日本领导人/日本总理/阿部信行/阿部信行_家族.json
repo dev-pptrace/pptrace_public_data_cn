@@ -1,0 +1,67 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1875-11-24T00:00:00Z",
+            "nativeName": "阿部信行",
+            "descJa": "日本の政治家、軍人、第36代内閣総理大臣 (1875-1953)",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Nobuyuki Abe",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q315574",
+            "descAr": "رئيس وزراء اليابان",
+            "source": "https://www.wikidata.org/wiki/Q315574",
+            "uid": "b09d54b798fd407a951a87e30d156623",
+            "nameRu": "Нобуюки Абэ",
+            "descFr": "militaire japonais (1875-1953)",
+            "modified": "2025-11-17T10:09:06.949Z",
+            "nameJa": "阿部信行",
+            "descRu": "генерал Императорской армии Японии",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/b09d54b798fd407a951a87e30d156623.webp",
+            "nameAr": "نوبويوكي أبه",
+            "nameZh": "阿部信行",
+            "nameZhhans": "阿部信行",
+            "nameEn": "Nobuyuki Abe",
+            "protectedLevel": 99,
+            "nameKo": "아베 노부유키",
+            "descEn": "general in the Imperial Japanese Army (1875-1953)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제36대 내각총리대신, 조선 제9대 총독, 군인 (1875-1953)"
+        },
+        {
+            "birthday": "+1886-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a89b64c5621644179b8b47a981936359.webp",
+            "nativeName": "阿部ミツ",
+            "descZhhans": "1886年",
+            "gender": "female",
+            "nameZh": "阿部光子",
+            "nameZhhans": "阿部光子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mitsu Abe",
+            "oid": "Q108777489",
+            "source": "https://www.wikidata.org/wiki/Q108777489",
+            "protectedLevel": 99,
+            "uid": "a89b64c5621644179b8b47a981936359",
+            "descEn": "1886 -",
+            "nationality": "Japan",
+            "modified": "2025-11-17T10:09:07.809Z",
+            "relationCount": 1,
+            "nameJa": "阿部ミツ"
+        }
+    ],
+    "edges": [
+        {
+            "source": "b09d54b798fd407a951a87e30d156623",
+            "target": "a89b64c5621644179b8b47a981936359",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a89b64c5621644179b8b47a981936359",
+            "target": "b09d54b798fd407a951a87e30d156623",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

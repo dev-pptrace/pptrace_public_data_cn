@@ -1,0 +1,23 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1892-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a9034f7213ff418faf12a247805d879c.jpg",
+            "descZhhans": "中国共产党早期领导人杨殷",
+            "gender": "male",
+            "nameZh": "楊殷",
+            "nameZhhans": "杨殷",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Yin",
+            "source": "https://www.wikidata.org/wiki/Q8293467",
+            "oid": "Q8293467",
+            "protectedLevel": 99,
+            "uid": "a9034f7213ff418faf12a247805d879c",
+            "descEn": "Yang Yin, early leader of the Communist Party of China",
+            "modified": "2025-10-27T06:00:44.028Z",
+            "relationCount": 0
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

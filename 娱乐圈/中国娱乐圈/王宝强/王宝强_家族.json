@@ -1,0 +1,195 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261089784_6830.jpg",
+            "nativeName": "王永芳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国女演员，王宝强姐姐",
+            "gender": "female",
+            "nameZhhans": "王永芳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Yongfang",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E6%B0%B8%E8%8A%B3/63131612",
+            "protectedLevel": 99,
+            "uid": "3df5fbce816241849c650ad8e8bf020b",
+            "descEn": "Chinese actress, Wang Baoqiang's sister",
+            "createDateUTC": "2025-10-12T09:24:51.037Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:51.132Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王银生",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员王宝强的父亲",
+            "gender": "male",
+            "nameZhhans": "王银生",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Yinsheng",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E9%93%B6%E7%94%9F/9696698",
+            "protectedLevel": 99,
+            "uid": "601ea0b94b34423ebe39e37a293561f3",
+            "descEn": "Actor Wang Baoqiang's father",
+            "createDateUTC": "2025-10-12T09:24:52.637Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:51.915Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1984-05-29",
+            "nativeName": "王宝强",
+            "descZhhans": "中国内地影视男演员、导演、歌手",
+            "gender": "male",
+            "nameFr": "Wang Baoqiang",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q7967359",
+            "source": "https://www.wikidata.org/wiki/Q7967359",
+            "uid": "1b88f6a4fe7545caa37e7f00727800ab",
+            "nameRu": "Ван Баоцян",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-12T09:22:30.455Z",
+            "nameJa": "ワン・バオチャン",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760260946941_7579.jpg",
+            "nameZh": "王宝强",
+            "nameZhhans": "王宝强",
+            "nameEn": "Wang Baoqiang",
+            "protectedLevel": 99,
+            "nameKo": "왕바오창",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国大陆男演员",
+            "relationCount": 4,
+            "descKo": "중국의 남자 배우"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261095802_6140.jpg",
+            "nativeName": "王建永",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "王宝强之兄，影视从业者",
+            "gender": "male",
+            "nameZhhans": "王建永",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Jianyong",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E5%BB%BA%E6%B0%B8/19858863",
+            "protectedLevel": 99,
+            "uid": "3572bd7680f142748ffd2ca9641116be",
+            "descEn": "Wang Baoqiang's brother, who works in the film and television industry.",
+            "createDateUTC": "2025-10-12T09:24:56.615Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:52.687Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1986-08-08",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261102517_1831.jpg",
+            "nativeName": "马蓉",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "北京宝亿嵘影业有限公司原股东",
+            "gender": "female",
+            "nameZhhans": "马蓉",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%A9%AC%E8%93%89/64853",
+            "nameEn": "Ma Rong",
+            "protectedLevel": 99,
+            "uid": "a3c5b9686ee84888ab9f884359928e83",
+            "descEn": "Former shareholder of Beijing Baoyi Rong Film and Television Industry Co., Ltd.",
+            "createDateUTC": "2025-10-12T09:25:03.356Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:53.432Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2010",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261099475_3019.jpg",
+            "nativeName": "王子豪",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "王宝强的儿子",
+            "gender": "male",
+            "nameZhhans": "王子豪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Prince Hao",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E5%AD%90%E8%B1%AA/18766064",
+            "protectedLevel": 99,
+            "uid": "68b40b1d16e5428f81be881682dd7c7d",
+            "descEn": "Wang Baoqiang's son",
+            "createDateUTC": "2025-10-12T09:25:00.349Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:54.210Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2011-10-28",
+            "nativeName": "王子珊",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760260968339_1615.jpg",
+            "descZhhans": "王宝强之女",
+            "gender": "female",
+            "nameZh": "王子珊",
+            "nameZhhans": "王子珊",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Wang Zishan",
+            "oid": "Q24837139",
+            "source": "https://www.wikidata.org/wiki/Q24837139",
+            "protectedLevel": 99,
+            "uid": "fa3f03b6774449ab971cea28262ac538",
+            "descEn": "daughter of Wang Baoqiang",
+            "descFr": "enfant actrice chinoise",
+            "nationality": "People's Republic of China",
+            "descZh": "王宝强之女",
+            "modified": "2025-10-12T09:22:49.767Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "601ea0b94b34423ebe39e37a293561f3",
+            "target": "3df5fbce816241849c650ad8e8bf020b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "601ea0b94b34423ebe39e37a293561f3",
+            "target": "1b88f6a4fe7545caa37e7f00727800ab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "601ea0b94b34423ebe39e37a293561f3",
+            "target": "3572bd7680f142748ffd2ca9641116be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b88f6a4fe7545caa37e7f00727800ab",
+            "target": "a3c5b9686ee84888ab9f884359928e83",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1b88f6a4fe7545caa37e7f00727800ab",
+            "target": "68b40b1d16e5428f81be881682dd7c7d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b88f6a4fe7545caa37e7f00727800ab",
+            "target": "fa3f03b6774449ab971cea28262ac538",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a3c5b9686ee84888ab9f884359928e83",
+            "target": "68b40b1d16e5428f81be881682dd7c7d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a3c5b9686ee84888ab9f884359928e83",
+            "target": "1b88f6a4fe7545caa37e7f00727800ab",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a3c5b9686ee84888ab9f884359928e83",
+            "target": "fa3f03b6774449ab971cea28262ac538",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

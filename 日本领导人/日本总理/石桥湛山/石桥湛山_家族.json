@@ -1,0 +1,108 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1884-09-25T00:00:00Z",
+            "nativeName": "石橋 湛山",
+            "descJa": "日本の第55代内閣総理大臣 (1884-1973)",
+            "descZhhans": "1956至1957年的日本首相",
+            "gender": "male",
+            "nameFr": "Tanzan Ishibashi",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q351656",
+            "oid": "Q351656",
+            "uid": "abb0214821d248729b27de69802a09b8",
+            "nameRu": "Тандзан Исибаси",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T06:46:25.153Z",
+            "nameJa": "石橋湛山",
+            "descRu": "японский государственный и политический деятель, журналист и экономист, премьер-министр Японский (декабрь 1957 - февраль 1957)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/abb0214821d248729b27de69802a09b8.webp",
+            "nameAr": "تانزان إيشيباشي",
+            "nameZh": "石橋湛山",
+            "nameZhhans": "石桥湛山",
+            "nameEn": "Tanzan Ishibashi",
+            "protectedLevel": 99,
+            "nameKo": "이시바시 단잔",
+            "descEn": "Prime Minister of Japan from 1956 to 1957",
+            "nationality": "Japan",
+            "relationCount": 2,
+            "descKo": "일본의 제55대 내각총리대신"
+        },
+        {
+            "birthday": "+1913-00-00T00:00:00Z",
+            "nativeName": "石橋湛一",
+            "descZhhans": "（1913-2003）",
+            "gender": "male",
+            "nameZhhans": "石桥坦一",
+            "nameFr": "Tan'ichi Ishibashi",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tan'ichi Ishibashi",
+            "source": "https://www.wikidata.org/wiki/Q11586678",
+            "oid": "Q11586678",
+            "protectedLevel": 99,
+            "uid": "fb6042e0f0314634851d6c896738245e",
+            "nameRu": "Танъити Исибаси",
+            "descEn": "(1913-2003)",
+            "nationality": "Japan",
+            "modified": "2025-11-16T10:33:46.770Z",
+            "relationCount": 2,
+            "nameJa": "石橋湛一",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1856-01-06T00:00:00Z",
+            "nativeName": "杉田日布",
+            "descZhhans": "日莲宗佛教僧侣",
+            "gender": "male",
+            "nameZhhans": "杉田日浦",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q11522307",
+            "nameEn": "Sugita Nippu",
+            "source": "https://www.wikidata.org/wiki/Q11522307",
+            "protectedLevel": 99,
+            "uid": "f84c54c0f9f24e7081f5d57ea7997dd0",
+            "descEn": "Nichiren-shū Buddhist monk",
+            "nationality": "Japan",
+            "modified": "2025-11-16T10:33:47.532Z",
+            "relationCount": 1,
+            "nameJa": "杉田日布",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "日本著名政治家夫人，教育工作者，默默支持国家领袖。",
+            "gender": "female",
+            "nameZh": "石橋梅",
+            "nameZhhans": "石桥梅",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ume Ishibashi",
+            "oid": "Q108111119",
+            "source": "https://www.wikidata.org/wiki/Q108111119",
+            "protectedLevel": 99,
+            "uid": "aa0e0262920648bfae824d7d5e7ab887",
+            "descEn": "The wife of a famous Japanese politician, an educator, quietly supports the national leader.",
+            "modified": "2025-11-19T08:04:41.562Z",
+            "relationCount": 1,
+            "nameJa": "石橋うめ",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "abb0214821d248729b27de69802a09b8",
+            "target": "fb6042e0f0314634851d6c896738245e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f84c54c0f9f24e7081f5d57ea7997dd0",
+            "target": "abb0214821d248729b27de69802a09b8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa0e0262920648bfae824d7d5e7ab887",
+            "target": "fb6042e0f0314634851d6c896738245e",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

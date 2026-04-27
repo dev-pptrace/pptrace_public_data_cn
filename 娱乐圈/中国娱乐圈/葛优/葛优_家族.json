@@ -1,0 +1,156 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1957-04-19T00:00:00Z",
+            "descJa": "中国の男性俳優",
+            "nativeName": "葛优",
+            "descZhhans": "中国演员",
+            "gender": "male",
+            "nameFr": "Ge You",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q2658847",
+            "source": "https://www.wikidata.org/wiki/Q2658847",
+            "uid": "ec1aa9d4a6a149dba96dae7ec27dbe88",
+            "nameRu": "Гэ Ю",
+            "descFr": "acteur",
+            "modified": "2025-10-02T00:06:10.373Z",
+            "nameJa": "葛優",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363569543_3397.jpg",
+            "nameAr": "جا يو",
+            "nameZh": "葛优",
+            "nameZhhans": "葛优",
+            "nameEn": "Ge You",
+            "protectedLevel": "1",
+            "nameKo": "거유",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国演员",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363564783_8555.jpg",
+            "nativeName": "贺聪",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员葛优的妻子",
+            "gender": "female",
+            "nameZhhans": "贺聪",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%B4%BA%E8%81%AA/10757036",
+            "nameEn": "He Cong",
+            "protectedLevel": 1,
+            "uid": "c306b6d9950b4396bf14d0a82bc356a2",
+            "descEn": "Actor Ge You's wife",
+            "createDateUTC": "2025-10-02T00:06:05.696Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:55.827Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1928-11",
+            "nativeName": "施文心",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363588311_8203.jpg",
+            "descZhhans": "北京电影制片厂原文学编辑",
+            "gender": "",
+            "nameZh": "施文心",
+            "nameZhhans": "施文心",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Shi Wenxin",
+            "source": "https://www.wikidata.org/wiki/Q116226882",
+            "oid": "Q116226882",
+            "protectedLevel": "1",
+            "uid": "1d23f9102e0e477080ffd9485c04a9f3",
+            "descEn": "Original Literary Editor at Beijing Film Studio",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:56.587Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1929-01-13T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363566016_1396.jpg",
+            "nativeName": "葛存壮",
+            "descZhhans": "中国演员（1929－2016）",
+            "gender": "male",
+            "nameZh": "葛存壮",
+            "nameZhhans": "葛存壮",
+            "nameFr": "Ge Cunzhuang",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Ge Cunzhuang",
+            "descAr": "ممثل صيني",
+            "oid": "Q8959900",
+            "source": "https://www.wikidata.org/wiki/Q8959900",
+            "protectedLevel": "1",
+            "uid": "1f92188e4619402aa34943799fd5fd74",
+            "nameRu": "Цуньчжуан Гэ",
+            "descEn": "Chinese actor (1929-2016)",
+            "nationality": "People's Republic of China",
+            "descFr": "acteur chinois (1929-2016)",
+            "descZh": "中国演员（1929－2016）",
+            "modified": "2025-10-02T00:06:06.873Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363559782_2293.jpg",
+            "nativeName": "葛佳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国作家，葛优之妹",
+            "gender": "",
+            "nameZhhans": "葛佳",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%91%9B%E4%BD%B3/5281104",
+            "nameEn": "Ge Jia",
+            "protectedLevel": 1,
+            "uid": "b038bd969a00451e88c9215f80bdfa5b",
+            "descEn": "Chinese writer, sister of Ge You",
+            "createDateUTC": "2025-10-02T00:06:00.877Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:57.353Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "ec1aa9d4a6a149dba96dae7ec27dbe88",
+            "target": "c306b6d9950b4396bf14d0a82bc356a2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1d23f9102e0e477080ffd9485c04a9f3",
+            "target": "ec1aa9d4a6a149dba96dae7ec27dbe88",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1f92188e4619402aa34943799fd5fd74",
+            "target": "ec1aa9d4a6a149dba96dae7ec27dbe88",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1d23f9102e0e477080ffd9485c04a9f3",
+            "target": "b038bd969a00451e88c9215f80bdfa5b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1d23f9102e0e477080ffd9485c04a9f3",
+            "target": "1f92188e4619402aa34943799fd5fd74",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1f92188e4619402aa34943799fd5fd74",
+            "target": "1d23f9102e0e477080ffd9485c04a9f3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1f92188e4619402aa34943799fd5fd74",
+            "target": "b038bd969a00451e88c9215f80bdfa5b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c306b6d9950b4396bf14d0a82bc356a2",
+            "target": "ec1aa9d4a6a149dba96dae7ec27dbe88",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

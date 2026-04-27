@@ -1,0 +1,35 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1858-12-02T00:00:00Z",
+            "nativeName": "斎藤実",
+            "descJa": "日本の第30代内閣総理大臣 (1858-1936)",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Saitō Makoto",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q335188",
+            "descAr": "رئيس وزراء اليابان",
+            "source": "https://www.wikidata.org/wiki/Q335188",
+            "uid": "a6a0a57786414d46a67347147187dcb4",
+            "nameRu": "Сайто Макото",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:08:45.069Z",
+            "nameJa": "斎藤実",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a6a0a57786414d46a67347147187dcb4.webp",
+            "nameAr": "سايتو ماكوتو",
+            "nameZh": "齊藤實",
+            "nameZhhans": "斋藤实",
+            "nameEn": "Saitō Makoto",
+            "protectedLevel": 99,
+            "nameKo": "사이토 마코토",
+            "descEn": "Prime Minister of Japan (1858-1936)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 0,
+            "descKo": "일본의 제30대 내각총리대신 (1858-1936)"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

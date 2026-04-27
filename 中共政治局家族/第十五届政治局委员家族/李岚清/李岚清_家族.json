@@ -1,0 +1,32 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1932-05-22T00:00:00Z",
+            "nativeName": "李岚清",
+            "nameAr": "لي لانكينغ",
+            "descZhhans": "中国政治人物",
+            "gender": "male",
+            "nameZh": "李岚清",
+            "nameZhhans": "李岚清",
+            "nameFr": "Li Lanqing",
+            "nameEn": "Li Lanqing",
+            "descAr": "سياسي صيني",
+            "oid": "Q388125",
+            "source": "https://www.wikidata.org/wiki/Q388125",
+            "protectedLevel": "1",
+            "nameKo": "리란칭",
+            "uid": "20be2c5b97c14303a03976c75e2e5cf7",
+            "nameRu": "Ли Ланьцин",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descFr": "homme politique chinois",
+            "descZh": "原中华人民共和国国务院副总理、中共中央政治局常委",
+            "modified": "2024-05-17T13:45:36Z",
+            "relationCount": 0,
+            "nameJa": "李嵐清",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

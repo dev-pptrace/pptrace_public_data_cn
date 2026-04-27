@@ -1,0 +1,235 @@
+{
+    "nodes": [
+        {
+            "birthday": "0005-23",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760673478582_2197.jpg",
+            "nativeName": "王灿",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员杜淳妻子",
+            "gender": "female",
+            "nameZhhans": "王灿",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E7%81%BF/56074287",
+            "nameEn": "Wang Can",
+            "protectedLevel": 99,
+            "uid": "058e6925abde4dfc9a2442cbb0dd1b75",
+            "descEn": "Du Chun's wife.",
+            "createDateUTC": "2025-10-17T03:57:59.533Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:43.240Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1981-05-22",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760673321745_2790.jpg",
+            "nativeName": "杜淳",
+            "descZhhans": "中国内地男演员",
+            "gender": "male",
+            "nameZh": "杜淳",
+            "nameZhhans": "杜淳",
+            "nameFr": "Du Chun",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Du Chun",
+            "descAr": "ممثل صيني",
+            "oid": "Q5310045",
+            "source": "https://www.wikidata.org/wiki/Q5310045",
+            "protectedLevel": 99,
+            "nameKo": "두춘",
+            "uid": "66e0680e8b734880a3e94403e5d6980d",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descFr": "acteur chinois",
+            "descZh": "中国演员",
+            "modified": "2025-10-17T03:55:22.844Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2021-04-13",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760673481863_3578.jpg",
+            "nativeName": "杜冉儿",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "杜淳和王灿的女儿",
+            "gender": "female",
+            "nameZhhans": "杜冉儿",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%9C%E5%86%89%E5%84%BF/63127685",
+            "nameEn": "Du Ran'er",
+            "protectedLevel": 99,
+            "uid": "3219c7e086d7440798e3dcc0223a51d3",
+            "descEn": "the daughter of Du Chun and Wang Can",
+            "createDateUTC": "2025-10-17T03:58:02.694Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:44.000Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1954-09-29",
+            "nativeName": "杜志国",
+            "descZhhans": "中国大陆男演员",
+            "gender": "male",
+            "nameFr": "Du Zhiguo",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q5310101",
+            "source": "https://www.wikidata.org/wiki/Q5310101",
+            "uid": "b78de786f0d24f1fbacb425998d9454f",
+            "nameRu": "Ду Чжиго",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-17T03:55:34.604Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760673333642_7571.jpg",
+            "nameZh": "杜志国",
+            "nameZhhans": "杜志国",
+            "nameEn": "Du Zhiguo",
+            "protectedLevel": 99,
+            "nameKo": "두즈궈",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国大陆男演员",
+            "relationCount": 3,
+            "descKo": "중국 배우"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760673484881_6398.jpg",
+            "nativeName": "Na Zhao[1]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国大陆地区女演员",
+            "gender": "female",
+            "nameZhhans": "赵娜",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E5%A8%9C/6691904",
+            "nameEn": "Zhao Na",
+            "protectedLevel": 99,
+            "uid": "26c049f6094643b2a7517c30ff23dc1b",
+            "descEn": "Mainland Chinese actresses.",
+            "createDateUTC": "2025-10-17T03:58:05.716Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:44.749Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "0005-23",
+            "nativeName": "鄭衛莉",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760673366602_1870.jpg",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZh": "鄭衛莉",
+            "nameZhhans": "郑卫莉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Weili Zheng",
+            "oid": "Q15911916",
+            "source": "https://www.wikidata.org/wiki/Q15911916",
+            "protectedLevel": 99,
+            "uid": "67416c46e7b34708b4d933987b91b957",
+            "descEn": "Mainland Chinese actress",
+            "modified": "2025-10-18T22:31:45.494Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1958",
+            "nativeName": "祝延平",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760673446866_3924.jpg",
+            "descZhhans": "中国内地男演员",
+            "gender": "male",
+            "nameZh": "祝延平",
+            "nameZhhans": "祝延平",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yanping Zhu",
+            "source": "https://www.wikidata.org/wiki/Q60991523",
+            "oid": "Q60991523",
+            "protectedLevel": 99,
+            "uid": "8fe25a28f97f4375962a87dde4a939fc",
+            "descEn": "Mainland Chinese male actor",
+            "modified": "2025-10-18T22:31:46.279Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1963-02-01",
+            "nativeName": "赵君",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760673434785_5654.jpg",
+            "descZhhans": "中国内地影视男演员",
+            "gender": "male",
+            "nameZh": "赵君",
+            "nameZhhans": "赵君",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jun Zhao",
+            "oid": "Q97348155",
+            "source": "https://www.wikidata.org/wiki/Q97348155",
+            "protectedLevel": 99,
+            "uid": "42d3a1ed8a1241f884423d31971dcdfe",
+            "descEn": "Mainland Chinese male film and television actors.",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-18T22:31:47.063Z",
+            "relationCount": 1,
+            "nameJa": "趙君"
+        }
+    ],
+    "edges": [
+        {
+            "source": "058e6925abde4dfc9a2442cbb0dd1b75",
+            "target": "66e0680e8b734880a3e94403e5d6980d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "058e6925abde4dfc9a2442cbb0dd1b75",
+            "target": "3219c7e086d7440798e3dcc0223a51d3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "66e0680e8b734880a3e94403e5d6980d",
+            "target": "3219c7e086d7440798e3dcc0223a51d3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "66e0680e8b734880a3e94403e5d6980d",
+            "target": "058e6925abde4dfc9a2442cbb0dd1b75",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b78de786f0d24f1fbacb425998d9454f",
+            "target": "66e0680e8b734880a3e94403e5d6980d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b78de786f0d24f1fbacb425998d9454f",
+            "target": "26c049f6094643b2a7517c30ff23dc1b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b78de786f0d24f1fbacb425998d9454f",
+            "target": "67416c46e7b34708b4d933987b91b957",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "26c049f6094643b2a7517c30ff23dc1b",
+            "target": "8fe25a28f97f4375962a87dde4a939fc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "26c049f6094643b2a7517c30ff23dc1b",
+            "target": "b78de786f0d24f1fbacb425998d9454f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "67416c46e7b34708b4d933987b91b957",
+            "target": "42d3a1ed8a1241f884423d31971dcdfe",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "67416c46e7b34708b4d933987b91b957",
+            "target": "b78de786f0d24f1fbacb425998d9454f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "42d3a1ed8a1241f884423d31971dcdfe",
+            "target": "67416c46e7b34708b4d933987b91b957",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8fe25a28f97f4375962a87dde4a939fc",
+            "target": "26c049f6094643b2a7517c30ff23dc1b",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

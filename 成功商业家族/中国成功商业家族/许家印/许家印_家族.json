@@ -1,0 +1,168 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1958-10-09T00:00:00Z",
+            "nativeName": "許家印",
+            "descJa": "中華人民共和国の起業家 (1958-)",
+            "descZhhans": "中国恒大集团董事局主席、党委书记",
+            "gender": "male",
+            "nameFr": "Xu Jiayin",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q1454895",
+            "source": "https://www.wikidata.org/wiki/Q1454895",
+            "uid": "2cea9f45e3124c94af475f30518f456a",
+            "nameRu": "Сюй Цзяин",
+            "modified": "2025-04-18T08:24:52.886Z",
+            "nameJa": "許家印",
+            "image": "https://blog.pptrace.com/blogs/images/20250418/1744964691761_9539.jpg",
+            "nameZh": "許家印",
+            "nameZhhans": "许家印",
+            "nameEn": "Hui Ka Yan",
+            "protectedLevel": "99",
+            "nameKo": "쉬자인",
+            "descEn": "Chinese entrepreneur (1958-)",
+            "nationality": "People's Republic of China",
+            "descZh": "中國企業家，恆大集團創辦人",
+            "relationCount": 4,
+            "descKo": "중국의 기업인"
+        },
+        {
+            "birthday": "1957-1",
+            "image": "https://blog.pptrace.com/blogs/images/20250418/1744964767179_3403.jpg",
+            "nativeName": "丁玉梅",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "许家印的前妻、广州恒大实业集团有限公司董事长兼总经理",
+            "gender": "",
+            "nameZhhans": "丁玉梅",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ding Yumei",
+            "source": "https://baike.baidu.com/item/丁玉梅/23214246",
+            "protectedLevel": "99",
+            "uid": "d8a87fd3612a4f038382881f07e8f64c",
+            "descEn": "Xu Jiayin's ex-wife, Chairman and General Manager of Guangzhou Evergrande Industrial Group Co., Ltd.",
+            "nationality": "",
+            "createDateUTC": "2025-04-18T08:20:52.779Z",
+            "modified": "2025-07-11T09:17:55.650Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250418/1744964824542_6960.jpg",
+            "nativeName": "許騰鶴",
+            "descZhhans": "许家印二儿子",
+            "gender": "male",
+            "nameZh": "許騰鶴",
+            "nameZhhans": "许腾鹤",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hu Tenghe",
+            "oid": "Q45462560",
+            "source": "https://www.wikidata.org/wiki/Q45462560",
+            "protectedLevel": "99",
+            "uid": "d2d5487da13443a5a8ebea1753ee57f6",
+            "descEn": "Qing dynasty person CBDB=341457",
+            "nationality": "Qing dynasty",
+            "modified": "2025-04-18T08:27:05.265Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1984-7",
+            "image": "https://blog.pptrace.com/blogs/images/20250418/1744964781660_7890.jpg",
+            "nativeName": "许智健",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "许家印大儿子",
+            "gender": "male",
+            "nameZhhans": "许智健",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xu Zhijian",
+            "source": "https://baike.baidu.com/item/许智健/63320909",
+            "protectedLevel": "99",
+            "uid": "81eb7763bc8f469aafafe55e4bb6a8de",
+            "descEn": "Xu Jiayin's eldest son",
+            "nationality": "",
+            "createDateUTC": "2025-04-18T08:20:44.298Z",
+            "modified": "2025-07-11T09:17:56.450Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1922",
+            "nativeName": "许贤高",
+            "image": "https://blog.pptrace.com/blogs/images/20250418/1744964734339_9764.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "许家印父亲",
+            "gender": "male",
+            "nameZhhans": "许贤高",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xu Xiangao",
+            "source": "https://baike.baidu.com/item/许贤高/63539898",
+            "protectedLevel": "99",
+            "uid": "ec38f9beb26445c6bb5396dcaf65a4c8",
+            "descEn": "Xu Jiayin's father",
+            "nationality": "",
+            "createDateUTC": "2025-04-18T08:20:51.572Z",
+            "modified": "2025-07-11T09:17:57.291Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "许家钦",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "许家印胞兄、广州雅旭装饰设计有限公司股东",
+            "gender": "male",
+            "nameZhhans": "许家钦",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xu Jiaqin",
+            "source": "https://baike.baidu.com/item/%E8%AE%B8%E5%AE%B6%E9%92%A6/61200324",
+            "protectedLevel": "99",
+            "uid": "fb177e0d959b41cd906301ee9c070037",
+            "descEn": "Xu Jiayin's elder brother, shareholder of Guangzhou Yaxu Decoration Design Co., Ltd.",
+            "createDateUTC": "2025-04-18T08:23:18.819Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:58.070Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "2cea9f45e3124c94af475f30518f456a",
+            "target": "d8a87fd3612a4f038382881f07e8f64c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2cea9f45e3124c94af475f30518f456a",
+            "target": "d2d5487da13443a5a8ebea1753ee57f6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2cea9f45e3124c94af475f30518f456a",
+            "target": "81eb7763bc8f469aafafe55e4bb6a8de",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ec38f9beb26445c6bb5396dcaf65a4c8",
+            "target": "2cea9f45e3124c94af475f30518f456a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8a87fd3612a4f038382881f07e8f64c",
+            "target": "d2d5487da13443a5a8ebea1753ee57f6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8a87fd3612a4f038382881f07e8f64c",
+            "target": "81eb7763bc8f469aafafe55e4bb6a8de",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8a87fd3612a4f038382881f07e8f64c",
+            "target": "2cea9f45e3124c94af475f30518f456a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ec38f9beb26445c6bb5396dcaf65a4c8",
+            "target": "fb177e0d959b41cd906301ee9c070037",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,151 @@
+{
+    "nodes": [
+        {
+            "birthday": "1978-12-12",
+            "nativeName": "陈冬",
+            "descZhhans": "中国人民解放军航天员大队大队长、特级航天员、陆军大校、时代楷模、英雄航天员",
+            "gender": "male",
+            "nameFr": "Chen Dong",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "رائد فضاء صيني",
+            "oid": "Q27336250",
+            "source": "https://www.wikidata.org/wiki/Q27336250",
+            "uid": "26796ffa0858467ba64278c9bdd644b3",
+            "nameRu": "Чэнь Дун",
+            "descFr": "L'astronaute chinois",
+            "modified": "2025-10-15T06:47:56.937Z",
+            "nameJa": "陳冬",
+            "descRu": "китайский космонавт",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510873353_1677.jpg",
+            "nameAr": "تشن دونغ",
+            "nameZh": "陈冬",
+            "nameZhhans": "陈冬",
+            "nameEn": "Chen Dong",
+            "protectedLevel": 99,
+            "nameKo": "천둥",
+            "descEn": "Chinese taikonaut",
+            "nationality": "People's Republic of China",
+            "descZh": "中国航天员",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510899635_6473.jpg",
+            "nativeName": "汪晓燕",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国航天员陈冬的妻子",
+            "gender": "female",
+            "nameZhhans": "汪晓燕",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%B1%AA%E6%99%93%E7%87%95/57448226",
+            "nameEn": "Wang Xiaoyan",
+            "protectedLevel": 99,
+            "uid": "33bd27139e7341dc852892f525841067",
+            "descEn": "The wife of Chinese astronaut Chen Dong.",
+            "createDateUTC": "2025-10-15T06:48:20.565Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:21.690Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "黄焱",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国航天员陈冬母亲，洛阳铜加工集团退休职工",
+            "gender": "female",
+            "nameZhhans": "黄焱",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%BB%84%E7%84%B1/20147034",
+            "nameEn": "Huang Yan",
+            "protectedLevel": 99,
+            "uid": "7471a3180975414d8ccea4d5242e4e22",
+            "descEn": "Chen Dong’s mother, a retired employee of the Luoyang Copper Processing Group.",
+            "createDateUTC": "2025-10-15T06:48:15.864Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:22.445Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510892610_3985.jpg",
+            "nativeName": "陈树林",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "航天员陈冬父亲，洛阳铜加工厂退休职工",
+            "gender": "male",
+            "nameZhhans": "陈树林",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E6%A0%91%E6%9E%97/20147020",
+            "nameEn": "Chen Shulin",
+            "protectedLevel": 99,
+            "uid": "0a4da82405bd49428cc06ec680acb8b3",
+            "descEn": "The father of astronaut Chen Dong is a retired employee of the Luoyang Copper Processing Plant.",
+            "createDateUTC": "2025-10-15T06:48:13.539Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:23.189Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈波",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈冬的兄长，东莞某医院体检医生",
+            "gender": "male",
+            "nameZhhans": "陈波",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E6%B3%A2/61305633",
+            "nameEn": "Chen Bo",
+            "protectedLevel": 99,
+            "uid": "3b2d8fc07ba14b6b9c6bbd5122e5bb4c",
+            "descEn": "Chen Dong's elder brother, a physical-examination doctor at a hospital in Dongguan.",
+            "createDateUTC": "2025-10-15T06:48:14.716Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:23.964Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "26796ffa0858467ba64278c9bdd644b3",
+            "target": "33bd27139e7341dc852892f525841067",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7471a3180975414d8ccea4d5242e4e22",
+            "target": "26796ffa0858467ba64278c9bdd644b3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a4da82405bd49428cc06ec680acb8b3",
+            "target": "26796ffa0858467ba64278c9bdd644b3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a4da82405bd49428cc06ec680acb8b3",
+            "target": "7471a3180975414d8ccea4d5242e4e22",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0a4da82405bd49428cc06ec680acb8b3",
+            "target": "3b2d8fc07ba14b6b9c6bbd5122e5bb4c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7471a3180975414d8ccea4d5242e4e22",
+            "target": "3b2d8fc07ba14b6b9c6bbd5122e5bb4c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7471a3180975414d8ccea4d5242e4e22",
+            "target": "0a4da82405bd49428cc06ec680acb8b3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "33bd27139e7341dc852892f525841067",
+            "target": "26796ffa0858467ba64278c9bdd644b3",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

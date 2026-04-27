@@ -1,0 +1,93 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1852-11-26T00:00:00Z",
+            "nativeName": "山本権兵衛",
+            "descJa": "日本の海軍軍人、第16・22代内閣総理大臣（1852-1933）",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Yamamoto Gonnohyōe",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q41556",
+            "oid": "Q41556",
+            "uid": "c9b7beb69e3d47168b63ba9ef4952feb",
+            "nameRu": "Ямамото Гомбэй",
+            "descFr": "homme politique japonais",
+            "modified": "2025-11-17T10:08:12.469Z",
+            "nameJa": "山本権兵衛",
+            "descRu": "Японские самураи, военно-морские офицеры и политики",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c9b7beb69e3d47168b63ba9ef4952feb.webp",
+            "nameAr": "غونبه ياماموتو",
+            "nameZh": "山本權兵衛",
+            "nameZhhans": "山本权兵卫",
+            "nameEn": "Yamamoto Gonnohyōe",
+            "protectedLevel": 99,
+            "nameKo": "야마모토 곤노효에",
+            "descEn": "Prime Minister of Japan (1852-1933)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 2,
+            "descKo": "일본 제국의 제16·22대 내각총리대신, 군인 (1852-1933)"
+        },
+        {
+            "birthday": "+1883-12-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/20f25ae22d4d434a94aeecc960237759.webp",
+            "nativeName": "山本清",
+            "descZhhans": "日本军人（1883-1960）",
+            "gender": "male",
+            "nameZhhans": "山本清",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Kiyoshi Yamamoto",
+            "descAr": "عسكري ياباني",
+            "oid": "Q6278755",
+            "source": "https://www.wikidata.org/wiki/Q6278755",
+            "protectedLevel": 99,
+            "uid": "20f25ae22d4d434a94aeecc960237759",
+            "nameRu": "Киёси Ямамото",
+            "descEn": "Japanese military personnel (1883-1960)",
+            "nationality": "Japan",
+            "modified": "2025-11-17T10:08:13.289Z",
+            "relationCount": 1,
+            "nameJa": "山本清"
+        },
+        {
+            "birthday": "+1860-06-06T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c4578d27ffb145a78468b17f4c99fb07.webp",
+            "descJa": "第16・22代内閣総理大臣の山本権兵衛の妻",
+            "nativeName": "山本登喜子",
+            "descZhhans": "(1860-1933)",
+            "gender": "female",
+            "nameZhhans": "山本 时子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tokiko Yamamoto",
+            "oid": "Q11469235",
+            "source": "https://www.wikidata.org/wiki/Q11469235",
+            "protectedLevel": 99,
+            "uid": "c4578d27ffb145a78468b17f4c99fb07",
+            "descEn": "(1860-1933)",
+            "nationality": "Japan",
+            "modified": "2025-11-17T10:08:14.129Z",
+            "relationCount": 1,
+            "nameJa": "山本登喜子"
+        }
+    ],
+    "edges": [
+        {
+            "source": "c9b7beb69e3d47168b63ba9ef4952feb",
+            "target": "20f25ae22d4d434a94aeecc960237759",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c9b7beb69e3d47168b63ba9ef4952feb",
+            "target": "c4578d27ffb145a78468b17f4c99fb07",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c4578d27ffb145a78468b17f4c99fb07",
+            "target": "c9b7beb69e3d47168b63ba9ef4952feb",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

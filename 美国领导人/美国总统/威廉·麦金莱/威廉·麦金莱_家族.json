@@ -1,0 +1,616 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1843-01-29T00:00:00Z",
+            "nativeName": "William McKinley",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "第25任美国总统",
+            "gender": "male",
+            "nameFr": "William McKinley",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q35041",
+            "oid": "Q35041",
+            "descAr": "الرئيس الأمريكي الخامس والعشرين",
+            "uid": "f11fe14645e84597a2c744d20bcd71da",
+            "nameRu": "Уильям Мак-Кинли",
+            "descFr": "25e président président des États-Unis de 1897 à 1901 (1843-1901)",
+            "modified": "2025-11-17T06:41:50.481Z",
+            "descRu": "американский политик, президент США (1897—1901)",
+            "nameJa": "ウィリアム・マッキンリー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f11fe14645e84597a2c744d20bcd71da.webp",
+            "nameAr": "ويليام ماكينلي",
+            "nameZh": "威廉·麦金莱",
+            "nameZhhans": "威廉·麦金莱",
+            "nameEn": "William McKinley",
+            "protectedLevel": 99,
+            "nameKo": "윌리엄 매킨리",
+            "descEn": "president of the United States from 1897 to 1901",
+            "nationality": "United States of America",
+            "descZh": "第25任美国总统",
+            "relationCount": 5,
+            "descKo": "미국의 제25대 대통령 (1843–1901)"
+        },
+        {
+            "birthday": "+1807-11-15T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/844a9327835344df9c2bd7119aa74785.webp",
+            "nativeName": "William McKinley, Sr.",
+            "descZhhans": "美国商人（1807-1892）",
+            "gender": "male",
+            "nameZhhans": "威廉·麦金利 Sr.",
+            "nameFr": "William McKinley",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William McKinley, Sr.",
+            "oid": "Q8015464",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q8015464",
+            "protectedLevel": 99,
+            "uid": "844a9327835344df9c2bd7119aa74785",
+            "nameRu": "Уильям Мак-Кинли-старший",
+            "descEn": "American businessman (1807-1892)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:51.307Z",
+            "relationCount": 11,
+            "descRu": "отец президента США Уильяма Мак-Кинли",
+            "nameJa": "ウィリアム・マッキンリー・シニア"
+        },
+        {
+            "birthday": "+1871-12-25T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/67f7bc7c453f4b66b66d2ed56823f238.webp",
+            "nativeName": "Katherine McKinley",
+            "descZhhans": "美国总统的女儿",
+            "gender": "female",
+            "nameZhhans": "凯瑟琳·麦金利",
+            "nameFr": "Katherine McKinley",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Katherine McKinley",
+            "oid": "Q6376486",
+            "source": "https://www.wikidata.org/wiki/Q6376486",
+            "protectedLevel": 99,
+            "uid": "67f7bc7c453f4b66b66d2ed56823f238",
+            "nameRu": "Кэтрин Мак-Кинли",
+            "descEn": "Daughter of US president",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:52.085Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1873-04-01T00:00:00Z",
+            "nativeName": "Ida McKinley",
+            "descZhhans": "美国总统威廉·麦金利（William McKinley）的女儿（1873-1873）",
+            "gender": "female",
+            "nameZhhans": "艾达·麦金利",
+            "nameFr": "Ida McKinley",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ida McKinley",
+            "source": "https://www.wikidata.org/wiki/Q75766762",
+            "oid": "Q75766762",
+            "protectedLevel": 99,
+            "uid": "a94e8d4fc0764fbc8d1b4efc96a1588a",
+            "descEn": "daughter of U.S. president William McKinley (1873-1873)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:19:39.209Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1809-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/51678e263e8643f09ebe8258f5ecb02f.webp",
+            "descZhhans": "美国总统威廉·麦金利（1809-1897）之母",
+            "gender": "female",
+            "nameZhhans": "南希·坎贝尔·艾莉森",
+            "nameFr": "Nancy Campbell Allison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Nancy Campbell Allison",
+            "oid": "Q75766765",
+            "source": "https://www.wikidata.org/wiki/Q75766765",
+            "protectedLevel": 99,
+            "uid": "51678e263e8643f09ebe8258f5ecb02f",
+            "descEn": "mother of U.S. president William McKinley (1809-1897)",
+            "modified": "2025-11-17T06:41:53.096Z",
+            "relationCount": 11
+        },
+        {
+            "birthday": "+1847-06-08T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/874d8c4bd79b4bc28d20f4d8245b18e8.webp",
+            "nativeName": "Ida McKinley",
+            "descZhhans": "美国第一夫人（1897年到1901年）",
+            "nameAr": "إيدا مكينلي",
+            "gender": "female",
+            "nameZh": "艾达·萨克斯顿·麦金利",
+            "nameZhhans": "艾达·萨克斯顿·麦金利",
+            "nameFr": "Ida McKinley",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ida Saxton McKinley",
+            "oid": "Q238397",
+            "source": "https://www.wikidata.org/wiki/Q238397",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "874d8c4bd79b4bc28d20f4d8245b18e8",
+            "nameRu": "Ида Маккинли",
+            "descEn": "First Lady of the United States from 1897 to 1901",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:41:53.959Z",
+            "relationCount": 5,
+            "nameJa": "アイダ・マッキンリー"
+        },
+        {
+            "birthday": "+1847-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1a6e74e6cf6548eda783c405d174da63.webp",
+            "descZhhans": "（1847-1904）",
+            "gender": "male",
+            "nameZhhans": "阿布内尔·奥斯本·麦金利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abner Osborn McKinley",
+            "oid": "Q75766781",
+            "source": "https://www.wikidata.org/wiki/Q75766781",
+            "protectedLevel": 99,
+            "uid": "1a6e74e6cf6548eda783c405d174da63",
+            "descEn": "(1847-1904)",
+            "modified": "2025-11-17T06:41:54.876Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1839-01-01T00:00:00Z",
+            "descZhhans": "（1839-1924）",
+            "gender": "female",
+            "nameZhhans": "海伦·麦金利",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766775",
+            "nameEn": "Helen McKinley",
+            "source": "https://www.wikidata.org/wiki/Q75766775",
+            "protectedLevel": 99,
+            "uid": "b034a3ec24184285b5fc70c15053346f",
+            "descEn": "(1839-1924)",
+            "modified": "2025-11-16T10:19:42.314Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1829-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1e61e1e4458a4034ae0abf094635f6e9.webp",
+            "descZhhans": "1829年至1892年",
+            "gender": "male",
+            "nameZhhans": "大卫·艾利森·麦金利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Allison McKinley",
+            "oid": "Q75766767",
+            "source": "https://www.wikidata.org/wiki/Q75766767",
+            "protectedLevel": 99,
+            "uid": "1e61e1e4458a4034ae0abf094635f6e9",
+            "descEn": "(1829-1892)",
+            "modified": "2025-11-17T06:41:55.796Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1835-01-01T00:00:00Z",
+            "descZhhans": "（1835-1868）",
+            "gender": "female",
+            "nameZhhans": "玛丽·麦金利",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766772",
+            "nameEn": "Mary McKinley",
+            "source": "https://www.wikidata.org/wiki/Q75766772",
+            "protectedLevel": 99,
+            "uid": "d79c571c75dc4a0b908cecc855f63952",
+            "descEn": "(1835-1868)",
+            "modified": "2025-11-16T10:19:43.807Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1783-09-19T00:00:00Z",
+            "nativeName": "James McKinley",
+            "descZhhans": "美国总统威廉·麦金利的祖父（1783-1847）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·麦金利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James McKinley",
+            "source": "https://www.wikidata.org/wiki/Q106730815",
+            "oid": "Q106730815",
+            "protectedLevel": 99,
+            "uid": "237de4a58e4641fdb39563f98686ff97",
+            "descEn": "grandfather of U.S. president William McKinley (1783-1847)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:19:44.574Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1840-01-01T00:00:00Z",
+            "descZhhans": "(1840-1931)",
+            "gender": "female",
+            "nameZhhans": "莎拉·伊丽莎白·麦金利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Elizabeth McKinley",
+            "oid": "Q75766777",
+            "source": "https://www.wikidata.org/wiki/Q75766777",
+            "protectedLevel": 99,
+            "uid": "1aa7d781a93e4d359e289a99a84cf354",
+            "descEn": "(1840-1931)",
+            "modified": "2025-11-16T10:19:45.359Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1833-01-01T00:00:00Z",
+            "descZhhans": "1833年至1889年",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·罗斯·麦金利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Rose McKinley",
+            "oid": "Q75766771",
+            "source": "https://www.wikidata.org/wiki/Q75766771",
+            "protectedLevel": 99,
+            "uid": "96c5fe056c214043ac6c0f09e1c4c9c2",
+            "descEn": "(1833-1889)",
+            "modified": "2025-11-16T10:19:46.155Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1845-00-00T00:00:00Z",
+            "descZhhans": "1845年至1846年",
+            "gender": "female",
+            "nameZhhans": "艾比·塞莉亚·麦金利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abbie Celia McKinley",
+            "oid": "Q75766778",
+            "source": "https://www.wikidata.org/wiki/Q75766778",
+            "protectedLevel": 99,
+            "uid": "4c9f58237bc2498a896a0c535161e951",
+            "descEn": "(1845-1846)",
+            "modified": "2025-11-16T10:19:46.976Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1831-01-01T00:00:00Z",
+            "descZhhans": "（1831-1889）",
+            "gender": "female",
+            "nameZhhans": "安妮·麦金利",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766769",
+            "nameEn": "Annie McKinley",
+            "source": "https://www.wikidata.org/wiki/Q75766769",
+            "protectedLevel": 99,
+            "uid": "38c1b784dfa44d649315bd9309cabc98",
+            "descEn": "(1831-1889)",
+            "modified": "2025-11-16T10:19:47.787Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1769-06-29T00:00:00Z",
+            "descZhhans": "（1769-1827）",
+            "gender": "male",
+            "nameZhhans": "艾尔森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abner Allison",
+            "source": "https://www.wikidata.org/wiki/Q106731088",
+            "oid": "Q106731088",
+            "protectedLevel": 99,
+            "uid": "c1e20d0a0414491f83d77b6f2dd06713",
+            "descEn": "(1769-1827)",
+            "modified": "2025-11-16T10:19:48.598Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1827-08-01T00:00:00Z",
+            "descZhhans": "（成立于1827年8月1日 - 不确定的1873年3月14日）",
+            "gender": "female",
+            "nameZhhans": "凯特·迪沃特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Kate Dewalt",
+            "oid": "Q100752605",
+            "source": "https://www.wikidata.org/wiki/Q100752605",
+            "protectedLevel": 99,
+            "uid": "28206e1f91ae4d819375871a11e4d429",
+            "descEn": "(est. 1 Aug 1827 - uncertain 14 Mar 1873)",
+            "modified": "2025-11-16T10:19:49.438Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1816-00-00T00:00:00Z",
+            "descZhhans": "(1816-1887)",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·阿斯伯里·萨克斯顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Asbury Saxton",
+            "oid": "Q100752602",
+            "source": "https://www.wikidata.org/wiki/Q100752602",
+            "protectedLevel": 99,
+            "uid": "d6c31a33ae9e42788c25620a8d35f65e",
+            "descEn": "(1816-1887)",
+            "modified": "2025-11-16T10:19:50.254Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1848-12-15T00:00:00Z",
+            "descZhhans": "1848年12月15日 - 1917年6月21日（约）",
+            "gender": "female",
+            "nameZhhans": "玛丽·“皮娜”·巴伯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary \"Pina\" Barber",
+            "oid": "Q100752745",
+            "source": "https://www.wikidata.org/wiki/Q100752745",
+            "protectedLevel": 99,
+            "uid": "dda066c523684273b04c4a590a123bda",
+            "descEn": "15 Dec 1848 - est. 21 Jun 1917",
+            "modified": "2025-11-16T10:19:51.063Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1877-03-08T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/b40e9e537c604ec5aaf95e18e723cb4c.webp",
+            "nativeName": "Mabel McKinley",
+            "descZhhans": "美国作曲家兼歌手（1877-1937）",
+            "gender": "female",
+            "nameZhhans": "美百莉·麦金利",
+            "nameFr": "Mabel McKinley",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mabel McKinley",
+            "source": "https://www.wikidata.org/wiki/Q61720812",
+            "oid": "Q61720812",
+            "protectedLevel": 99,
+            "uid": "b40e9e537c604ec5aaf95e18e723cb4c",
+            "descEn": "American composer and singer (1877-1937)",
+            "descFr": "personnalité américaine",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:56.717Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1881-01-30T00:00:00Z",
+            "descZhhans": "（1881年1月30日－1944年2月22日）",
+            "gender": "female",
+            "nameZhhans": "艾达·麦金利日",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ida McKinley Day",
+            "source": "https://www.wikidata.org/wiki/Q100752732",
+            "oid": "Q100752732",
+            "protectedLevel": 99,
+            "uid": "3c1909fe9d98491da3a3b0e90f5569a6",
+            "descEn": "(30 Jan 1881 - 22 Feb 1944)",
+            "modified": "2025-11-16T10:19:52.697Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "（1900年代 - 2000年代）",
+            "gender": "female",
+            "nameZhhans": "艾达·麦金利·冈",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ida McKinley Gunn",
+            "oid": "Q100751413",
+            "source": "https://www.wikidata.org/wiki/Q100751413",
+            "protectedLevel": 99,
+            "uid": "b285362a98574364b8b768c4537ed0e7",
+            "descEn": "(1900s - 2000s)",
+            "modified": "2025-11-16T10:38:10.045Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1879-05-09T00:00:00Z",
+            "descZhhans": "（1879-1965）",
+            "gender": "male",
+            "nameZhhans": "路德日",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Luther Day",
+            "source": "https://www.wikidata.org/wiki/Q100751418",
+            "oid": "Q100751418",
+            "protectedLevel": 99,
+            "uid": "02281d0232c8406384ad648e8623d843",
+            "descEn": "(1879-1965)",
+            "modified": "2025-11-28T20:13:31.906Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "c0fb4f6da9d84a2aa0a3eaa3359d739f",
+            "gender": "male",
+            "nameZhhans": "克莱门斯·厄尔·冈恩",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:04:05.625Z",
+            "relationCount": 3,
+            "nameEn": "Clemens Earl Gunn, Jr.",
+            "source": "https://www.wikidata.org/wiki/Q100751407",
+            "oid": "Q100751407",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "f11fe14645e84597a2c744d20bcd71da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f11fe14645e84597a2c744d20bcd71da",
+            "target": "67f7bc7c453f4b66b66d2ed56823f238",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f11fe14645e84597a2c744d20bcd71da",
+            "target": "a94e8d4fc0764fbc8d1b4efc96a1588a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "f11fe14645e84597a2c744d20bcd71da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f11fe14645e84597a2c744d20bcd71da",
+            "target": "874d8c4bd79b4bc28d20f4d8245b18e8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "1a6e74e6cf6548eda783c405d174da63",
+            "relation": "CHILD"
+        },
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "b034a3ec24184285b5fc70c15053346f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "1e61e1e4458a4034ae0abf094635f6e9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "d79c571c75dc4a0b908cecc855f63952",
+            "relation": "CHILD"
+        },
+        {
+            "source": "237de4a58e4641fdb39563f98686ff97",
+            "target": "844a9327835344df9c2bd7119aa74785",
+            "relation": "CHILD"
+        },
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "1aa7d781a93e4d359e289a99a84cf354",
+            "relation": "CHILD"
+        },
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "96c5fe056c214043ac6c0f09e1c4c9c2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "4c9f58237bc2498a896a0c535161e951",
+            "relation": "CHILD"
+        },
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "38c1b784dfa44d649315bd9309cabc98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "844a9327835344df9c2bd7119aa74785",
+            "target": "51678e263e8643f09ebe8258f5ecb02f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "874d8c4bd79b4bc28d20f4d8245b18e8",
+            "target": "67f7bc7c453f4b66b66d2ed56823f238",
+            "relation": "CHILD"
+        },
+        {
+            "source": "874d8c4bd79b4bc28d20f4d8245b18e8",
+            "target": "a94e8d4fc0764fbc8d1b4efc96a1588a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "b034a3ec24184285b5fc70c15053346f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "1e61e1e4458a4034ae0abf094635f6e9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "1a6e74e6cf6548eda783c405d174da63",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "96c5fe056c214043ac6c0f09e1c4c9c2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c1e20d0a0414491f83d77b6f2dd06713",
+            "target": "51678e263e8643f09ebe8258f5ecb02f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "1aa7d781a93e4d359e289a99a84cf354",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "4c9f58237bc2498a896a0c535161e951",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "d79c571c75dc4a0b908cecc855f63952",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "38c1b784dfa44d649315bd9309cabc98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "51678e263e8643f09ebe8258f5ecb02f",
+            "target": "844a9327835344df9c2bd7119aa74785",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "28206e1f91ae4d819375871a11e4d429",
+            "target": "874d8c4bd79b4bc28d20f4d8245b18e8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d6c31a33ae9e42788c25620a8d35f65e",
+            "target": "874d8c4bd79b4bc28d20f4d8245b18e8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "874d8c4bd79b4bc28d20f4d8245b18e8",
+            "target": "f11fe14645e84597a2c744d20bcd71da",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "28206e1f91ae4d819375871a11e4d429",
+            "target": "dda066c523684273b04c4a590a123bda",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d6c31a33ae9e42788c25620a8d35f65e",
+            "target": "dda066c523684273b04c4a590a123bda",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1a6e74e6cf6548eda783c405d174da63",
+            "target": "b40e9e537c604ec5aaf95e18e723cb4c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "dda066c523684273b04c4a590a123bda",
+            "target": "3c1909fe9d98491da3a3b0e90f5569a6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3c1909fe9d98491da3a3b0e90f5569a6",
+            "target": "b285362a98574364b8b768c4537ed0e7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "02281d0232c8406384ad648e8623d843",
+            "target": "b285362a98574364b8b768c4537ed0e7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b285362a98574364b8b768c4537ed0e7",
+            "target": "c0fb4f6da9d84a2aa0a3eaa3359d739f",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

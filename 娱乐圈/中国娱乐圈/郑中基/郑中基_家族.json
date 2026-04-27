@@ -1,0 +1,147 @@
+{
+    "nodes": [
+        {
+            "birthday": "1980-03-13",
+            "nativeName": "余思敏",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760513948137_2462.jpg",
+            "descZhhans": "中国香港女演员、有线娱乐台主播",
+            "gender": "female",
+            "nameZh": "余思敏",
+            "nameZhhans": "余思敏",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sammie Yu",
+            "oid": "Q114861490",
+            "source": "https://www.wikidata.org/wiki/Q114861490",
+            "protectedLevel": 99,
+            "uid": "47b3a3565018402d932c5b4b4b999c92",
+            "descEn": "Hong Kong, China actress and host on the Cable Entertainment Channel.",
+            "modified": "2025-10-15T11:37:33.210Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1972-03-09",
+            "nativeName": "鄭中基",
+            "descZhhans": "香港男歌手、演员",
+            "gender": "male",
+            "nameFr": "Ronald Cheng",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q698533",
+            "source": "https://www.wikidata.org/wiki/Q698533",
+            "uid": "0a0addb6a22a472b915ffa0970b710b2",
+            "nameRu": "Роналд Чен",
+            "descFr": "acteur et chanteur hongkongais",
+            "modified": "2025-10-15T07:38:46.836Z",
+            "nameJa": "ロナルド・チェン",
+            "descRu": "гонконгский певец и актёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760513923218_9588.jpg",
+            "nameAr": "رونالد تشنغ",
+            "nameZh": "鄭中基",
+            "nameZhhans": "郑中基",
+            "nameEn": "Ronald Cheng",
+            "protectedLevel": 99,
+            "nameKo": "정중지",
+            "descEn": "Hong Kong singer and actor",
+            "nationality": "People's Republic of China",
+            "descZh": "香港男歌手、演員",
+            "relationCount": 3
+        },
+        {
+            "nativeName": "鄭東漢",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760513985457_1679.jpg",
+            "descZhhans": "中国音乐人、原中国香港宝丽金唱片的总经理、金牌大风董事长暨行政总裁",
+            "gender": "male",
+            "nameZh": "鄭東漢",
+            "nameZhhans": "郑东汉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zheng Donghan",
+            "oid": "Q15952691",
+            "source": "https://www.wikidata.org/wiki/Q15952691",
+            "protectedLevel": 99,
+            "uid": "ab9a9723118540ad978fed00e698a0d3",
+            "descEn": "Chinese musician, former general manager of Polydor Records (Hong Kong, China), and chairman and chief executive officer of Gold Typhoon.",
+            "modified": "2025-10-15T11:37:59.405Z",
+            "relationCount": 1,
+            "nameJa": "ノーマン・チェン"
+        },
+        {
+            "birthday": "1982-11-22",
+            "descJa": "香港の歌手・女優",
+            "nativeName": "Charlene Choi",
+            "descZhhans": "香港女歌手、演员",
+            "gender": "female",
+            "nameFr": "Charlene Choi",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q714444",
+            "source": "https://www.wikidata.org/wiki/Q714444",
+            "uid": "e84c786bcb3b4b7eba16397967da068d",
+            "nameRu": "Шарлин Чхой",
+            "descFr": "actrice, chanteuse, membre du groupe cantonais de musique pop \"Twins\"",
+            "modified": "2025-10-15T07:38:59.577Z",
+            "descRu": "гонконгская актриса и певица",
+            "nameJa": "シャーリーン・チョイ",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760513938460_8473.jpg",
+            "nameAr": "شارلين تشوي",
+            "nameZh": "蔡卓妍",
+            "nameZhhans": "蔡卓妍",
+            "nameEn": "Charlene Choi",
+            "protectedLevel": 99,
+            "nameKo": "채탁연",
+            "descEn": "Hong Kong actress and singer",
+            "nationality": "Canada",
+            "descZh": "香港女歌手、演員",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760513993047_5724.jpg",
+            "nativeName": "蔡就胜",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "香港明星蔡卓妍之父",
+            "gender": "male",
+            "nameZhhans": "蔡就胜",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%94%A1%E5%B0%B1%E8%83%9C/10772235",
+            "nameEn": "Cai Jiusheng",
+            "protectedLevel": 99,
+            "uid": "9a029a68ee4747a9a77abef67bd6e3fa",
+            "descEn": "The father of Hong Kong star Charlene Choi.",
+            "createDateUTC": "2025-10-15T07:39:56.158Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:33.987Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "47b3a3565018402d932c5b4b4b999c92",
+            "target": "0a0addb6a22a472b915ffa0970b710b2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ab9a9723118540ad978fed00e698a0d3",
+            "target": "0a0addb6a22a472b915ffa0970b710b2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a0addb6a22a472b915ffa0970b710b2",
+            "target": "e84c786bcb3b4b7eba16397967da068d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0a0addb6a22a472b915ffa0970b710b2",
+            "target": "47b3a3565018402d932c5b4b4b999c92",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9a029a68ee4747a9a77abef67bd6e3fa",
+            "target": "e84c786bcb3b4b7eba16397967da068d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e84c786bcb3b4b7eba16397967da068d",
+            "target": "0a0addb6a22a472b915ffa0970b710b2",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

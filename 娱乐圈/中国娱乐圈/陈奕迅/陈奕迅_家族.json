@@ -1,0 +1,167 @@
+{
+    "nodes": [
+        {
+            "birthday": "2004-10-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677467279_5443.jpg",
+            "nativeName": "Constance Chan[21]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈奕迅与徐濠萦的女儿",
+            "gender": "female",
+            "nameZhhans": "陈康堤",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Kangdi",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E5%BA%B7%E5%A0%A4/577834",
+            "protectedLevel": 99,
+            "uid": "98d0cacf343f462d9546099ed8027f67",
+            "descEn": "Eason Chan and Xu Hao Ying's daughter.",
+            "createDateUTC": "2025-10-17T05:04:28.120Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:57.783Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1974-03-07",
+            "nativeName": "徐濠縈",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677450611_5972.jpg",
+            "descZhhans": "中国香港女演员",
+            "gender": "female",
+            "nameZh": "徐濠縈",
+            "nameZhhans": "徐濠萦",
+            "nameFr": "Hilary Tsui",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Hilary Tsui",
+            "source": "https://www.wikidata.org/wiki/Q9070553",
+            "oid": "Q9070553",
+            "protectedLevel": 99,
+            "uid": "620ae83ee04d4a48aaceb79b89f6ed67",
+            "nameRu": "Хилари Цуй",
+            "descEn": "Hong Kong actress",
+            "nationality": "Q8646",
+            "descFr": "actrice hongkongaise",
+            "descZh": "香港女演員",
+            "modified": "2025-10-17T05:04:11.601Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1974-07-27",
+            "nativeName": "陳奕迅",
+            "descJa": "香港出身の歌手、俳優",
+            "descZhhans": "香港歌手、演员",
+            "gender": "male",
+            "nameFr": "Eason Chan",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q704041",
+            "source": "https://www.wikidata.org/wiki/Q704041",
+            "uid": "393534b46599443e9f600d1099bbc1e1",
+            "nameRu": "Изон Чан",
+            "descFr": "chanteur et acteur hongkongais",
+            "modified": "2025-10-17T05:03:58.986Z",
+            "nameJa": "イーソン・チャン",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677437985_4415.jpg",
+            "nameZh": "陳奕迅",
+            "nameZhhans": "陈奕迅",
+            "nameEn": "Eason Chan",
+            "protectedLevel": 99,
+            "nameKo": "천이쉰",
+            "descEn": "Hong Kong singer and actor",
+            "nationality": "Q1054923",
+            "descZh": "香港男歌手、演員",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677470944_9160.jpg",
+            "nativeName": "陆雁鸿",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈奕迅的母亲，移居英国后与其子关系疏远",
+            "gender": "female",
+            "nameZhhans": "陆雁鸿",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%86%E9%9B%81%E9%B8%BF/10248247",
+            "nameEn": "Lu Yanhong",
+            "protectedLevel": 99,
+            "uid": "d93ae241f60a4102ab4b87e0d4abc764",
+            "descEn": "Eason Chan's mother became estranged from her son after moving to the United Kingdom.",
+            "createDateUTC": "2025-10-17T05:04:31.852Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:58.594Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1945-01-21",
+            "nativeName": "陳裘大",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677464793_2991.jpg",
+            "descZhhans": "香港工程师，前香港高级公务员，香港男歌手陈奕迅之父亲",
+            "gender": "male",
+            "nameZh": "陳裘大",
+            "nameZhhans": "陈裘大",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chan Kau Tai",
+            "source": "https://www.wikidata.org/wiki/Q10565640",
+            "oid": "Q10565640",
+            "protectedLevel": 99,
+            "uid": "364136b62299439f917c42106f014f7e",
+            "descEn": "Hong Kong engineer, former Hong Kong government official, father of singer Eason Chan",
+            "descZh": "香港工程師，前香港高級公務員，香港男歌手陳奕迅之父親",
+            "modified": "2025-10-17T05:04:25.779Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677474064_1931.jpg",
+            "nativeName": "Jason[8]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈奕迅的哥哥",
+            "gender": "male",
+            "nameZhhans": "陈泽迅",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E6%B3%BD%E8%BF%85/10148042",
+            "nameEn": "Chen Zexun",
+            "protectedLevel": 99,
+            "uid": "9deb4d82aa4b45e3924bd6aad49e9bd9",
+            "descEn": "Eason Chan's older brother.",
+            "createDateUTC": "2025-10-17T05:04:34.906Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:59.354Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "620ae83ee04d4a48aaceb79b89f6ed67",
+            "target": "98d0cacf343f462d9546099ed8027f67",
+            "relation": "CHILD"
+        },
+        {
+            "source": "393534b46599443e9f600d1099bbc1e1",
+            "target": "98d0cacf343f462d9546099ed8027f67",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d93ae241f60a4102ab4b87e0d4abc764",
+            "target": "393534b46599443e9f600d1099bbc1e1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "364136b62299439f917c42106f014f7e",
+            "target": "393534b46599443e9f600d1099bbc1e1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "393534b46599443e9f600d1099bbc1e1",
+            "target": "620ae83ee04d4a48aaceb79b89f6ed67",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "364136b62299439f917c42106f014f7e",
+            "target": "9deb4d82aa4b45e3924bd6aad49e9bd9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "620ae83ee04d4a48aaceb79b89f6ed67",
+            "target": "393534b46599443e9f600d1099bbc1e1",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

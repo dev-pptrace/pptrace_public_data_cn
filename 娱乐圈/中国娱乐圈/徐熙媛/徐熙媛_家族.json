@@ -1,0 +1,499 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1981-06-27T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/汪小菲_2527452.jpg",
+            "nativeName": "汪小菲",
+            "descZhhans": "中国商人",
+            "gender": "male",
+            "nameZh": "汪小菲",
+            "nameZhhans": "汪小菲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Xiaofei",
+            "oid": "Q9185572",
+            "descAr": "رائد أعمال صيني",
+            "source": "https://www.wikidata.org/wiki/Q9185572",
+            "protectedLevel": "99",
+            "uid": "f59dc9b08f914113bb13482581e541df",
+            "descEn": "Chinese businessman",
+            "nationality": "People's Republic of China",
+            "descZh": "中国商人",
+            "modified": "2025-02-03T10:05:58.979Z",
+            "relationCount": 6,
+            "nameJa": "汪小菲"
+        },
+        {
+            "birthday": "",
+            "nativeName": "汪则翰",
+            "image": "https://blog.pptrace.com/blogs/images/汪则翰_7526101.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "豆制品厂供销科原科长",
+            "gender": "male",
+            "nameZhhans": "汪则翰",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Zehan",
+            "source": "https://baike.baidu.com/item/汪则翰/7526101",
+            "protectedLevel": "99",
+            "uid": "3d390b8c7bc74ee190d7a257da9a9a16",
+            "descEn": "Former Head of the Supply and Marketing Department at the Soy Product Factory",
+            "nationality": "",
+            "createDateUTC": "2025-02-03T10:05:52.497Z",
+            "modified": "2025-07-11T09:13:41.229Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2014-4-24",
+            "image": "https://blog.pptrace.com/blogs/images/汪希玥_13853751.jpg",
+            "nativeName": "汪希玥",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "徐熙媛（大S）的大女儿",
+            "gender": "",
+            "nameZhhans": "汪希玥",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Xiyue",
+            "source": "https://baike.baidu.com/item/汪希玥/13853751",
+            "protectedLevel": "99",
+            "uid": "e79870e3816643ab957c5b8af86aed63",
+            "descEn": "Xu Xiyuan (Big S)'s eldest daughter",
+            "createDateUTC": "2025-02-03T10:05:51.586Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:42.055Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2016-5-14",
+            "image": "https://blog.pptrace.com/blogs/images/汪希箖_19696574.jpg",
+            "nativeName": "汪希箖",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "徐熙媛儿子",
+            "gender": "",
+            "nameZhhans": "汪希箖",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Xilin",
+            "source": "https://baike.baidu.com/item/汪希箖/19696574",
+            "protectedLevel": "99",
+            "uid": "26bf9f3b0f0b4215a29998594912e5b4",
+            "descEn": "Joey Xu's son",
+            "createDateUTC": "2025-02-03T10:05:50.694Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:42.865Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/马筱梅_64225959.jpg",
+            "nativeName": "马筱梅",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "汪小菲妻子",
+            "gender": "female",
+            "nameZhhans": "马筱梅",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Mandy",
+            "source": "https://baike.baidu.com/item/马筱梅/64225959",
+            "protectedLevel": "99",
+            "uid": "dd74329ead0c415dbb70c010a4db77ba",
+            "descEn": "Wang Xiaofei's wife",
+            "nationality": "",
+            "createDateUTC": "2025-02-03T10:05:49.625Z",
+            "modified": "2025-07-11T09:18:53.891Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1958-04-07T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/张兰_2367583.jpg",
+            "nativeName": "张兰",
+            "descZhhans": "中国企业家",
+            "gender": "female",
+            "nameZh": "张兰",
+            "nameZhhans": "张兰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Lan",
+            "oid": "Q9090427",
+            "source": "https://www.wikidata.org/wiki/Q9090427",
+            "protectedLevel": "99",
+            "uid": "7c66a0d9a47f4a46bb08946748ae962a",
+            "descEn": "Chinese businesswoman",
+            "nationality": "People's Republic of China",
+            "descZh": "中国企业家（女）",
+            "modified": "2025-02-03T10:05:56.381Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1976-10-06T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a1aa9f71f9d843a78233f65140836754.webp",
+            "nativeName": "徐熙媛",
+            "descJa": "台湾の女優、歌手、TV司会者 (1976-)",
+            "nameAr": "باربي هسو",
+            "descZhhans": "台湾演员",
+            "gender": "female",
+            "nameZh": "徐熙媛",
+            "nameZhhans": "徐熙媛",
+            "nameFr": "Barbie Hsu",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Barbie Hsu",
+            "oid": "Q465248",
+            "source": "https://www.wikidata.org/wiki/Q465248",
+            "protectedLevel": 99,
+            "uid": "a1aa9f71f9d843a78233f65140836754",
+            "nameRu": "Барби Сюй",
+            "descEn": "Taiwanese actress, singer and television host",
+            "nationality": "Taiwan",
+            "descZh": "台灣女演員、歌手及主持人",
+            "modified": "2025-11-27T10:43:40.678Z",
+            "relationCount": 6,
+            "nameJa": "徐熙媛"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/黄春梅_63572922.jpg",
+            "nativeName": "黄春梅",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "大S、小S妈妈",
+            "gender": "female",
+            "nameZhhans": "黄春梅",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "May",
+            "source": "https://baike.baidu.com/item/黄春梅/63572922",
+            "protectedLevel": "99",
+            "uid": "ebd5bff22d8c4c3ea0385edba7d1d821",
+            "descEn": "Mother of Big S and Little S",
+            "nationality": "",
+            "createDateUTC": "2025-02-03T10:06:01.977Z",
+            "modified": "2025-07-11T09:18:54.771Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1953",
+            "image": "https://blog.pptrace.com/blogs/images/徐坚_5659720.jpg",
+            "nativeName": "徐坚",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "徐熙媛、徐熙娣的爸爸",
+            "gender": "male",
+            "nameZhhans": "徐坚",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/徐坚/5659720",
+            "nameEn": "Xu Jian",
+            "protectedLevel": "99",
+            "uid": "643dd958401f4fd0bcbe3640c8630703",
+            "descEn": "Xu Xiyuan and Xu Xidi's father",
+            "nationality": "",
+            "createDateUTC": "2025-02-03T10:06:00.983Z",
+            "modified": "2025-07-11T09:13:43.707Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1969-09-11",
+            "nativeName": "具俊晔",
+            "image": "https://blog.pptrace.com/blogs/images/具俊晔_1416183.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "韩国男歌手",
+            "gender": "",
+            "nameZhhans": "具俊晔",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "구준엽Koo Jun Yeop",
+            "source": "https://baike.baidu.com/item/具俊晔/1416183",
+            "protectedLevel": "99",
+            "uid": "f2b5439dd7d3494194d38523a6483ede",
+            "descEn": "Korean male singer",
+            "nationality": "",
+            "createDateUTC": "2025-02-03T10:05:59.943Z",
+            "modified": "2025-07-11T09:13:44.659Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1978-06-14T00:00:00Z",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "徐熙娣",
+            "descJa": "台湾の女優、歌手、TV司会者 (1978-)",
+            "nameAr": "دي هسو",
+            "descZhhans": "台湾知名艺人",
+            "gender": "female",
+            "nameZh": "徐熙娣",
+            "nameZhhans": "徐熙娣",
+            "nameFr": "Dee Hsu",
+            "nameEn": "Dee Hsu",
+            "oid": "Q717603",
+            "source": "https://www.wikidata.org/wiki/Q717603",
+            "protectedLevel": "9",
+            "uid": "e9fb1241234d4b89b486409f4bbcea96",
+            "descEn": "Taiwanese host, actress, and singer",
+            "nationality": "Taiwan",
+            "descZh": "台灣知名女藝人、主持人、歌手、演員",
+            "modified": "2024-06-29T14:54:40Z",
+            "relationCount": 6,
+            "nameJa": "徐熙娣"
+        },
+        {
+            "birthday": "",
+            "nativeName": "徐熙娴",
+            "image": "https://blog.pptrace.com/blogs/images/徐熙娴_7407054.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "大S、小S的姐姐",
+            "gender": "",
+            "nameZhhans": "徐熙娴",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xu Xixian",
+            "source": "https://baike.baidu.com/item/徐熙娴/7407054",
+            "protectedLevel": "99",
+            "uid": "807e88cf41c24c95adf5e306e19c9b5f",
+            "descEn": "Big S and Little S's older sister",
+            "createDateUTC": "2025-02-03T10:06:03.615Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:45.534Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2006-1-16",
+            "image": "https://blog.pptrace.com/blogs/images/许曦文_3564633.jpg",
+            "nativeName": "许曦文",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "徐熙娣（小S）的大女儿",
+            "gender": "female",
+            "nameZhhans": "许曦文",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Elly[3]",
+            "source": "https://baike.baidu.com/item/许曦文/3564633",
+            "protectedLevel": "99",
+            "uid": "d6deaaaa65b24a62ba6db93b69757049",
+            "descEn": "Xu Xidi (Little S)'s eldest daughter",
+            "nationality": "",
+            "createDateUTC": "2025-02-03T10:06:04.489Z",
+            "modified": "2025-07-11T09:13:46.394Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2007-11-24",
+            "image": "https://blog.pptrace.com/blogs/images/许韶恩_10357354.jpg",
+            "nativeName": "许韶恩",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国台湾女演员、模特，多栖艺人徐熙娣之女",
+            "gender": "female",
+            "nameZhhans": "许韶恩",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Lily Hsu",
+            "source": "https://baike.baidu.com/item/许韶恩/10357354",
+            "protectedLevel": "99",
+            "uid": "a01777298d8643dfb8847ea0406206d9",
+            "descEn": "Daughter of Chinese Taiwanese actress, model, and versatile artist Hsieh Yi-ting.",
+            "nationality": "",
+            "createDateUTC": "2025-02-03T10:06:05.387Z",
+            "modified": "2025-07-11T09:13:47.174Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2012-4-5",
+            "image": "https://blog.pptrace.com/blogs/images/许曦恩_60698140.jpg",
+            "nativeName": "许曦恩",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "徐熙娣 （小S） 的三女儿",
+            "gender": "",
+            "nameZhhans": "许曦恩",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xu Xien",
+            "source": "https://baike.baidu.com/item/许曦恩/60698140",
+            "protectedLevel": "99",
+            "uid": "6b12f31179be4fae84b64add28ea5dee",
+            "descEn": "Xuxi Di (Little S)'s third daughter",
+            "createDateUTC": "2025-02-03T10:06:06.302Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:47.954Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1970",
+            "image": "https://blog.pptrace.com/blogs/images/许雅钧_6074348.jpg",
+            "nativeName": "许雅钧",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国金融股票操作手",
+            "gender": "male",
+            "nameZhhans": "许雅钧",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Mike",
+            "source": "https://baike.baidu.com/item/许雅钧/6074348",
+            "protectedLevel": "99",
+            "uid": "aa69506967504745b35ccb63da497b4b",
+            "descEn": "Chinese financial stock trader",
+            "nationality": "",
+            "createDateUTC": "2025-02-03T10:06:07.121Z",
+            "modified": "2025-07-11T09:13:48.833Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "nativeName": "许庆祥",
+            "image": "https://blog.pptrace.com/blogs/images/许庆祥_64113440.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "徐熙娣的公公",
+            "gender": "male",
+            "nameZhhans": "许庆祥",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xu Qingxiang",
+            "source": "https://baike.baidu.com/item/许庆祥/64113440",
+            "protectedLevel": "99",
+            "uid": "c08a939583574bc79ed2b54d89984a34",
+            "descEn": "Xu Xidi's father-in-law",
+            "createDateUTC": "2025-02-03T10:06:07.983Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:49.628Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "3d390b8c7bc74ee190d7a257da9a9a16",
+            "target": "f59dc9b08f914113bb13482581e541df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f59dc9b08f914113bb13482581e541df",
+            "target": "e79870e3816643ab957c5b8af86aed63",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f59dc9b08f914113bb13482581e541df",
+            "target": "26bf9f3b0f0b4215a29998594912e5b4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f59dc9b08f914113bb13482581e541df",
+            "target": "dd74329ead0c415dbb70c010a4db77ba",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7c66a0d9a47f4a46bb08946748ae962a",
+            "target": "f59dc9b08f914113bb13482581e541df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f59dc9b08f914113bb13482581e541df",
+            "target": "a1aa9f71f9d843a78233f65140836754",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3d390b8c7bc74ee190d7a257da9a9a16",
+            "target": "7c66a0d9a47f4a46bb08946748ae962a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a1aa9f71f9d843a78233f65140836754",
+            "target": "e79870e3816643ab957c5b8af86aed63",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a1aa9f71f9d843a78233f65140836754",
+            "target": "26bf9f3b0f0b4215a29998594912e5b4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "dd74329ead0c415dbb70c010a4db77ba",
+            "target": "f59dc9b08f914113bb13482581e541df",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7c66a0d9a47f4a46bb08946748ae962a",
+            "target": "3d390b8c7bc74ee190d7a257da9a9a16",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ebd5bff22d8c4c3ea0385edba7d1d821",
+            "target": "a1aa9f71f9d843a78233f65140836754",
+            "relation": "CHILD"
+        },
+        {
+            "source": "643dd958401f4fd0bcbe3640c8630703",
+            "target": "a1aa9f71f9d843a78233f65140836754",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a1aa9f71f9d843a78233f65140836754",
+            "target": "f2b5439dd7d3494194d38523a6483ede",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a1aa9f71f9d843a78233f65140836754",
+            "target": "f59dc9b08f914113bb13482581e541df",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ebd5bff22d8c4c3ea0385edba7d1d821",
+            "target": "e9fb1241234d4b89b486409f4bbcea96",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ebd5bff22d8c4c3ea0385edba7d1d821",
+            "target": "807e88cf41c24c95adf5e306e19c9b5f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ebd5bff22d8c4c3ea0385edba7d1d821",
+            "target": "643dd958401f4fd0bcbe3640c8630703",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "643dd958401f4fd0bcbe3640c8630703",
+            "target": "ebd5bff22d8c4c3ea0385edba7d1d821",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "643dd958401f4fd0bcbe3640c8630703",
+            "target": "e9fb1241234d4b89b486409f4bbcea96",
+            "relation": "CHILD"
+        },
+        {
+            "source": "643dd958401f4fd0bcbe3640c8630703",
+            "target": "807e88cf41c24c95adf5e306e19c9b5f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f2b5439dd7d3494194d38523a6483ede",
+            "target": "a1aa9f71f9d843a78233f65140836754",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e9fb1241234d4b89b486409f4bbcea96",
+            "target": "d6deaaaa65b24a62ba6db93b69757049",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e9fb1241234d4b89b486409f4bbcea96",
+            "target": "a01777298d8643dfb8847ea0406206d9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e9fb1241234d4b89b486409f4bbcea96",
+            "target": "6b12f31179be4fae84b64add28ea5dee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e9fb1241234d4b89b486409f4bbcea96",
+            "target": "aa69506967504745b35ccb63da497b4b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "aa69506967504745b35ccb63da497b4b",
+            "target": "d6deaaaa65b24a62ba6db93b69757049",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa69506967504745b35ccb63da497b4b",
+            "target": "a01777298d8643dfb8847ea0406206d9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa69506967504745b35ccb63da497b4b",
+            "target": "6b12f31179be4fae84b64add28ea5dee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c08a939583574bc79ed2b54d89984a34",
+            "target": "aa69506967504745b35ccb63da497b4b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa69506967504745b35ccb63da497b4b",
+            "target": "e9fb1241234d4b89b486409f4bbcea96",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

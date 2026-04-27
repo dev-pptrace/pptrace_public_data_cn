@@ -1,0 +1,175 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669863281_8465.jpg",
+            "nativeName": "姜坤",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "原中国香港亚视艺人，汤镇业前妻",
+            "gender": "female",
+            "nameZhhans": "姜坤",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%A7%9C%E5%9D%A4/10639342",
+            "nameEn": "Jiang Kun",
+            "protectedLevel": 99,
+            "uid": "6b7a2c97b8c64a8cb49164bb0568b96e",
+            "descEn": "Tang Zhenye's ex-wife, a former ATV artist from Hong Kong, China.",
+            "createDateUTC": "2025-10-17T02:57:44.242Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:30.434Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1958-09-29",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669821471_7403.jpg",
+            "nativeName": "湯鎮業",
+            "descZhhans": "中国香港男演员、制片人、监制",
+            "nameAr": "كينت تونغ",
+            "gender": "male",
+            "nameZh": "湯鎮業",
+            "nameZhhans": "汤镇业",
+            "nameFr": "Kent Tong",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Kent Tong",
+            "oid": "Q1041593",
+            "source": "https://www.wikidata.org/wiki/Q1041593",
+            "protectedLevel": 99,
+            "nameKo": "탕진업",
+            "uid": "1e642658884b4b8ca94a4c24bd14b014",
+            "nameRu": "Кен Тон",
+            "descEn": "Hong Kong actor",
+            "nationality": "People's Republic of China",
+            "descZh": "香港演員",
+            "modified": "2025-10-17T02:57:02.436Z",
+            "relationCount": 5,
+            "nameJa": "湯鎮業"
+        },
+        {
+            "birthday": "1993",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "汤爱嘉",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国香港女模特、汤镇业的大女儿",
+            "gender": "female",
+            "nameZhhans": "汤爱嘉",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%B1%A4%E7%88%B1%E5%98%89/3041625",
+            "nameEn": "Ai Jia Tang",
+            "protectedLevel": 99,
+            "uid": "acdb0455de834955b881942d2b3cb8a7",
+            "descEn": "Tang Zhenye's eldest daughter, a model from Hong Kong, China.",
+            "createDateUTC": "2025-10-17T02:57:45.682Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:31.343Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1995-01-01",
+            "nativeName": "湯君耀",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669838116_4906.jpg",
+            "descZhhans": "中国香港男演员，汤镇业的二儿子",
+            "gender": "male",
+            "nameZh": "湯君耀",
+            "nameZhhans": "汤君耀",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Junyao Tang",
+            "oid": "Q56259879",
+            "source": "https://www.wikidata.org/wiki/Q56259879",
+            "protectedLevel": 99,
+            "uid": "5d80881b4266458cad561faf0733d32d",
+            "descEn": "Tang Zhenye's second son, a Hong Kong actor.",
+            "modified": "2025-10-18T22:31:32.194Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1995-01-01",
+            "nativeName": "湯君慈",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669861184_4471.jpg",
+            "descZhhans": "中国香港男演员、汤镇业的大儿子",
+            "gender": "male",
+            "nameZh": "湯君慈",
+            "nameZhhans": "汤君慈",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Bruce Tong Kwan-Chi",
+            "oid": "Q56259883",
+            "source": "https://www.wikidata.org/wiki/Q56259883",
+            "protectedLevel": 99,
+            "uid": "2b3e1169554e49048e2ae961f4a87f10",
+            "descEn": "The eldest son of Hong Kong actor Tang Zhenye.",
+            "modified": "2025-10-18T22:31:32.954Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760669868042_4187.jpg",
+            "nativeName": "文静",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国女主持人，汤镇业妻子",
+            "gender": "female",
+            "nameZhhans": "文静",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%96%87%E9%9D%99/17746248",
+            "nameEn": "Wenjing",
+            "protectedLevel": 99,
+            "uid": "2aa180c4139a4d3da722ed356a7f6198",
+            "descEn": "A Chinese female host, Tang Zhenye's wife.",
+            "createDateUTC": "2025-10-17T02:57:48.835Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:33.725Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "6b7a2c97b8c64a8cb49164bb0568b96e",
+            "target": "1e642658884b4b8ca94a4c24bd14b014",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6b7a2c97b8c64a8cb49164bb0568b96e",
+            "target": "acdb0455de834955b881942d2b3cb8a7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6b7a2c97b8c64a8cb49164bb0568b96e",
+            "target": "5d80881b4266458cad561faf0733d32d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6b7a2c97b8c64a8cb49164bb0568b96e",
+            "target": "2b3e1169554e49048e2ae961f4a87f10",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1e642658884b4b8ca94a4c24bd14b014",
+            "target": "2b3e1169554e49048e2ae961f4a87f10",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1e642658884b4b8ca94a4c24bd14b014",
+            "target": "5d80881b4266458cad561faf0733d32d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1e642658884b4b8ca94a4c24bd14b014",
+            "target": "acdb0455de834955b881942d2b3cb8a7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1e642658884b4b8ca94a4c24bd14b014",
+            "target": "2aa180c4139a4d3da722ed356a7f6198",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1e642658884b4b8ca94a4c24bd14b014",
+            "target": "6b7a2c97b8c64a8cb49164bb0568b96e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2aa180c4139a4d3da722ed356a7f6198",
+            "target": "1e642658884b4b8ca94a4c24bd14b014",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

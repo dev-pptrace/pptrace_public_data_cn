@@ -1,0 +1,146 @@
+{
+    "nodes": [
+        {
+            "birthday": "1978-11-13",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760423954235_7050.jpg",
+            "nativeName": "胡静",
+            "descZhhans": "中国内地女演员",
+            "nameAr": "صوفيا هو",
+            "gender": "female",
+            "nameZh": "胡静",
+            "nameZhhans": "胡静",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Sophia Hu",
+            "descAr": "ممثلة صينية",
+            "source": "https://www.wikidata.org/wiki/Q8970961",
+            "oid": "Q8970961",
+            "protectedLevel": 99,
+            "uid": "e9a33e6a073d4c048854df3f931eac91",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice",
+            "descZh": "中国女演员",
+            "modified": "2025-10-14T06:39:17.853Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1966",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760424080836_5666.jpg",
+            "nativeName": "朱兆祥",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "马来西亚孝恩集团董事经理",
+            "gender": "male",
+            "nameZhhans": "朱兆祥",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9C%B1%E5%85%86%E7%A5%A5/3687976",
+            "nameEn": "Zhu Zhaoxiang",
+            "protectedLevel": 99,
+            "uid": "a9a00f642db64577a2153389ed1c5730",
+            "descEn": "Managing Director of Xiao'en Group (Malaysia)",
+            "createDateUTC": "2025-10-14T06:41:21.758Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:02.945Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2009-11-25",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760424074615_6781.jpg",
+            "nativeName": "朱晓阳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "胡静与朱兆祥之子",
+            "gender": "male",
+            "nameZhhans": "朱晓阳",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9C%B1%E6%99%93%E9%98%B3/12812107",
+            "nameEn": "Zhu Xiaoyang",
+            "protectedLevel": 99,
+            "uid": "0090b72bf49147f58d7965bd27af9e34",
+            "descEn": "the son of Hu Jing and Zhu Zhaoxiang",
+            "createDateUTC": "2025-10-14T06:41:17.716Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:03.725Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "朱正华",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "孝恩集团创办人",
+            "gender": "male",
+            "nameZhhans": "朱正华",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9C%B1%E6%AD%A3%E5%8D%8E/65509422",
+            "nameEn": "Zhu Zhenghua",
+            "protectedLevel": 99,
+            "uid": "3634874e2a9f4c9abbe6c53115e61231",
+            "descEn": "Founder of Xiao'en Group",
+            "createDateUTC": "2025-10-14T06:41:24.001Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:04.505Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "朱林秀琴",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "马来西亚孝恩集团主席",
+            "gender": "female",
+            "nameZhhans": "朱林秀琴",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9C%B1%E6%9E%97%E7%A7%80%E7%90%B4/12725291",
+            "nameEn": "Zhu Linxiuqin",
+            "protectedLevel": 99,
+            "uid": "cd5ee4d7af884566be6dab2dc1fadd9f",
+            "descEn": "Chairman of Xiao'en Group (Malaysia)",
+            "createDateUTC": "2025-10-14T06:41:22.826Z",
+            "nationality": "",
+            "modified": "2025-10-16T06:08:50.301Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "e9a33e6a073d4c048854df3f931eac91",
+            "target": "a9a00f642db64577a2153389ed1c5730",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e9a33e6a073d4c048854df3f931eac91",
+            "target": "0090b72bf49147f58d7965bd27af9e34",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a9a00f642db64577a2153389ed1c5730",
+            "target": "0090b72bf49147f58d7965bd27af9e34",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3634874e2a9f4c9abbe6c53115e61231",
+            "target": "a9a00f642db64577a2153389ed1c5730",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd5ee4d7af884566be6dab2dc1fadd9f",
+            "target": "a9a00f642db64577a2153389ed1c5730",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a9a00f642db64577a2153389ed1c5730",
+            "target": "e9a33e6a073d4c048854df3f931eac91",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cd5ee4d7af884566be6dab2dc1fadd9f",
+            "target": "3634874e2a9f4c9abbe6c53115e61231",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3634874e2a9f4c9abbe6c53115e61231",
+            "target": "cd5ee4d7af884566be6dab2dc1fadd9f",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

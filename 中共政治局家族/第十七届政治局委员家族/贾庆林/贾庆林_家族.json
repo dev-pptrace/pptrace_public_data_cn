@@ -1,0 +1,227 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1940-03-01T00:00:00Z",
+            "nativeName": "贾庆林",
+            "descZhhans": "前中共中央政治局常委 原全国政协主席",
+            "gender": "male",
+            "nameFr": "Jia Qinglin",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q380590",
+            "source": "https://www.wikidata.org/wiki/Q380590",
+            "uid": "38d993792bea446a93c55a1ad6bafb97",
+            "nameRu": "Цзя Цинлинь",
+            "descFr": "personnalité politique chinoise",
+            "modified": "2025-11-19T07:08:11.087Z",
+            "nameJa": "賈慶林",
+            "image": "https://blog.pptrace.com/blogs/images/20251119/1763536090266_1236.jpg",
+            "nameAr": "جيا تشينغ لين",
+            "nameZh": "贾庆林",
+            "nameZhhans": "贾庆林",
+            "nameEn": "Jia Qinglin",
+            "protectedLevel": 99,
+            "nameKo": "자칭린",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descZh": "前中共中央政治局常委 原全国政协主席",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "nativeName": "贾庆林父亲",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "贾庆林父亲",
+            "gender": "male",
+            "nameZhhans": "贾庆林父亲",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Jia Qinglinfuqin",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E5%BA%86%E6%9E%97#%E5%AE%B6%E5%BA%AD%E6%88%90%E5%91%98",
+            "protectedLevel": 1,
+            "uid": "8c9a23bb38cb4da5b081245f437db41b",
+            "descEn": "Jia Qinglin's father",
+            "createDateUTC": "2025-06-13T09:38:28.319Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:10:57.135Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "贾建国",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "贾庆林的儿子",
+            "gender": "male",
+            "nameZhhans": "贾建国",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Jia Jianguo",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E5%BA%86%E6%9E%97#%E5%AE%B6%E5%BA%AD%E6%88%90%E5%91%98",
+            "protectedLevel": 1,
+            "uid": "1d2409d937524f37966318211a1cea76",
+            "descEn": "Jia Qinglin's son",
+            "createDateUTC": "2025-06-13T09:36:08.881Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:10:58.048Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "林幼芳",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "全国政协主席贾庆林夫人",
+            "gender": "female",
+            "nameZhhans": "林幼芳",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Lin Youfang",
+            "source": "https://baike.baidu.com/item/%E6%9E%97%E5%B9%BC%E8%8A%B3/9926696",
+            "protectedLevel": 1,
+            "uid": "064f4b7e9e204cc0825eb78677e74222",
+            "descEn": "Mrs. Jia Qinglin, wife of the Chairman of the Chinese People's Political Consultative Conference",
+            "createDateUTC": "2025-06-13T09:14:11.407Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:10:58.854Z",
+            "relationCount": 3
+        },
+        {
+            "nativeName": "贾蔷",
+            "descZhhans": "贾庆林之女",
+            "gender": "female",
+            "nameZh": "贾蔷",
+            "nameZhhans": "贾蔷",
+            "nameEn": "Jia Qiang",
+            "oid": "Q117865998",
+            "source": "https://www.wikidata.org/wiki/Q117865998",
+            "protectedLevel": "1",
+            "uid": "41c4dc93a20e42cc975a9b618945a334",
+            "descEn": "daughter of Jia Qinglin",
+            "nationality": "People's Republic of China",
+            "descZh": "贾庆林之女",
+            "modified": "2023-04-27T09:15:41Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1992-00-00T00:00:00Z",
+            "nativeName": "李紫丹",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749807272536_1530.jpg",
+            "descZhhans": "贾庆林的孙女",
+            "gender": "female",
+            "nameZh": "李紫丹",
+            "nameZhhans": "李紫丹",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Jasmine Li",
+            "source": "https://www.wikidata.org/wiki/Q24831272",
+            "oid": "Q24831272",
+            "protectedLevel": "1",
+            "uid": "90dd85590bce46ec8d512dcab8e0e636",
+            "descEn": "Jia Qinglin's granddaughter",
+            "nationality": "People's Republic of China",
+            "modified": "2025-07-11T09:10:59.793Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1963-12",
+            "nativeName": "李伯潭",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749806169852_2024.jpg",
+            "descZhhans": "北京昭德置业董事长",
+            "gender": "male",
+            "nameZh": "李伯潭",
+            "nameZhhans": "李伯潭",
+            "nameFr": "Li Pak-tam",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Pak-tam",
+            "oid": "Q78116529",
+            "source": "https://www.wikidata.org/wiki/Q78116529",
+            "protectedLevel": "1",
+            "uid": "2cbb13021c9b449e8f62d17edce8820a",
+            "descEn": "Chinese businessman and socialite",
+            "nationality": "People's Republic of China",
+            "modified": "2025-06-13T09:16:11.065Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1963",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749807426775_7243.jpg",
+            "nativeName": "贾发林",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "河北省沧州原市委常委、宣传部部长",
+            "gender": "male",
+            "nameZhhans": "贾发林",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Jia Falin",
+            "source": "https://baike.baidu.com/item/%E8%B4%BE%E5%8F%91%E6%9E%97/5904239",
+            "protectedLevel": 1,
+            "uid": "10e7e0e9ea0b4d7e88d9126331a88f13",
+            "descEn": "Former Member of the Standing Committee of the Cangzhou Municipal Party Committee and Minister of Propaganda in Hebei Province",
+            "createDateUTC": "2025-06-13T09:37:07.560Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:00.674Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "8c9a23bb38cb4da5b081245f437db41b",
+            "target": "38d993792bea446a93c55a1ad6bafb97",
+            "relation": "CHILD"
+        },
+        {
+            "source": "38d993792bea446a93c55a1ad6bafb97",
+            "target": "1d2409d937524f37966318211a1cea76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "38d993792bea446a93c55a1ad6bafb97",
+            "target": "064f4b7e9e204cc0825eb78677e74222",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "38d993792bea446a93c55a1ad6bafb97",
+            "target": "41c4dc93a20e42cc975a9b618945a334",
+            "relation": "CHILD"
+        },
+        {
+            "source": "064f4b7e9e204cc0825eb78677e74222",
+            "target": "41c4dc93a20e42cc975a9b618945a334",
+            "relation": "CHILD"
+        },
+        {
+            "source": "41c4dc93a20e42cc975a9b618945a334",
+            "target": "90dd85590bce46ec8d512dcab8e0e636",
+            "relation": "CHILD"
+        },
+        {
+            "source": "41c4dc93a20e42cc975a9b618945a334",
+            "target": "2cbb13021c9b449e8f62d17edce8820a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "064f4b7e9e204cc0825eb78677e74222",
+            "target": "1d2409d937524f37966318211a1cea76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "064f4b7e9e204cc0825eb78677e74222",
+            "target": "38d993792bea446a93c55a1ad6bafb97",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2cbb13021c9b449e8f62d17edce8820a",
+            "target": "90dd85590bce46ec8d512dcab8e0e636",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2cbb13021c9b449e8f62d17edce8820a",
+            "target": "41c4dc93a20e42cc975a9b618945a334",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8c9a23bb38cb4da5b081245f437db41b",
+            "target": "10e7e0e9ea0b4d7e88d9126331a88f13",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

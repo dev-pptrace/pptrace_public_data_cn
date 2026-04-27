@@ -1,0 +1,269 @@
+{
+    "nodes": [
+        {
+            "birthday": "1942-00-00",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435273696_1860.jpg",
+            "nativeName": "麥寶嬋",
+            "descZhhans": "中国武术家、甄子丹的母亲",
+            "gender": "female",
+            "nameZh": "麥寶嬋",
+            "nameZhhans": "麦宝婵",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Bow-sim Mark",
+            "source": "https://www.wikidata.org/wiki/Q1180710",
+            "oid": "Q1180710",
+            "protectedLevel": 99,
+            "uid": "30a4592924da4b8e92b5cc444aa1b5e9",
+            "descEn": "Chinese martial artist",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-14T09:47:54.600Z",
+            "relationCount": 3,
+            "nameJa": "麦宝嬋"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435338478_3783.jpg",
+            "nativeName": "甄云龙",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "甄子丹父亲",
+            "gender": "male",
+            "nameZhhans": "甄云龙",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%94%84%E4%BA%91%E9%BE%99/5070364",
+            "nameEn": "Zhen Yunlong",
+            "protectedLevel": 99,
+            "uid": "1509e69aec4d4b80ab4daef80cbf69cd",
+            "descEn": "Donnie Yen's father.",
+            "createDateUTC": "2025-10-14T09:48:59.395Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:42.465Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1974-08-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435342110_2282.jpg",
+            "nativeName": "Chris Yen Chi Ching",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "美国籍女演员、功夫女星、甄子丹的妹妹",
+            "gender": "female",
+            "nameZhhans": "甄子菁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhen Ziting",
+            "source": "https://baike.baidu.com/item/%E7%94%84%E5%AD%90%E8%8F%81/7685829",
+            "protectedLevel": 99,
+            "uid": "3b7f5b630fc648278a6000df43d125f6",
+            "descEn": "An American actress and martial-arts (kung fu) star — Donnie Yen's younger sister.",
+            "createDateUTC": "2025-10-14T09:49:02.921Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:43.248Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1963-07-27",
+            "nativeName": "甄子丹",
+            "descJa": "香港の俳優、映画監督",
+            "descZhhans": "香港电影演员、武术家、动作导演和武术指导",
+            "gender": "male",
+            "nameFr": "Donnie Yen",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q311723",
+            "source": "https://www.wikidata.org/wiki/Q311723",
+            "uid": "bf66096523754f3d9635dc16a42e7186",
+            "nameRu": "Донни Йен",
+            "descFr": "acteur et chorégraphe d'action chinois",
+            "modified": "2025-10-14T09:47:36.329Z",
+            "nameJa": "ドニー・イェン",
+            "descRu": "китайский актёр, режиссёр, продюсер, постановщик трюков и боевых сцен",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435255278_8138.jpg",
+            "nameAr": "دوني ين",
+            "nameZh": "甄子丹",
+            "nameZhhans": "甄子丹",
+            "nameEn": "Donnie Yen",
+            "protectedLevel": 99,
+            "nameKo": "견자단",
+            "descEn": "Hong Kong actor, film director and martial artist",
+            "nationality": "People's Republic of China",
+            "descZh": "香港電影演員、武術家、動作導演和武術指導",
+            "relationCount": 7,
+            "descKo": "중화인민공화국 홍콩 특별행정구의 배우"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435345793_4617.jpg",
+            "nativeName": "梁静慈",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国香港男演员甄子丹的前妻",
+            "gender": "female",
+            "nameZhhans": "梁静慈",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%A2%81%E9%9D%99%E6%85%88/1468605",
+            "nameEn": "Liang Jingci",
+            "protectedLevel": 99,
+            "uid": "cee348cbfada443eb334bfffc9c014e0",
+            "descEn": "The ex-wife of Hong Kong actor Donnie Yen.",
+            "createDateUTC": "2025-10-14T09:49:06.591Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:44.051Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435335264_1028.jpg",
+            "nativeName": "甄济嘉",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "甄子丹和汪诗诗的儿子",
+            "gender": "male",
+            "nameZhhans": "甄济嘉",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%94%84%E6%B5%8E%E5%98%89/4193843",
+            "nameEn": "Zhen Jijia",
+            "protectedLevel": 99,
+            "uid": "1cc53930018945eb846f9ae1dd6e5087",
+            "descEn": "Donnie Yen and Cissy Wang's son.",
+            "createDateUTC": "2025-10-14T09:48:56.059Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:44.822Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "James",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "甄子丹与汪诗诗的小儿子",
+            "gender": "male",
+            "nameZhhans": "James",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/James/16864606",
+            "nameEn": "James",
+            "protectedLevel": 99,
+            "uid": "d64d3604b39d4c50ae1e344c116e0b83",
+            "descEn": "Donnie Yen and Cissy Wang's youngest son.",
+            "createDateUTC": "2025-10-14T09:48:52.539Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:45.565Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2004-01-19",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435330379_4698.jpg",
+            "nativeName": "甄济如",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "甄子丹和汪诗诗的女儿",
+            "gender": "female",
+            "nameZhhans": "甄济如",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%94%84%E6%B5%8E%E5%A6%82/1332123",
+            "nameEn": "Zhen Jiru",
+            "protectedLevel": 99,
+            "uid": "dacc2ac4e2214a3fbc4ceba29af249d9",
+            "descEn": "Donnie Yen and Cissy Wang's daughter.",
+            "createDateUTC": "2025-10-14T09:48:51.371Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:46.330Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1981-04-21",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435297538_6208.jpg",
+            "descJa": "香港のモデル",
+            "nativeName": "汪诗诗",
+            "descZhhans": "甄子丹之妻",
+            "nameAr": "سيسي وانغ",
+            "gender": "female",
+            "nameZh": "汪诗诗",
+            "nameZhhans": "汪诗诗",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Cissy Wang",
+            "oid": "Q8265341",
+            "source": "https://www.wikidata.org/wiki/Q8265341",
+            "protectedLevel": 99,
+            "uid": "6131aa21fc524e8c95f78e0f733beb0d",
+            "descEn": "Hong Kong model",
+            "nationality": "People's Republic of China",
+            "descFr": "mannequin chinoise",
+            "descZh": "甄子丹之妻",
+            "modified": "2025-10-14T09:48:18.488Z",
+            "relationCount": 3,
+            "nameJa": "汪詩詩"
+        }
+    ],
+    "edges": [
+        {
+            "source": "30a4592924da4b8e92b5cc444aa1b5e9",
+            "target": "1509e69aec4d4b80ab4daef80cbf69cd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "30a4592924da4b8e92b5cc444aa1b5e9",
+            "target": "3b7f5b630fc648278a6000df43d125f6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "30a4592924da4b8e92b5cc444aa1b5e9",
+            "target": "bf66096523754f3d9635dc16a42e7186",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bf66096523754f3d9635dc16a42e7186",
+            "target": "cee348cbfada443eb334bfffc9c014e0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1509e69aec4d4b80ab4daef80cbf69cd",
+            "target": "bf66096523754f3d9635dc16a42e7186",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bf66096523754f3d9635dc16a42e7186",
+            "target": "1cc53930018945eb846f9ae1dd6e5087",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bf66096523754f3d9635dc16a42e7186",
+            "target": "d64d3604b39d4c50ae1e344c116e0b83",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bf66096523754f3d9635dc16a42e7186",
+            "target": "dacc2ac4e2214a3fbc4ceba29af249d9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bf66096523754f3d9635dc16a42e7186",
+            "target": "6131aa21fc524e8c95f78e0f733beb0d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6131aa21fc524e8c95f78e0f733beb0d",
+            "target": "dacc2ac4e2214a3fbc4ceba29af249d9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6131aa21fc524e8c95f78e0f733beb0d",
+            "target": "1cc53930018945eb846f9ae1dd6e5087",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1509e69aec4d4b80ab4daef80cbf69cd",
+            "target": "30a4592924da4b8e92b5cc444aa1b5e9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1509e69aec4d4b80ab4daef80cbf69cd",
+            "target": "3b7f5b630fc648278a6000df43d125f6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cee348cbfada443eb334bfffc9c014e0",
+            "target": "bf66096523754f3d9635dc16a42e7186",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6131aa21fc524e8c95f78e0f733beb0d",
+            "target": "bf66096523754f3d9635dc16a42e7186",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

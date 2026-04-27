@@ -1,0 +1,401 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1939-01-01T00:00:00Z",
+            "nativeName": "曾庆红",
+            "descJa": "中華人民共和国の政治家。第8代中華人民共和国副主席",
+            "descZhhans": "第十六届中共中央政治局常委、中央书记处书记",
+            "gender": "male",
+            "nameFr": "Zeng Qinghong",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q189519",
+            "source": "https://www.wikidata.org/wiki/Q189519",
+            "uid": "a67c44e19af4411eb8435dd7c0029f41",
+            "nameRu": "Цзэн Цинхун",
+            "descFr": "homme politique chinois",
+            "modified": "2025-03-16T10:59:59.340Z",
+            "nameJa": "曽慶紅",
+            "image": "https://blog.pptrace.com/blogs/images/20250316/1742122798297_6629.jpg",
+            "nameZh": "曾庆红",
+            "nameZhhans": "曾庆红",
+            "nameEn": "Zeng Qinghong",
+            "protectedLevel": "99",
+            "nameKo": "쩡칭훙",
+            "descEn": "former Politburo Standing Committee member of the Chinese Communist Party",
+            "nationality": "People's Republic of China",
+            "descZh": "第十六屆中共中央政治局常委、中央書記處書記",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1968-09-13T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250316/1742123308042_5227.jpg",
+            "nativeName": "曾伟",
+            "descZhhans": "前中共中央政治局常委、中央书记处书记曾庆红之子",
+            "gender": "male",
+            "nameZh": "曾伟",
+            "nameZhhans": "曾伟",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ceng Wei",
+            "source": "https://www.wikidata.org/wiki/Q16905236",
+            "oid": "Q16905236",
+            "protectedLevel": "99",
+            "uid": "b611fff5f818445796619d0b325767e5",
+            "descEn": "Son of Zeng Qinghong, former member of the Politburo Standing Committee of the Central Committee and Secretary of the Central Secretariat",
+            "nationality": "People's Republic of China",
+            "modified": "2025-07-11T09:12:06.968Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1940-11",
+            "nativeName": "王凤清",
+            "image": "https://blog.pptrace.com/blogs/images/20250316/1742122921218_2935.jpg",
+            "descZhhans": "中国合格评定国家认可委员会全体委员会主任",
+            "gender": "female",
+            "nameZh": "王凤清",
+            "nameZhhans": "王凤清",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Fengqing",
+            "source": "https://www.wikidata.org/wiki/Q105718068",
+            "oid": "Q105718068",
+            "protectedLevel": "99",
+            "uid": "95f3a2a4419f4951a8d60a5412b56d67",
+            "descEn": "Chairman of the All-Committee of the China National Accreditation Service for Conformity Assessment",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:07.768Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1912-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-16/邓六金_5707259.jpg",
+            "nativeName": "邓六金",
+            "descZhhans": "邓六金",
+            "gender": "female",
+            "nameZh": "邓六金",
+            "nameZhhans": "邓六金",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Deng Liujin",
+            "oid": "Q99949223",
+            "source": "https://www.wikidata.org/wiki/Q99949223",
+            "protectedLevel": "99",
+            "uid": "10b7f095b58c4b14baf5cf58307979a3",
+            "descEn": "Chinese political figure, born 1912",
+            "nationality": "People's Republic of China",
+            "modified": "2025-03-16T10:33:07.667Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1899-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-16/曾山_1427226.jpg",
+            "nativeName": "曾山",
+            "descZhhans": "中共中央原委员、曾庆红父亲展开11个同名词条",
+            "gender": "male",
+            "nameZh": "曾山",
+            "nameZhhans": "曾山",
+            "nameFr": "Zeng Shan",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zeng Shan",
+            "oid": "Q3373814",
+            "source": "https://www.wikidata.org/wiki/Q3373814",
+            "protectedLevel": "99",
+            "uid": "0e5ca5f2fec94889bee5ca79ac10ecca",
+            "descEn": "Chinese military commander",
+            "nationality": "People's Republic of China",
+            "modified": "2025-03-16T10:59:03.440Z",
+            "relationCount": 7,
+            "nameJa": "曽山"
+        },
+        {
+            "birthday": "1972-02-17",
+            "image": "https://blog.pptrace.com/blogs/images/20250316/1742122407100_8760.jpg",
+            "nativeName": "蒋梅",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "主持人、演员",
+            "gender": "female",
+            "nameZhhans": "蒋梅",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%92%8B%E6%A2%85/960856",
+            "nameEn": "Jiang Mei",
+            "protectedLevel": "99",
+            "uid": "61ee7ee5c612409aad61f34938697c6f",
+            "descEn": "Host, actor",
+            "createDateUTC": "2025-03-16T10:53:29.699Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:08.628Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1945",
+            "nativeName": "曾庆洋",
+            "image": "https://blog.pptrace.com/blogs/images/20250316/1742124021164_5213.jpg",
+            "descZhhans": "中国人民解放军少将",
+            "gender": "male",
+            "nameZh": "曾庆洋",
+            "nameZhhans": "曾庆洋",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ceng Qingyang",
+            "source": "https://www.wikidata.org/wiki/Q105717834",
+            "oid": "Q105717834",
+            "protectedLevel": "99",
+            "uid": "7b16691266cf4bc3a97e4f553da2cef0",
+            "descEn": "Lieutenant General of the People's Liberation Army of China",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:09.448Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1947-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-16/曾海生_9514197.jpg",
+            "nativeName": "曾海生",
+            "descZhhans": "全国政协十一届委员展开5个同名词条",
+            "gender": "female",
+            "nameZh": "曾海生",
+            "nameZhhans": "曾海生",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ceng Haisheng",
+            "descAr": "سياسية صينية",
+            "oid": "Q11091576",
+            "source": "https://www.wikidata.org/wiki/Q11091576",
+            "protectedLevel": "99",
+            "uid": "327b50fcefbe41ce93ce661aa72b315c",
+            "descEn": "Chinese politician",
+            "descFr": "femme politique chinoise",
+            "nationality": "People's Republic of China",
+            "modified": "2025-07-10T11:47:43.796Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1950",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-16/曾庆源_10027101.jpg",
+            "nativeName": "曾庆源",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "曾山之子、中国人民解放军空军少将",
+            "gender": "",
+            "nameZhhans": "曾庆源",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ceng Qingyuan",
+            "source": "https://baike.baidu.com/item/曾庆源/10027101",
+            "protectedLevel": "99",
+            "uid": "26c5fbd22813468f8bb6c3ad4ed58f93",
+            "descEn": "Zeng Shan's son, Major General of the Chinese People's Liberation Army Air Force",
+            "createDateUTC": "2025-03-16T10:33:10.216Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:10.248Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1941-02-21T00:00:00Z",
+            "nativeName": "曾庆淮",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-16/曾庆淮_676556.jpg",
+            "descZhhans": "中华人民共和国政治人物",
+            "gender": "",
+            "nameZh": "曾庆淮",
+            "nameZhhans": "曾庆淮",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ceng Qinghuai",
+            "oid": "Q16905238",
+            "source": "https://www.wikidata.org/wiki/Q16905238",
+            "protectedLevel": "99",
+            "uid": "aba9bbb7afce4b89851090262d3519dc",
+            "descEn": "Political figures of the People's Republic of China",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:11.068Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "nativeName": "曾彩芹",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "清朝秀才",
+            "gender": "",
+            "nameZhhans": "曾彩芹",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ceng Caiqin",
+            "source": "https://baike.baidu.com/item/曾彩芹/23381282",
+            "protectedLevel": "99",
+            "uid": "09df07372a6841f28a6a8be11fc78f08",
+            "descEn": "Qing Dynasty scholar",
+            "createDateUTC": "2025-03-16T10:33:14.663Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:11.871Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250316/1742123111581_9004.jpg",
+            "nativeName": "曾宝宝",
+            "descZhhans": "花样年创办人兼执行董事",
+            "gender": "female",
+            "nameZh": "曾宝宝",
+            "nameZhhans": "曾宝宝",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ceng Baobao",
+            "oid": "Q9093902",
+            "source": "https://www.wikidata.org/wiki/Q9093902",
+            "protectedLevel": "99",
+            "uid": "2bb44b376933492fa35bbf8af41af01d",
+            "descEn": "Founder and Executive Director of Fantasia Holdings",
+            "nationality": "People's Republic of China",
+            "modified": "2025-07-11T09:12:12.728Z",
+            "relationCount": 1,
+            "nameJa": "曽宝宝"
+        },
+        {
+            "birthday": "1897",
+            "nativeName": "曾延生",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-16/曾延生_10394389.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "革命烈士",
+            "gender": "",
+            "nameZhhans": "曾延生",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ceng Yansheng",
+            "source": "https://baike.baidu.com/item/曾延生/10394389",
+            "protectedLevel": "99",
+            "uid": "e65e3b5f14964166a8fc0077bc7d45d4",
+            "descEn": "Revolutionary Martyr",
+            "createDateUTC": "2025-03-16T10:33:16.959Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:13.532Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1901",
+            "nativeName": "蒋竞英",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "革命烈士",
+            "gender": "",
+            "nameZhhans": "蒋竞英",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Jiang Jingying",
+            "source": "https://baike.baidu.com/item/蒋竞英/6405426",
+            "protectedLevel": "99",
+            "uid": "3b15165231694f8da19c61750967146a",
+            "descEn": "Revolutionary Martyr",
+            "createDateUTC": "2025-03-16T10:33:17.777Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:12:14.334Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "a67c44e19af4411eb8435dd7c0029f41",
+            "target": "b611fff5f818445796619d0b325767e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a67c44e19af4411eb8435dd7c0029f41",
+            "target": "95f3a2a4419f4951a8d60a5412b56d67",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "10b7f095b58c4b14baf5cf58307979a3",
+            "target": "a67c44e19af4411eb8435dd7c0029f41",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0e5ca5f2fec94889bee5ca79ac10ecca",
+            "target": "a67c44e19af4411eb8435dd7c0029f41",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b611fff5f818445796619d0b325767e5",
+            "target": "61ee7ee5c612409aad61f34938697c6f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "95f3a2a4419f4951a8d60a5412b56d67",
+            "target": "b611fff5f818445796619d0b325767e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "95f3a2a4419f4951a8d60a5412b56d67",
+            "target": "a67c44e19af4411eb8435dd7c0029f41",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "10b7f095b58c4b14baf5cf58307979a3",
+            "target": "7b16691266cf4bc3a97e4f553da2cef0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10b7f095b58c4b14baf5cf58307979a3",
+            "target": "327b50fcefbe41ce93ce661aa72b315c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10b7f095b58c4b14baf5cf58307979a3",
+            "target": "26c5fbd22813468f8bb6c3ad4ed58f93",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10b7f095b58c4b14baf5cf58307979a3",
+            "target": "aba9bbb7afce4b89851090262d3519dc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10b7f095b58c4b14baf5cf58307979a3",
+            "target": "0e5ca5f2fec94889bee5ca79ac10ecca",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0e5ca5f2fec94889bee5ca79ac10ecca",
+            "target": "7b16691266cf4bc3a97e4f553da2cef0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09df07372a6841f28a6a8be11fc78f08",
+            "target": "0e5ca5f2fec94889bee5ca79ac10ecca",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0e5ca5f2fec94889bee5ca79ac10ecca",
+            "target": "327b50fcefbe41ce93ce661aa72b315c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0e5ca5f2fec94889bee5ca79ac10ecca",
+            "target": "aba9bbb7afce4b89851090262d3519dc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0e5ca5f2fec94889bee5ca79ac10ecca",
+            "target": "26c5fbd22813468f8bb6c3ad4ed58f93",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0e5ca5f2fec94889bee5ca79ac10ecca",
+            "target": "10b7f095b58c4b14baf5cf58307979a3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "aba9bbb7afce4b89851090262d3519dc",
+            "target": "2bb44b376933492fa35bbf8af41af01d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "09df07372a6841f28a6a8be11fc78f08",
+            "target": "e65e3b5f14964166a8fc0077bc7d45d4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e65e3b5f14964166a8fc0077bc7d45d4",
+            "target": "3b15165231694f8da19c61750967146a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3b15165231694f8da19c61750967146a",
+            "target": "e65e3b5f14964166a8fc0077bc7d45d4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "61ee7ee5c612409aad61f34938697c6f",
+            "target": "b611fff5f818445796619d0b325767e5",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,149 @@
+{
+    "nodes": [
+        {
+            "birthday": "1938-08-13",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511416576_4162.jpg",
+            "nativeName": "Michael Joseph Smith",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "瑞典音乐家、作曲家、钢琴家",
+            "gender": "male",
+            "nameZhhans": "迈克尔·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Michael Smith",
+            "source": "https://baike.baidu.com/item/%E8%BF%88%E5%85%8B%E5%B0%94%C2%B7%E5%8F%B2%E5%AF%86%E6%96%AF/13003810",
+            "protectedLevel": 99,
+            "uid": "f24267d723c845119ade026c4f110f7d",
+            "descEn": "Swedish musician, composer, and pianist.",
+            "createDateUTC": "2025-10-15T06:56:57.510Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:30.153Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1963-09-28",
+            "nativeName": "韦唯",
+            "descZhhans": "中国内地女歌手、声乐表演艺术家、一级演员",
+            "gender": "female",
+            "nameFr": "Wei Wei",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q2380538",
+            "source": "https://www.wikidata.org/wiki/Q2380538",
+            "uid": "8f88cef4f83e40aa9ea3fbe6a32c083e",
+            "nameRu": "Вэй Вэй",
+            "descFr": "chanteuse chinoise",
+            "modified": "2025-10-15T06:56:42.620Z",
+            "nameJa": "韋唯",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511401568_9136.jpg",
+            "nameAr": "وي وي",
+            "nameZh": "韦唯",
+            "nameZhhans": "韦唯",
+            "nameEn": "Wei Wei",
+            "protectedLevel": 99,
+            "nameKo": "웨이웨이",
+            "descEn": "Chinese female singer",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女歌手",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1998-07-24",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511428243_3268.jpg",
+            "nativeName": "韦紫湦",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "韦唯的小儿子",
+            "gender": "male",
+            "nameZhhans": "韦紫湦",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%9F%A6%E7%B4%AB%E6%B9%A6/9155823",
+            "nameEn": "Wei Ziting",
+            "protectedLevel": 99,
+            "uid": "354b3aef29c742f7a9be516334b7b4b0",
+            "descEn": "Wei Wei's youngest son.",
+            "createDateUTC": "2025-10-15T06:57:09.035Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:30.925Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1996-02-29",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511423219_9096.jpg",
+            "nativeName": "韦紫瑞",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "韦唯的二儿子，北京大学学生",
+            "gender": "male",
+            "nameZhhans": "韦紫瑞",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%9F%A6%E7%B4%AB%E7%91%9E/8127306",
+            "nameEn": "Wei Ziru",
+            "protectedLevel": 99,
+            "uid": "24ad8ee757bd484fbf18ff01aae5d89b",
+            "descEn": "Wei Wei's second son is a student at Peking University.",
+            "createDateUTC": "2025-10-15T06:57:04.057Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:31.707Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1994-04-01",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511419798_1319.jpg",
+            "nativeName": "Symington W. Smith",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "美国学者、韦唯的大儿子",
+            "gender": "male",
+            "nameZhhans": "韦紫明",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wei Ziming",
+            "source": "https://baike.baidu.com/item/%E9%9F%A6%E7%B4%AB%E6%98%8E/5971075",
+            "protectedLevel": 99,
+            "uid": "8cfa082ec29248698d5a57d158061b56",
+            "descEn": "Wei Wei's eldest son, an American scholar.",
+            "createDateUTC": "2025-10-15T06:57:00.574Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:32.449Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "f24267d723c845119ade026c4f110f7d",
+            "target": "8f88cef4f83e40aa9ea3fbe6a32c083e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f24267d723c845119ade026c4f110f7d",
+            "target": "354b3aef29c742f7a9be516334b7b4b0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f24267d723c845119ade026c4f110f7d",
+            "target": "24ad8ee757bd484fbf18ff01aae5d89b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f24267d723c845119ade026c4f110f7d",
+            "target": "8cfa082ec29248698d5a57d158061b56",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8f88cef4f83e40aa9ea3fbe6a32c083e",
+            "target": "8cfa082ec29248698d5a57d158061b56",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8f88cef4f83e40aa9ea3fbe6a32c083e",
+            "target": "24ad8ee757bd484fbf18ff01aae5d89b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8f88cef4f83e40aa9ea3fbe6a32c083e",
+            "target": "354b3aef29c742f7a9be516334b7b4b0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8f88cef4f83e40aa9ea3fbe6a32c083e",
+            "target": "f24267d723c845119ade026c4f110f7d",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,132 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1978-10-04T00:00:00Z",
+            "nativeName": "吳佩慈",
+            "descZhhans": "台湾演员",
+            "gender": "female",
+            "nameZh": "吳佩慈",
+            "nameZhhans": "吴佩慈",
+            "nameFr": "Pace Wu",
+            "nameEn": "Pace Wu",
+            "oid": "Q709773",
+            "source": "https://www.wikidata.org/wiki/Q709773",
+            "protectedLevel": "1",
+            "nameKo": "우페이츠",
+            "uid": "99f8035710b84550b6082509c65153da",
+            "nameRu": "Пэйс Ву",
+            "descEn": "Taiwanese actress",
+            "nationality": "Taiwan",
+            "descZh": "台湾演员",
+            "modified": "2024-09-05T00:46:12Z",
+            "relationCount": 2,
+            "descKo": "중화민국의 가수, 배우",
+            "nameJa": "ペース・ウー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "2015-11-17",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256764506_7023.jpg",
+            "nativeName": "HANS",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴佩慈的次子",
+            "gender": "male",
+            "nameZhhans": "HANS",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hans",
+            "source": "https://baike.baidu.com/item/HANS/19192446",
+            "protectedLevel": 99,
+            "uid": "c74530e7c9ee443b8451822d38d1beb1",
+            "descEn": "Wu Peici's second son",
+            "createDateUTC": "2025-10-12T08:12:45.501Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:26.028Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2014-02-17",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "hillary",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴佩慈女儿",
+            "gender": "female",
+            "nameZhhans": "hillary",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hillary",
+            "source": "https://baike.baidu.com/item/hillary/18912201",
+            "protectedLevel": 99,
+            "uid": "b982037dfd054152b460d16afc1197d2",
+            "descEn": "Wu Peici's daughter",
+            "createDateUTC": "2025-10-12T08:12:41.995Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:26.793Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256769093_7876.jpg",
+            "nativeName": "纪晓波",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "香港融汇资本有限公司CEO",
+            "gender": "male",
+            "nameZhhans": "纪晓波",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ji Xiaobo",
+            "source": "https://baike.baidu.com/item/%E7%BA%AA%E6%99%93%E6%B3%A2/4433741",
+            "protectedLevel": 99,
+            "uid": "d44fb78eff0b4aeaad6a92e5349ec7f4",
+            "descEn": "CEO of Hong Kong Ronghui Capital Limited",
+            "createDateUTC": "2025-10-12T08:12:49.906Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:27.539Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256772401_2345.jpg",
+            "nativeName": "崔丽杰",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "博华太平洋国际控股有限公司原大股东",
+            "gender": "female",
+            "nameZhhans": "崔丽杰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Jie Cui",
+            "source": "https://baike.baidu.com/item/%E5%B4%94%E4%B8%BD%E6%9D%B0/20396634",
+            "protectedLevel": 99,
+            "uid": "af417947fb854e7a9eee1d075792802f",
+            "descEn": "Bohua Pacific International Holdings Limited's former major shareholder",
+            "createDateUTC": "2025-10-12T08:12:53.212Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:28.326Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "99f8035710b84550b6082509c65153da",
+            "target": "c74530e7c9ee443b8451822d38d1beb1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "99f8035710b84550b6082509c65153da",
+            "target": "b982037dfd054152b460d16afc1197d2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d44fb78eff0b4aeaad6a92e5349ec7f4",
+            "target": "b982037dfd054152b460d16afc1197d2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d44fb78eff0b4aeaad6a92e5349ec7f4",
+            "target": "c74530e7c9ee443b8451822d38d1beb1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af417947fb854e7a9eee1d075792802f",
+            "target": "d44fb78eff0b4aeaad6a92e5349ec7f4",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

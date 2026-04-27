@@ -1,0 +1,151 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261294149_2632.jpg",
+            "nativeName": "易景流",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "易建联的父亲",
+            "gender": "male",
+            "nameZhhans": "易景流",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yi Jingliu",
+            "source": "https://baike.baidu.com/item/%E6%98%93%E6%99%AF%E6%B5%81/10074997",
+            "protectedLevel": 99,
+            "uid": "41264ee8922d4f4a8296f4854df61afe",
+            "descEn": "Yijianlian's father",
+            "createDateUTC": "2025-10-12T09:28:15.081Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:54.956Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261300852_8285.jpg",
+            "nativeName": "麦美玲",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国篮球明星易建联之母",
+            "gender": "female",
+            "nameZhhans": "麦美玲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mai Meiling",
+            "source": "https://baike.baidu.com/item/%E9%BA%A6%E7%BE%8E%E7%8E%B2/10143896",
+            "protectedLevel": 99,
+            "uid": "d300a4ea164945d6b0c0b743a3be7761",
+            "descEn": "Mother of Chinese basketball star Yi Jianlian",
+            "createDateUTC": "2025-10-12T09:28:21.754Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:55.699Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1987-10-27",
+            "nativeName": "易建聯",
+            "descZhhans": "中国职业篮球运动员",
+            "gender": "male",
+            "nameFr": "Yi Jianlian",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "لاعب كرة سلة صيني",
+            "oid": "Q352064",
+            "source": "https://www.wikidata.org/wiki/Q352064",
+            "uid": "6e90b3ae97ad4b43a2042a9cde694f1e",
+            "nameRu": "И Цзяньлянь",
+            "descFr": "joueur de basket-ball chinois",
+            "modified": "2025-10-12T09:28:07.771Z",
+            "nameJa": "易建聯",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261286203_1665.jpg",
+            "nameAr": "يي جيانليان",
+            "nameZh": "易建聯",
+            "nameZhhans": "易建联",
+            "nameEn": "Yi Jianlian",
+            "protectedLevel": 99,
+            "nameKo": "이젠롄",
+            "descEn": "Chinese basketball player",
+            "nationality": "People's Republic of China",
+            "descZh": "中國職業籃球運動員",
+            "relationCount": 4,
+            "descKo": "중국 농구 선수"
+        },
+        {
+            "birthday": "1989",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261307567_9445.jpg",
+            "nativeName": "Jing Ling",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国女模特、第七届南方新丝路模特大赛总决赛冠军",
+            "gender": "female",
+            "nameZhhans": "荆灵",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%8D%86%E7%81%B5/5037420",
+            "nameEn": "Jing Ling",
+            "protectedLevel": 99,
+            "uid": "9ce265e779e042819fd75d7eeb0e538d",
+            "descEn": "Chinese female model, champion of the 7th Southern New Silk Road Model Contest finals",
+            "createDateUTC": "2025-10-12T09:28:28.396Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:56.441Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2014-09-29",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261304651_4391.jpg",
+            "nativeName": "gary",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国男篮运动员易建联的儿子",
+            "gender": "male",
+            "nameZhhans": "易嘉乐",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%98%93%E5%98%89%E4%B9%90/16535071",
+            "nameEn": "Yijiale",
+            "protectedLevel": 99,
+            "uid": "df7c28dbaf474a41b7b858d1c8ea4f2f",
+            "descEn": "Yijianlian, the son of Chinese men's basketball player Yi Jianlian",
+            "createDateUTC": "2025-10-12T09:28:25.424Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:57.179Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "41264ee8922d4f4a8296f4854df61afe",
+            "target": "d300a4ea164945d6b0c0b743a3be7761",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "41264ee8922d4f4a8296f4854df61afe",
+            "target": "6e90b3ae97ad4b43a2042a9cde694f1e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6e90b3ae97ad4b43a2042a9cde694f1e",
+            "target": "9ce265e779e042819fd75d7eeb0e538d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6e90b3ae97ad4b43a2042a9cde694f1e",
+            "target": "df7c28dbaf474a41b7b858d1c8ea4f2f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d300a4ea164945d6b0c0b743a3be7761",
+            "target": "6e90b3ae97ad4b43a2042a9cde694f1e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d300a4ea164945d6b0c0b743a3be7761",
+            "target": "41264ee8922d4f4a8296f4854df61afe",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9ce265e779e042819fd75d7eeb0e538d",
+            "target": "df7c28dbaf474a41b7b858d1c8ea4f2f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9ce265e779e042819fd75d7eeb0e538d",
+            "target": "6e90b3ae97ad4b43a2042a9cde694f1e",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

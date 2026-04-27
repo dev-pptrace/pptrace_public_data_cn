@@ -1,0 +1,162 @@
+{
+    "nodes": [
+        {
+            "birthday": "1973-09-17",
+            "nativeName": "蔡少芬",
+            "descJa": "香港の女優 (1973-)",
+            "descZhhans": "香港女演员",
+            "gender": "female",
+            "nameFr": "Ada Choi",
+            "lastModifier": "ken@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q3604925",
+            "oid": "Q3604925",
+            "descAr": "ممثلة صينية (هونج كونج)",
+            "uid": "1a73f298ef6c40adbad26411137e918a",
+            "nameRu": "Ада Чои",
+            "descFr": "actrice hongkongaise",
+            "modified": "2025-10-12T09:19:58.782Z",
+            "nameJa": "蔡少芬",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760260795124_2636.jpg",
+            "nameAr": "آدا تساي",
+            "nameZh": "蔡少芬",
+            "nameZhhans": "蔡少芬",
+            "nameEn": "Ada Choi",
+            "protectedLevel": 99,
+            "nameKo": "차이사오펀",
+            "descEn": "Hong Kong actress",
+            "nationality": "Q8646",
+            "descZh": "香港女演員",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2019-11-15",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张乐儿",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "张晋和蔡少芬的第三个孩子",
+            "gender": "male",
+            "nameZhhans": "张乐儿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Lering",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E4%B9%90%E5%84%BF/6896716",
+            "protectedLevel": 99,
+            "uid": "08454cb1c8734393aeee53776f990e1d",
+            "descEn": "Zhang Jin and Ada Choi's third child",
+            "createDateUTC": "2025-10-12T09:20:25.368Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:48.886Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2011-05-11",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760260823425_9347.jpg",
+            "nativeName": "ZOE",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "蔡少芬与张晋之长女",
+            "gender": "female",
+            "nameZhhans": "张楚儿",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E6%A5%9A%E5%84%BF/3006155",
+            "nameEn": "Zhang Chuer",
+            "protectedLevel": 99,
+            "uid": "b2b84d7e4ce54d18ba285d83f812ef5e",
+            "descEn": "Christine Cai (Cai Shaofen) and Zhang Jin's eldest daughter",
+            "createDateUTC": "2025-10-12T09:20:24.222Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:49.644Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2013-03-25",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760260817318_4897.jpg",
+            "nativeName": "Chloe",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "蔡少芬与张晋的二女儿",
+            "gender": "female",
+            "nameZhhans": "张信儿",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E4%BF%A1%E5%84%BF/10208597",
+            "nameEn": "Zhang Xiner",
+            "protectedLevel": 99,
+            "uid": "aeba67f53fca49efb7596b4bfd8533d2",
+            "descEn": "Cai Shaofen and Zhang Jin's second daughter",
+            "createDateUTC": "2025-10-12T09:20:20.417Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:50.391Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1974-05-19",
+            "descJa": "中国の俳優",
+            "nativeName": "張晉",
+            "descZhhans": "中国内地男演员、武术指导、导演",
+            "gender": "male",
+            "nameFr": "Zhang Jin",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q9092341",
+            "source": "https://www.wikidata.org/wiki/Q9092341",
+            "uid": "40b864747365486296086cd0ec713664",
+            "nameRu": "Чжан Цзинь",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-12T09:20:14.880Z",
+            "nameJa": "マックス・チャン",
+            "descRu": "китайский актёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760260813563_7508.jpg",
+            "nameAr": "تشانغ جين",
+            "nameZh": "張晉",
+            "nameZhhans": "张晋",
+            "nameEn": "Zhang Jin",
+            "protectedLevel": 99,
+            "nameKo": "장진",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国男演员",
+            "relationCount": 4,
+            "descKo": "중국의 배우"
+        }
+    ],
+    "edges": [
+        {
+            "source": "1a73f298ef6c40adbad26411137e918a",
+            "target": "08454cb1c8734393aeee53776f990e1d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1a73f298ef6c40adbad26411137e918a",
+            "target": "b2b84d7e4ce54d18ba285d83f812ef5e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1a73f298ef6c40adbad26411137e918a",
+            "target": "aeba67f53fca49efb7596b4bfd8533d2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1a73f298ef6c40adbad26411137e918a",
+            "target": "40b864747365486296086cd0ec713664",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "40b864747365486296086cd0ec713664",
+            "target": "aeba67f53fca49efb7596b4bfd8533d2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40b864747365486296086cd0ec713664",
+            "target": "b2b84d7e4ce54d18ba285d83f812ef5e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40b864747365486296086cd0ec713664",
+            "target": "08454cb1c8734393aeee53776f990e1d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40b864747365486296086cd0ec713664",
+            "target": "1a73f298ef6c40adbad26411137e918a",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

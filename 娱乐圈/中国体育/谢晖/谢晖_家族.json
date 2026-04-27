@@ -1,0 +1,154 @@
+{
+    "nodes": [
+        {
+            "birthday": "1983-04-21",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676875533_3740.jpg",
+            "nativeName": "魏巍",
+            "descZhhans": "中国内地男主持人、演员",
+            "gender": "male",
+            "nameZh": "魏巍",
+            "nameZhhans": "魏巍",
+            "nameFr": "Wei Wei",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Wei Wei",
+            "descAr": "ممثل صيني",
+            "oid": "Q17499747",
+            "source": "https://www.wikidata.org/wiki/Q17499747",
+            "protectedLevel": 99,
+            "uid": "677f525e5c4d4d02aecf4272b1d084d2",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descFr": "acteur chinois",
+            "descZh": "中国演员",
+            "modified": "2025-10-17T04:54:36.822Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1981-12-03",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676904510_7005.jpg",
+            "nativeName": "Chenjie Tong[36]Tong Chen Jie[37]Jill[62]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员、模特",
+            "gender": "female",
+            "nameZhhans": "佟晨洁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tong Chenjie",
+            "source": "https://baike.baidu.com/item/%E4%BD%9F%E6%99%A8%E6%B4%81/1478179",
+            "protectedLevel": 99,
+            "uid": "f7069a8b599e4cb49e67e680e4011e7c",
+            "descEn": "Mainland Chinese actress and model",
+            "createDateUTC": "2025-10-17T04:55:05.694Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:50.117Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1954-02-18",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676895544_8925.jpg",
+            "nativeName": "Maria Cordero",
+            "nameAr": "ماريا كورديرو",
+            "descZhhans": "香港歌手、演员",
+            "gender": "female",
+            "nameZh": "肥媽",
+            "nameZhhans": "肥妈",
+            "nameFr": "Maria Cordero",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Maria Cordero",
+            "oid": "Q3972370",
+            "source": "https://www.wikidata.org/wiki/Q3972370",
+            "protectedLevel": 99,
+            "uid": "b7caae2def10459581373e4243073a58",
+            "nameRu": "Мария Кордеро",
+            "descEn": "Hong Kong singer-actor",
+            "nationality": "People's Republic of China",
+            "descZh": "香港歌手、演員",
+            "modified": "2025-10-17T04:54:56.499Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1975-02-14",
+            "nativeName": "謝暉",
+            "descJa": "中華人民共和国のサッカー選手、指導者 (1975-)",
+            "descZhhans": "中国足球教练",
+            "gender": "male",
+            "nameFr": "Xie Hui",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q360402",
+            "source": "https://www.wikidata.org/wiki/Q360402",
+            "descAr": "لاعب كرة قدم صيني",
+            "uid": "e909c35314304fce8a59a74970a1de55",
+            "nameRu": "Се Хуэй",
+            "descFr": "joueur de football chinois (1975-)",
+            "modified": "2025-10-17T04:54:18.402Z",
+            "nameJa": "謝暉",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676857289_4731.jpg",
+            "nameAr": "جي هيو",
+            "nameZh": "謝暉",
+            "nameZhhans": "谢晖",
+            "nameEn": "Xie Hui",
+            "protectedLevel": 99,
+            "nameKo": "셰후이",
+            "descEn": "Chinese association football player and manager (1975-)",
+            "nationality": "People's Republic of China",
+            "relationCount": 2,
+            "descKo": "중국 축구 선수"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "达莉娅",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "谢晖的妻子",
+            "gender": "female",
+            "nameZhhans": "达莉娅",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%BE%BE%E8%8E%89%E5%A8%85/64046951",
+            "nameEn": "Dalia",
+            "protectedLevel": 99,
+            "uid": "2625fff85a444c3087563c59530461d5",
+            "descEn": "Xie Hui's wife.",
+            "createDateUTC": "2025-10-17T04:55:07.215Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:50.883Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "677f525e5c4d4d02aecf4272b1d084d2",
+            "target": "f7069a8b599e4cb49e67e680e4011e7c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b7caae2def10459581373e4243073a58",
+            "target": "677f525e5c4d4d02aecf4272b1d084d2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f7069a8b599e4cb49e67e680e4011e7c",
+            "target": "e909c35314304fce8a59a74970a1de55",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f7069a8b599e4cb49e67e680e4011e7c",
+            "target": "677f525e5c4d4d02aecf4272b1d084d2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e909c35314304fce8a59a74970a1de55",
+            "target": "2625fff85a444c3087563c59530461d5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e909c35314304fce8a59a74970a1de55",
+            "target": "f7069a8b599e4cb49e67e680e4011e7c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2625fff85a444c3087563c59530461d5",
+            "target": "e909c35314304fce8a59a74970a1de55",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

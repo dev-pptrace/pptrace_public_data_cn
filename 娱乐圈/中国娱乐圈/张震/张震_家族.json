@@ -1,0 +1,221 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511306020_3961.jpg",
+            "nativeName": "赵欣然",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "张震母亲",
+            "gender": "female",
+            "nameZhhans": "赵欣然",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E6%AC%A3%E7%84%B6/65462169",
+            "nameEn": "Zhao Xinran",
+            "protectedLevel": 99,
+            "uid": "cae64ca13cfd40c7a2ca6ff3bc3319ef",
+            "descEn": "Zhang Zhen's mother.",
+            "createDateUTC": "2025-10-15T06:55:06.863Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:27.830Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1948-10-17",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511287826_1215.jpg",
+            "nativeName": "張國柱",
+            "descZhhans": "台湾演员",
+            "gender": "male",
+            "nameZh": "張國柱",
+            "nameZhhans": "张国柱",
+            "nameFr": "Chang Kuo-Chu",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chang Kuo-chu",
+            "oid": "Q9092868",
+            "source": "https://www.wikidata.org/wiki/Q9092868",
+            "protectedLevel": 99,
+            "nameKo": "장국주",
+            "uid": "2a891552559d4dcc97b9200812d01a06",
+            "descEn": "Taiwanese actor",
+            "nationality": "Taiwan",
+            "descZh": "台湾演员",
+            "modified": "2025-10-15T06:54:48.768Z",
+            "relationCount": 3,
+            "nameJa": "張国柱"
+        },
+        {
+            "birthday": "1976-10-14",
+            "nativeName": "張震",
+            "descZhhans": "台湾演员",
+            "gender": "male",
+            "nameFr": "Chang Chen",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل،موسيقي",
+            "oid": "Q717432",
+            "source": "https://www.wikidata.org/wiki/Q717432",
+            "uid": "06917dc1c2b244a3beed6811a4f26686",
+            "nameRu": "Чан Чэнь",
+            "descFr": "acteur, chanteur",
+            "modified": "2025-10-15T06:55:01.021Z",
+            "nameJa": "張震",
+            "descRu": "тайваньский актёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511299988_9133.jpg",
+            "nameAr": "تشن تشانج",
+            "nameZh": "張震",
+            "nameZhhans": "张震",
+            "nameEn": "Chang Chen",
+            "protectedLevel": 99,
+            "nameKo": "장첸",
+            "descEn": "Taiwanese actor",
+            "nationality": "Taiwan",
+            "descZh": "台灣演員",
+            "relationCount": 4,
+            "descKo": "대만의 남자 배우"
+        },
+        {
+            "birthday": "1974-02-01",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511263148_1311.jpg",
+            "nativeName": "張翰",
+            "descZhhans": "台湾演员",
+            "gender": "male",
+            "nameZh": "張翰",
+            "nameZhhans": "张翰",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhang Han",
+            "descAr": "ممثل تايواني",
+            "oid": "Q9084218",
+            "source": "https://www.wikidata.org/wiki/Q9084218",
+            "protectedLevel": 99,
+            "uid": "69365ac0540642f4afa38a7582cdacfa",
+            "nameRu": "Хань Чанг",
+            "descEn": "Taiwanese actor",
+            "nationality": "Taiwan",
+            "descFr": "acteur taïwanais",
+            "descZh": "台湾演员",
+            "modified": "2025-10-15T06:54:24.193Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1977-10-04",
+            "nativeName": "林利霏",
+            "descJa": "シンガポールの女優",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511277083_5067.jpg",
+            "descZhhans": "新加坡女模特、演员",
+            "gender": "female",
+            "nameZh": "林利霏",
+            "nameZhhans": "林利霏",
+            "nameFr": "Gina Lim",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Gina Lim",
+            "oid": "Q9218857",
+            "source": "https://www.wikidata.org/wiki/Q9218857",
+            "protectedLevel": 99,
+            "uid": "cd7f6562680d4eb3b87776c38071e7a6",
+            "descEn": "Singaporean actor and television actor",
+            "nationality": "Singapore",
+            "modified": "2025-10-15T06:54:38.041Z",
+            "relationCount": 1,
+            "nameJa": "林利霏"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511312067_6426.jpg",
+            "nativeName": "Ann",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "台湾演员张震的太太",
+            "gender": "female",
+            "nameZhhans": "庄雯如",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BA%84%E9%9B%AF%E5%A6%82/1331145",
+            "nameEn": "Zhuang Wenru",
+            "protectedLevel": 99,
+            "uid": "2311bf67eddc4407b827ee5a143f14cd",
+            "descEn": "The wife of Taiwanese actor Chang Chen.",
+            "createDateUTC": "2025-10-15T06:55:12.867Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:28.625Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2015-03-10",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760511309096_4937.jpg",
+            "nativeName": "张源原",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾男演员张震之女",
+            "gender": "female",
+            "nameZhhans": "张源原",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E6%BA%90%E5%8E%9F/18058628",
+            "nameEn": "Zhang Yuanyuan",
+            "protectedLevel": 99,
+            "uid": "958e8f1abd464adfa01844d5e2c60958",
+            "descEn": "the daughter of Taiwanese actor Zhang Zhen",
+            "createDateUTC": "2025-10-15T06:55:09.939Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:29.384Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "cae64ca13cfd40c7a2ca6ff3bc3319ef",
+            "target": "2a891552559d4dcc97b9200812d01a06",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cae64ca13cfd40c7a2ca6ff3bc3319ef",
+            "target": "06917dc1c2b244a3beed6811a4f26686",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cae64ca13cfd40c7a2ca6ff3bc3319ef",
+            "target": "69365ac0540642f4afa38a7582cdacfa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "69365ac0540642f4afa38a7582cdacfa",
+            "target": "cd7f6562680d4eb3b87776c38071e7a6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2a891552559d4dcc97b9200812d01a06",
+            "target": "69365ac0540642f4afa38a7582cdacfa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "06917dc1c2b244a3beed6811a4f26686",
+            "target": "2311bf67eddc4407b827ee5a143f14cd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "06917dc1c2b244a3beed6811a4f26686",
+            "target": "958e8f1abd464adfa01844d5e2c60958",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2a891552559d4dcc97b9200812d01a06",
+            "target": "06917dc1c2b244a3beed6811a4f26686",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2a891552559d4dcc97b9200812d01a06",
+            "target": "cae64ca13cfd40c7a2ca6ff3bc3319ef",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cd7f6562680d4eb3b87776c38071e7a6",
+            "target": "69365ac0540642f4afa38a7582cdacfa",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2311bf67eddc4407b827ee5a143f14cd",
+            "target": "958e8f1abd464adfa01844d5e2c60958",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2311bf67eddc4407b827ee5a143f14cd",
+            "target": "06917dc1c2b244a3beed6811a4f26686",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

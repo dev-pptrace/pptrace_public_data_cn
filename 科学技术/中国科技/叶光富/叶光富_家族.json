@@ -1,0 +1,136 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760433573288_4223.jpg",
+            "nativeName": "刘绍林",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "刘绍林，中国航天员叶光富的母亲",
+            "gender": "female",
+            "nameZhhans": "刘绍林",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E7%BB%8D%E6%9E%97/58881778",
+            "nameEn": "Liu Shaolin",
+            "protectedLevel": 99,
+            "uid": "8e21d168287347d2a645fbc25a65a379",
+            "descEn": "Liu Shaolin, the mother of Chinese astronaut Ye Guangfu.",
+            "createDateUTC": "2025-10-14T09:19:34.255Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:33.229Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760433581666_9082.jpg",
+            "nativeName": "叶亚丹",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国航天员叶光富的姐姐",
+            "gender": "female",
+            "nameZhhans": "叶亚丹",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%8F%B6%E4%BA%9A%E4%B8%B9/58881830",
+            "nameEn": "Ye Yadan",
+            "protectedLevel": 99,
+            "uid": "4bad504fc54848529da79c0aa46f844c",
+            "descEn": "The older sister of Chinese astronaut Ye Guangfu.",
+            "createDateUTC": "2025-10-14T09:19:42.492Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:34.075Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1980-09-30",
+            "nativeName": "叶光富",
+            "descZhhans": "神舟十三号、十八号航天员，中国人民解放军航天员大队一级航天员",
+            "gender": "male",
+            "nameFr": "Ye Guangfu",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "رائد فضاء صيني",
+            "oid": "Q28413601",
+            "source": "https://www.wikidata.org/wiki/Q28413601",
+            "uid": "3e6e88b93efb4fb79597b8b0861343d5",
+            "nameRu": "Е Гуанфу",
+            "descFr": "astronaute chinois",
+            "modified": "2025-10-14T09:17:59.213Z",
+            "nameJa": "葉光富",
+            "descRu": "космонавт Китая",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760433478187_4231.jpg",
+            "nameAr": "يي غوانغفو",
+            "nameZh": "叶光富",
+            "nameZhhans": "叶光富",
+            "nameEn": "Ye Guangfu",
+            "protectedLevel": 99,
+            "nameKo": "예광푸",
+            "descEn": "Chinese astronaut (born 1980)",
+            "nationality": "People's Republic of China",
+            "descZh": "中国航天员",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李旋",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国航天员叶光富的妻子",
+            "gender": "female",
+            "nameZhhans": "李旋",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E6%97%8B/60783711",
+            "nameEn": "Li Xuan",
+            "protectedLevel": 99,
+            "uid": "8a18e25d2e3445808f26fd05274e5bb0",
+            "descEn": "\"The wife of Chinese astronaut Ye Guangfu.\" (Or simply: \"Ye Guangfu's wife.\")",
+            "createDateUTC": "2025-10-14T09:19:35.456Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:34.825Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760433578300_2310.jpg",
+            "nativeName": "刘淑芳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国航天员叶光富的岳母",
+            "gender": "female",
+            "nameZhhans": "刘淑芳",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E6%B7%91%E8%8A%B3/60783652",
+            "nameEn": "Liu Shufang",
+            "protectedLevel": 99,
+            "uid": "2d1eb67f5d2b43c48f3f4e6d840c3d3c",
+            "descEn": "Ye Guangfu's mother-in-law (the mother-in-law of Chinese astronaut Ye Guangfu)",
+            "createDateUTC": "2025-10-14T09:19:39.094Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:35.566Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "8e21d168287347d2a645fbc25a65a379",
+            "target": "4bad504fc54848529da79c0aa46f844c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e21d168287347d2a645fbc25a65a379",
+            "target": "3e6e88b93efb4fb79597b8b0861343d5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3e6e88b93efb4fb79597b8b0861343d5",
+            "target": "8a18e25d2e3445808f26fd05274e5bb0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2d1eb67f5d2b43c48f3f4e6d840c3d3c",
+            "target": "8a18e25d2e3445808f26fd05274e5bb0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8a18e25d2e3445808f26fd05274e5bb0",
+            "target": "3e6e88b93efb4fb79597b8b0861343d5",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

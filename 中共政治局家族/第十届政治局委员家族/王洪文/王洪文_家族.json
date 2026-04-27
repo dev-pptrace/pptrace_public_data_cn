@@ -1,0 +1,323 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1935-12-00T00:00:00Z",
+            "nativeName": "王洪文",
+            "descZhhans": "中国文革时期政治人物，“四人帮”成员之一。 (1935–1992)",
+            "gender": "male",
+            "nameFr": "Wang Hongwen",
+            "descAr": "سياسي صيني",
+            "oid": "Q455583",
+            "source": "https://www.wikidata.org/wiki/Q455583",
+            "uid": "98612f4c5b4a40e5ad0a1a9e7997879e",
+            "nameRu": "Ван Хунвэнь",
+            "descFr": "homme politique chinois (1935–1992)",
+            "modified": "2024-11-17T09:48:39Z",
+            "nameJa": "王洪文",
+            "descRu": "китайский политический деятель (1935–1992)",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nameZh": "王洪文",
+            "nameZhhans": "王洪文",
+            "nameEn": "Wang Hongwen",
+            "protectedLevel": "9",
+            "nameKo": "왕훙원",
+            "descEn": "Chinese politician and activist (1935–1992)",
+            "nationality": "People's Republic of China",
+            "descZh": "中華人民共和國政治人物，文革「四人幫」成員之一 (1935–1992)",
+            "relationCount": 6
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王杨氏",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的母亲",
+            "gender": "female",
+            "nameZhhans": "王杨氏",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Yangshi",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B4%AA%E6%96%87",
+            "protectedLevel": "99",
+            "uid": "cd2b1165858443a592ea3fcb51ab2d5a",
+            "descEn": "Wang Hongwen's mother",
+            "createDateUTC": "2025-03-23T22:34:01.997Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:09.935Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王国胜",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的父亲",
+            "gender": "male",
+            "nameZhhans": "王国胜",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Guosheng",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B4%AA%E6%96%87",
+            "protectedLevel": "99",
+            "uid": "0b98fded3747438b9fe44bd990b7f501",
+            "descEn": "Wang Hongwen's father",
+            "createDateUTC": "2025-03-23T22:33:40.860Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:10.728Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250323/1742769543888_5725.jpg",
+            "nativeName": "王亚萍",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的长女",
+            "gender": "female",
+            "nameZhhans": "王亚萍",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Yaping",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B4%AA%E6%96%87",
+            "protectedLevel": "99",
+            "uid": "e0e798ff65b84db6862f93d8e6899cd3",
+            "descEn": "Wang Hongwen's eldest daughter",
+            "createDateUTC": "2025-03-23T22:39:04.683Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:11.508Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王亚民",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的次子",
+            "gender": "male",
+            "nameZhhans": "王亚民",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Yamin",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B4%AA%E6%96%87",
+            "protectedLevel": "99",
+            "uid": "370ceacaa791422394ba4e247e13b605",
+            "descEn": "Wang Hongwen's second son",
+            "createDateUTC": "2025-03-23T22:40:32.134Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:12.328Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250323/1742770086623_6432.jpg",
+            "nativeName": "王亚军",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的长子",
+            "gender": "male",
+            "nameZhhans": "王亚军",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Yajun",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B4%AA%E6%96%87",
+            "protectedLevel": "99",
+            "uid": "864abf2d66564050b2a2a0d034c2ceae",
+            "descEn": "Wang Hongwen's eldest son",
+            "createDateUTC": "2025-03-23T22:40:12.521Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:13.121Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250323/1742769145878_1342.jpg",
+            "nativeName": "崔根娣",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的妻子",
+            "gender": "female",
+            "nameZhhans": "崔根娣",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Cui Gendi",
+            "source": "https://baike.baidu.com/item/%E5%B4%94%E6%A0%B9%E5%A8%A3/315436",
+            "protectedLevel": "99",
+            "uid": "165e2787e637409cb7573fb1bb347958",
+            "descEn": "Wang Hongwen's wife",
+            "createDateUTC": "2025-03-23T22:28:20.102Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:13.908Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王桂兰",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的小妹",
+            "gender": "female",
+            "nameZhhans": "王桂兰",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Guilan",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B4%AA%E6%96%87",
+            "protectedLevel": "99",
+            "uid": "a8f1b3cda592471986600d6aaa7d142b",
+            "descEn": "Wang Hongwen's younger sister",
+            "createDateUTC": "2025-03-23T22:37:19.022Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:14.725Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王洪全",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的四弟",
+            "gender": "male",
+            "nameZhhans": "王洪全",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Hongquan",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B4%AA%E6%96%87",
+            "protectedLevel": "99",
+            "uid": "8664a0e9e4ba4a3c98d027674a9f398d",
+            "descEn": "Wang Hongwen's fourth younger brother",
+            "createDateUTC": "2025-03-23T22:36:55.159Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:15.672Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王洪双",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的三弟",
+            "gender": "male",
+            "nameZhhans": "王洪双",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Hongshuang",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B4%AA%E6%96%87",
+            "protectedLevel": "99",
+            "uid": "2f9d99e5a6fb4e7c9325b89276a211ef",
+            "descEn": "Wang Hongwen's third younger brother",
+            "createDateUTC": "2025-03-23T22:36:29.779Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:16.481Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250323/1742769330422_5295.jpg",
+            "nativeName": "王洪武",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王洪文的二弟",
+            "gender": "male",
+            "nameZhhans": "王洪武",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Hongwu",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B4%AA%E6%96%87",
+            "protectedLevel": "99",
+            "uid": "97cd1a30e2c74655adfc576c34b23310",
+            "descEn": "Wang Hongwen's second brother",
+            "createDateUTC": "2025-03-23T22:35:31.180Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:17.253Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "cd2b1165858443a592ea3fcb51ab2d5a",
+            "target": "98612f4c5b4a40e5ad0a1a9e7997879e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0b98fded3747438b9fe44bd990b7f501",
+            "target": "98612f4c5b4a40e5ad0a1a9e7997879e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98612f4c5b4a40e5ad0a1a9e7997879e",
+            "target": "e0e798ff65b84db6862f93d8e6899cd3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98612f4c5b4a40e5ad0a1a9e7997879e",
+            "target": "370ceacaa791422394ba4e247e13b605",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98612f4c5b4a40e5ad0a1a9e7997879e",
+            "target": "864abf2d66564050b2a2a0d034c2ceae",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98612f4c5b4a40e5ad0a1a9e7997879e",
+            "target": "165e2787e637409cb7573fb1bb347958",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cd2b1165858443a592ea3fcb51ab2d5a",
+            "target": "0b98fded3747438b9fe44bd990b7f501",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cd2b1165858443a592ea3fcb51ab2d5a",
+            "target": "a8f1b3cda592471986600d6aaa7d142b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd2b1165858443a592ea3fcb51ab2d5a",
+            "target": "8664a0e9e4ba4a3c98d027674a9f398d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd2b1165858443a592ea3fcb51ab2d5a",
+            "target": "2f9d99e5a6fb4e7c9325b89276a211ef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd2b1165858443a592ea3fcb51ab2d5a",
+            "target": "97cd1a30e2c74655adfc576c34b23310",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0b98fded3747438b9fe44bd990b7f501",
+            "target": "cd2b1165858443a592ea3fcb51ab2d5a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0b98fded3747438b9fe44bd990b7f501",
+            "target": "97cd1a30e2c74655adfc576c34b23310",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0b98fded3747438b9fe44bd990b7f501",
+            "target": "2f9d99e5a6fb4e7c9325b89276a211ef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0b98fded3747438b9fe44bd990b7f501",
+            "target": "8664a0e9e4ba4a3c98d027674a9f398d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0b98fded3747438b9fe44bd990b7f501",
+            "target": "a8f1b3cda592471986600d6aaa7d142b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "165e2787e637409cb7573fb1bb347958",
+            "target": "e0e798ff65b84db6862f93d8e6899cd3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "165e2787e637409cb7573fb1bb347958",
+            "target": "370ceacaa791422394ba4e247e13b605",
+            "relation": "CHILD"
+        },
+        {
+            "source": "165e2787e637409cb7573fb1bb347958",
+            "target": "864abf2d66564050b2a2a0d034c2ceae",
+            "relation": "CHILD"
+        },
+        {
+            "source": "165e2787e637409cb7573fb1bb347958",
+            "target": "98612f4c5b4a40e5ad0a1a9e7997879e",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

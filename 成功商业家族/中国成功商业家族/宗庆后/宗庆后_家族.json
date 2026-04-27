@@ -1,0 +1,302 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1945-10-11T00:00:00Z",
+            "nativeName": "宗庆后",
+            "descZhhans": "中国企业家，娃哈哈集团创始人",
+            "gender": "male",
+            "nameFr": "Zong Qinghou",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "رائد أعمال صيني",
+            "oid": "Q219928",
+            "source": "https://www.wikidata.org/wiki/Q219928",
+            "uid": "9dd406ed51a442739197393faa6d0ba1",
+            "descFr": "homme d'affaires chinois",
+            "modified": "2025-07-14T11:58:45.406Z",
+            "nameJa": "宗慶後",
+            "image": "https://blog.pptrace.com/blogs/images/20250714/1752494324510_4337.jpg",
+            "nameAr": "زونغ تشينغهو",
+            "nameZh": "宗庆后",
+            "nameZhhans": "宗庆后",
+            "nameEn": "Zong Qinghou",
+            "protectedLevel": "1",
+            "nameKo": "쭝칭허우",
+            "descEn": "Chinese businessman",
+            "nationality": "People's Republic of China",
+            "descZh": "中國企業家，娃哈哈集團創始人",
+            "relationCount": 8,
+            "descKo": "중국 기업인"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "宗启騄",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "娃哈哈创始人宗庆后父亲",
+            "gender": "male",
+            "nameZhhans": "宗启騄",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zong Qi Lu",
+            "source": "https://baike.baidu.com/item/%E5%AE%97%E5%90%AF%E9%A8%84/64081600",
+            "protectedLevel": 99,
+            "uid": "d8a1ba13b6944d13901de018674f6640",
+            "descEn": "Zong Qinghou's father, the founder of Wahaha",
+            "createDateUTC": "2025-07-14T11:56:12.918Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:57:44.329Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250714/1752494074613_5890.jpg",
+            "nativeName": "王树珍",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "娃哈哈创始人宗庆后的母亲",
+            "gender": "female",
+            "nameZhhans": "王树珍",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Shuzhen",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E6%A0%91%E7%8F%8D/64084636",
+            "protectedLevel": 99,
+            "uid": "40e5a370155341ab8c71c637ba6ee83c",
+            "descEn": "The mother of Zong Qinghou, the founder of Wahaha",
+            "createDateUTC": "2025-07-14T11:54:35.296Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:57:45.133Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1989",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "宗继昌",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "沈阳娃哈哈荣泰食品有限公司董事",
+            "gender": "male",
+            "nameZhhans": "宗继昌",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zong Jichang",
+            "source": "https://baike.baidu.com/item/%E5%AE%97%E7%BB%A7%E6%98%8C/65568016",
+            "protectedLevel": 99,
+            "uid": "b31f41d4192a4e76ba3b4336e1d15b2c",
+            "descEn": "Director of Shenyang Wahaha Rongtai Food Co., Ltd.",
+            "createDateUTC": "2025-07-14T11:49:46.209Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:57:45.948Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2017",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "宗继盛",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "沈阳娃哈哈荣泰食品有限公司董事",
+            "gender": "male",
+            "nameZhhans": "宗继盛",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zong Jisheng",
+            "source": "https://baike.baidu.com/item/%E5%AE%97%E7%BB%A7%E7%9B%9B/65569468",
+            "protectedLevel": 99,
+            "uid": "fa595def34d843fab53aa31d1cf5ee76",
+            "descEn": "Director of Shenyang Wahaha Rongtai Food Co., Ltd.",
+            "createDateUTC": "2025-07-14T11:49:14.683Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:57:46.732Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "宗婕莉",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "沈阳娃哈哈荣泰食品有限公司董事",
+            "gender": "female",
+            "nameZhhans": "宗婕莉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zong Jieli",
+            "source": "https://baike.baidu.com/item/%E5%AE%97%E5%A9%95%E8%8E%89/65568019",
+            "protectedLevel": 99,
+            "uid": "3e36f7c3259648818b05163b22642491",
+            "descEn": "Director of Shenyang Wahaha Rongtai Food Co., Ltd.",
+            "createDateUTC": "2025-07-14T11:48:48.384Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:57:47.528Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1966-01",
+            "image": "https://blog.pptrace.com/blogs/images/20250714/1752493681297_1192.jpg",
+            "nativeName": "杜建英",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "三捷投资集团创始人",
+            "gender": "female",
+            "nameZhhans": "杜建英",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Du Jianying",
+            "source": "https://baike.baidu.com/item/%E6%9D%9C%E5%BB%BA%E8%8B%B1/16711355",
+            "protectedLevel": 99,
+            "uid": "e06efc1809fb4c98a6fbc2a8b15e3776",
+            "descEn": "Founder of Sanjie Investment Group",
+            "createDateUTC": "2025-07-14T11:48:03.842Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:57:48.315Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1982-01-15T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250714/1752494280973_4654.jpg",
+            "nativeName": "宗馥莉",
+            "descZhhans": "宗庆后之女、杭州娃哈哈集团有限公司法定代表人、董事长、总经理",
+            "gender": "female",
+            "nameZh": "宗馥莉",
+            "nameZhhans": "宗馥莉",
+            "nameFr": "Kelly Zong",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Kelly Zong",
+            "oid": "Q6386349",
+            "source": "https://www.wikidata.org/wiki/Q6386349",
+            "descAr": "رائدة أعمال صينية",
+            "protectedLevel": "1",
+            "nameKo": "쭝푸리",
+            "uid": "4c897673179543d1b0b094327f872ae1",
+            "descEn": "Chinese businesswoman",
+            "nationality": "People's Republic of China",
+            "descFr": "femme d'affaires chinoise",
+            "modified": "2025-07-14T11:58:01.886Z",
+            "relationCount": 2,
+            "descKo": "중국 기업인"
+        },
+        {
+            "birthday": "",
+            "nativeName": "施幼珍",
+            "image": "https://blog.pptrace.com/blogs/images/20250714/1752494250036_1654.jpg",
+            "descZhhans": "娃哈哈集团创始人宗庆后的妻子",
+            "gender": "female",
+            "nameZh": "施幼珍",
+            "nameZhhans": "施幼珍",
+            "nameFr": "Shi Youzhen",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Shi Youzhen",
+            "oid": "Q21523400",
+            "source": "https://www.wikidata.org/wiki/Q21523400",
+            "protectedLevel": "1",
+            "uid": "7fedd09d6f0848f282fecce81abfa481",
+            "descEn": "Wife of Zong Qinghou",
+            "descFr": "personnalité économique chinoise, épouse de Zong Qinghou",
+            "nationality": "",
+            "modified": "2025-07-14T11:57:32.887Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250714/1752494129053_7349.jpg",
+            "nativeName": "宗泽后",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "美国浙江经贸文化联合会会长,宗庆后的弟弟，娃哈哈早期创始人之一",
+            "gender": "male",
+            "nameZhhans": "宗泽后",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zong Zehou",
+            "source": "https://baike.baidu.com/item/%E5%AE%97%E6%B3%BD%E5%90%8E/8205049",
+            "protectedLevel": 99,
+            "uid": "666180b5ab344e83bb8030036c215541",
+            "descEn": "President of the Zhejiang Economic and Trade Cultural Association in the United States, Zhong Qinghou's younger brother, one of the early founders of Wahaha.",
+            "createDateUTC": "2025-07-14T11:55:29.749Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:57:49.494Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "d8a1ba13b6944d13901de018674f6640",
+            "target": "9dd406ed51a442739197393faa6d0ba1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40e5a370155341ab8c71c637ba6ee83c",
+            "target": "9dd406ed51a442739197393faa6d0ba1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9dd406ed51a442739197393faa6d0ba1",
+            "target": "b31f41d4192a4e76ba3b4336e1d15b2c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9dd406ed51a442739197393faa6d0ba1",
+            "target": "fa595def34d843fab53aa31d1cf5ee76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9dd406ed51a442739197393faa6d0ba1",
+            "target": "3e36f7c3259648818b05163b22642491",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9dd406ed51a442739197393faa6d0ba1",
+            "target": "e06efc1809fb4c98a6fbc2a8b15e3776",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9dd406ed51a442739197393faa6d0ba1",
+            "target": "4c897673179543d1b0b094327f872ae1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9dd406ed51a442739197393faa6d0ba1",
+            "target": "7fedd09d6f0848f282fecce81abfa481",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7fedd09d6f0848f282fecce81abfa481",
+            "target": "4c897673179543d1b0b094327f872ae1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7fedd09d6f0848f282fecce81abfa481",
+            "target": "9dd406ed51a442739197393faa6d0ba1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e06efc1809fb4c98a6fbc2a8b15e3776",
+            "target": "3e36f7c3259648818b05163b22642491",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e06efc1809fb4c98a6fbc2a8b15e3776",
+            "target": "fa595def34d843fab53aa31d1cf5ee76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e06efc1809fb4c98a6fbc2a8b15e3776",
+            "target": "b31f41d4192a4e76ba3b4336e1d15b2c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e06efc1809fb4c98a6fbc2a8b15e3776",
+            "target": "9dd406ed51a442739197393faa6d0ba1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "40e5a370155341ab8c71c637ba6ee83c",
+            "target": "d8a1ba13b6944d13901de018674f6640",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "40e5a370155341ab8c71c637ba6ee83c",
+            "target": "666180b5ab344e83bb8030036c215541",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8a1ba13b6944d13901de018674f6640",
+            "target": "666180b5ab344e83bb8030036c215541",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8a1ba13b6944d13901de018674f6640",
+            "target": "40e5a370155341ab8c71c637ba6ee83c",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

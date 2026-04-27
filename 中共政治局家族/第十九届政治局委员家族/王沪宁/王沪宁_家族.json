@@ -1,0 +1,35 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1955-10-06T00:00:00Z",
+            "nativeName": "王沪宁",
+            "descJa": "中国共産党中央政治局常務委員・書記処書記",
+            "descZhhans": "中国共产党中央政治局常委、中央全面深化改革办公室主任",
+            "gender": "male",
+            "nameFr": "Wang Huning",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q64543",
+            "source": "https://www.wikidata.org/wiki/Q64543",
+            "uid": "085ec3a31c4d4bc2b41249e562184494",
+            "nameRu": "Ван Хунин",
+            "descFr": "personnalité politique chinoise",
+            "modified": "2025-09-04T12:43:44.269Z",
+            "nameJa": "王滬寧",
+            "descRu": "китайский политик",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/085ec3a31c4d4bc2b41249e562184494.jpg",
+            "nameAr": "وانغ هونينغ",
+            "nameZh": "王沪宁",
+            "nameZhhans": "王沪宁",
+            "nameEn": "Wang Huning",
+            "protectedLevel": "1",
+            "nameKo": "왕후닝",
+            "descEn": "Chairman of the Chinese People's Political Consultative Conference",
+            "nationality": "People's Republic of China",
+            "descZh": "第二十屆中共中央政治局常委、第十四屆全國政治協商會議主席",
+            "relationCount": 2
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

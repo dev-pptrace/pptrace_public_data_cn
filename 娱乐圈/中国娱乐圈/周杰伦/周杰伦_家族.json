@@ -1,0 +1,289 @@
+{
+    "nodes": [
+        {
+            "birthday": "1979-01-18",
+            "descJa": "台湾の歌手、俳優",
+            "nativeName": "周杰倫",
+            "descZhhans": "华语流行乐男歌手、音乐人、演员、导演、编剧",
+            "gender": "male",
+            "nameFr": "Jay Chou",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "مغني صيني",
+            "oid": "Q238819",
+            "source": "https://www.wikidata.org/wiki/Q238819",
+            "uid": "e1cb922062a6464d955fc23e2c284786",
+            "nameRu": "Джей Чоу",
+            "descFr": "chanteur, musicien et acteur taïwanais",
+            "modified": "2025-10-12T09:33:02.513Z",
+            "nameJa": "周杰倫",
+            "descRu": "тайваньский певец",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261581544_5490.jpg",
+            "nameAr": "دجاي شو",
+            "nameZh": "周杰倫",
+            "nameZhhans": "周杰伦",
+            "nameEn": "Jay Chou",
+            "protectedLevel": 99,
+            "nameKo": "저우제룬",
+            "descEn": "Taiwanese pop singer, songwriter, and actor",
+            "nationality": "Taiwan",
+            "descZh": "華語流行樂男歌手、流行歌作家、演員、導演",
+            "relationCount": 6,
+            "descKo": "타이완의 대중 가수"
+        },
+        {
+            "birthday": "2022-05-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261689780_3053.jpg",
+            "nativeName": "Jacinda",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "歌手周杰伦与昆凌的小女儿",
+            "gender": "female",
+            "nameZhhans": "Jacinda",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jacinda",
+            "source": "https://baike.baidu.com/item/Jacinda/61280507",
+            "protectedLevel": 99,
+            "uid": "cdd97eefbee744419ccbcc65c1c4ef4b",
+            "descEn": "Singer Jay Chou and Kunling's younger daughter",
+            "createDateUTC": "2025-10-12T09:34:50.611Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:00.228Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1952",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261682495_3777.jpg",
+            "nativeName": "周耀中",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "周杰伦的父亲",
+            "gender": "male",
+            "nameZhhans": "周耀中",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhou Yaozhong",
+            "source": "https://baike.baidu.com/item/%E5%91%A8%E8%80%80%E4%B8%AD/4326853",
+            "protectedLevel": 99,
+            "uid": "3ff5be42f8404b1f9204d1612d1d9136",
+            "descEn": "Jay Chou's father",
+            "createDateUTC": "2025-10-12T09:34:43.314Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:00.990Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261679311_3823.jpg",
+            "nativeName": "叶惠美",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "周杰伦的妈妈",
+            "gender": "female",
+            "nameZhhans": "叶惠美",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yeh Hui-mei",
+            "source": "https://baike.baidu.com/item/%E5%8F%B6%E6%83%A0%E7%BE%8E/2325933",
+            "protectedLevel": 99,
+            "uid": "ced1c2625d944d59bdd5028107245e68",
+            "descEn": "Jay Chou's mother",
+            "createDateUTC": "2025-10-12T09:34:40.141Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:01.846Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2017-06-08",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261676328_1006.jpg",
+            "nativeName": "ROMEO",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "周杰伦与昆凌的儿子",
+            "gender": "male",
+            "nameZhhans": "ROMEO",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Romeo",
+            "source": "https://baike.baidu.com/item/ROMEO/22180208",
+            "protectedLevel": 99,
+            "uid": "14d790f9754b4c3eb058d50b8f7608fc",
+            "descEn": "Jay Chou and Kunling's son",
+            "createDateUTC": "2025-10-12T09:34:37.107Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:02.620Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2015-07-10",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261672504_9008.jpg",
+            "nativeName": "Hathaway",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "周杰伦与昆凌的女儿",
+            "gender": "female",
+            "nameZhhans": "Hathaway",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/Hathaway/18718544",
+            "nameEn": "Hathaway",
+            "protectedLevel": 99,
+            "uid": "10e4fed717724665a5d765da6e23581f",
+            "descEn": "Jay Chou and Hannah Quinlivan's daughter",
+            "createDateUTC": "2025-10-12T09:34:33.385Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:03.369Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1993-08-12",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261621505_8481.jpg",
+            "nativeName": "昆凌",
+            "descZhhans": "中国台湾女模特、演员",
+            "gender": "female",
+            "nameZh": "昆凌",
+            "nameZhhans": "昆凌",
+            "nameFr": "Hannah Quinlivan",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Hannah Quinlivan",
+            "oid": "Q11087378",
+            "source": "https://www.wikidata.org/wiki/Q11087378",
+            "protectedLevel": 99,
+            "nameKo": "쿤링",
+            "uid": "0a7f0bb546014e81ba7150206de25992",
+            "nameRu": "Ханна Квинливан",
+            "descEn": "Taiwanese actress",
+            "nationality": "Taiwan",
+            "descFr": "actrice taïwanaise",
+            "descZh": "臺灣平面模特、演員",
+            "modified": "2025-10-12T09:33:42.564Z",
+            "relationCount": 5,
+            "nameJa": "ハンナ・クイリヴァン"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261686805_3312.jpg",
+            "nativeName": "叶詹阿妹",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "周杰伦的外婆",
+            "gender": "female",
+            "nameZhhans": "叶詹阿妹",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%8F%B6%E8%A9%B9%E9%98%BF%E5%A6%B9/926323",
+            "nameEn": "Ye Zhan Amei",
+            "protectedLevel": 99,
+            "uid": "0d93bfb82ec641838a09079fcedae543",
+            "descEn": "Jay Chou's grandmother",
+            "createDateUTC": "2025-10-12T09:34:47.612Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:04.114Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "周赞文",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "原福建省永春县地下文艺社负责人",
+            "gender": "male",
+            "nameZhhans": "周赞文",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhou Zanwen",
+            "source": "https://baike.baidu.com/item/%E5%91%A8%E8%B5%9E%E6%96%87/20220931",
+            "protectedLevel": 99,
+            "uid": "251468fadac14c9f8e916013d9359b81",
+            "descEn": "Former head of the underground literature and art society in Yongchun County, Fujian Province",
+            "createDateUTC": "2025-10-12T09:34:44.381Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:04.866Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261692930_7484.jpg",
+            "nativeName": "武元庆",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "昆凌妈妈",
+            "gender": "female",
+            "nameZhhans": "武元庆",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Yuanqing",
+            "source": "https://baike.baidu.com/item/%E6%AD%A6%E5%85%83%E5%BA%86/19714749",
+            "protectedLevel": 99,
+            "uid": "5290e6f0078d423c9a31b97ef4c6aa8a",
+            "descEn": "Kunling's mother",
+            "createDateUTC": "2025-10-12T09:34:53.746Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:05.630Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "e1cb922062a6464d955fc23e2c284786",
+            "target": "cdd97eefbee744419ccbcc65c1c4ef4b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3ff5be42f8404b1f9204d1612d1d9136",
+            "target": "e1cb922062a6464d955fc23e2c284786",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ced1c2625d944d59bdd5028107245e68",
+            "target": "e1cb922062a6464d955fc23e2c284786",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e1cb922062a6464d955fc23e2c284786",
+            "target": "14d790f9754b4c3eb058d50b8f7608fc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e1cb922062a6464d955fc23e2c284786",
+            "target": "10e4fed717724665a5d765da6e23581f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e1cb922062a6464d955fc23e2c284786",
+            "target": "0a7f0bb546014e81ba7150206de25992",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0a7f0bb546014e81ba7150206de25992",
+            "target": "10e4fed717724665a5d765da6e23581f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a7f0bb546014e81ba7150206de25992",
+            "target": "14d790f9754b4c3eb058d50b8f7608fc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0d93bfb82ec641838a09079fcedae543",
+            "target": "ced1c2625d944d59bdd5028107245e68",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ced1c2625d944d59bdd5028107245e68",
+            "target": "3ff5be42f8404b1f9204d1612d1d9136",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3ff5be42f8404b1f9204d1612d1d9136",
+            "target": "ced1c2625d944d59bdd5028107245e68",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "251468fadac14c9f8e916013d9359b81",
+            "target": "3ff5be42f8404b1f9204d1612d1d9136",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a7f0bb546014e81ba7150206de25992",
+            "target": "cdd97eefbee744419ccbcc65c1c4ef4b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5290e6f0078d423c9a31b97ef4c6aa8a",
+            "target": "0a7f0bb546014e81ba7150206de25992",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a7f0bb546014e81ba7150206de25992",
+            "target": "e1cb922062a6464d955fc23e2c284786",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

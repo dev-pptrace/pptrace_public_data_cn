@@ -1,0 +1,684 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1928-02-20T00:00:00Z",
+            "descJa": "香港の実業家 (1928-)",
+            "nativeName": "李兆基",
+            "descZhhans": "中国香港实业家、慈善家，恒基兆业地产有限公司创办人，恒基兆业地产集团原主席、总经理",
+            "gender": "male",
+            "nameFr": "Lee Shau Kee",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q716047",
+            "source": "https://www.wikidata.org/wiki/Q716047",
+            "uid": "e85c7a311b8749c3b87543b04e379cd6",
+            "nameRu": "Ли Шауки",
+            "descFr": "philanthrope hongkongais",
+            "modified": "2025-03-19T08:21:31.645Z",
+            "nameJa": "李兆基",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-19/李兆基_14169.jpg",
+            "nameAr": "لي شاو كي",
+            "nameZh": "李兆基",
+            "nameZhhans": "李兆基",
+            "nameEn": "Lee Shau-kee",
+            "protectedLevel": "99",
+            "nameKo": "리자오지",
+            "descEn": "Hong Kong (1928-)",
+            "nationality": "People's Republic of China",
+            "descZh": "香港企業家",
+            "relationCount": 8,
+            "descKo": "홍콩의 기업인"
+        },
+        {
+            "birthday": "1966",
+            "image": "https://blog.pptrace.com/blogs/images/20250319/1742375990928_5711.jpg",
+            "nativeName": "李佩仪",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李兆基的三女儿",
+            "gender": "female",
+            "nameZhhans": "李佩仪",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Peiyi",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E6%83%A0%E5%A8%9F/73713",
+            "protectedLevel": "99",
+            "uid": "f8c6a108c4ba437e9b94bf1a9d28f187",
+            "descEn": "Li Zhaoji's third daughter",
+            "createDateUTC": "2025-03-19T09:19:51.982Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:08.336Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1961",
+            "image": "https://blog.pptrace.com/blogs/images/20250319/1742375765049_2472.jpg",
+            "nativeName": "李佩玲",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李兆基的二女儿",
+            "gender": "female",
+            "nameZhhans": "李佩玲",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Peiling",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E6%83%A0%E5%A8%9F/73713",
+            "protectedLevel": "99",
+            "uid": "7d2b6e71bafb40f29ed37abf1ed7e5a9",
+            "descEn": "Li Zhaoji's second daughter",
+            "createDateUTC": "2025-03-19T09:16:07.790Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:09.238Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈鸾凤",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李兆基的母亲",
+            "gender": "female",
+            "nameZhhans": "陈鸾凤",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Chen Luanfeng",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%85%86%E5%9F%BA",
+            "protectedLevel": "99",
+            "uid": "11aab7d71f6a4429a6fc60c951a3738d",
+            "descEn": "Li Zhaoji's mother",
+            "createDateUTC": "2025-03-19T08:41:09.638Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:10.156Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-19/刘惠娟_73713.jpg",
+            "nativeName": "刘惠娟",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国香港富商李兆基的前妻",
+            "gender": "female",
+            "nameZhhans": "刘惠娟",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "EVACOURT",
+            "source": "https://baike.baidu.com/item/刘惠娟/73713",
+            "protectedLevel": "99",
+            "uid": "5f9ea221bfe745f690e979553545ce65",
+            "descEn": "The ex-wife of Hong Kong billionaire Li Ka-shing",
+            "nationality": "",
+            "createDateUTC": "2025-03-19T08:21:34.502Z",
+            "modified": "2025-07-11T09:18:58.161Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "1960",
+            "nativeName": "李佩雯",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-19/李佩雯_5906191.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "香港富商李兆基之女",
+            "gender": "female",
+            "nameZhhans": "李佩雯",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Peiwen",
+            "source": "https://baike.baidu.com/item/李佩雯/5906191",
+            "protectedLevel": "99",
+            "uid": "fbc394c9f57045309c46778bc47b360d",
+            "descEn": "The daughter of Hong Kong billionaire Li Zhaoji",
+            "nationality": "",
+            "createDateUTC": "2025-03-19T08:21:35.576Z",
+            "modified": "2025-07-11T09:18:11.020Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "nativeName": "李介甫",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "descZhhans": "香港商人及Lead Shau-kee的父亲，生于1928年。",
+            "gender": "male",
+            "nameZh": "李介甫",
+            "nameZhhans": "李介甫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lee Gaai-fu",
+            "source": "https://www.wikidata.org/wiki/Q13163884",
+            "oid": "Q13163884",
+            "protectedLevel": 99,
+            "uid": "5bb2bc143a594f80a72a7e0a2c55a383",
+            "descEn": "Hong Kong businessman and father of Lee Shau-kee, born in 1928.",
+            "nationality": "",
+            "modified": "2025-11-27T11:15:22.991Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1963-05-00T00:00:00Z",
+            "descJa": "香港の実業家 (1963-)",
+            "nativeName": "李家傑",
+            "descZhhans": "香港企业家/ 慈善家",
+            "gender": "male",
+            "nameFr": "Peter Lee Ka-kit",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q7175408",
+            "source": "https://www.wikidata.org/wiki/Q7175408",
+            "uid": "b7d78ce093c74d7a954f5ffea5431874",
+            "modified": "2025-03-19T08:30:08.258Z",
+            "nameJa": "李家傑",
+            "image": "https://blog.pptrace.com/blogs/images/20250319/1742373007033_6663.jpg",
+            "nameAr": "بيتر لي",
+            "nameZh": "李家傑",
+            "nameZhhans": "李家杰",
+            "nameEn": "Peter Lee Ka-kit",
+            "protectedLevel": "99",
+            "nameKo": "리가깃",
+            "descEn": "Hong Kong businessman",
+            "nationality": "People's Republic of China",
+            "descZh": "香港企業家",
+            "relationCount": 2,
+            "descKo": "홍콩 기업인"
+        },
+        {
+            "birthday": "+1971-01-01T00:00:00Z",
+            "nativeName": "李家诚",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-19/李家诚_1713152.jpg",
+            "descJa": "香港の実業家 (1971-)",
+            "descZhhans": "香港企业家",
+            "nameAr": "مارتن لي",
+            "gender": "male",
+            "nameZh": "李家誠",
+            "nameZhhans": "李家诚",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martin Lee",
+            "source": "https://www.wikidata.org/wiki/Q6775988",
+            "oid": "Q6775988",
+            "protectedLevel": "99",
+            "uid": "ea22f6903f9f4c1ebc7f73b12440737a",
+            "descEn": "Hong Kong businessman (1971-)",
+            "nationality": "Q1054923",
+            "descZh": "香港企業家",
+            "modified": "2025-03-19T08:27:33.120Z",
+            "relationCount": 7,
+            "nameJa": "李家誠"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250319/1742375864992_2812.jpg",
+            "nativeName": "郑启文",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "香港顺豪建筑创始人郑天顺之子",
+            "gender": "male",
+            "nameZhhans": "郑启文",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zheng Qiwen",
+            "source": "https://baike.baidu.com/item/%E9%83%91%E5%90%AF%E6%96%87/53474543",
+            "protectedLevel": "99",
+            "uid": "b85ead6562854903a72eb9ff27d7aa66",
+            "descEn": "Son of Zheng Tianshun, founder of Hong Kong Shunhao Construction",
+            "createDateUTC": "2025-03-19T09:17:48.085Z",
+            "nationality": "",
+            "modified": "2025-08-15T01:17:52.023Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "nativeName": "冯李焕琼",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "恒基兆业财务主管兼执行董事",
+            "gender": "female",
+            "nameZhhans": "冯李焕琼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Feng Lihuanqiong",
+            "source": "https://baike.baidu.com/item/%E5%86%AF%E6%9D%8E%E7%84%95%E7%90%BC/53467520",
+            "protectedLevel": 99,
+            "uid": "b61ff6326d0842e59388e403b7b721da",
+            "descEn": "Henderson Land Development Financial Supervisor and Executive Director",
+            "createDateUTC": "2025-03-19T08:47:48.635Z",
+            "nationality": "",
+            "modified": "2025-10-27T06:00:39.355Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250319/1742373964720_1759.jpg",
+            "nativeName": "李兆楠",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "平安保险的大股东",
+            "gender": "male",
+            "nameZhhans": "李兆楠",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Zhaonan",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E5%85%86%E6%A5%A0/5180487",
+            "protectedLevel": "99",
+            "uid": "0b9c06bb42684f0e93274c29f12f0a82",
+            "descEn": "Ping An Insurance's major shareholder",
+            "createDateUTC": "2025-03-19T08:46:05.557Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:14.330Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李达民",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "恒基地产非执行董事",
+            "gender": "male",
+            "nameZhhans": "李达民",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Damin",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E8%BE%BE%E6%B0%91/53588367",
+            "protectedLevel": "99",
+            "uid": "8b6597a570ff492da4d6e9eae9e74616",
+            "descEn": "Henderson Land Development Non-Executive Director",
+            "createDateUTC": "2025-03-19T08:44:39.177Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:15.190Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "李兆麟",
+            "image": "https://blog.pptrace.com/blogs/images/20250319/1742373197250_3316.jpg",
+            "descZhhans": "赫伯特·李的父亲",
+            "gender": "male",
+            "nameZh": "李兆麟",
+            "nameZhhans": "李兆麟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Zhaolin",
+            "source": "https://www.wikidata.org/wiki/Q107532817",
+            "oid": "Q107532817",
+            "protectedLevel": "99",
+            "uid": "ff60490446024d48af4eeed68dcddddf",
+            "descEn": "Herbert Lee's father",
+            "nationality": "",
+            "modified": "2025-10-02T00:48:09.730Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250319/1742376525142_4870.jpg",
+            "nativeName": "李敬仪",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李佩文的女儿",
+            "gender": "female",
+            "nameZhhans": "李敬仪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Jingyi",
+            "source": "https://www.sohu.com/a/872415801_122207280",
+            "protectedLevel": "99",
+            "uid": "3b75aa2aff984f648bd6439691b04b1c",
+            "descEn": "Li Peiwen's daughter",
+            "createDateUTC": "2025-03-19T09:28:48.187Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:48:10.545Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1990",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-19/李敬恩_18190703.jpg",
+            "nativeName": "李敬恩",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "恒基兆业地产集团租务（一）部总经理",
+            "gender": "female",
+            "nameZhhans": "李敬恩",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Jingen",
+            "source": "https://baike.baidu.com/item/李敬恩/18190703",
+            "protectedLevel": "99",
+            "uid": "15fa767f67da40fc9f4a1209cd64f92a",
+            "descEn": "General Manager of the Leasing Department (Part I) of Hang Kee Zhaoye Real Estate Group",
+            "createDateUTC": "2025-03-19T08:21:40.534Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:17.670Z",
+            "relationCount": 2
+        },
+        {
+            "nativeName": "李寧",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "descZhhans": "香港小轮（集团）执行董事",
+            "gender": "male",
+            "nameZh": "李寧",
+            "nameZhhans": "李宁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Ning",
+            "oid": "Q45434490",
+            "source": "https://www.wikidata.org/wiki/Q45434490",
+            "protectedLevel": "99",
+            "uid": "2877cd876aed440383f820b100d8edd6",
+            "descEn": "Song dynasty person CBDB = 40831",
+            "nationality": "Song dynasty",
+            "modified": "2025-03-19T08:21:42.443Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "nativeName": "李俊熹",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李家诚儿子",
+            "gender": "male",
+            "nameZhhans": "李俊熹",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Junxi",
+            "source": "https://baike.baidu.com/item/李俊熹/18697535",
+            "protectedLevel": "99",
+            "uid": "0073d2e869c14c8e8af8cc05fad62b1a",
+            "descEn": "Li Jiacheng's son",
+            "createDateUTC": "2025-03-19T08:21:37.227Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:18.439Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2015-10",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-19/李建熹_18697364.jpg",
+            "nativeName": "李建熹",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "恒基地产主席李兆基孙子",
+            "gender": "male",
+            "nameZhhans": "李建熹",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Preston[5]",
+            "source": "https://baike.baidu.com/item/李建熹/18697364",
+            "protectedLevel": "99",
+            "uid": "330e73b9a5a44e0384f406c59d0d2b45",
+            "descEn": "Chairman of Henderson Land, Lee Shau Kee's grandson",
+            "nationality": "",
+            "createDateUTC": "2025-03-19T08:21:38.057Z",
+            "modified": "2025-07-11T09:18:19.196Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-19/李晞儿_18697380.jpg",
+            "nativeName": "李晞儿",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "恒地副主席李家诚与妻子徐子淇的二女儿",
+            "gender": "female",
+            "nameZhhans": "李晞儿",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Xier",
+            "source": "https://baike.baidu.com/item/李晞儿/18697380",
+            "protectedLevel": "99",
+            "uid": "7b5abd9652e74427acdfcf96abae109f",
+            "descEn": "Lee Ka-shing, Vice Chairman of Henderson Land, and his wife, Monica, have a second daughter.",
+            "createDateUTC": "2025-03-19T08:21:39.711Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:19.982Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2007-7-17",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-19/李晞彤_500613.jpg",
+            "nativeName": "李晞彤",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国香港男富豪李兆基的孙女",
+            "gender": "",
+            "nameZhhans": "李晞彤",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Leanna",
+            "source": "https://baike.baidu.com/item/李晞彤/500613",
+            "protectedLevel": "99",
+            "uid": "4bef43ffaa19418586bfe0ed947de9b1",
+            "descEn": "The granddaughter of Hong Kong billionaire Li Zhaoji.",
+            "nationality": "",
+            "createDateUTC": "2025-03-19T08:21:38.884Z",
+            "modified": "2025-07-11T09:18:20.840Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1982-11-29T00:00:00Z",
+            "nativeName": "徐子淇",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-19/徐子淇_802479.jpg",
+            "descJa": "香港の女優 (1982-)",
+            "descZhhans": "中国香港女演员",
+            "gender": "female",
+            "nameZh": "徐子淇",
+            "nameZhhans": "徐子淇",
+            "nameFr": "Cathy Chui",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cathy Chui",
+            "source": "https://www.wikidata.org/wiki/Q7236211",
+            "oid": "Q7236211",
+            "protectedLevel": "99",
+            "uid": "35a2f6a257c34ee094b7480baab16a1d",
+            "nameRu": "Кэтти Сюй",
+            "descEn": "Hong Kong actress (1982-)",
+            "nationality": "Q8646",
+            "descFr": "actrice hongkongaise",
+            "modified": "2025-03-19T08:21:29.925Z",
+            "relationCount": 5,
+            "nameJa": "李徐子淇"
+        },
+        {
+            "birthday": "",
+            "nativeName": "李应樵",
+            "image": "https://blog.pptrace.com/blogs/images/20250319/1742374553440_7621.jpg",
+            "descZhhans": "商人",
+            "nameAr": "هربرت لي",
+            "gender": "male",
+            "nameZh": "李应樵",
+            "nameZhhans": "李应樵",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Herbert Lee",
+            "source": "https://www.wikidata.org/wiki/Q15914721",
+            "oid": "Q15914721",
+            "protectedLevel": "99",
+            "uid": "fe5908e9d459433e8ab795d9fdcde529",
+            "descEn": "businessperson",
+            "nationality": "",
+            "modified": "2025-10-02T00:48:11.453Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "e85c7a311b8749c3b87543b04e379cd6",
+            "target": "f8c6a108c4ba437e9b94bf1a9d28f187",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e85c7a311b8749c3b87543b04e379cd6",
+            "target": "7d2b6e71bafb40f29ed37abf1ed7e5a9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "11aab7d71f6a4429a6fc60c951a3738d",
+            "target": "e85c7a311b8749c3b87543b04e379cd6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e85c7a311b8749c3b87543b04e379cd6",
+            "target": "5f9ea221bfe745f690e979553545ce65",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e85c7a311b8749c3b87543b04e379cd6",
+            "target": "fbc394c9f57045309c46778bc47b360d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5bb2bc143a594f80a72a7e0a2c55a383",
+            "target": "e85c7a311b8749c3b87543b04e379cd6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e85c7a311b8749c3b87543b04e379cd6",
+            "target": "b7d78ce093c74d7a954f5ffea5431874",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e85c7a311b8749c3b87543b04e379cd6",
+            "target": "ea22f6903f9f4c1ebc7f73b12440737a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5f9ea221bfe745f690e979553545ce65",
+            "target": "f8c6a108c4ba437e9b94bf1a9d28f187",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7d2b6e71bafb40f29ed37abf1ed7e5a9",
+            "target": "b85ead6562854903a72eb9ff27d7aa66",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5f9ea221bfe745f690e979553545ce65",
+            "target": "7d2b6e71bafb40f29ed37abf1ed7e5a9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "11aab7d71f6a4429a6fc60c951a3738d",
+            "target": "b61ff6326d0842e59388e403b7b721da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "11aab7d71f6a4429a6fc60c951a3738d",
+            "target": "0b9c06bb42684f0e93274c29f12f0a82",
+            "relation": "CHILD"
+        },
+        {
+            "source": "11aab7d71f6a4429a6fc60c951a3738d",
+            "target": "8b6597a570ff492da4d6e9eae9e74616",
+            "relation": "CHILD"
+        },
+        {
+            "source": "11aab7d71f6a4429a6fc60c951a3738d",
+            "target": "ff60490446024d48af4eeed68dcddddf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "11aab7d71f6a4429a6fc60c951a3738d",
+            "target": "5bb2bc143a594f80a72a7e0a2c55a383",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5f9ea221bfe745f690e979553545ce65",
+            "target": "b7d78ce093c74d7a954f5ffea5431874",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5f9ea221bfe745f690e979553545ce65",
+            "target": "ea22f6903f9f4c1ebc7f73b12440737a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5f9ea221bfe745f690e979553545ce65",
+            "target": "fbc394c9f57045309c46778bc47b360d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5f9ea221bfe745f690e979553545ce65",
+            "target": "e85c7a311b8749c3b87543b04e379cd6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fbc394c9f57045309c46778bc47b360d",
+            "target": "3b75aa2aff984f648bd6439691b04b1c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fbc394c9f57045309c46778bc47b360d",
+            "target": "15fa767f67da40fc9f4a1209cd64f92a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fbc394c9f57045309c46778bc47b360d",
+            "target": "2877cd876aed440383f820b100d8edd6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5bb2bc143a594f80a72a7e0a2c55a383",
+            "target": "b61ff6326d0842e59388e403b7b721da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5bb2bc143a594f80a72a7e0a2c55a383",
+            "target": "0b9c06bb42684f0e93274c29f12f0a82",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5bb2bc143a594f80a72a7e0a2c55a383",
+            "target": "8b6597a570ff492da4d6e9eae9e74616",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5bb2bc143a594f80a72a7e0a2c55a383",
+            "target": "11aab7d71f6a4429a6fc60c951a3738d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5bb2bc143a594f80a72a7e0a2c55a383",
+            "target": "ff60490446024d48af4eeed68dcddddf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea22f6903f9f4c1ebc7f73b12440737a",
+            "target": "0073d2e869c14c8e8af8cc05fad62b1a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea22f6903f9f4c1ebc7f73b12440737a",
+            "target": "330e73b9a5a44e0384f406c59d0d2b45",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea22f6903f9f4c1ebc7f73b12440737a",
+            "target": "7b5abd9652e74427acdfcf96abae109f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea22f6903f9f4c1ebc7f73b12440737a",
+            "target": "4bef43ffaa19418586bfe0ed947de9b1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea22f6903f9f4c1ebc7f73b12440737a",
+            "target": "35a2f6a257c34ee094b7480baab16a1d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ff60490446024d48af4eeed68dcddddf",
+            "target": "fe5908e9d459433e8ab795d9fdcde529",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35a2f6a257c34ee094b7480baab16a1d",
+            "target": "0073d2e869c14c8e8af8cc05fad62b1a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35a2f6a257c34ee094b7480baab16a1d",
+            "target": "330e73b9a5a44e0384f406c59d0d2b45",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35a2f6a257c34ee094b7480baab16a1d",
+            "target": "7b5abd9652e74427acdfcf96abae109f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35a2f6a257c34ee094b7480baab16a1d",
+            "target": "4bef43ffaa19418586bfe0ed947de9b1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35a2f6a257c34ee094b7480baab16a1d",
+            "target": "ea22f6903f9f4c1ebc7f73b12440737a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b85ead6562854903a72eb9ff27d7aa66",
+            "target": "7d2b6e71bafb40f29ed37abf1ed7e5a9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2877cd876aed440383f820b100d8edd6",
+            "target": "3b75aa2aff984f648bd6439691b04b1c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2877cd876aed440383f820b100d8edd6",
+            "target": "15fa767f67da40fc9f4a1209cd64f92a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2877cd876aed440383f820b100d8edd6",
+            "target": "fbc394c9f57045309c46778bc47b360d",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

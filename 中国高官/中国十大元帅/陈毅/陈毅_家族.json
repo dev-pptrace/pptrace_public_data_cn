@@ -1,0 +1,470 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1946-07-30T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250102/1735802687756_1039.jpg",
+            "nativeName": "陈小鲁",
+            "descZhhans": "陈毅之子、江西长运股份有限公司原独立董事",
+            "gender": "male",
+            "nameZh": "陈小鲁",
+            "nameZhhans": "陈小鲁",
+            "nameFr": "Chen Xiaolu",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Chen Xiaolu",
+            "oid": "Q15907640",
+            "source": "https://www.wikidata.org/wiki/Q15907640",
+            "protectedLevel": "99",
+            "uid": "a8d65f22fb434329a03142b736b46da7",
+            "descEn": "Chinese entrepreneur (1946-2018)",
+            "nationality": "Republic of China",
+            "descZh": "中国企业家",
+            "modified": "2025-01-02T07:24:48.740Z",
+            "relationCount": 4,
+            "nameJa": "陳小魯"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250102/1735812286307_4022.jpg",
+            "nativeName": "陈正国",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "陈小鲁的儿子",
+            "gender": "male",
+            "nameZhhans": "陈正国",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Chen Zhengguo",
+            "source": "https://zh.wikipedia.org/zh-hans/%E9%99%88%E6%AF%85",
+            "protectedLevel": "99",
+            "uid": "f1961621ea474b9da1220bdf50e9b011",
+            "descEn": "Chen Xiaolu's son",
+            "createDateUTC": "2025-01-02T09:54:00.476Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:16:43.590Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250102/1735803012497_2562.jpg",
+            "nativeName": "粟惠宁",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "粟裕之女",
+            "gender": "female",
+            "nameZhhans": "粟惠宁",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Su Huining",
+            "source": "https://baike.baidu.com/item/%E7%B2%9F%E6%83%A0%E5%AE%81/60703080",
+            "protectedLevel": "99",
+            "uid": "0a83bbfe67ab4f3a998326dfc463be16",
+            "descEn": "Suyu's daughter",
+            "createDateUTC": "2025-01-02T07:30:15.200Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:16:44.452Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1901-08-26T00:00:00Z",
+            "nativeName": "陈毅",
+            "descZhhans": "中华人民共和国元帅",
+            "gender": "male",
+            "nameFr": "Chen Yi",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q188408",
+            "source": "https://www.wikidata.org/wiki/Q188408",
+            "uid": "ff5f2eda958343938c53194b7b699edd",
+            "nameRu": "Чэнь И",
+            "modified": "2025-09-04T12:44:46.697Z",
+            "nameJa": "陳毅",
+            "descRu": "китайский военный и политический деятель",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ff5f2eda958343938c53194b7b699edd.jpg",
+            "nameAr": "تشن يي",
+            "nameZh": "陈毅",
+            "nameZhhans": "陈毅",
+            "nameEn": "Chen Yi",
+            "protectedLevel": "9",
+            "nameKo": "천이",
+            "descEn": "Chinese military officer, People's Republic of China (1901-1972)",
+            "nationality": "People's Republic of China",
+            "descZh": "中华人民共和国元帅",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1922-06-11T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250102/1735802592377_2600.jpg",
+            "nativeName": "张茜",
+            "descZhhans": "陈毅夫人",
+            "gender": "female",
+            "nameZh": "张茜",
+            "nameZhhans": "张茜",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Zhang Qian",
+            "oid": "Q11067628",
+            "source": "https://www.wikidata.org/wiki/Q11067628",
+            "protectedLevel": "99",
+            "uid": "3199d28772814efea4dd14c018cc01bd",
+            "nameRu": "Чжан Цянь",
+            "descEn": "wife of Chen Yi",
+            "nationality": "Republic of China",
+            "descZh": "陈毅夫人",
+            "modified": "2025-01-02T07:23:15.202Z",
+            "relationCount": 5,
+            "nameJa": "張茜",
+            "descRu": "жена маршала Чэня И"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李斐妍",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "陈毅孙媳妇",
+            "gender": "female",
+            "nameZhhans": "李斐妍",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Feiyan",
+            "source": "https://www.163.com/dy/article/IOEI8UGN0543MW41.html",
+            "protectedLevel": "99",
+            "uid": "0b0ed12f390f4fcf9db9233468332968",
+            "descEn": "Chen Yi's granddaughter-in-law",
+            "createDateUTC": "2025-01-02T10:11:14.781Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:16:45.392Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈厚全",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "陈毅曾孙",
+            "gender": "male",
+            "nameZhhans": "陈厚全",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Chen Houquan",
+            "source": "http://www.liyang.gov.cn/html/czly/2021/MJQFAMIO_0624/156862.html",
+            "protectedLevel": "99",
+            "uid": "edbff6f93b1e49599fd0871684f03653",
+            "descEn": "Great-grandson of Chen Yi",
+            "createDateUTC": "2025-01-02T10:07:58.733Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:16:46.190Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1923-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250102/1735816350391_9482.jpg",
+            "nativeName": "楚青",
+            "descZhhans": "粟裕夫人",
+            "gender": "female",
+            "nameZh": "楚青",
+            "nameZhhans": "楚青",
+            "nameFr": "Chu Qing",
+            "lastModifier": "blog@pptrace.com",
+            "nameEn": "Chu Qing",
+            "descAr": "سياسية صينية",
+            "oid": "Q5115158",
+            "source": "https://www.wikidata.org/wiki/Q5115158",
+            "protectedLevel": "99",
+            "uid": "f8d2122395af4b629a214d914b60c154",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descFr": "femme politique chinoise",
+            "descZh": "粟裕夫人",
+            "modified": "2025-01-02T11:12:31.480Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1907-08-10T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/635d383e9015404fae8cbf0d613a4823.jpg",
+            "nativeName": "粟裕",
+            "descZhhans": "中华人民共和国解放军大将",
+            "nameAr": "سو يو",
+            "gender": "male",
+            "nameZh": "粟裕",
+            "nameZhhans": "粟裕",
+            "nameFr": "Su Yu",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Su Yu",
+            "oid": "Q840370",
+            "source": "https://www.wikidata.org/wiki/Q840370",
+            "protectedLevel": "1",
+            "uid": "635d383e9015404fae8cbf0d613a4823",
+            "nameRu": "Су Юй",
+            "descEn": "Chinese general (1907-1984)",
+            "nationality": "People's Republic of China",
+            "descZh": "中華人民共和國解放軍大將",
+            "modified": "2025-09-04T12:44:47.510Z",
+            "relationCount": 2,
+            "nameJa": "粟裕",
+            "descRu": "китайский военачальник"
+        },
+        {
+            "birthday": "1914",
+            "image": "https://blog.pptrace.com/blogs/images/20250102/1735802513338_2766.jpg",
+            "nativeName": "赖月明",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "陈毅第二任妻子",
+            "gender": "female",
+            "nameZhhans": "赖月明",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Lai Yueming",
+            "source": "https://baike.baidu.com/item/%E8%B5%96%E6%9C%88%E6%98%8E/886721",
+            "protectedLevel": "99",
+            "uid": "821d115dcc074fc093d59196dc2a96cc",
+            "descEn": "Chen Yi's second wife",
+            "createDateUTC": "2025-01-02T07:21:56.102Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:16:47.114Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1911",
+            "image": "https://blog.pptrace.com/blogs/images/20250102/1735813120877_4545.jpg",
+            "nativeName": "肖菊英",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "陈毅元帅第一任妻子",
+            "gender": "female",
+            "nameZhhans": "肖菊英",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xiao Juying",
+            "source": "https://baike.baidu.com/item/%E8%90%A7%E8%8F%8A%E8%8B%B1/64182585",
+            "protectedLevel": "99",
+            "uid": "62cf5aef58154299b2452b44a751640e",
+            "descEn": "Marshal Chen Yi's first wife",
+            "createDateUTC": "2025-01-02T07:19:49.203Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:16:48.046Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1943-09-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250102/1735802655867_6981.jpg",
+            "nativeName": "陈丹淮",
+            "descZhhans": "陈毅之子，总装备部科学技术委员会原副主任",
+            "gender": "male",
+            "nameZh": "陈丹淮",
+            "nameZhhans": "陈丹淮",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Chen Danhuai",
+            "oid": "Q8320857",
+            "source": "https://www.wikidata.org/wiki/Q8320857",
+            "protectedLevel": "99",
+            "uid": "62eb51f98afe435785a9045af4f4f6ec",
+            "nameRu": "Чжэнь Даньхуай",
+            "descEn": "son of Chen Yi",
+            "nationality": "Republic of China",
+            "descZh": "陈毅之子",
+            "modified": "2025-01-02T07:24:16.880Z",
+            "relationCount": 2,
+            "descRu": "китайский военный"
+        },
+        {
+            "birthday": "+1942-05-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/59292cce41414a0493d38ba045636779.jpg",
+            "nativeName": "陈昊苏",
+            "descZhhans": "陈毅长子，作家",
+            "gender": "male",
+            "nameZh": "陈昊苏",
+            "nameZhhans": "陈昊苏",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Haosu",
+            "descAr": "سياسي صيني",
+            "oid": "Q8933085",
+            "source": "https://www.wikidata.org/wiki/Q8933085",
+            "protectedLevel": "1",
+            "nameKo": "천하오쓰",
+            "uid": "59292cce41414a0493d38ba045636779",
+            "nameRu": "Чжэнь Хаосу",
+            "descEn": "son of Chen Yi",
+            "nationality": "Republic of China",
+            "descZh": "陈毅之子",
+            "modified": "2025-09-04T12:44:48.310Z",
+            "relationCount": 2,
+            "nameJa": "陳昊蘇",
+            "descRu": "китайский политик"
+        },
+        {
+            "birthday": "+1950-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250102/1735802772518_6899.jpg",
+            "nativeName": "丛军",
+            "descZhhans": "陈毅之女，中国外交官",
+            "gender": "female",
+            "nameZh": "丛军",
+            "nameZhhans": "丛军(陈珊珊)",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Cong Jun",
+            "descAr": "دبلوماسية صينية",
+            "oid": "Q67935647",
+            "source": "https://www.wikidata.org/wiki/Q67935647",
+            "protectedLevel": "99",
+            "uid": "0fcba0772c324814a925a0734123204b",
+            "descEn": "Chinese diplomat",
+            "nationality": "People's Republic of China",
+            "descFr": "diplomate chinoise",
+            "descZh": "陈毅之女，中国外交官",
+            "modified": "2025-01-02T07:27:51.541Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1950-03-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a150d63976c0437988ad1966b899eb31.jpg",
+            "nativeName": "王光亚",
+            "descZhhans": "国务院港澳事务办公室主任",
+            "gender": "male",
+            "nameZh": "王光亚",
+            "nameZhhans": "王光亚",
+            "nameFr": "Wang Guangya",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Guangya",
+            "oid": "Q7929640",
+            "source": "https://www.wikidata.org/wiki/Q7929640",
+            "protectedLevel": "1",
+            "uid": "a150d63976c0437988ad1966b899eb31",
+            "descEn": "Director of the Hong Kong and Macau Affairs Office",
+            "nationality": "People's Republic of China",
+            "descZh": "国务院港澳事务办公室主任",
+            "modified": "2025-09-04T12:44:49.070Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "a8d65f22fb434329a03142b736b46da7",
+            "target": "f1961621ea474b9da1220bdf50e9b011",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a8d65f22fb434329a03142b736b46da7",
+            "target": "0a83bbfe67ab4f3a998326dfc463be16",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ff5f2eda958343938c53194b7b699edd",
+            "target": "a8d65f22fb434329a03142b736b46da7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3199d28772814efea4dd14c018cc01bd",
+            "target": "a8d65f22fb434329a03142b736b46da7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a83bbfe67ab4f3a998326dfc463be16",
+            "target": "f1961621ea474b9da1220bdf50e9b011",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f1961621ea474b9da1220bdf50e9b011",
+            "target": "0b0ed12f390f4fcf9db9233468332968",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f1961621ea474b9da1220bdf50e9b011",
+            "target": "edbff6f93b1e49599fd0871684f03653",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f8d2122395af4b629a214d914b60c154",
+            "target": "0a83bbfe67ab4f3a998326dfc463be16",
+            "relation": "CHILD"
+        },
+        {
+            "source": "635d383e9015404fae8cbf0d613a4823",
+            "target": "0a83bbfe67ab4f3a998326dfc463be16",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a83bbfe67ab4f3a998326dfc463be16",
+            "target": "a8d65f22fb434329a03142b736b46da7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ff5f2eda958343938c53194b7b699edd",
+            "target": "821d115dcc074fc093d59196dc2a96cc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ff5f2eda958343938c53194b7b699edd",
+            "target": "62cf5aef58154299b2452b44a751640e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ff5f2eda958343938c53194b7b699edd",
+            "target": "62eb51f98afe435785a9045af4f4f6ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ff5f2eda958343938c53194b7b699edd",
+            "target": "59292cce41414a0493d38ba045636779",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ff5f2eda958343938c53194b7b699edd",
+            "target": "0fcba0772c324814a925a0734123204b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ff5f2eda958343938c53194b7b699edd",
+            "target": "3199d28772814efea4dd14c018cc01bd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3199d28772814efea4dd14c018cc01bd",
+            "target": "62eb51f98afe435785a9045af4f4f6ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3199d28772814efea4dd14c018cc01bd",
+            "target": "59292cce41414a0493d38ba045636779",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3199d28772814efea4dd14c018cc01bd",
+            "target": "0fcba0772c324814a925a0734123204b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3199d28772814efea4dd14c018cc01bd",
+            "target": "ff5f2eda958343938c53194b7b699edd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f8d2122395af4b629a214d914b60c154",
+            "target": "635d383e9015404fae8cbf0d613a4823",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "635d383e9015404fae8cbf0d613a4823",
+            "target": "f8d2122395af4b629a214d914b60c154",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "821d115dcc074fc093d59196dc2a96cc",
+            "target": "ff5f2eda958343938c53194b7b699edd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "62cf5aef58154299b2452b44a751640e",
+            "target": "ff5f2eda958343938c53194b7b699edd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0fcba0772c324814a925a0734123204b",
+            "target": "a150d63976c0437988ad1966b899eb31",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a150d63976c0437988ad1966b899eb31",
+            "target": "0fcba0772c324814a925a0734123204b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0b0ed12f390f4fcf9db9233468332968",
+            "target": "edbff6f93b1e49599fd0871684f03653",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0b0ed12f390f4fcf9db9233468332968",
+            "target": "f1961621ea474b9da1220bdf50e9b011",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

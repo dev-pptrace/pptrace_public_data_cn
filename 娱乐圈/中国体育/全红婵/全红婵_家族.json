@@ -1,0 +1,132 @@
+{
+    "nodes": [
+        {
+            "birthday": "2011",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760248956105_4415.jpg",
+            "nativeName": "Quan Jinpeng",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国湛江市男子跳水运动员",
+            "gender": "male",
+            "nameZhhans": "全进鹏",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%85%A8%E8%BF%9B%E9%B9%8F/63584427",
+            "nameEn": "Quan Jinpeng",
+            "protectedLevel": 99,
+            "uid": "0ef107f367674a27b18b8236800f6827",
+            "descEn": "Male diving athlete from Zhanjiang City, China",
+            "createDateUTC": "2025-10-12T06:02:39.299Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:17.510Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760248962205_3619.jpg",
+            "nativeName": "全文茂",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国跳水运动员全红婵的父亲",
+            "gender": "male",
+            "nameZhhans": "全文茂",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%85%A8%E6%96%87%E8%8C%82/58242052",
+            "nameEn": "Quan Mo",
+            "protectedLevel": 99,
+            "uid": "526034b4e74c4e8183431c119e844630",
+            "descEn": "Quan Hongchan's father, the Chinese diving athlete",
+            "createDateUTC": "2025-10-12T06:02:43.028Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:18.291Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2002",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760248969106_3838.jpg",
+            "nativeName": "全进华",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "短视频平台三农博主",
+            "gender": "male",
+            "nameZhhans": "全进华",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Quan Jinhua",
+            "source": "https://baike.baidu.com/item/%E5%85%A8%E8%BF%9B%E5%8D%8E/63548171",
+            "protectedLevel": 99,
+            "uid": "dfbc9eaa8a054cf79b8f51a25f7dbaa3",
+            "descEn": "Short video platform rural and agricultural blogger",
+            "createDateUTC": "2025-10-12T06:02:49.929Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:19.060Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2009",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760248965858_8298.jpg",
+            "nativeName": "Quan Hongtao",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国跳水运动员",
+            "gender": "female",
+            "nameZhhans": "全红桃",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%85%A8%E7%BA%A2%E6%A1%83/58490502",
+            "nameEn": "Quan Hongdao",
+            "protectedLevel": 99,
+            "uid": "89deac0af4a240f2835f84c6a85dbd56",
+            "descEn": "Chinese diving athlete",
+            "createDateUTC": "2025-10-12T06:02:46.725Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:19.886Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2007-03-28",
+            "nativeName": "全红婵",
+            "descJa": "中華人民共和国の飛込競技選手 (2007-)",
+            "descZhhans": "中国女子跳水运动员、奥运会冠军，广东文旅推广大使",
+            "gender": "female",
+            "nameFr": "Quan Hongchan",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q107627526",
+            "source": "https://www.wikidata.org/wiki/Q107627526",
+            "uid": "51adfa2d3f984c11aad16bac9d02c1b9",
+            "nameRu": "Цюань Хунчань",
+            "descFr": "plongeuse chinoise",
+            "modified": "2025-10-12T04:36:17.529Z",
+            "nameJa": "全紅嬋",
+            "descRu": "китайская прыгунья в воду",
+            "image": "https://bkimg.cdn.bcebos.com/smart/8ad4b31c8701a18b87d633b47976100828381e30508c-bkimg-process,v_1,rw_1,rh_1,maxl_216,pad_1,color_ffffff?x-bce-process=image/format,f_auto",
+            "nameAr": "كوان هونجشان",
+            "nameZh": "全红婵",
+            "nameZhhans": "全红婵",
+            "nameEn": "Quan Hongchan",
+            "protectedLevel": 99,
+            "nameKo": "취안훙찬",
+            "descEn": "Chinese diver (2007-)",
+            "nationality": "People's Republic of China",
+            "descZh": "中國跳水選手",
+            "relationCount": 1,
+            "descKo": "중화인민공화국의 여자 다이빙 선수"
+        }
+    ],
+    "edges": [
+        {
+            "source": "526034b4e74c4e8183431c119e844630",
+            "target": "0ef107f367674a27b18b8236800f6827",
+            "relation": "CHILD"
+        },
+        {
+            "source": "526034b4e74c4e8183431c119e844630",
+            "target": "dfbc9eaa8a054cf79b8f51a25f7dbaa3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "526034b4e74c4e8183431c119e844630",
+            "target": "89deac0af4a240f2835f84c6a85dbd56",
+            "relation": "CHILD"
+        },
+        {
+            "source": "526034b4e74c4e8183431c119e844630",
+            "target": "51adfa2d3f984c11aad16bac9d02c1b9",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

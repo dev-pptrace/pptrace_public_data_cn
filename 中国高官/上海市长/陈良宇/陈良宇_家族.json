@@ -1,0 +1,207 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1946-10-24T00:00:00Z",
+            "nativeName": "陈良宇",
+            "descZhhans": "前中共中央政治局委员兼上海市委书记",
+            "gender": "male",
+            "nameFr": "Chen Liangyu",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q715087",
+            "source": "https://www.wikidata.org/wiki/Q715087",
+            "uid": "7bd4eeb2464245bca426c02688631e3f",
+            "nameRu": "Чэнь Лянъюй",
+            "descFr": "homme politique chinois",
+            "modified": "2025-06-18T07:40:31.594Z",
+            "nameJa": "陳良宇",
+            "descRu": "китайский политик",
+            "image": "https://blog.pptrace.com/blogs/images/20250504/1746360037750_5228.jpg",
+            "nameZh": "陈良宇",
+            "nameZhhans": "陈良宇",
+            "nameEn": "Chen Liangyu",
+            "protectedLevel": "99",
+            "descEn": "former member of the Politburo of the Chinese Communist Party",
+            "nationality": "People's Republic of China",
+            "descZh": "原中共中央政治局委员、上海市委书记",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250504/1746360174215_4747.jpg",
+            "nativeName": "李谋真",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "陈良宇的母亲",
+            "gender": "female",
+            "nameZhhans": "李谋真",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Mouzhen",
+            "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E8%89%AF%E5%AE%87#%E5%AE%B6%E6%97%8F%E6%A6%82%E5%86%B5",
+            "protectedLevel": "99",
+            "uid": "f4b6a6ccf37d4db4b0af08444d9b1fc2",
+            "descEn": "Chen Liangyu's mother",
+            "createDateUTC": "2025-05-04T11:56:08.945Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:43.650Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "nativeName": "陈维力",
+            "image": "https://blog.pptrace.com/blogs/images/20250504/1746360521945_1369.jpg",
+            "descZhhans": "陈良宇的儿子",
+            "gender": "male",
+            "nameZh": "陈维力",
+            "nameZhhans": "陈维力",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Chen Weili",
+            "source": "https://www.wikidata.org/wiki/Q109343432",
+            "oid": "Q109343432",
+            "protectedLevel": "99",
+            "uid": "fb9284b4f4a24c379f6a7536119aeebe",
+            "descEn": "Chen Liangyu's son",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:44.581Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈更华",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "陈良宇的父亲",
+            "gender": "male",
+            "nameZhhans": "陈更华",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Chen Genghua",
+            "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E8%89%AF%E5%AE%87#%E5%AE%B6%E6%97%8F%E6%A6%82%E5%86%B5",
+            "protectedLevel": "99",
+            "uid": "aa2f0556efea407186761b7b89ceae80",
+            "descEn": "Chen Liangyu's father",
+            "createDateUTC": "2025-05-04T11:53:29.684Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:45.355Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250504/1746360184104_7825.jpg",
+            "nativeName": "黄毅玲",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "陈良宇的妻子",
+            "gender": "female",
+            "nameZhhans": "黄毅玲",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Huang Yiling",
+            "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E8%89%AF%E5%AE%87#%E5%AE%B6%E6%97%8F%E6%A6%82%E5%86%B5",
+            "protectedLevel": "99",
+            "uid": "123bc92688414bb3b5ec6df0c42d21e1",
+            "descEn": "Chen Liangyu's wife",
+            "createDateUTC": "2025-05-04T11:53:00.497Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:46.137Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250504/1746360135399_4651.jpg",
+            "nativeName": "陈良亚",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "陈良宇的二弟",
+            "gender": "male",
+            "nameZhhans": "陈良亚",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Chen Liangya",
+            "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E8%89%AF%E5%AE%87#%E5%AE%B6%E6%97%8F%E6%A6%82%E5%86%B5",
+            "protectedLevel": "99",
+            "uid": "0f2c35c02eec4997976af95e62561dd6",
+            "descEn": "Chen Liangyu's second brother",
+            "createDateUTC": "2025-05-04T11:57:26.225Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:46.913Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈良军",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "陈良宇的胞弟",
+            "gender": "male",
+            "nameZhhans": "陈良军",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Chen Liangjun",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E8%89%AF%E5%86%9B/10123711",
+            "protectedLevel": "99",
+            "uid": "24b782beb41f4b378d4a2edeb8f59e3a",
+            "descEn": "Chen Liangyu's younger brother",
+            "createDateUTC": "2025-05-04T11:54:33.345Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:47.851Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "f4b6a6ccf37d4db4b0af08444d9b1fc2",
+            "target": "7bd4eeb2464245bca426c02688631e3f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7bd4eeb2464245bca426c02688631e3f",
+            "target": "fb9284b4f4a24c379f6a7536119aeebe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa2f0556efea407186761b7b89ceae80",
+            "target": "7bd4eeb2464245bca426c02688631e3f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7bd4eeb2464245bca426c02688631e3f",
+            "target": "123bc92688414bb3b5ec6df0c42d21e1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f4b6a6ccf37d4db4b0af08444d9b1fc2",
+            "target": "0f2c35c02eec4997976af95e62561dd6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f4b6a6ccf37d4db4b0af08444d9b1fc2",
+            "target": "aa2f0556efea407186761b7b89ceae80",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f4b6a6ccf37d4db4b0af08444d9b1fc2",
+            "target": "24b782beb41f4b378d4a2edeb8f59e3a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "123bc92688414bb3b5ec6df0c42d21e1",
+            "target": "fb9284b4f4a24c379f6a7536119aeebe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa2f0556efea407186761b7b89ceae80",
+            "target": "0f2c35c02eec4997976af95e62561dd6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa2f0556efea407186761b7b89ceae80",
+            "target": "f4b6a6ccf37d4db4b0af08444d9b1fc2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "aa2f0556efea407186761b7b89ceae80",
+            "target": "24b782beb41f4b378d4a2edeb8f59e3a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "123bc92688414bb3b5ec6df0c42d21e1",
+            "target": "7bd4eeb2464245bca426c02688631e3f",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

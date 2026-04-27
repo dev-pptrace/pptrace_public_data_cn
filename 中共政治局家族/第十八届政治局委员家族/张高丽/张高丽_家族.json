@@ -1,0 +1,208 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "康洁",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "国务院原副总理张高丽夫人",
+            "gender": "",
+            "nameZhhans": "康洁",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BA%B7%E6%B4%81/8382670",
+            "nameEn": "Kang Jie",
+            "protectedLevel": 1,
+            "uid": "ca6a1208e0ad44c58de8386e82d5d049",
+            "descEn": "The wife of former Vice Premier of the State Council, Zhang Gaoli",
+            "createDateUTC": "2025-10-01T22:51:23.206Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:38.745Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张晓燕",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张高丽的女儿，养女",
+            "gender": "female",
+            "nameZhhans": "张晓燕",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Xiaoyan",
+            "source": "https://zh.wikipedia.org/zh-hans/%E5%BC%A0%E9%AB%98%E4%B8%BD#%E5%AE%B6%E6%97%8F",
+            "protectedLevel": 1,
+            "uid": "21bd4337a5fa4e1c83128fcb8fa5d95d",
+            "descEn": "Zhang Gaoli's daughter, adopted daughter",
+            "createDateUTC": "2025-10-01T22:57:46.427Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:39.541Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1946-11-01T00:00:00Z",
+            "nativeName": "张高丽",
+            "descJa": "中華人民共和国前国務院副総理",
+            "descZhhans": "中华人民共和国国务院副总理",
+            "gender": "male",
+            "nameFr": "Zhang Gaoli",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q197180",
+            "source": "https://www.wikidata.org/wiki/Q197180",
+            "uid": "f1cf76b18ea84c74a1d865eb6b5c7103",
+            "nameRu": "Чжан Гаоли",
+            "descFr": "personnalité politique chinoise, ancien premier vice-Premier ministre de la république populaire de Chine",
+            "modified": "2025-09-04T12:43:31.050Z",
+            "nameJa": "張高麗",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f1cf76b18ea84c74a1d865eb6b5c7103.jpg",
+            "nameAr": "جانغ جو لي",
+            "nameZh": "张高丽",
+            "nameZhhans": "张高丽",
+            "nameEn": "Zhang Gaoli",
+            "protectedLevel": "1",
+            "nameKo": "장가오리",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descZh": "中国政治人物",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1976-01-01T00:00:00Z",
+            "nativeName": "李圣泼",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759359526143_2634.jpg",
+            "descZhhans": "信义能源控股有限公司执行董事及董事会主席",
+            "gender": "male",
+            "nameZh": "李聖潑",
+            "nameZhhans": "李圣泼",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Lee Shing Put",
+            "source": "https://www.wikidata.org/wiki/Q48890079",
+            "oid": "Q48890079",
+            "protectedLevel": "1",
+            "uid": "13cfab10e6d843648c7a8a2aa4cb6182",
+            "descEn": "Hong Kong businessperson",
+            "modified": "2025-10-01T22:58:49.849Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1952-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759359527363_4088.jpg",
+            "nativeName": "李贤义",
+            "descZhhans": "中华人民共和国政治人物",
+            "gender": "male",
+            "nameZh": "李贤义",
+            "nameZhhans": "李贤义",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Lee Yin Yee",
+            "source": "https://www.wikidata.org/wiki/Q11098046",
+            "oid": "Q11098046",
+            "protectedLevel": "1",
+            "uid": "9c0bcaeaf03249bc8d810c9884d1152b",
+            "descEn": "Hong Kong businessperson, founder of Xinyi Glass Holdings",
+            "nationality": "People's Republic of China",
+            "descZh": "中華人民共和國政治人物",
+            "modified": "2025-10-01T22:58:50.630Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1980",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759359576239_9587.jpg",
+            "nativeName": "李圣根",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "信义汽车玻璃（深圳）有限公司常务副总经理",
+            "gender": "",
+            "nameZhhans": "李圣根",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Shenggen",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E5%9C%A3%E6%A0%B9/5687228",
+            "protectedLevel": 1,
+            "uid": "48a1805e20644ca6bafcbbcbd3f46638",
+            "descEn": "Executive Deputy General Manager of Xinyi Automotive Glass (Shenzhen) Co., Ltd.",
+            "createDateUTC": "2025-10-01T22:59:37.149Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:40.397Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1984-11-12T00:00:00Z",
+            "nativeName": "晏紫",
+            "descZhhans": "中国女子网球运动员",
+            "gender": "female",
+            "nameFr": "Yan Zi",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q233221",
+            "source": "https://www.wikidata.org/wiki/Q233221",
+            "descAr": "لاعبة كرة مضرب صينية",
+            "uid": "a947f760527a4e398e0b9e8622a8fbac",
+            "nameRu": "Янь Цзы",
+            "descFr": "joueuse de tennis chinoise",
+            "modified": "2025-10-01T22:58:59.667Z",
+            "nameJa": "晏紫",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759359538243_8422.jpg",
+            "nameAr": "يان زي",
+            "nameZh": "晏紫",
+            "nameZhhans": "晏紫",
+            "nameEn": "Yan Zi",
+            "protectedLevel": "1",
+            "nameKo": "옌쯔",
+            "descEn": "Chinese tennis player",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女子网球运动员",
+            "relationCount": 1,
+            "descKo": "중국 테니스 선수"
+        }
+    ],
+    "edges": [
+        {
+            "source": "ca6a1208e0ad44c58de8386e82d5d049",
+            "target": "21bd4337a5fa4e1c83128fcb8fa5d95d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ca6a1208e0ad44c58de8386e82d5d049",
+            "target": "f1cf76b18ea84c74a1d865eb6b5c7103",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f1cf76b18ea84c74a1d865eb6b5c7103",
+            "target": "21bd4337a5fa4e1c83128fcb8fa5d95d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f1cf76b18ea84c74a1d865eb6b5c7103",
+            "target": "ca6a1208e0ad44c58de8386e82d5d049",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "13cfab10e6d843648c7a8a2aa4cb6182",
+            "target": "21bd4337a5fa4e1c83128fcb8fa5d95d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9c0bcaeaf03249bc8d810c9884d1152b",
+            "target": "13cfab10e6d843648c7a8a2aa4cb6182",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9c0bcaeaf03249bc8d810c9884d1152b",
+            "target": "48a1805e20644ca6bafcbbcbd3f46638",
+            "relation": "CHILD"
+        },
+        {
+            "source": "48a1805e20644ca6bafcbbcbd3f46638",
+            "target": "a947f760527a4e398e0b9e8622a8fbac",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a947f760527a4e398e0b9e8622a8fbac",
+            "target": "48a1805e20644ca6bafcbbcbd3f46638",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "21bd4337a5fa4e1c83128fcb8fa5d95d",
+            "target": "13cfab10e6d843648c7a8a2aa4cb6182",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

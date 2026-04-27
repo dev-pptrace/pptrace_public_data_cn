@@ -1,0 +1,113 @@
+{
+    "nodes": [
+        {
+            "birthday": "1923-11",
+            "image": "https://blog.pptrace.com/blogs/images/20250628/1751070340454_8977.jpg",
+            "nativeName": "叶汉林",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "福州军区政治部原副主任",
+            "gender": "male",
+            "nameZhhans": "叶汉林",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ye Hanlin",
+            "source": "https://baike.baidu.com/item/%E5%8F%B6%E6%B1%89%E6%9E%97/6117582",
+            "protectedLevel": 1,
+            "uid": "ff323af3eddd48dbba72e9d4b6d8bc74",
+            "descEn": "Former Deputy Director of the Fuzhou Military District Political Department",
+            "createDateUTC": "2025-06-28T00:25:43.441Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:26.591Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "叶苏建",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "叶汉林女儿,苗华妻子",
+            "gender": "female",
+            "nameZhhans": "叶苏建",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ye Sujian",
+            "source": "https://zh.wikipedia.org/wiki/%E8%8B%97%E5%8D%8E",
+            "protectedLevel": 1,
+            "uid": "1285070b466148a3821cce867949ee90",
+            "descEn": "Ye Hanlin's daughter, Miao Hua's wife",
+            "createDateUTC": "2025-06-28T00:26:41.950Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:27.375Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "苗峰",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "苗华的儿子",
+            "gender": "male",
+            "nameZhhans": "苗峰",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E8%8B%97%E5%8D%8E",
+            "nameEn": "Miao Feng",
+            "protectedLevel": 1,
+            "uid": "d5e3bc2080d8437a9319a21973c3b7b9",
+            "descEn": "Miao Hua's son",
+            "createDateUTC": "2025-06-28T00:27:39.590Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:28.191Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1955-11-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250628/1751070551011_6832.jpg",
+            "nativeName": "苗华",
+            "descZhhans": "第二十届中央委员，中共中央军事委员会原委员",
+            "gender": "male",
+            "nameZh": "苗华",
+            "nameZhhans": "苗华",
+            "nameFr": "Miao Hua",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Miao Hua",
+            "descAr": "عسكري صيني",
+            "oid": "Q8317097",
+            "source": "https://www.wikidata.org/wiki/Q8317097",
+            "protectedLevel": "1",
+            "uid": "25e045439f7b4ca89f1687f06db278a1",
+            "nameRu": "Мяо Хуа",
+            "descEn": "Chinese military officer",
+            "nationality": "People's Republic of China",
+            "descZh": "中央軍委政治工作部主任",
+            "modified": "2025-06-28T00:29:14.113Z",
+            "relationCount": 2,
+            "nameJa": "苗華"
+        }
+    ],
+    "edges": [
+        {
+            "source": "ff323af3eddd48dbba72e9d4b6d8bc74",
+            "target": "1285070b466148a3821cce867949ee90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1285070b466148a3821cce867949ee90",
+            "target": "d5e3bc2080d8437a9319a21973c3b7b9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1285070b466148a3821cce867949ee90",
+            "target": "25e045439f7b4ca89f1687f06db278a1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "25e045439f7b4ca89f1687f06db278a1",
+            "target": "d5e3bc2080d8437a9319a21973c3b7b9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "25e045439f7b4ca89f1687f06db278a1",
+            "target": "1285070b466148a3821cce867949ee90",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

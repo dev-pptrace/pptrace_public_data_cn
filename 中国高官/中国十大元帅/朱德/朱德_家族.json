@@ -1,0 +1,723 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1886-12-01T00:00:00Z",
+            "nativeName": "朱德",
+            "descJa": "中華人民共和国の政治家、軍人，中華人民共和国元帥 (1886-1976)",
+            "descZhhans": "中华人民共和国元帅 (1886-1976)",
+            "gender": "male",
+            "nameFr": "Zhu De",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q22513",
+            "source": "https://www.wikidata.org/wiki/Q22513",
+            "uid": "984af63631274732b86eec83a272d6a3",
+            "nameRu": "Чжу Дэ",
+            "modified": "2025-09-04T12:44:12.016Z",
+            "nameJa": "朱徳",
+            "descRu": "маршал КНР (1886－1976)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/984af63631274732b86eec83a272d6a3.jpg",
+            "nameAr": "تشو دي",
+            "nameZh": "朱德",
+            "nameZhhans": "朱德",
+            "nameEn": "Zhu De",
+            "protectedLevel": "9",
+            "nameKo": "주더",
+            "descEn": "Marshal of the People's Republic of China (1886－1976)",
+            "nationality": "People's Republic of China",
+            "descZh": "中华人民共和国元帅 (1886-1976)",
+            "relationCount": 10,
+            "descKo": "중화인민공화국 원수 (1886-1976)"
+        },
+        {
+            "birthday": "",
+            "nativeName": "朱世林",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德元帅生父",
+            "gender": "male",
+            "nameZhhans": "朱世林",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhu Shilin",
+            "source": "https://baike.baidu.com/item/朱世林/64593442",
+            "protectedLevel": "99",
+            "uid": "5de87a1971ad463e88f0e7ffe42d3aa4",
+            "descEn": "Marshal Zhu De's biological father",
+            "nationality": "",
+            "createDateUTC": "2025-04-15T09:55:21.770Z",
+            "modified": "2025-07-11T09:13:18.048Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/贺治华_5506950.jpg",
+            "nativeName": "贺治华",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德的第四任妻子",
+            "gender": "female",
+            "nameZhhans": "贺治华",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "He Zhihua",
+            "source": "https://baike.baidu.com/item/贺治华/5506950",
+            "protectedLevel": "99",
+            "uid": "5c792249e38948e783352f6f6a2ce94c",
+            "descEn": "Zhu De's fourth wife",
+            "createDateUTC": "2025-04-15T09:54:59.778Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:18.854Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1885",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/萧菊芳_1152957.jpg",
+            "nativeName": "萧菊芳",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德同志的第二任妻子",
+            "gender": "female",
+            "nameZhhans": "萧菊芳",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xiao Jufang",
+            "source": "https://baike.baidu.com/item/萧菊芳/1152957",
+            "protectedLevel": "99",
+            "uid": "80c547ea6dec4dd58259209e2459812d",
+            "descEn": "Comrade Zhu De's second wife",
+            "createDateUTC": "2025-04-15T09:54:58.776Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:19.648Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1858",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/钟太夫人_4879917.jpg",
+            "nativeName": "钟太夫人",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德同志的母亲",
+            "gender": "female",
+            "nameZhhans": "钟太夫人",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/钟太夫人/4879917",
+            "nameEn": "Zhong Taifuren",
+            "protectedLevel": "99",
+            "uid": "6b8860df182a4166b7087fa165f8e8f3",
+            "descEn": "Comrade Zhu De's mother",
+            "nationality": "",
+            "createDateUTC": "2025-04-15T09:55:08.972Z",
+            "modified": "2025-07-11T09:13:20.451Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1916-9",
+            "nativeName": "朱琦",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/朱琦_7783972.jpg",
+            "descZhhans": "朱德长子、原石家庄铁路局火车司机",
+            "gender": "male",
+            "nameZh": "朱琦",
+            "nameZhhans": "朱琦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhu Qi",
+            "oid": "Q45636319",
+            "source": "https://www.wikidata.org/wiki/Q45636319",
+            "protectedLevel": "99",
+            "uid": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "descEn": "Qing dynasty person CBDB = 73945",
+            "nationality": "Qing dynasty",
+            "modified": "2025-04-15T09:55:06.399Z",
+            "relationCount": 8
+        },
+        {
+            "birthday": "+1926-04-18T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/朱敏_3895.jpg",
+            "nativeName": "朱敏",
+            "descZhhans": "朱德之女，中国语言学家",
+            "gender": "female",
+            "nameZh": "朱敏",
+            "nameZhhans": "朱敏",
+            "nameFr": "Zhu Min",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhu Min",
+            "descAr": "لغوية صينية",
+            "oid": "Q8249013",
+            "source": "https://www.wikidata.org/wiki/Q8249013",
+            "protectedLevel": "99",
+            "uid": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "nameRu": "Чжу Мин",
+            "descEn": "Chinese professor and daughter of Zhu De (1926-2009)",
+            "nationality": "Republic of China",
+            "descZh": "朱德之女，中国语言学家",
+            "modified": "2025-04-15T09:55:08.150Z",
+            "relationCount": 9,
+            "descRu": "китайский лингвист, сын военного и государственного деятель Чжу Дэ"
+        },
+        {
+            "birthday": "+1911-09-07T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/5853db0367224d65b8b4b9101dbc73c7.jpg",
+            "nativeName": "康克清",
+            "descZhhans": "朱德第6位妻子",
+            "gender": "female",
+            "nameZh": "康克清",
+            "nameZhhans": "康克清",
+            "nameFr": "Kang Keqing",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Kang Keqing",
+            "oid": "Q3373901",
+            "source": "https://www.wikidata.org/wiki/Q3373901",
+            "protectedLevel": "1",
+            "nameKo": "캉커칭",
+            "uid": "5853db0367224d65b8b4b9101dbc73c7",
+            "nameRu": "Кан Кэцин",
+            "descEn": "Chinese politician and sixth wife of Zhu De (1911-1992)",
+            "nationality": "Qing dynasty",
+            "descZh": "朱德第6位妻子",
+            "modified": "2025-09-04T12:44:12.789Z",
+            "relationCount": 1,
+            "nameJa": "康克清",
+            "descRu": "представительница женского движения"
+        },
+        {
+            "birthday": "+1884-08-14T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f6445602e3024777856e1e2e6e1fc93b.jpg",
+            "nativeName": "劉從珍",
+            "descZhhans": "朱德原配夫人",
+            "gender": "female",
+            "nameZh": "劉從珍",
+            "nameZhhans": "刘从珍",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Congzhen",
+            "oid": "Q8248297",
+            "source": "https://www.wikidata.org/wiki/Q8248297",
+            "protectedLevel": "1",
+            "uid": "f6445602e3024777856e1e2e6e1fc93b",
+            "descEn": "first wife of Zhu De",
+            "nationality": "Qing dynasty",
+            "descZh": "朱德原配夫人",
+            "modified": "2025-09-04T12:44:13.610Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1899-00-00T00:00:00Z",
+            "nativeName": "陳玉珍",
+            "descZhhans": "朱德第三任夫人",
+            "gender": "female",
+            "nameZh": "陳玉珍",
+            "nameZhhans": "陈玉珍",
+            "nameEn": "Chen Yuzhen",
+            "oid": "Q15904937",
+            "source": "https://www.wikidata.org/wiki/Q15904937",
+            "protectedLevel": "1",
+            "uid": "ba16a19a1a284ac69a1c1f77a23b7afe",
+            "descEn": "third wife of Zhu De",
+            "nationality": "Qing dynasty",
+            "descZh": "朱德第三任夫人",
+            "modified": "2023-09-10T15:16:51Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1906-03-01T00:00:00Z",
+            "nativeName": "伍若兰",
+            "descZhhans": "朱德第5位夫人",
+            "gender": "female",
+            "nameZh": "伍若兰",
+            "nameZhhans": "伍若兰",
+            "nameEn": "Wu Ruolan",
+            "oid": "Q8248325",
+            "source": "https://www.wikidata.org/wiki/Q8248325",
+            "protectedLevel": "1",
+            "uid": "0b562ba274904c75a5419c4c65ec253a",
+            "descEn": "fifth wife of Zhu De",
+            "nationality": "Qing dynasty",
+            "descZh": "朱德第5位妻子",
+            "modified": "2023-09-10T15:17:05Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "1954",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/朱新华_19517010.jpg",
+            "nativeName": "朱新华",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德元帅的孙女",
+            "gender": "female",
+            "nameZhhans": "朱新华",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhu Xinhua",
+            "source": "https://baike.baidu.com/item/朱新华/19517010",
+            "protectedLevel": "99",
+            "uid": "62e5ee926a534d28b2bf8bf42659b97b",
+            "descEn": "Granddaughter of Marshal Zhu De",
+            "nationality": "",
+            "createDateUTC": "2025-04-15T09:55:13.354Z",
+            "modified": "2025-07-11T09:13:21.334Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1956",
+            "nativeName": "朱全华",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/朱全华_2204384.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德之孙",
+            "gender": "male",
+            "nameZhhans": "朱全华",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhu Quanhua",
+            "source": "https://baike.baidu.com/item/朱全华/2204384",
+            "protectedLevel": "99",
+            "uid": "401f29f0d7cc467587f5c7cab03c93b2",
+            "descEn": "Grandson of Zhu De",
+            "nationality": "",
+            "createDateUTC": "2025-04-15T09:55:12.527Z",
+            "modified": "2025-07-11T09:13:22.229Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1952-01-01T00:00:00Z",
+            "nativeName": "朱和平",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/朱和平_3552229.jpg",
+            "descZhhans": "空军指挥学院原副院长",
+            "gender": "male",
+            "nameZh": "朱和平",
+            "nameZhhans": "朱和平",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhu Heping",
+            "oid": "Q11093731",
+            "source": "https://www.wikidata.org/wiki/Q11093731",
+            "protectedLevel": "99",
+            "uid": "3eb3d4c8ebdf4b57be9cf768c171c1b7",
+            "descEn": "Former Vice President of the Air Force Command College",
+            "nationality": "People's Republic of China",
+            "modified": "2025-07-11T09:13:23.049Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "朱援朝",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德之孙",
+            "gender": "male",
+            "nameZhhans": "朱援朝",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhu Yuanchao",
+            "source": "https://baike.baidu.com/item/朱援朝/75299",
+            "protectedLevel": "99",
+            "uid": "06fb82903b9340cb98036f928b20db80",
+            "descEn": "Grandson of Zhu De",
+            "nationality": "",
+            "createDateUTC": "2025-04-15T09:55:09.817Z",
+            "modified": "2025-07-11T09:13:23.911Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1957-01-01T00:00:00Z",
+            "nativeName": "朱国华",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "descZhhans": "1983年“严打”犯罪分子",
+            "gender": "male",
+            "nameZh": "朱国华",
+            "nameZhhans": "朱国华",
+            "nameFr": "Zhu Guohua",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhu Guohua",
+            "oid": "Q19825644",
+            "source": "https://www.wikidata.org/wiki/Q19825644",
+            "protectedLevel": "99",
+            "uid": "b2dec5f63cd3453ea99e1b6f7d1fad98",
+            "descEn": "criminal and grandson of Zhu De",
+            "nationality": "",
+            "descZh": "朱国华 (朱德之孙)",
+            "modified": "2025-04-15T09:55:19.846Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1926",
+            "nativeName": "赵力平",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/赵力平_75304.jpg",
+            "descZhhans": "朱德儿媳、中国农业银行天津分行原副行长",
+            "gender": "female",
+            "nameZh": "赵力平",
+            "nameZhhans": "赵力平",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhao Liping",
+            "oid": "Q28415700",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E5%8A%9B%E5%B9%B3/75304",
+            "protectedLevel": "99",
+            "uid": "37d0157e76d64e4d9889f6d7c73a9a19",
+            "descEn": "Zhu De's daughter-in-law, former Vice President of the Agricultural Bank of China Tianjin Branch",
+            "nationality": "People's Republic of China",
+            "modified": "2025-07-11T09:13:24.790Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘丽",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德外孙女",
+            "gender": "female",
+            "nameZhhans": "刘丽",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%BE%B7#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Liu Li",
+            "protectedLevel": "99",
+            "uid": "67c74861414c475cae9a3ff2275bb98f",
+            "descEn": "Zhu De's granddaughter",
+            "createDateUTC": "2025-04-15T10:18:23.684Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:25.729Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250415/1744711976659_9006.jpg",
+            "nativeName": "刘武",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德外孙",
+            "gender": "male",
+            "nameZhhans": "刘武",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%BE%B7#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Liu Wu",
+            "protectedLevel": "99",
+            "uid": "9f252811abfa45669927f067d1e79098",
+            "descEn": "Zhu De's grandson",
+            "createDateUTC": "2025-04-15T10:11:52.560Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:26.569Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘敏",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德外孙",
+            "gender": "male",
+            "nameZhhans": "刘敏",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%BE%B7#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Liu Min",
+            "protectedLevel": "99",
+            "uid": "6e480440d76143a7808277ec59fdc963",
+            "descEn": "Zhu De's grandson",
+            "createDateUTC": "2025-04-15T10:10:26.499Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:27.355Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1956-01-01T00:00:00Z",
+            "nativeName": "刘进",
+            "descZhhans": "中华人民共和国政治人物",
+            "gender": "male",
+            "nameZh": "刘进",
+            "nameZhhans": "刘进",
+            "nameEn": "Liu Jin",
+            "descAr": "سياسي صيني",
+            "oid": "Q16921026",
+            "source": "https://www.wikidata.org/wiki/Q16921026",
+            "protectedLevel": "1",
+            "uid": "ecb283737eda4abf9fcc4ea797df8ba4",
+            "descEn": "Chinese politician",
+            "descFr": "homme politique chinois",
+            "nationality": "People's Republic of China",
+            "descZh": "中华人民共和国政治人物",
+            "modified": "2024-08-16T21:37:12Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘康",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "朱德外孙",
+            "gender": "male",
+            "nameZhhans": "刘康",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%BE%B7#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Liu Kang",
+            "protectedLevel": "99",
+            "uid": "e3b3587366c5499bbf9566c99eb7322b",
+            "descEn": "Zhu De's grandson",
+            "createDateUTC": "2025-04-15T10:07:24.260Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:28.143Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1953",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/刘建_3582591.jpg",
+            "nativeName": "刘建",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国人民解放军装备学院原副院长",
+            "gender": "",
+            "nameZhhans": "刘建",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Liu Jian",
+            "source": "https://baike.baidu.com/item/刘建/3582591",
+            "protectedLevel": "99",
+            "uid": "8f5f73a3e8dc41948f71c80e76e7b937",
+            "descEn": "Former Vice President of the Equipment Academy of the People's Liberation Army of China",
+            "createDateUTC": "2025-04-15T09:55:17.890Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:28.914Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1927-02-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-04-15/刘铮_17155021.jpg",
+            "nativeName": "刘铮",
+            "descZhhans": "中国外交官",
+            "gender": "male",
+            "nameZh": "刘铮",
+            "nameZhhans": "刘铮",
+            "nameFr": "Liu Zheng",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Zheng",
+            "descAr": "دبلوماسي صيني",
+            "oid": "Q19851925",
+            "source": "https://www.wikidata.org/wiki/Q19851925",
+            "protectedLevel": "99",
+            "uid": "f771a86e8dd747e5a64696aa40cc7ef9",
+            "descEn": "Chinese diplomat",
+            "nationality": "Republic of China",
+            "descFr": "diplomate chinois",
+            "descZh": "中国外交官",
+            "modified": "2025-04-15T09:55:15.130Z",
+            "relationCount": 7
+        }
+    ],
+    "edges": [
+        {
+            "source": "5de87a1971ad463e88f0e7ffe42d3aa4",
+            "target": "984af63631274732b86eec83a272d6a3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "984af63631274732b86eec83a272d6a3",
+            "target": "5c792249e38948e783352f6f6a2ce94c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "984af63631274732b86eec83a272d6a3",
+            "target": "80c547ea6dec4dd58259209e2459812d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6b8860df182a4166b7087fa165f8e8f3",
+            "target": "984af63631274732b86eec83a272d6a3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "984af63631274732b86eec83a272d6a3",
+            "target": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "984af63631274732b86eec83a272d6a3",
+            "target": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "984af63631274732b86eec83a272d6a3",
+            "target": "5853db0367224d65b8b4b9101dbc73c7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "984af63631274732b86eec83a272d6a3",
+            "target": "f6445602e3024777856e1e2e6e1fc93b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "984af63631274732b86eec83a272d6a3",
+            "target": "ba16a19a1a284ac69a1c1f77a23b7afe",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "984af63631274732b86eec83a272d6a3",
+            "target": "0b562ba274904c75a5419c4c65ec253a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5de87a1971ad463e88f0e7ffe42d3aa4",
+            "target": "6b8860df182a4166b7087fa165f8e8f3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5c792249e38948e783352f6f6a2ce94c",
+            "target": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5c792249e38948e783352f6f6a2ce94c",
+            "target": "984af63631274732b86eec83a272d6a3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "80c547ea6dec4dd58259209e2459812d",
+            "target": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "80c547ea6dec4dd58259209e2459812d",
+            "target": "984af63631274732b86eec83a272d6a3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6b8860df182a4166b7087fa165f8e8f3",
+            "target": "5de87a1971ad463e88f0e7ffe42d3aa4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "target": "62e5ee926a534d28b2bf8bf42659b97b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "target": "401f29f0d7cc467587f5c7cab03c93b2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "target": "3eb3d4c8ebdf4b57be9cf768c171c1b7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "target": "06fb82903b9340cb98036f928b20db80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "target": "b2dec5f63cd3453ea99e1b6f7d1fad98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "target": "37d0157e76d64e4d9889f6d7c73a9a19",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "target": "67c74861414c475cae9a3ff2275bb98f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "target": "9f252811abfa45669927f067d1e79098",
+            "relation": "CHILD"
+        },
+        {
+            "source": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "target": "6e480440d76143a7808277ec59fdc963",
+            "relation": "CHILD"
+        },
+        {
+            "source": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "target": "ecb283737eda4abf9fcc4ea797df8ba4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "target": "e3b3587366c5499bbf9566c99eb7322b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "target": "8f5f73a3e8dc41948f71c80e76e7b937",
+            "relation": "CHILD"
+        },
+        {
+            "source": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "target": "f771a86e8dd747e5a64696aa40cc7ef9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5853db0367224d65b8b4b9101dbc73c7",
+            "target": "984af63631274732b86eec83a272d6a3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f6445602e3024777856e1e2e6e1fc93b",
+            "target": "984af63631274732b86eec83a272d6a3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ba16a19a1a284ac69a1c1f77a23b7afe",
+            "target": "984af63631274732b86eec83a272d6a3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0b562ba274904c75a5419c4c65ec253a",
+            "target": "984af63631274732b86eec83a272d6a3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "37d0157e76d64e4d9889f6d7c73a9a19",
+            "target": "62e5ee926a534d28b2bf8bf42659b97b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "37d0157e76d64e4d9889f6d7c73a9a19",
+            "target": "401f29f0d7cc467587f5c7cab03c93b2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "37d0157e76d64e4d9889f6d7c73a9a19",
+            "target": "3eb3d4c8ebdf4b57be9cf768c171c1b7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "37d0157e76d64e4d9889f6d7c73a9a19",
+            "target": "06fb82903b9340cb98036f928b20db80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "37d0157e76d64e4d9889f6d7c73a9a19",
+            "target": "b2dec5f63cd3453ea99e1b6f7d1fad98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "37d0157e76d64e4d9889f6d7c73a9a19",
+            "target": "cb7ac47460a648e5b5ffd4e0b34c7fa0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f771a86e8dd747e5a64696aa40cc7ef9",
+            "target": "67c74861414c475cae9a3ff2275bb98f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f771a86e8dd747e5a64696aa40cc7ef9",
+            "target": "9f252811abfa45669927f067d1e79098",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f771a86e8dd747e5a64696aa40cc7ef9",
+            "target": "6e480440d76143a7808277ec59fdc963",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f771a86e8dd747e5a64696aa40cc7ef9",
+            "target": "ecb283737eda4abf9fcc4ea797df8ba4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f771a86e8dd747e5a64696aa40cc7ef9",
+            "target": "e3b3587366c5499bbf9566c99eb7322b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f771a86e8dd747e5a64696aa40cc7ef9",
+            "target": "8f5f73a3e8dc41948f71c80e76e7b937",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f771a86e8dd747e5a64696aa40cc7ef9",
+            "target": "06e00f5ff46a440ba1bdf37592dd5bb7",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

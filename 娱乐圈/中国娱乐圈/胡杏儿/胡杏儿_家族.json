@@ -1,0 +1,148 @@
+{
+    "nodes": [
+        {
+            "birthday": "1976",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256930542_4630.jpg",
+            "nativeName": "Philip[14]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "胡杏儿的丈夫",
+            "gender": "male",
+            "nameZhhans": "李乘德",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E4%B9%98%E5%BE%B7/18857632",
+            "nameEn": "Li Chengde",
+            "protectedLevel": 99,
+            "uid": "32f11b5315434bd4b4b8328e178f2f54",
+            "descEn": "Hu Xinger's husband",
+            "createDateUTC": "2025-10-12T08:15:31.466Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:29.071Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1979-11-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256907664_1534.jpg",
+            "nativeName": "胡杏兒",
+            "descZhhans": "香港女演员",
+            "gender": "female",
+            "nameZh": "胡杏兒",
+            "nameZhhans": "胡杏儿",
+            "nameFr": "Myolie Wu",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Myolie Wu",
+            "oid": "Q455730",
+            "source": "https://www.wikidata.org/wiki/Q455730",
+            "protectedLevel": 99,
+            "nameKo": "후싱얼",
+            "uid": "7446b162e0db457bb2c9167f60265c51",
+            "nameRu": "Ву, Майоли",
+            "descEn": "Hong Kong actress",
+            "nationality": "People's Republic of China",
+            "descZh": "香港女演員",
+            "modified": "2025-10-12T08:15:11.403Z",
+            "relationCount": 4,
+            "nameJa": "ミョーリー・ウー",
+            "descRu": "гонконгская актриса и певица"
+        },
+        {
+            "birthday": "2017-10",
+            "nativeName": "Brendan[3]",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256941320_1773.jpg",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员胡杏儿儿子",
+            "gender": "male",
+            "nameZhhans": "李奕霆",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E5%A5%95%E9%9C%86/6082203",
+            "nameEn": "Li Yiting",
+            "protectedLevel": 99,
+            "uid": "ac9a5558eb4d412a93098328c62e4202",
+            "descEn": "Actress Hu Xing'er’s son",
+            "createDateUTC": "2025-10-12T08:15:42.132Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:29.807Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2021-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256937930_6941.jpg",
+            "nativeName": "李奕宏",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "李乘德和胡杏儿的三儿子",
+            "gender": "male",
+            "nameZhhans": "李奕宏",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Yihong",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E5%A5%95%E5%AE%8F/56618680",
+            "protectedLevel": 99,
+            "uid": "94528247c08b48f1a96029a62fb79dc3",
+            "descEn": "Li Chengde and Myolie Wu's third son",
+            "createDateUTC": "2025-10-12T08:15:38.748Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:30.546Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2019-07-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256934407_4201.jpg",
+            "nativeName": "李奕霖",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "胡杏儿与李乘德的第二个儿子",
+            "gender": "male",
+            "nameZhhans": "李奕霖",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Yilin",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E5%A5%95%E9%9C%96/23607567",
+            "protectedLevel": 99,
+            "uid": "9456cdbb33b64870905e824d9dfb4d05",
+            "descEn": "Hu Xing'er and Li Chengde's second son",
+            "createDateUTC": "2025-10-12T08:15:35.277Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:31.313Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "32f11b5315434bd4b4b8328e178f2f54",
+            "target": "7446b162e0db457bb2c9167f60265c51",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "32f11b5315434bd4b4b8328e178f2f54",
+            "target": "ac9a5558eb4d412a93098328c62e4202",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32f11b5315434bd4b4b8328e178f2f54",
+            "target": "94528247c08b48f1a96029a62fb79dc3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "32f11b5315434bd4b4b8328e178f2f54",
+            "target": "9456cdbb33b64870905e824d9dfb4d05",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7446b162e0db457bb2c9167f60265c51",
+            "target": "9456cdbb33b64870905e824d9dfb4d05",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7446b162e0db457bb2c9167f60265c51",
+            "target": "94528247c08b48f1a96029a62fb79dc3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7446b162e0db457bb2c9167f60265c51",
+            "target": "ac9a5558eb4d412a93098328c62e4202",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7446b162e0db457bb2c9167f60265c51",
+            "target": "32f11b5315434bd4b4b8328e178f2f54",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

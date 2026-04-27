@@ -1,0 +1,401 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1866-10-12T00:00:00Z",
+            "descJa": "イギリスの首相",
+            "nativeName": "Ramsay MacDonald",
+            "descZhhans": "1924 年和 1929 年至 1935 年的英国首相",
+            "gender": "male",
+            "nameFr": "Ramsay MacDonald",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q166646",
+            "descAr": "رئيس وزراء بريطاني سابق",
+            "source": "https://www.wikidata.org/wiki/Q166646",
+            "uid": "85245cb6b33045458c677f44cfa38ff5",
+            "nameRu": "Макдональд, Джеймс Рамсей",
+            "descFr": "homme d’État britannique, Premier ministre du Royaume-Uni de janvier à novembre 1924 et de 1929 à 1935",
+            "modified": "2025-11-26T23:32:08.909Z",
+            "descRu": "британский политический и государственный деятель, 48-й, 56-й и 58-й Премьер-министр Великобритании",
+            "nameJa": "ラムゼイ・マクドナルド",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/85245cb6b33045458c677f44cfa38ff5.webp",
+            "nameAr": "رامزي ماكدونالد",
+            "nameZh": "拉姆齊·麥克唐納",
+            "nameZhhans": "拉姆齐·麦克唐纳",
+            "nameEn": "Ramsay MacDonald",
+            "protectedLevel": 99,
+            "nameKo": "램지 맥도널드",
+            "descEn": "British prime minister in 1924 and 1929 to 1935",
+            "nationality": "United Kingdom",
+            "relationCount": 9
+        },
+        {
+            "birthday": "+1910-12-07T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/872537da4702445ba9750ce702202242.webp",
+            "nativeName": "Sheila Lochhead",
+            "descZhhans": "英国监狱探访者（1910-1994）",
+            "gender": "female",
+            "nameZhhans": "希拉·洛奇德",
+            "nameFr": "Sheila Lochhead",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sheila Lochhead",
+            "oid": "Q19325484",
+            "source": "https://www.wikidata.org/wiki/Q19325484",
+            "protectedLevel": 99,
+            "uid": "872537da4702445ba9750ce702202242",
+            "nameRu": "Шейла Локхэд",
+            "descEn": "British prison visitor (1910-1994)",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T23:32:09.926Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1908-04-28T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/b85354dd38bf4920b70ff0e172f6da0c.webp",
+            "descZhhans": "（1908-1989）",
+            "gender": "female",
+            "nameZhhans": "琼·玛格丽特·麦金农",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joan Margaret MacKinnon",
+            "oid": "Q86834444",
+            "source": "https://www.wikidata.org/wiki/Q86834444",
+            "protectedLevel": 99,
+            "uid": "b85354dd38bf4920b70ff0e172f6da0c",
+            "nameRu": "Джоан Маргарет Маккиннон",
+            "descEn": "(1908-1989)",
+            "modified": "2025-11-27T10:45:12.600Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1901-08-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/35220882d77646f5a6ada80dc4ee3e7f.webp",
+            "nativeName": "Malcolm MacDonald",
+            "descZhhans": "英国政治家和外交官（1901-1981）",
+            "gender": "male",
+            "nameZh": "馬爾科姆·麥克唐納",
+            "nameZhhans": "马尔科姆·麦克唐纳",
+            "nameFr": "Malcolm MacDonald",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Malcolm MacDonald",
+            "descAr": "سياسي بريطاني",
+            "oid": "Q333507",
+            "source": "https://www.wikidata.org/wiki/Q333507",
+            "protectedLevel": 99,
+            "uid": "35220882d77646f5a6ada80dc4ee3e7f",
+            "nameRu": "Малькольм Макдональд",
+            "descEn": "British politician and diplomat (1901-1981)",
+            "nationality": "United Kingdom",
+            "descFr": "personnalité politique britannique",
+            "modified": "2025-11-26T23:32:10.847Z",
+            "relationCount": 2,
+            "descRu": "британский политик",
+            "nameJa": "マルコルム・マクドナルドゥ"
+        },
+        {
+            "birthday": "+1845-00-00T00:00:00Z",
+            "descZhhans": "贵族人士编号=218677",
+            "gender": "male",
+            "nameZhhans": "约翰·麦克唐纳",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75570363",
+            "nameEn": "John MacDonald",
+            "source": "https://www.wikidata.org/wiki/Q75570363",
+            "protectedLevel": 99,
+            "uid": "3bba28cd268947e7ab6c3704a2f96bba",
+            "nameRu": "Джон Макдональд",
+            "descEn": "Peerage person ID=218677",
+            "modified": "2025-11-26T12:54:21.540Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1843-08-04T00:00:00Z",
+            "descZhhans": "贵族身份编号=218678",
+            "gender": "female",
+            "nameZhhans": "安妮·拉姆赛",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75570364",
+            "nameEn": "Anne Ramsay",
+            "source": "https://www.wikidata.org/wiki/Q75570364",
+            "protectedLevel": 99,
+            "uid": "e49036356c3840ee923d1d35b0ef5966",
+            "nameRu": "Энн Рамсей",
+            "descEn": "Peerage person ID=218678",
+            "modified": "2025-11-26T12:54:22.356Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1898-05-18T00:00:00Z",
+            "descZhhans": "（1898-1993）",
+            "gender": "male",
+            "nameZhhans": "阿利斯特·麦克唐纳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alister MacDonald",
+            "source": "https://www.wikidata.org/wiki/Q86834237",
+            "oid": "Q86834237",
+            "protectedLevel": 99,
+            "uid": "8dce42ad0c3f4c3c86ebeef2c78e4f8f",
+            "nameRu": "Алистер Макдональд",
+            "descEn": "(1898-1993)",
+            "modified": "2025-11-26T12:54:23.228Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1904-07-04T00:00:00Z",
+            "descZhhans": "1904年至1910年",
+            "gender": "male",
+            "nameZhhans": "大卫·麦克唐纳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David MacDonald",
+            "source": "https://www.wikidata.org/wiki/Q86834160",
+            "oid": "Q86834160",
+            "protectedLevel": 99,
+            "uid": "69d257a11cdb4cab8aa92667e3326346",
+            "nameRu": "Дэвид Макдональд",
+            "descEn": "(1904-1910)",
+            "modified": "2025-11-26T12:54:24.026Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1903-03-02T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/e758e0616b974918ac1502fea3005701.webp",
+            "nativeName": "Ishbel MacDonald",
+            "descZhhans": "英国政治家（1903-1982）",
+            "gender": "female",
+            "nameZhhans": "伊斯贝尔·麦克唐纳",
+            "nameFr": "Ishbel MacDonald",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ishbel MacDonald",
+            "descAr": "سياسية بريطانية",
+            "oid": "Q6080069",
+            "source": "https://www.wikidata.org/wiki/Q6080069",
+            "protectedLevel": 99,
+            "uid": "e758e0616b974918ac1502fea3005701",
+            "nameRu": "Ишбел Макдональд",
+            "descEn": "British politician (1903-1982)",
+            "nationality": "United Kingdom",
+            "descFr": "personnalité politique britannique",
+            "modified": "2025-11-26T23:32:11.727Z",
+            "relationCount": 2,
+            "nameJa": "イザベル・マクドナルド"
+        },
+        {
+            "birthday": "+1870-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d83137d57dd04ed2a26b66349faf0a29.webp",
+            "nativeName": "Margaret MacDonald",
+            "descZhhans": "英国19世纪社会改革家，编辑",
+            "gender": "female",
+            "nameZh": "瑪格麗特·艾瑟爾·格萊斯頓",
+            "nameZhhans": "玛格丽特·艾瑟尔·格莱斯顿",
+            "nameFr": "Margaret MacDonald",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret MacDonald",
+            "oid": "Q6759672",
+            "source": "https://www.wikidata.org/wiki/Q6759672",
+            "protectedLevel": 99,
+            "uid": "d83137d57dd04ed2a26b66349faf0a29",
+            "nameRu": "Маргарет Макдональд",
+            "descEn": "UK 19th century social reformer, editor",
+            "nationality": "United Kingdom of Great Britain and Ireland",
+            "modified": "2025-11-26T23:32:12.626Z",
+            "relationCount": 9,
+            "nameJa": "マーガレット・マクドナルド"
+        },
+        {
+            "birthday": "+1827-03-07T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/cad394dbee6c4932a946d5b790e86a70.webp",
+            "nativeName": "John Hall Gladstone",
+            "descZhhans": "英国化学家（1827-1902年）",
+            "gender": "male",
+            "nameZh": "约翰·霍尔·格拉德斯通",
+            "nameZhhans": "约翰·霍尔·格拉德斯通",
+            "nameFr": "John Hall Gladstone",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Hall Gladstone",
+            "oid": "Q901118",
+            "descAr": "كيميائي بريطاني",
+            "source": "https://www.wikidata.org/wiki/Q901118",
+            "protectedLevel": 99,
+            "uid": "cad394dbee6c4932a946d5b790e86a70",
+            "nameRu": "Гладстон, Джон Холл",
+            "descEn": "British chemist (1827-1902)",
+            "nationality": "United Kingdom of Great Britain and Ireland",
+            "descFr": "chimiste britannique (1827-1902)",
+            "modified": "2025-11-26T23:32:13.528Z",
+            "relationCount": 4,
+            "nameJa": "ジョン・ホール・グラッドストン"
+        },
+        {
+            "birthday": "+1844-00-00T00:00:00Z",
+            "descZhhans": "（于1870年去世）",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·汤普森·金",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Thompson King",
+            "oid": "Q75761703",
+            "source": "https://www.wikidata.org/wiki/Q75761703",
+            "protectedLevel": 99,
+            "uid": "93894af173dc4b3695af7a2462b7f053",
+            "descEn": "(died 1870)",
+            "modified": "2025-11-26T12:54:27.378Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1799-00-00T00:00:00Z",
+            "descZhhans": "贵族成员ID=320838",
+            "gender": "male",
+            "nameZhhans": "约翰·格莱德斯通",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75761704",
+            "nameEn": "John Gladstone",
+            "source": "https://www.wikidata.org/wiki/Q75761704",
+            "protectedLevel": 99,
+            "uid": "f1b237b8752648e5aaa26926118fd18a",
+            "descEn": "Peerage person ID=320838",
+            "modified": "2025-11-26T12:54:28.231Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=320839",
+            "gender": "female",
+            "nameZhhans": "艾莉森·霍尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alison Hall",
+            "source": "https://www.wikidata.org/wiki/Q75761707",
+            "oid": "Q75761707",
+            "protectedLevel": 99,
+            "uid": "c18dc93dc8e74670aee76c1414cffc33",
+            "descEn": "Peerage person ID=320839",
+            "modified": "2025-11-26T13:13:33.297Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "85245cb6b33045458c677f44cfa38ff5",
+            "target": "872537da4702445ba9750ce702202242",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85245cb6b33045458c677f44cfa38ff5",
+            "target": "b85354dd38bf4920b70ff0e172f6da0c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85245cb6b33045458c677f44cfa38ff5",
+            "target": "35220882d77646f5a6ada80dc4ee3e7f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3bba28cd268947e7ab6c3704a2f96bba",
+            "target": "85245cb6b33045458c677f44cfa38ff5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e49036356c3840ee923d1d35b0ef5966",
+            "target": "85245cb6b33045458c677f44cfa38ff5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85245cb6b33045458c677f44cfa38ff5",
+            "target": "8dce42ad0c3f4c3c86ebeef2c78e4f8f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85245cb6b33045458c677f44cfa38ff5",
+            "target": "69d257a11cdb4cab8aa92667e3326346",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85245cb6b33045458c677f44cfa38ff5",
+            "target": "e758e0616b974918ac1502fea3005701",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85245cb6b33045458c677f44cfa38ff5",
+            "target": "d83137d57dd04ed2a26b66349faf0a29",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d83137d57dd04ed2a26b66349faf0a29",
+            "target": "872537da4702445ba9750ce702202242",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d83137d57dd04ed2a26b66349faf0a29",
+            "target": "b85354dd38bf4920b70ff0e172f6da0c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d83137d57dd04ed2a26b66349faf0a29",
+            "target": "35220882d77646f5a6ada80dc4ee3e7f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d83137d57dd04ed2a26b66349faf0a29",
+            "target": "8dce42ad0c3f4c3c86ebeef2c78e4f8f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d83137d57dd04ed2a26b66349faf0a29",
+            "target": "69d257a11cdb4cab8aa92667e3326346",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d83137d57dd04ed2a26b66349faf0a29",
+            "target": "e758e0616b974918ac1502fea3005701",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cad394dbee6c4932a946d5b790e86a70",
+            "target": "d83137d57dd04ed2a26b66349faf0a29",
+            "relation": "CHILD"
+        },
+        {
+            "source": "93894af173dc4b3695af7a2462b7f053",
+            "target": "d83137d57dd04ed2a26b66349faf0a29",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d83137d57dd04ed2a26b66349faf0a29",
+            "target": "85245cb6b33045458c677f44cfa38ff5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f1b237b8752648e5aaa26926118fd18a",
+            "target": "cad394dbee6c4932a946d5b790e86a70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c18dc93dc8e74670aee76c1414cffc33",
+            "target": "cad394dbee6c4932a946d5b790e86a70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cad394dbee6c4932a946d5b790e86a70",
+            "target": "93894af173dc4b3695af7a2462b7f053",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "93894af173dc4b3695af7a2462b7f053",
+            "target": "cad394dbee6c4932a946d5b790e86a70",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f1b237b8752648e5aaa26926118fd18a",
+            "target": "c18dc93dc8e74670aee76c1414cffc33",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c18dc93dc8e74670aee76c1414cffc33",
+            "target": "f1b237b8752648e5aaa26926118fd18a",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

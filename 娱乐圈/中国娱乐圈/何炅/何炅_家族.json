@@ -1,0 +1,167 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1974-04-28T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361885313_8245.jpg",
+            "nativeName": "何炅",
+            "descZhhans": "中国大陆主持人",
+            "gender": "male",
+            "nameZh": "何炅",
+            "nameZhhans": "何炅",
+            "nameFr": "He Jiong",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "He Jiong",
+            "oid": "Q8969884",
+            "source": "https://www.wikidata.org/wiki/Q8969884",
+            "protectedLevel": "1",
+            "nameKo": "허중",
+            "uid": "01c98d9ff7e3499484fcdb2e79a8ce53",
+            "nameRu": "Джонг Хе",
+            "descEn": "Chinese television host",
+            "nationality": "People's Republic of China",
+            "descZh": "中國大陸主持人",
+            "modified": "2025-10-01T23:38:06.261Z",
+            "relationCount": 1,
+            "descKo": "중국 방송인",
+            "nameJa": "何炅"
+        },
+        {
+            "birthday": "1942",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361876988_3587.jpg",
+            "nativeName": "何畏",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "湖南炅爸爸文化传媒有限公司法定代表人",
+            "gender": "male",
+            "nameZhhans": "何畏",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E4%BD%95%E7%95%8F/56707426",
+            "nameEn": "He Wei",
+            "protectedLevel": 1,
+            "uid": "63ba48c62ada4b88a56456320a8f1477",
+            "descEn": "The legal representative of Hunan Jiong Papa Culture Media Co., Ltd.",
+            "createDateUTC": "2025-10-01T23:37:57.931Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:43.707Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "关娭毑",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "何炅的奶奶",
+            "gender": "",
+            "nameZhhans": "关娭毑",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Guan Aijie",
+            "source": "https://baike.baidu.com/item/%E5%85%B3%E5%A8%AD%E6%AF%91/56717019",
+            "protectedLevel": 1,
+            "uid": "05ced3ffd33c43908744be2ac273e182",
+            "descEn": "He Jiong's grandmother",
+            "createDateUTC": "2025-10-01T23:38:04.996Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:44.474Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "何官权",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "何炅的爷爷，何畏、何毓之父",
+            "gender": "",
+            "nameZhhans": "何官权",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "He Guanquan",
+            "source": "https://baike.baidu.com/item/%E4%BD%95%E5%AE%98%E6%9D%83/56717017",
+            "protectedLevel": 1,
+            "uid": "10f61d2cbfb54bbea42570495c7da50b",
+            "descEn": "He Jiong's grandfather, He Wei, is the father of He Yu.",
+            "createDateUTC": "2025-10-01T23:38:02.751Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:45.226Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361880866_8087.jpg",
+            "nativeName": "何昊",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "何炅的哥哥",
+            "gender": "male",
+            "nameZhhans": "何昊",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E4%BD%95%E6%98%8A/16183301",
+            "nameEn": "He Hao",
+            "protectedLevel": 1,
+            "uid": "a480e58e0a0f43c48f4648c4f5997ff0",
+            "descEn": "He Jiong's older brother",
+            "createDateUTC": "2025-10-01T23:38:01.660Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:46.047Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "何毓",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "原湖南省石化厅计划处副处长",
+            "gender": "",
+            "nameZhhans": "何毓",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "He Yu",
+            "source": "https://baike.baidu.com/item/%E4%BD%95%E6%AF%93/56717026",
+            "protectedLevel": 1,
+            "uid": "892f82eea2624ad0a5bc6d684bd997be",
+            "descEn": "Former Deputy Director of the Planning Department of Hunan Province Petrochemical Bureau",
+            "createDateUTC": "2025-10-01T23:38:03.831Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:46.881Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "63ba48c62ada4b88a56456320a8f1477",
+            "target": "01c98d9ff7e3499484fcdb2e79a8ce53",
+            "relation": "CHILD"
+        },
+        {
+            "source": "05ced3ffd33c43908744be2ac273e182",
+            "target": "63ba48c62ada4b88a56456320a8f1477",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10f61d2cbfb54bbea42570495c7da50b",
+            "target": "63ba48c62ada4b88a56456320a8f1477",
+            "relation": "CHILD"
+        },
+        {
+            "source": "63ba48c62ada4b88a56456320a8f1477",
+            "target": "a480e58e0a0f43c48f4648c4f5997ff0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10f61d2cbfb54bbea42570495c7da50b",
+            "target": "05ced3ffd33c43908744be2ac273e182",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "10f61d2cbfb54bbea42570495c7da50b",
+            "target": "892f82eea2624ad0a5bc6d684bd997be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "05ced3ffd33c43908744be2ac273e182",
+            "target": "892f82eea2624ad0a5bc6d684bd997be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "05ced3ffd33c43908744be2ac273e182",
+            "target": "10f61d2cbfb54bbea42570495c7da50b",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

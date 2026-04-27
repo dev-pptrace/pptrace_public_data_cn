@@ -1,0 +1,185 @@
+{
+    "nodes": [
+        {
+            "nativeName": "曾剑",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340388459_5135.jpg",
+            "descZhhans": "电影摄影师、剪辑师",
+            "gender": "male",
+            "nameZh": "曾剑",
+            "nameZhhans": "曾剑",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zeng Jian",
+            "oid": "Q18653681",
+            "source": "https://www.wikidata.org/wiki/Q18653681",
+            "protectedLevel": 99,
+            "uid": "086631ccc6f04a5f9260030e9b7cb4a6",
+            "nameRu": "Джиан Цзэн",
+            "descEn": "Cinematographer, Editor",
+            "modified": "2025-10-14T04:59:01.949Z",
+            "relationCount": 3,
+            "nameJa": "ツォン・ジエン"
+        },
+        {
+            "birthday": "1975-04-30",
+            "nativeName": "梅婷",
+            "descJa": "中華人民共和国の女優",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameFr": "Mei Ting",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q5960651",
+            "source": "https://www.wikidata.org/wiki/Q5960651",
+            "uid": "4dfe5fa5b5574f028d64833220a85e92",
+            "nameRu": "Мэи, Тин",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-13T07:26:44.429Z",
+            "nameJa": "梅婷",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340403528_9190.jpg",
+            "nameZh": "梅婷",
+            "nameZhhans": "梅婷",
+            "nameEn": "Mei Ting",
+            "protectedLevel": 99,
+            "nameKo": "메이팅",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女演员",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "阳阳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员梅婷和摄影师曾剑的儿子",
+            "gender": "male",
+            "nameZhhans": "阳阳",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%98%B3%E9%98%B3/63643860",
+            "nameEn": "Yang Yang",
+            "protectedLevel": 99,
+            "uid": "0db6a545e6de421eb5df539a937e5eee",
+            "descEn": "The son of actress Mei Ting and photographer Zeng Jian.",
+            "createDateUTC": "2025-10-13T07:27:21.859Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:54.194Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2013-09-27",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340439566_4212.jpg",
+            "nativeName": "Mumei Zeng[5]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员梅婷和摄影师曾剑的女儿",
+            "gender": "female",
+            "nameZhhans": "曾慕梅",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9B%BE%E6%85%95%E6%A2%85/59726740",
+            "nameEn": "Zeng Mumei",
+            "protectedLevel": 99,
+            "uid": "0bacf808b6f14cb0bbab81419512708b",
+            "descEn": "Actor Mei Ting and photographer Zeng Jian's daughter",
+            "createDateUTC": "2025-10-13T07:27:20.506Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:54.975Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1969-01-05",
+            "nativeName": "鄢颇",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340420887_1373.jpg",
+            "descZhhans": "中国内地男导演",
+            "gender": "male",
+            "nameZh": "鄢颇",
+            "nameZhhans": "鄢颇",
+            "nameFr": "Yan Po",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Yan Po",
+            "descAr": "مخرج أفلام صيني",
+            "oid": "Q9082550",
+            "source": "https://www.wikidata.org/wiki/Q9082550",
+            "protectedLevel": 99,
+            "uid": "22f7d742b8df4a279a65219ec1db312d",
+            "descEn": "Chinese film director",
+            "descFr": "réalisateur chinois",
+            "descZh": "中国导演",
+            "modified": "2025-10-13T07:27:01.867Z",
+            "relationCount": 2,
+            "nameJa": "鄢頗"
+        },
+        {
+            "birthday": "1984-01-23",
+            "nativeName": "李呈媛",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340433357_2520.jpg",
+            "descZhhans": "中国内地影视女演员、主持人、模特",
+            "gender": "female",
+            "nameZh": "李呈媛",
+            "nameZhhans": "李呈媛",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Chengyuan",
+            "descAr": "ممثلة صينية",
+            "oid": "Q11095703",
+            "source": "https://www.wikidata.org/wiki/Q11095703",
+            "protectedLevel": 99,
+            "uid": "66c3230e5415427c9ce967875069c2fd",
+            "descEn": "Chinese actress",
+            "descFr": "actrice chinoise",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-14T04:38:24.254Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "086631ccc6f04a5f9260030e9b7cb4a6",
+            "target": "4dfe5fa5b5574f028d64833220a85e92",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "086631ccc6f04a5f9260030e9b7cb4a6",
+            "target": "0db6a545e6de421eb5df539a937e5eee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "086631ccc6f04a5f9260030e9b7cb4a6",
+            "target": "0bacf808b6f14cb0bbab81419512708b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4dfe5fa5b5574f028d64833220a85e92",
+            "target": "0bacf808b6f14cb0bbab81419512708b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4dfe5fa5b5574f028d64833220a85e92",
+            "target": "0db6a545e6de421eb5df539a937e5eee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4dfe5fa5b5574f028d64833220a85e92",
+            "target": "086631ccc6f04a5f9260030e9b7cb4a6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4dfe5fa5b5574f028d64833220a85e92",
+            "target": "22f7d742b8df4a279a65219ec1db312d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "22f7d742b8df4a279a65219ec1db312d",
+            "target": "66c3230e5415427c9ce967875069c2fd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "22f7d742b8df4a279a65219ec1db312d",
+            "target": "4dfe5fa5b5574f028d64833220a85e92",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "66c3230e5415427c9ce967875069c2fd",
+            "target": "22f7d742b8df4a279a65219ec1db312d",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

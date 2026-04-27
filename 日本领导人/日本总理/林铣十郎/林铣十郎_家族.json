@@ -1,0 +1,35 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1876-02-23T00:00:00Z",
+            "nativeName": "林銑十郎",
+            "descJa": "日本の総理大臣 、軍人",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Senjūrō Hayashi",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q351665",
+            "oid": "Q351665",
+            "descAr": "رئيس وزراء اليابان",
+            "uid": "3bf4ef28e342451d99cf7ae5456771cd",
+            "nameRu": "Сэндзюро Хаяси",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:08:49.148Z",
+            "nameJa": "林銑十郎",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3bf4ef28e342451d99cf7ae5456771cd.webp",
+            "nameAr": "سينجورو هاياشي",
+            "nameZh": "林銑十郎",
+            "nameZhhans": "林铣十郎",
+            "nameEn": "Senjūrō Hayashi",
+            "protectedLevel": 99,
+            "nameKo": "하야시 센주로",
+            "descEn": "Japanese politician and general (1876–1943)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 0,
+            "descKo": "일본 제국의 제33대 내각총리대신, 군인 (1876-1943)"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

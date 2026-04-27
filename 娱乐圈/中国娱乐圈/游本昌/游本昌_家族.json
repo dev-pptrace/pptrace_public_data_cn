@@ -1,0 +1,223 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1933-09-16T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250707/1751889028098_7175.jpg",
+            "nativeName": "游本昌",
+            "descZhhans": "中国内地男演员、导演、出品人，北京本昌影视文化有限公司董事长",
+            "gender": "male",
+            "nameZh": "游本昌",
+            "nameZhhans": "游本昌",
+            "nameFr": "You Benchang",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "You Benchang",
+            "descAr": "ممثل صيني",
+            "oid": "Q9074648",
+            "source": "https://www.wikidata.org/wiki/Q9074648",
+            "protectedLevel": "1",
+            "uid": "7b4cd59b832045c3954beb046d1eb579",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descFr": "acteur chinois",
+            "modified": "2025-07-07T11:50:31.058Z",
+            "relationCount": 5,
+            "nameJa": "游本昌"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "叶周氏",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "游本昌的母亲",
+            "gender": "female",
+            "nameZhhans": "叶周氏",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ye Zhoushi",
+            "source": "https://zh.wikipedia.org/zh-hans/%E6%B8%B8%E6%9C%AC%E6%98%8C",
+            "protectedLevel": 1,
+            "uid": "7b90c1cedc0f40f3af79d3188825d102",
+            "descEn": "Yoo Bon-chang's mother",
+            "createDateUTC": "2025-07-07T11:59:21.189Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:44.737Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "叶雨生",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "游本昌的父亲",
+            "gender": "male",
+            "nameZhhans": "叶雨生",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ye Yusheng",
+            "source": "https://zh.wikipedia.org/zh-hans/%E6%B8%B8%E6%9C%AC%E6%98%8C",
+            "protectedLevel": 1,
+            "uid": "abea607be25d4bbb924bdf952cff0b4e",
+            "descEn": "Yu Benchang's father",
+            "createDateUTC": "2025-07-07T11:58:50.171Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:45.606Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250707/1751889186661_3307.jpg",
+            "nativeName": "游思涵",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国内地女编剧、表演老师、心理咨询师",
+            "gender": "female",
+            "nameZhhans": "游思涵",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "You Sihan",
+            "source": "https://baike.baidu.com/item/%E6%B8%B8%E6%80%9D%E6%B6%B5/24526123",
+            "protectedLevel": 1,
+            "uid": "bdb0d4f6855c4a9aa0997c3fd757bb6c",
+            "descEn": "Mainland Chinese female screenwriter, performing arts teacher, and psychological counselor.",
+            "createDateUTC": "2025-07-07T11:53:07.342Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:46.412Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1965",
+            "image": "https://blog.pptrace.com/blogs/images/20250707/1751889080419_8790.jpg",
+            "nativeName": "游智超",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "喜剧艺术家游本昌的儿子",
+            "gender": "male",
+            "nameZhhans": "游智超",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "You Zhichao",
+            "source": "https://baike.baidu.com/item/%E6%B8%B8%E6%99%BA%E8%B6%85/65693712",
+            "protectedLevel": 1,
+            "uid": "2642d29aca574672a94c391cb752dfa8",
+            "descEn": "The son of comedian Yu Benchang",
+            "createDateUTC": "2025-07-07T11:51:21.273Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:47.175Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250707/1751888991960_2222.jpg",
+            "nativeName": "杨慧华",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "喜剧艺术家游本昌的妻子",
+            "gender": "female",
+            "nameZhhans": "杨慧华",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Yang Huihua",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E6%85%A7%E5%8D%8E/64303108",
+            "protectedLevel": 1,
+            "uid": "466726102e42488daedf7f66c28730ba",
+            "descEn": "You Benchang's wife",
+            "createDateUTC": "2025-07-07T11:49:54.515Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:47.985Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "nativeName": "游叶盈琪",
+            "image": "https://blog.pptrace.com/blogs/images/20250707/1751889407219_3572.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "游本昌孙女",
+            "gender": "",
+            "nameZhhans": "游叶盈琪",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%B8%B8%E5%8F%B6%E7%9B%88%E7%90%AA/65325053",
+            "nameEn": "You Yeyingqi",
+            "protectedLevel": 1,
+            "uid": "2ad4ad86c15f4472af855c7297e7a71c",
+            "descEn": "Yóu Běnchāng's granddaughter",
+            "createDateUTC": "2025-07-07T11:56:48.097Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:48.815Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250707/1751889279118_7603.jpg",
+            "nativeName": "游盈绮",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "游本昌的孙女,内地女歌手、演员",
+            "gender": "female",
+            "nameZhhans": "游盈绮",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "You Yingqi",
+            "source": "https://baike.baidu.com/item/%E6%B8%B8%E7%9B%88%E7%BB%AE/65324982",
+            "protectedLevel": 1,
+            "uid": "e8abd2bb4076407783d9d46e89099086",
+            "descEn": "Yóu Běnchāng's granddaughter, mainland Chinese singer and actress",
+            "createDateUTC": "2025-07-07T11:54:39.873Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:49.631Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "7b90c1cedc0f40f3af79d3188825d102",
+            "target": "7b4cd59b832045c3954beb046d1eb579",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abea607be25d4bbb924bdf952cff0b4e",
+            "target": "7b4cd59b832045c3954beb046d1eb579",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b4cd59b832045c3954beb046d1eb579",
+            "target": "bdb0d4f6855c4a9aa0997c3fd757bb6c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b4cd59b832045c3954beb046d1eb579",
+            "target": "2642d29aca574672a94c391cb752dfa8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b4cd59b832045c3954beb046d1eb579",
+            "target": "466726102e42488daedf7f66c28730ba",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7b90c1cedc0f40f3af79d3188825d102",
+            "target": "abea607be25d4bbb924bdf952cff0b4e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "abea607be25d4bbb924bdf952cff0b4e",
+            "target": "7b90c1cedc0f40f3af79d3188825d102",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "466726102e42488daedf7f66c28730ba",
+            "target": "bdb0d4f6855c4a9aa0997c3fd757bb6c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2642d29aca574672a94c391cb752dfa8",
+            "target": "2ad4ad86c15f4472af855c7297e7a71c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2642d29aca574672a94c391cb752dfa8",
+            "target": "e8abd2bb4076407783d9d46e89099086",
+            "relation": "CHILD"
+        },
+        {
+            "source": "466726102e42488daedf7f66c28730ba",
+            "target": "2642d29aca574672a94c391cb752dfa8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "466726102e42488daedf7f66c28730ba",
+            "target": "7b4cd59b832045c3954beb046d1eb579",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

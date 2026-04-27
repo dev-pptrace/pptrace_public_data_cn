@@ -1,0 +1,32 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1880-01-01T00:00:00Z",
+            "nativeName": "向忠发",
+            "descZhhans": "中共早期领导人",
+            "gender": "male",
+            "nameFr": "Xiang Zhongfa",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي تايواني",
+            "oid": "Q1369370",
+            "source": "https://www.wikidata.org/wiki/Q1369370",
+            "uid": "26be6feccd3b4f959890cbec38683fc0",
+            "nameRu": "Сян Чжунфа",
+            "modified": "2025-10-27T03:39:48.811Z",
+            "nameJa": "向忠発",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/26be6feccd3b4f959890cbec38683fc0.jpg",
+            "nameZh": "向忠發",
+            "nameZhhans": "向忠发",
+            "nameEn": "Xiang Zhongfa",
+            "protectedLevel": 99,
+            "nameKo": "샹중파",
+            "descEn": "early senior leader of the Chinese Communist Party (1880-1931)",
+            "nationality": "Republic of China",
+            "descZh": "中共早期领导人",
+            "relationCount": 0,
+            "descKo": "중화민국의 남자 정치인 (1879-1931)"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

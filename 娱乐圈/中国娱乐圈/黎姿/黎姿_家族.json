@@ -1,0 +1,144 @@
+{
+    "nodes": [
+        {
+            "birthday": "1956-02-17",
+            "nativeName": "馬廷強",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760322191745_2241.jpg",
+            "descZhhans": "宝贵实业有限公司创始人",
+            "gender": "male",
+            "nameZh": "馬廷強",
+            "nameZhhans": "马廷强",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ma Tingqiang",
+            "source": "https://www.wikidata.org/wiki/Q9011347",
+            "oid": "Q9011347",
+            "protectedLevel": 99,
+            "uid": "ee6919700e0e415f8ec9853412c15f18",
+            "descEn": "Founding Person of Valuable Industry Co., Ltd.",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:16.709Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1971-10-01",
+            "nativeName": "黎姿",
+            "descZhhans": "香港资深女演员、歌手",
+            "gender": "female",
+            "nameFr": "Gigi Lai",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q1136754",
+            "source": "https://www.wikidata.org/wiki/Q1136754",
+            "uid": "8026579ae16b40ad8b2422f2c77a0ebe",
+            "nameRu": "Лай, Джиджи",
+            "modified": "2025-10-13T02:22:59.111Z",
+            "nameJa": "ジジ・ライ",
+            "descRu": "гонконгская актриса и певица",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760322178038_7296.jpg",
+            "nameAr": "جيجي لاي",
+            "nameZh": "黎姿",
+            "nameZhhans": "黎姿",
+            "nameEn": "Gigi Lai",
+            "protectedLevel": 99,
+            "nameKo": "려자",
+            "descEn": "Hong Kong actor and singer",
+            "nationality": "People's Republic of China",
+            "descZh": "香港資深女演員、歌手",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2010-07-24",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760322211321_9956.jpg",
+            "nativeName": "马家蔚",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "马廷强和黎姿的大女儿",
+            "gender": "female",
+            "nameZhhans": "马家蔚",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ma Jiawei",
+            "source": "https://baike.baidu.com/item/%E9%A9%AC%E5%AE%B6%E8%94%9A/7644976",
+            "protectedLevel": 99,
+            "uid": "82532a718b644aa0a0461524d9b7ae02",
+            "descEn": "Marting Qiang and Lai Chi's eldest daughter",
+            "createDateUTC": "2025-10-13T02:23:32.212Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:17.468Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1935-00-00",
+            "nativeName": "馬惜如",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760322203312_2140.jpg",
+            "descZhhans": "香港东方日报创建人",
+            "gender": "male",
+            "nameZh": "馬惜如",
+            "nameZhhans": "马惜如",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ma Sik-yu",
+            "oid": "Q85885329",
+            "source": "https://www.wikidata.org/wiki/Q85885329",
+            "protectedLevel": 99,
+            "uid": "1b78d43026254461aa63bae4b72c3527",
+            "descEn": "Founder of the Hong Kong Oriental Daily News",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:18.221Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2012-10-08",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "Pegella",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员黎姿的女儿",
+            "gender": "female",
+            "nameZhhans": "Pegella",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Pegella",
+            "source": "https://baike.baidu.com/item/Pegella/4715485",
+            "protectedLevel": 99,
+            "uid": "753afae2cb044af2bc9410882aad7c76",
+            "descEn": "Actor Gigi Lai's daughter",
+            "createDateUTC": "2025-10-13T02:23:28.463Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:18.974Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "ee6919700e0e415f8ec9853412c15f18",
+            "target": "8026579ae16b40ad8b2422f2c77a0ebe",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ee6919700e0e415f8ec9853412c15f18",
+            "target": "82532a718b644aa0a0461524d9b7ae02",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b78d43026254461aa63bae4b72c3527",
+            "target": "ee6919700e0e415f8ec9853412c15f18",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ee6919700e0e415f8ec9853412c15f18",
+            "target": "753afae2cb044af2bc9410882aad7c76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8026579ae16b40ad8b2422f2c77a0ebe",
+            "target": "753afae2cb044af2bc9410882aad7c76",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8026579ae16b40ad8b2422f2c77a0ebe",
+            "target": "82532a718b644aa0a0461524d9b7ae02",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8026579ae16b40ad8b2422f2c77a0ebe",
+            "target": "ee6919700e0e415f8ec9853412c15f18",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

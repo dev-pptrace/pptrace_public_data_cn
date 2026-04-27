@@ -1,0 +1,179 @@
+{
+    "nodes": [
+        {
+            "birthday": "1972-11-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514950857_2721.jpg",
+            "nativeName": "卢芳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员，北京人民艺术剧院话剧演员、一级演员",
+            "gender": "female",
+            "nameZhhans": "卢芳",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%8D%A2%E8%8A%B3/64879",
+            "nameEn": "Lu Fang",
+            "protectedLevel": 99,
+            "uid": "e16e89162302475cb6a5aefc96b5cf0b",
+            "descEn": "Mainland Chinese actress; stage actress at the Beijing People’s Art Theatre and a first‑class (first‑rank) performer.",
+            "createDateUTC": "2025-10-15T07:55:51.680Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:42.472Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1968-03-18",
+            "nativeName": "胡军",
+            "descZhhans": "中国内地男演员、北京人民艺术剧院演员、一级演员",
+            "gender": "male",
+            "nameFr": "Hu Jun",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q1193336",
+            "source": "https://www.wikidata.org/wiki/Q1193336",
+            "uid": "cd6e62ba75ff4b2abc4b8ed62e97c2d4",
+            "nameRu": "Ху Цзюнь",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-15T07:55:18.796Z",
+            "nameJa": "胡軍",
+            "descRu": "китайский актёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514917820_7503.jpg",
+            "nameAr": "هو جون",
+            "nameZh": "胡军",
+            "nameZhhans": "胡军",
+            "nameEn": "Hu Jun",
+            "protectedLevel": 99,
+            "nameKo": "후준",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国演员",
+            "relationCount": 5
+        },
+        {
+            "birthday": "2001-09-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514957151_1050.jpg",
+            "nativeName": "胡悦稼",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "胡军的女儿",
+            "gender": "female",
+            "nameZhhans": "胡悦稼",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%83%A1%E6%82%A6%E7%A8%BC/19300681",
+            "nameEn": "Hu Yuejia",
+            "protectedLevel": 99,
+            "uid": "ab86d45e973344eea9f23ab13268f59e",
+            "descEn": "Hu Jun's daughter.",
+            "createDateUTC": "2025-10-15T07:55:58.000Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:43.245Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2008-11-11",
+            "nativeName": "胡皓康",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514945051_3697.jpg",
+            "descZhhans": "演员胡军之子",
+            "gender": "male",
+            "nameZh": "胡皓康",
+            "nameZhhans": "胡皓康",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hu Haokang",
+            "source": "https://www.wikidata.org/wiki/Q24837147",
+            "oid": "Q24837147",
+            "protectedLevel": 99,
+            "uid": "73d14a3511ce4addb8dc10b396b7468c",
+            "descEn": "Actor Hu Jun's son.",
+            "descZh": "演员胡军之子",
+            "modified": "2025-10-15T11:37:44.050Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1935-06-08",
+            "nativeName": "胡宝善",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514931525_6867.jpg",
+            "descZhhans": "中国内地男中音歌唱家，原海政歌舞团一级演员",
+            "gender": "male",
+            "nameZh": "胡宝善",
+            "nameZhhans": "胡宝善",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hu Baoshun",
+            "oid": "Q78116940",
+            "source": "https://www.wikidata.org/wiki/Q78116940",
+            "protectedLevel": 99,
+            "uid": "418b8d7aae3b40f4827f0a240ab6fc3e",
+            "descEn": "A mainland Chinese baritone singer, formerly a first-class performer with the Naval Political Song and Dance Troupe.",
+            "modified": "2025-10-15T11:37:44.813Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760514953961_4657.jpg",
+            "nativeName": "王亦满",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国女话剧演员",
+            "gender": "female",
+            "nameZhhans": "王亦满",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E4%BA%A6%E6%BB%A1/12604493",
+            "nameEn": "Wang Yiman",
+            "protectedLevel": 99,
+            "uid": "ef513f9578c645b78b75701317fe4a1a",
+            "descEn": "Chinese female stage actress",
+            "createDateUTC": "2025-10-15T07:55:54.820Z",
+            "nationality": "",
+            "modified": "2025-10-16T06:30:32.040Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "e16e89162302475cb6a5aefc96b5cf0b",
+            "target": "cd6e62ba75ff4b2abc4b8ed62e97c2d4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e16e89162302475cb6a5aefc96b5cf0b",
+            "target": "ab86d45e973344eea9f23ab13268f59e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e16e89162302475cb6a5aefc96b5cf0b",
+            "target": "73d14a3511ce4addb8dc10b396b7468c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd6e62ba75ff4b2abc4b8ed62e97c2d4",
+            "target": "73d14a3511ce4addb8dc10b396b7468c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd6e62ba75ff4b2abc4b8ed62e97c2d4",
+            "target": "e16e89162302475cb6a5aefc96b5cf0b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "418b8d7aae3b40f4827f0a240ab6fc3e",
+            "target": "cd6e62ba75ff4b2abc4b8ed62e97c2d4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cd6e62ba75ff4b2abc4b8ed62e97c2d4",
+            "target": "ab86d45e973344eea9f23ab13268f59e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ef513f9578c645b78b75701317fe4a1a",
+            "target": "cd6e62ba75ff4b2abc4b8ed62e97c2d4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ef513f9578c645b78b75701317fe4a1a",
+            "target": "418b8d7aae3b40f4827f0a240ab6fc3e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "418b8d7aae3b40f4827f0a240ab6fc3e",
+            "target": "ef513f9578c645b78b75701317fe4a1a",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

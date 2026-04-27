@@ -1,0 +1,130 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510500436_4513.jpg",
+            "nativeName": "郑在",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "郑渊洁的孙女，少儿配音演员",
+            "gender": "female",
+            "nameZhhans": "郑在",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%83%91%E5%9C%A8/63876510",
+            "nameEn": "Zheng Zai",
+            "protectedLevel": 99,
+            "uid": "0f650c70f59e41e491f6fcb183b2325e",
+            "descEn": "Zheng Yuanjie's granddaughter, a child voice actress.",
+            "createDateUTC": "2025-10-15T06:41:41.501Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:10.805Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1983-06-30",
+            "nativeName": "郑亚旗",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510494063_7026.jpg",
+            "descZhhans": "童话大王郑渊洁之子",
+            "gender": "male",
+            "nameZh": "郑亚旗",
+            "nameZhhans": "郑亚旗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zheng Yaqi",
+            "oid": "Q9096366",
+            "source": "https://www.wikidata.org/wiki/Q9096366",
+            "protectedLevel": 99,
+            "nameKo": "정야치",
+            "uid": "85a0f738dd26486bae0cfdde8545ae7a",
+            "descEn": "the son of Zheng Yuanjie, the \"King of Fairy Tales\"",
+            "nationality": "People's Republic of China",
+            "descZh": "中國企業家",
+            "modified": "2025-10-15T11:37:11.577Z",
+            "relationCount": 2,
+            "descKo": "중국의 기업인",
+            "nameJa": "鄭亜旗"
+        },
+        {
+            "birthday": "1955-06-15",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510472133_9666.jpg",
+            "nativeName": "郑渊洁",
+            "descZhhans": "中国作家",
+            "gender": "male",
+            "nameZh": "郑渊洁",
+            "nameZhhans": "郑渊洁",
+            "nameFr": "Zheng Yuanjie",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zheng Yuanjie",
+            "oid": "Q720781",
+            "source": "https://www.wikidata.org/wiki/Q720781",
+            "protectedLevel": 99,
+            "nameKo": "정웬지에",
+            "uid": "7a4d8de8cd0b4ce8800844e8365e0b7a",
+            "descEn": "Chiese writer",
+            "nationality": "People's Republic of China",
+            "descZh": "中國作家",
+            "modified": "2025-10-15T06:41:13.423Z",
+            "relationCount": 3,
+            "nameJa": "鄭淵潔"
+        },
+        {
+            "birthday": "1999",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510507398_8166.jpg",
+            "nativeName": "郑亚飞",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "郑渊洁女儿",
+            "gender": "female",
+            "nameZhhans": "郑亚飞",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%83%91%E4%BA%9A%E9%A3%9E/8548461",
+            "nameEn": "Zheng Yafei",
+            "protectedLevel": 99,
+            "uid": "a1e4404f4f834b5da698297e296a2cfc",
+            "descEn": "Zheng Yuanjie's daughter.",
+            "createDateUTC": "2025-10-15T06:41:48.222Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:12.385Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510504068_2277.jpg",
+            "nativeName": "郑洪升",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "郑渊洁之父",
+            "gender": "male",
+            "nameZhhans": "郑洪升",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zheng Hongsheng",
+            "source": "https://baike.baidu.com/item/%E9%83%91%E6%B4%AA%E5%8D%87/1261629",
+            "protectedLevel": 99,
+            "uid": "b1655af7f99c41ac94dd017279fad0c3",
+            "descEn": "Zheng Yuanjie's father",
+            "createDateUTC": "2025-10-15T06:41:44.980Z",
+            "nationality": "",
+            "modified": "2025-10-16T06:20:43.847Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "85a0f738dd26486bae0cfdde8545ae7a",
+            "target": "0f650c70f59e41e491f6fcb183b2325e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7a4d8de8cd0b4ce8800844e8365e0b7a",
+            "target": "85a0f738dd26486bae0cfdde8545ae7a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7a4d8de8cd0b4ce8800844e8365e0b7a",
+            "target": "a1e4404f4f834b5da698297e296a2cfc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b1655af7f99c41ac94dd017279fad0c3",
+            "target": "7a4d8de8cd0b4ce8800844e8365e0b7a",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

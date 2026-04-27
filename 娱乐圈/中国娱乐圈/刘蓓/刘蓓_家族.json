@@ -1,0 +1,150 @@
+{
+    "nodes": [
+        {
+            "birthday": "1988-08-24",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760680737315_1214.jpg",
+            "nativeName": "张若昀",
+            "descZhhans": "中国男演员",
+            "gender": "male",
+            "nameZh": "张若昀",
+            "nameZhhans": "张若昀",
+            "nameFr": "Zhang Ruoyun",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhang Ruoyun",
+            "descAr": "ممثل صيني",
+            "oid": "Q15931697",
+            "source": "https://www.wikidata.org/wiki/Q15931697",
+            "protectedLevel": 99,
+            "nameKo": "장뤄윈",
+            "uid": "5e94e0e00eda45c4a43aba06cbbb367f",
+            "descEn": "Chinese actor",
+            "descFr": "acteur chinois",
+            "descZh": "中国男演员",
+            "modified": "2025-10-17T05:58:58.295Z",
+            "relationCount": 2,
+            "descKo": "중국 배우",
+            "nameJa": "張若昀"
+        },
+        {
+            "birthday": "1961-06-19",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760680853606_1538.jpg",
+            "nativeName": "Zhang Jian[19]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地编剧、导演、制片人",
+            "gender": "male",
+            "nameZhhans": "张健",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%81%A5/2755339",
+            "nameEn": "Zhang Jian",
+            "protectedLevel": 99,
+            "uid": "44137b93d7ef409cbf9cb5b87f351aa9",
+            "descEn": "Mainland Chinese screenwriter, director, and producer.",
+            "createDateUTC": "2025-10-17T06:00:54.651Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:32:07.018Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1987-12-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760680850452_3716.jpg",
+            "nativeName": "唐艺昕",
+            "descZhhans": "中国内地影视女演员",
+            "nameAr": "تانغ يتشين",
+            "gender": "female",
+            "nameZh": "唐艺昕",
+            "nameZhhans": "唐艺昕",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Tang Yixin",
+            "source": "https://www.wikidata.org/wiki/Q10922977",
+            "oid": "Q10922977",
+            "protectedLevel": 99,
+            "nameKo": "탕이신",
+            "uid": "4e340a41439646dc9dcb896abf187de7",
+            "descEn": "Chinese actress and singer",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice",
+            "modified": "2025-10-17T06:00:51.435Z",
+            "relationCount": 1,
+            "nameJa": "唐藝昕"
+        },
+        {
+            "birthday": "1967-11-13",
+            "nativeName": "刘蓓",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760680747747_7930.jpg",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZh": "刘蓓",
+            "nameZhhans": "刘蓓",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Liu Pei",
+            "descAr": "ممثلة صينية",
+            "oid": "Q8990747",
+            "source": "https://www.wikidata.org/wiki/Q8990747",
+            "protectedLevel": 99,
+            "uid": "4b655792591e49b9b5643fca119f42e5",
+            "descEn": "Chinese actress",
+            "descFr": "actrice chinoise",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-17T05:59:08.720Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1957-04-23",
+            "nativeName": "张黎",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760680760736_4680.jpg",
+            "descZhhans": "中国内地男导演、摄影师",
+            "gender": "male",
+            "nameZh": "张黎",
+            "nameZhhans": "张黎",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhang Li",
+            "oid": "Q9085512",
+            "source": "https://www.wikidata.org/wiki/Q9085512",
+            "protectedLevel": 99,
+            "uid": "eebb3331c861476590d0cd55e8babc62",
+            "nameRu": "Ли Чжан",
+            "descEn": "Chinese director and cinematographer",
+            "modified": "2025-10-17T05:59:21.685Z",
+            "relationCount": 1,
+            "nameJa": "張黎"
+        }
+    ],
+    "edges": [
+        {
+            "source": "44137b93d7ef409cbf9cb5b87f351aa9",
+            "target": "5e94e0e00eda45c4a43aba06cbbb367f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e94e0e00eda45c4a43aba06cbbb367f",
+            "target": "4e340a41439646dc9dcb896abf187de7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "44137b93d7ef409cbf9cb5b87f351aa9",
+            "target": "4b655792591e49b9b5643fca119f42e5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4b655792591e49b9b5643fca119f42e5",
+            "target": "eebb3331c861476590d0cd55e8babc62",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4b655792591e49b9b5643fca119f42e5",
+            "target": "44137b93d7ef409cbf9cb5b87f351aa9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "eebb3331c861476590d0cd55e8babc62",
+            "target": "4b655792591e49b9b5643fca119f42e5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4e340a41439646dc9dcb896abf187de7",
+            "target": "5e94e0e00eda45c4a43aba06cbbb367f",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,146 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309631684_7031.jpg",
+            "nativeName": "吴鑫乐",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴尊的儿子，出生于2013年",
+            "gender": "male",
+            "nameZhhans": "吴鑫乐",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Xinle",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E9%91%AB%E4%B9%90/61980394",
+            "protectedLevel": 99,
+            "uid": "2c1dbc4319734e2e9108eea62d2cb2df",
+            "descEn": "Wu Zun's son was born in 2013.",
+            "createDateUTC": "2025-10-12T22:53:52.606Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:15.666Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1979-10-10",
+            "nativeName": "Wu Chun",
+            "descJa": "ブルネイ人俳優、歌手",
+            "descZhhans": "台湾男艺人",
+            "gender": "male",
+            "nameFr": "Wu Chun",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "موسيقي بروني",
+            "oid": "Q701041",
+            "source": "https://www.wikidata.org/wiki/Q701041",
+            "uid": "31966b509173410b93c2e5cfa062038b",
+            "nameRu": "У Чунь",
+            "descFr": "musicien brunéien",
+            "modified": "2025-10-12T22:52:58.679Z",
+            "nameJa": "呉尊",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309577643_5167.jpg",
+            "nameAr": "وو تشونغ",
+            "nameZh": "吳尊",
+            "nameZhhans": "吴尊",
+            "nameEn": "Wu Chun",
+            "protectedLevel": 99,
+            "nameKo": "오존",
+            "descEn": "Bruneian actor and singer",
+            "nationality": "Brunei",
+            "relationCount": 4,
+            "descKo": "브루나이인 배우, 가수"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309635559_6166.jpg",
+            "nativeName": "林丽吟",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴尊妻子",
+            "gender": "female",
+            "nameZhhans": "林丽吟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lin Liyin",
+            "source": "https://baike.baidu.com/item/%E6%9E%97%E4%B8%BD%E5%90%9F/24548598",
+            "protectedLevel": 99,
+            "uid": "4da57ec4a7054124b9209c94af83b748",
+            "descEn": "Wu Zun's wife",
+            "createDateUTC": "2025-10-12T22:53:56.364Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:16.486Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2010-10-10",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309639302_6230.jpg",
+            "nativeName": "Neinei",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "艺人吴尊女儿",
+            "gender": "female",
+            "nameZhhans": "吴欣怡",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E6%AC%A3%E6%80%A1/13831221",
+            "nameEn": "Wu Xinyi",
+            "protectedLevel": 99,
+            "uid": "e5ff1a22b4ea4780b6eade925dd4c03a",
+            "descEn": "Wu Zun's daughter",
+            "createDateUTC": "2025-10-12T22:54:00.086Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:17.273Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "吳景添",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309623510_3717.jpg",
+            "descZhhans": "演员吴尊的父亲，文莱地产商",
+            "gender": "male",
+            "nameZh": "吳景添",
+            "nameZhhans": "吴景添",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Jingtian",
+            "source": "https://www.wikidata.org/wiki/Q117746470",
+            "oid": "Q117746470",
+            "protectedLevel": 99,
+            "uid": "58acaa0ec02d41ae91dd369bf2443b12",
+            "descEn": "Wu Zun's father is a Brunei real estate developer.",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:45.641Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "31966b509173410b93c2e5cfa062038b",
+            "target": "2c1dbc4319734e2e9108eea62d2cb2df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4da57ec4a7054124b9209c94af83b748",
+            "target": "2c1dbc4319734e2e9108eea62d2cb2df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4da57ec4a7054124b9209c94af83b748",
+            "target": "e5ff1a22b4ea4780b6eade925dd4c03a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4da57ec4a7054124b9209c94af83b748",
+            "target": "31966b509173410b93c2e5cfa062038b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "31966b509173410b93c2e5cfa062038b",
+            "target": "4da57ec4a7054124b9209c94af83b748",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "58acaa0ec02d41ae91dd369bf2443b12",
+            "target": "31966b509173410b93c2e5cfa062038b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "31966b509173410b93c2e5cfa062038b",
+            "target": "e5ff1a22b4ea4780b6eade925dd4c03a",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

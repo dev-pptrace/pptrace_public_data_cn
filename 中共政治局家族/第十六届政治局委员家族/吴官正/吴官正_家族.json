@@ -1,0 +1,32 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1938-10-18T00:00:00Z",
+            "nativeName": "吴官正",
+            "descZhhans": "中国政治家",
+            "gender": "male",
+            "nameFr": "Wu Guanzheng",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q709473",
+            "source": "https://www.wikidata.org/wiki/Q709473",
+            "uid": "93abc986363e4198a64d09c7192a93e7",
+            "nameRu": "У Гуаньчжэн",
+            "descFr": "homme politique chinois",
+            "modified": "2025-10-02T00:45:41.064Z",
+            "nameJa": "呉官正",
+            "descRu": "китайский политик",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nameZh": "吴官正",
+            "nameZhhans": "吴官正",
+            "nameEn": "Wu Guanzheng",
+            "protectedLevel": "1",
+            "nameKo": "우관정",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "relationCount": 1
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

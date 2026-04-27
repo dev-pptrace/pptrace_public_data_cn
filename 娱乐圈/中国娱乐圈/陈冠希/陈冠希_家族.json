@@ -1,0 +1,177 @@
+{
+    "nodes": [
+        {
+            "birthday": "1977-08-11",
+            "nativeName": "陳見飛",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317595018_9415.jpg",
+            "descZhhans": "香港歌手",
+            "gender": "female",
+            "nameZh": "陳見飛",
+            "nameZhhans": "陈见飞",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Tricia Chan",
+            "oid": "Q8264936",
+            "source": "https://www.wikidata.org/wiki/Q8264936",
+            "protectedLevel": 99,
+            "uid": "95705af562764813a537491444375c86",
+            "nameRu": "Триша Чан",
+            "descEn": "Hong Kong singer",
+            "descFr": "mannequin hongkongaise",
+            "nationality": "Q8646",
+            "descZh": "香港歌手",
+            "modified": "2025-10-13T01:06:35.938Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1953-01-01",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317573284_1442.jpg",
+            "nativeName": "陳澤民",
+            "descZhhans": "香港商人、艺人陈冠希之父",
+            "gender": "male",
+            "nameZh": "陳澤民",
+            "nameZhhans": "陈泽民",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chen Zemin",
+            "oid": "Q10565583",
+            "source": "https://www.wikidata.org/wiki/Q10565583",
+            "protectedLevel": 99,
+            "uid": "db7704ad435a4fc890fc7ab61a84b16f",
+            "descEn": "Hong Kong businessman",
+            "descZh": "香港商人",
+            "modified": "2025-10-13T01:06:14.609Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1980-10-07",
+            "descJa": "カナダの俳優、歌手",
+            "nativeName": "陳冠希",
+            "descZhhans": "加拿大籍华语男歌手、演员、商人",
+            "gender": "male",
+            "nameFr": "Edison Chen",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q379830",
+            "source": "https://www.wikidata.org/wiki/Q379830",
+            "uid": "0548cb0c47bf4d65b4e158e23957227d",
+            "nameRu": "Эдисон Чен",
+            "modified": "2025-10-13T01:04:28.211Z",
+            "nameJa": "陳冠希",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317464341_4729.jpg",
+            "nameAr": "إديسون تشن",
+            "nameZh": "陳冠希",
+            "nameZhhans": "陈冠希",
+            "nameEn": "Edison Chen",
+            "protectedLevel": 99,
+            "nameKo": "진관희",
+            "descEn": "Hong Kong singer, actor, and fashion designer",
+            "nationality": "People's Republic of China",
+            "descZh": "加拿大香港男歌手、演員",
+            "relationCount": 3,
+            "descKo": "1980년생/홍콩 가수, 배우, 패션디자이너"
+        },
+        {
+            "birthday": "2017-03",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317611660_4729.jpg",
+            "nativeName": "Alaia",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈冠希和秦舒培的女儿",
+            "gender": "female",
+            "nameZhhans": "Alaia",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alaia",
+            "source": "https://baike.baidu.com/item/Alaia/22046541",
+            "protectedLevel": 99,
+            "uid": "bf29b8e72b2a4f3983fb7e0bf31d886c",
+            "descEn": "Edison Chen and Qin Shupei's daughter",
+            "createDateUTC": "2025-10-13T01:06:54.645Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:40.112Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1989-08-10",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317486379_8798.jpg",
+            "nativeName": "秦舒培",
+            "descZhhans": "中国内地女模特、演员",
+            "gender": "female",
+            "nameZh": "秦舒培",
+            "nameZhhans": "秦舒培",
+            "nameFr": "Shu Pei",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Qin Shupei",
+            "descAr": "عارضة صينية",
+            "oid": "Q3959838",
+            "source": "https://www.wikidata.org/wiki/Q3959838",
+            "protectedLevel": 99,
+            "uid": "9d809466dac34fcd81b54da18df86bd3",
+            "nameRu": "Шу Пей",
+            "descEn": "Chinese model",
+            "nationality": "People's Republic of China",
+            "descFr": "mannequin chinoise",
+            "descZh": "中国模特",
+            "modified": "2025-10-13T01:04:47.749Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317617904_7209.jpg",
+            "nativeName": "赵磊",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "华谊兄弟时尚执行董事、导演",
+            "gender": "male",
+            "nameZhhans": "赵磊",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%B5%B5%E7%A3%8A/65618226",
+            "nameEn": "Zhao Lei",
+            "protectedLevel": 99,
+            "uid": "740844ce1e3e474f8617b4e7b2f440af",
+            "descEn": "Huayi Brothers Fashion Executive Director and Director",
+            "createDateUTC": "2025-10-13T01:06:58.875Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:40.901Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "db7704ad435a4fc890fc7ab61a84b16f",
+            "target": "95705af562764813a537491444375c86",
+            "relation": "CHILD"
+        },
+        {
+            "source": "db7704ad435a4fc890fc7ab61a84b16f",
+            "target": "0548cb0c47bf4d65b4e158e23957227d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0548cb0c47bf4d65b4e158e23957227d",
+            "target": "bf29b8e72b2a4f3983fb7e0bf31d886c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0548cb0c47bf4d65b4e158e23957227d",
+            "target": "9d809466dac34fcd81b54da18df86bd3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9d809466dac34fcd81b54da18df86bd3",
+            "target": "bf29b8e72b2a4f3983fb7e0bf31d886c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9d809466dac34fcd81b54da18df86bd3",
+            "target": "740844ce1e3e474f8617b4e7b2f440af",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9d809466dac34fcd81b54da18df86bd3",
+            "target": "0548cb0c47bf4d65b4e158e23957227d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "740844ce1e3e474f8617b4e7b2f440af",
+            "target": "9d809466dac34fcd81b54da18df86bd3",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

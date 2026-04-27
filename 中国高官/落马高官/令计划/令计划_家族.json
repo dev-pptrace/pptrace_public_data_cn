@@ -1,0 +1,513 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1956-10-22T00:00:00Z",
+            "descJa": "中国の政治家",
+            "nativeName": "令计划",
+            "descZhhans": "中华人民共和国政治人物",
+            "gender": "male",
+            "nameFr": "Ling Jihua",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q497091",
+            "source": "https://www.wikidata.org/wiki/Q497091",
+            "uid": "22f17bd9a7384c409919e89356636e64",
+            "nameRu": "Лин Цзихуа",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:44:38.815Z",
+            "nameJa": "令計画",
+            "descRu": "начальник канцелярии ЦК КПК (2007-2012), причисленный к \"Новой банде четырёх\"",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/22f17bd9a7384c409919e89356636e64.jpg",
+            "nameZh": "令计划",
+            "nameZhhans": "令计划",
+            "nameEn": "Ling Jihua",
+            "protectedLevel": "1",
+            "nameKo": "링지화",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descZh": "中華人民共和國政治人物",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王黎明",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "令狐野第二任妻子",
+            "gender": "female",
+            "nameZhhans": "王黎明",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Liming",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E9%BB%8E%E6%98%8E/16425210",
+            "protectedLevel": "99",
+            "uid": "fbc2fbfbdeca45b4bf9fae493420bf18",
+            "descEn": "Linye Ye's second wife",
+            "createDateUTC": "2025-01-09T10:35:09.588Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:15:34.230Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1909-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "令狐野",
+            "descZhhans": "陕西省华清干部疗养院原副院长，令计划之父",
+            "gender": "male",
+            "nameZh": "令狐野",
+            "nameZhhans": "令狐野",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Linghu Ye",
+            "oid": "Q77678755",
+            "source": "https://www.wikidata.org/wiki/Q77678755",
+            "protectedLevel": "99",
+            "uid": "48ec9886459b4327b6f9d2db3c242570",
+            "descEn": "Former Deputy Director of Shaanxi Province Huaqing Cadre Convalescent Hospital, father of Ling Jiankun",
+            "nationality": "People's Republic of China",
+            "descZh": "中國醫師，令計劃、令政策之父",
+            "modified": "2025-07-11T09:15:34.998Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1988-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736422566833_9179.jpg",
+            "descJa": "令計劃の子",
+            "nativeName": "令谷",
+            "descZhhans": "令计划之子",
+            "gender": "male",
+            "nameZh": "令谷",
+            "nameZhhans": "令谷",
+            "nameFr": "Ling Gu",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Ling Gu",
+            "oid": "Q8460707",
+            "source": "https://www.wikidata.org/wiki/Q8460707",
+            "protectedLevel": "99",
+            "nameKo": "링구",
+            "uid": "ef7cf76ca8c54d0489e6d675864dc137",
+            "nameRu": "Лин Гу",
+            "descEn": "son of Ling Jihua",
+            "nationality": "People's Republic of China",
+            "descZh": "令计划之子",
+            "modified": "2025-01-09T11:36:07.719Z",
+            "relationCount": 2,
+            "nameJa": "令谷"
+        },
+        {
+            "birthday": "+1959-04-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736422518912_8876.jpg",
+            "descJa": "令計劃の妻",
+            "nativeName": "谷丽萍",
+            "descZhhans": "令计划之妻",
+            "gender": "female",
+            "nameZh": "谷丽萍",
+            "nameZhhans": "谷丽萍",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Gu Liping",
+            "oid": "Q18109616",
+            "source": "https://www.wikidata.org/wiki/Q18109616",
+            "protectedLevel": "99",
+            "uid": "e560b75c1385407d87790520dd8018b3",
+            "descEn": "wife of Ling Jihua",
+            "nationality": "People's Republic of China",
+            "descZh": "令計劃之妻",
+            "modified": "2025-01-09T11:35:19.728Z",
+            "relationCount": 3,
+            "nameJa": "谷麗萍"
+        },
+        {
+            "birthday": "+1960-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736422326513_7539.jpg",
+            "descJa": "中国の実業家",
+            "nativeName": "令完成",
+            "descZhhans": "中国华星汽车贸易总裁",
+            "gender": "male",
+            "nameZh": "令完成",
+            "nameZhhans": "令完成",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Ling Wancheng",
+            "descAr": "رجل أعمال صيني",
+            "oid": "Q19643337",
+            "source": "https://www.wikidata.org/wiki/Q19643337",
+            "protectedLevel": "99",
+            "uid": "d9f35e94cd2d49368d110615e36754ce",
+            "descEn": "Chinese businessman",
+            "nationality": "People's Republic of China",
+            "descZh": "中国商人",
+            "modified": "2025-01-09T11:32:07.722Z",
+            "relationCount": 3,
+            "nameJa": "令完成"
+        },
+        {
+            "birthday": "1950",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736418972660_9604.jpg",
+            "nativeName": "令方针",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "令计划的大哥",
+            "gender": "male",
+            "nameZhhans": "令方针",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ling Fangzhen",
+            "source": "https://baike.baidu.com/item/%E4%BB%A4%E6%96%B9%E9%92%88/1441897",
+            "protectedLevel": "99",
+            "uid": "52f95cc6eb994d2ab80a0a08ce17587f",
+            "descEn": "Liang Jiandao's older brother",
+            "createDateUTC": "2025-01-09T10:36:13.698Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:15:35.809Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1952-05-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736420033822_2690.jpg",
+            "descJa": "中国の政治家",
+            "nativeName": "令政策",
+            "descZhhans": "山西省政协原副主席",
+            "gender": "male",
+            "nameZh": "令政策",
+            "nameZhhans": "令政策",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Ling Zhengce",
+            "descAr": "سياسي صيني",
+            "oid": "Q16336376",
+            "source": "https://www.wikidata.org/wiki/Q16336376",
+            "protectedLevel": "99",
+            "uid": "a1a0bd6858f94aeb825f95dcdb8becd1",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descFr": "homme politique chinois",
+            "descZh": "中国政治人物",
+            "modified": "2025-01-09T10:53:54.759Z",
+            "relationCount": 2,
+            "nameJa": "令政策"
+        },
+        {
+            "birthday": "+1954-01-01T00:00:00Z",
+            "descJa": "中国の医師",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736422359651_6709.jpg",
+            "nativeName": "令狐路线",
+            "descZhhans": "中国医生,令计划的三姐",
+            "gender": "female",
+            "nameZh": "令狐路线",
+            "nameZhhans": "令狐路线",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Linghu Lu-xian",
+            "oid": "Q55697233",
+            "source": "https://www.wikidata.org/wiki/Q55697233",
+            "protectedLevel": "99",
+            "uid": "a90f9ae9b0184e528cfdfe0e0d6eafbc",
+            "descEn": "Chinese doctor",
+            "nationality": "People's Republic of China",
+            "modified": "2025-01-09T11:33:01.222Z",
+            "relationCount": 3,
+            "nameJa": "令狐路線"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "谷丽萍父亲",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "军旅出身的基层干部，文化素养高，务实温和。",
+            "gender": "male",
+            "nameZhhans": "谷丽萍父亲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Gu Liping Father",
+            "source": "https://zh.wikipedia.org/wiki/%E4%BB%A4%E8%AE%A1%E5%88%92",
+            "protectedLevel": 99,
+            "uid": "d651b399afac4775b1e9c6e34496ba66",
+            "descEn": "A grassroots officer with a military background, possessing high cultural literacy, pragmatic and gentle.",
+            "createDateUTC": "2025-01-09T10:50:11.364Z",
+            "nationality": "",
+            "modified": "2025-10-27T06:00:26.863Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1960",
+            "nativeName": "李平",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736422177448_7410.jpg",
+            "descZhhans": "令完成之妻，央视知名主持人",
+            "gender": "female",
+            "nameZh": "李平",
+            "nameZhhans": "李平",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Ping",
+            "source": "https://www.wikidata.org/wiki/Q125473685",
+            "oid": "Q125473685",
+            "protectedLevel": "99",
+            "uid": "6a4edbff42274cd29957b911b9cce194",
+            "descEn": "The wife of Li Chengwen, a well-known CCTV host.",
+            "nationality": "",
+            "modified": "2025-07-11T09:15:37.355Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "孙淑敏",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "令方针妻子",
+            "gender": "female",
+            "nameZhhans": "孙淑敏",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Sun Shumin",
+            "source": "https://baike.baidu.com/item/%E5%AD%99%E6%B7%91%E6%95%8F/16446411",
+            "protectedLevel": "99",
+            "uid": "b33c665ce1534322ab0e5fe6d08fb080",
+            "descEn": "Lìng Fāngzhēn's wife",
+            "createDateUTC": "2025-01-09T10:40:41.557Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:15:38.330Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "令狐燕",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "令方针与孙淑敏之女",
+            "gender": "female",
+            "nameZhhans": "令狐燕",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ling Huyan",
+            "source": "https://baike.baidu.com/item/%E4%BB%A4%E7%8B%90%E7%87%95/16851949",
+            "protectedLevel": "99",
+            "uid": "52fb47ce2a6942878c0c6374091e4f93",
+            "descEn": "Lìng Fāngzhēn and Sun Shumin's daughter",
+            "createDateUTC": "2025-01-09T10:42:15.323Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:15:39.117Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1976",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736420153063_5729.jpg",
+            "nativeName": "令狐剑",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "强势纵横传播集团股东",
+            "gender": "male",
+            "nameZhhans": "令狐剑",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ling Hujian",
+            "source": "https://baike.baidu.com/item/%E4%BB%A4%E7%8B%90%E5%89%91/0",
+            "protectedLevel": "99",
+            "uid": "b2ed386b94524591b7b1c31a5aba8488",
+            "descEn": "Strong Vertical Spread Media Group Shareholders",
+            "createDateUTC": "2025-01-09T10:41:24.978Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:15:39.910Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1955-01-01T00:00:00Z",
+            "nativeName": "王健康",
+            "descJa": "中国の公務員、政治家",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736422415052_4919.jpg",
+            "descZhhans": "山西运城市人民政府原副市长",
+            "gender": "male",
+            "nameZh": "王健康",
+            "nameZhhans": "王健康",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Wang Jian-kang",
+            "source": "https://www.wikidata.org/wiki/Q21040258",
+            "oid": "Q21040258",
+            "protectedLevel": "99",
+            "uid": "bed0cc7b043a486cb829aa100f4e8208",
+            "descEn": "Chinese officer, politician",
+            "descFr": "personnalité politique chinoise",
+            "nationality": "People's Republic of China",
+            "modified": "2025-01-09T11:33:35.870Z",
+            "relationCount": 1,
+            "nameJa": "王健康"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736419550554_1641.jpg",
+            "nativeName": "谷源旭",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "原黑龙江省公安厅副厅长",
+            "gender": "male",
+            "nameZhhans": "谷源旭",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Gu Yuanxu",
+            "source": "https://baike.baidu.com/item/%E8%B0%B7%E6%BA%90%E6%97%AD/4165293",
+            "protectedLevel": "99",
+            "uid": "d9a79c7eff4949d888443aacd44df779",
+            "descEn": "Former Deputy Director of the Heilongjiang Provincial Public Security Department",
+            "createDateUTC": "2025-01-09T10:45:51.480Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:15:40.774Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250109/1736419895884_7674.jpg",
+            "nativeName": "罗芳华",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "湖南电视台新闻部记者",
+            "gender": "female",
+            "nameZhhans": "罗芳华",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Luo Fanghua",
+            "source": "https://baike.baidu.com/item/%E7%BD%97%E8%8A%B3%E5%8D%8E/16600435",
+            "protectedLevel": "99",
+            "uid": "4d3746a9d12b4fe7b5a1730cae13f9bd",
+            "descEn": "Hunan Television News Department Reporter",
+            "createDateUTC": "2025-01-09T10:51:36.703Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:15:41.690Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "fbc2fbfbdeca45b4bf9fae493420bf18",
+            "target": "22f17bd9a7384c409919e89356636e64",
+            "relation": "CHILD"
+        },
+        {
+            "source": "48ec9886459b4327b6f9d2db3c242570",
+            "target": "22f17bd9a7384c409919e89356636e64",
+            "relation": "CHILD"
+        },
+        {
+            "source": "22f17bd9a7384c409919e89356636e64",
+            "target": "ef7cf76ca8c54d0489e6d675864dc137",
+            "relation": "CHILD"
+        },
+        {
+            "source": "22f17bd9a7384c409919e89356636e64",
+            "target": "e560b75c1385407d87790520dd8018b3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fbc2fbfbdeca45b4bf9fae493420bf18",
+            "target": "d9f35e94cd2d49368d110615e36754ce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fbc2fbfbdeca45b4bf9fae493420bf18",
+            "target": "48ec9886459b4327b6f9d2db3c242570",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fbc2fbfbdeca45b4bf9fae493420bf18",
+            "target": "52f95cc6eb994d2ab80a0a08ce17587f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fbc2fbfbdeca45b4bf9fae493420bf18",
+            "target": "a1a0bd6858f94aeb825f95dcdb8becd1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fbc2fbfbdeca45b4bf9fae493420bf18",
+            "target": "a90f9ae9b0184e528cfdfe0e0d6eafbc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "48ec9886459b4327b6f9d2db3c242570",
+            "target": "d9f35e94cd2d49368d110615e36754ce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "48ec9886459b4327b6f9d2db3c242570",
+            "target": "fbc2fbfbdeca45b4bf9fae493420bf18",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "48ec9886459b4327b6f9d2db3c242570",
+            "target": "52f95cc6eb994d2ab80a0a08ce17587f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "48ec9886459b4327b6f9d2db3c242570",
+            "target": "a1a0bd6858f94aeb825f95dcdb8becd1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "48ec9886459b4327b6f9d2db3c242570",
+            "target": "a90f9ae9b0184e528cfdfe0e0d6eafbc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e560b75c1385407d87790520dd8018b3",
+            "target": "ef7cf76ca8c54d0489e6d675864dc137",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d651b399afac4775b1e9c6e34496ba66",
+            "target": "e560b75c1385407d87790520dd8018b3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e560b75c1385407d87790520dd8018b3",
+            "target": "22f17bd9a7384c409919e89356636e64",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d9f35e94cd2d49368d110615e36754ce",
+            "target": "6a4edbff42274cd29957b911b9cce194",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "52f95cc6eb994d2ab80a0a08ce17587f",
+            "target": "b33c665ce1534322ab0e5fe6d08fb080",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "52f95cc6eb994d2ab80a0a08ce17587f",
+            "target": "52fb47ce2a6942878c0c6374091e4f93",
+            "relation": "CHILD"
+        },
+        {
+            "source": "52f95cc6eb994d2ab80a0a08ce17587f",
+            "target": "b2ed386b94524591b7b1c31a5aba8488",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a90f9ae9b0184e528cfdfe0e0d6eafbc",
+            "target": "bed0cc7b043a486cb829aa100f4e8208",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d651b399afac4775b1e9c6e34496ba66",
+            "target": "d9a79c7eff4949d888443aacd44df779",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b33c665ce1534322ab0e5fe6d08fb080",
+            "target": "52f95cc6eb994d2ab80a0a08ce17587f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b33c665ce1534322ab0e5fe6d08fb080",
+            "target": "b2ed386b94524591b7b1c31a5aba8488",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b33c665ce1534322ab0e5fe6d08fb080",
+            "target": "52fb47ce2a6942878c0c6374091e4f93",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bed0cc7b043a486cb829aa100f4e8208",
+            "target": "a90f9ae9b0184e528cfdfe0e0d6eafbc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d9a79c7eff4949d888443aacd44df779",
+            "target": "4d3746a9d12b4fe7b5a1730cae13f9bd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4d3746a9d12b4fe7b5a1730cae13f9bd",
+            "target": "d9a79c7eff4949d888443aacd44df779",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6a4edbff42274cd29957b911b9cce194",
+            "target": "d9f35e94cd2d49368d110615e36754ce",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

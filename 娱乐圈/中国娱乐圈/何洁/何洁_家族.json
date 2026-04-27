@@ -1,0 +1,150 @@
+{
+    "nodes": [
+        {
+            "birthday": "2014-07-05",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312194582_3146.jpg",
+            "nativeName": "七宝",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "何洁儿子",
+            "gender": "male",
+            "nameZhhans": "七宝",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Seven Treasures",
+            "source": "https://baike.baidu.com/item/%E4%B8%83%E5%AE%9D/20299352",
+            "protectedLevel": 99,
+            "uid": "12216913e5874a018fd3fb31b1b94c8d",
+            "descEn": "He Jie’s son",
+            "createDateUTC": "2025-10-12T23:36:35.509Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:26.366Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1986-03-25",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312164396_7253.jpg",
+            "nativeName": "何洁",
+            "descZhhans": "中国内地女歌手、演员",
+            "gender": "female",
+            "nameZh": "何洁",
+            "nameZhhans": "何洁",
+            "nameFr": "He Jie",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "He Jie",
+            "descAr": "مغنية صينية",
+            "oid": "Q837473",
+            "source": "https://www.wikidata.org/wiki/Q837473",
+            "protectedLevel": 99,
+            "uid": "e342bb04d19c497abe8771d5220a5e91",
+            "descEn": "Chinese singer",
+            "nationality": "People's Republic of China",
+            "descFr": "chanteuse chinoise",
+            "modified": "2025-10-12T23:36:05.383Z",
+            "relationCount": 4,
+            "nameJa": "何潔"
+        },
+        {
+            "birthday": "1982-08-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312182391_3546.jpg",
+            "nativeName": "赫子铭",
+            "descZhhans": "中国男演员",
+            "gender": "male",
+            "nameZh": "赫子铭",
+            "nameZhhans": "赫子铭",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "He Ziming",
+            "descAr": "ممثل صيني",
+            "oid": "Q17498564",
+            "source": "https://www.wikidata.org/wiki/Q17498564",
+            "protectedLevel": 99,
+            "uid": "d4cdf3548c1f4ac0a79d485e22446a5e",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descFr": "acteur chinois",
+            "descZh": "中国男演员",
+            "modified": "2025-10-12T23:36:23.343Z",
+            "relationCount": 3,
+            "nameJa": "赫子銘"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312197702_5907.jpg",
+            "nativeName": "宝妹",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "何洁女儿",
+            "gender": "female",
+            "nameZhhans": "宝妹",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%AE%9D%E5%A6%B9/20299544",
+            "nameEn": "Bao Mei",
+            "protectedLevel": 99,
+            "uid": "8510fb30c5014eb98f4da70fbea73a8b",
+            "descEn": "He Jie’s daughter",
+            "createDateUTC": "2025-10-12T23:36:38.521Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:27.140Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312201296_7357.jpg",
+            "nativeName": "刁磊",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地男鼓手",
+            "gender": "male",
+            "nameZhhans": "刁磊",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%88%81%E7%A3%8A/8795549",
+            "nameEn": "Diao Lei",
+            "protectedLevel": 99,
+            "uid": "7ccfe9bce06e47ec8310b0837b8776d0",
+            "descEn": "Mainland Chinese male drummer",
+            "createDateUTC": "2025-10-12T23:36:42.099Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:27.890Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "e342bb04d19c497abe8771d5220a5e91",
+            "target": "12216913e5874a018fd3fb31b1b94c8d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4cdf3548c1f4ac0a79d485e22446a5e",
+            "target": "12216913e5874a018fd3fb31b1b94c8d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4cdf3548c1f4ac0a79d485e22446a5e",
+            "target": "8510fb30c5014eb98f4da70fbea73a8b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4cdf3548c1f4ac0a79d485e22446a5e",
+            "target": "e342bb04d19c497abe8771d5220a5e91",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e342bb04d19c497abe8771d5220a5e91",
+            "target": "7ccfe9bce06e47ec8310b0837b8776d0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e342bb04d19c497abe8771d5220a5e91",
+            "target": "8510fb30c5014eb98f4da70fbea73a8b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e342bb04d19c497abe8771d5220a5e91",
+            "target": "d4cdf3548c1f4ac0a79d485e22446a5e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7ccfe9bce06e47ec8310b0837b8776d0",
+            "target": "e342bb04d19c497abe8771d5220a5e91",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

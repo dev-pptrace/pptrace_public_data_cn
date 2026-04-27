@@ -1,0 +1,130 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1864-07-25T00:00:00Z",
+            "nativeName": "田中義一",
+            "descJa": "日本の第26代内閣総理大臣（1864-1929）",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Tanaka Giichi",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q145416",
+            "descAr": "رئيس وزراء اليابان",
+            "source": "https://www.wikidata.org/wiki/Q145416",
+            "uid": "624d4234bbf244fc8ec91025357ceacb",
+            "nameRu": "Танака Гиити",
+            "modified": "2025-11-17T10:08:38.789Z",
+            "nameJa": "田中義一",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/624d4234bbf244fc8ec91025357ceacb.webp",
+            "nameAr": "تاناكا غيتشي",
+            "nameZh": "田中义一",
+            "nameZhhans": "田中义一",
+            "nameEn": "Tanaka Giichi",
+            "protectedLevel": 99,
+            "nameKo": "다나카 기이치",
+            "descEn": "Japanese general (1864-1929)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 2,
+            "descKo": "일본 제국의 제26대 내각총리대신, 군인 (1864-1929)"
+        },
+        {
+            "birthday": "+1910-09-20T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/65d293df0cbe48e6a3cbf5a42abb7907.webp",
+            "nativeName": "田中龍夫",
+            "descZhhans": "日本政治家（1910-1998）",
+            "gender": "male",
+            "nameZhhans": "田中达雄",
+            "nameFr": "Tanaka Tatsuo",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "oid": "Q176112",
+            "nameEn": "Tatsuo Tanaka",
+            "source": "https://www.wikidata.org/wiki/Q176112",
+            "protectedLevel": 99,
+            "nameKo": "다나카 다쓰오",
+            "uid": "65d293df0cbe48e6a3cbf5a42abb7907",
+            "nameRu": "Тацуо Танака",
+            "descEn": "Japanese politician (1910-1998)",
+            "nationality": "Japan",
+            "descFr": "politicien japonais",
+            "modified": "2025-11-17T10:08:39.749Z",
+            "relationCount": 2,
+            "descKo": "일본의 정치인 (1910-1998)",
+            "nameJa": "田中龍夫"
+        },
+        {
+            "birthday": "+1874-08-24T00:00:00Z",
+            "nativeName": "田中壽天",
+            "descZhhans": "1874 - 某年 1937",
+            "gender": "female",
+            "nameZhhans": "田中玳",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q108780372",
+            "nameEn": "Sute Tanaka",
+            "source": "https://www.wikidata.org/wiki/Q108780372",
+            "protectedLevel": 99,
+            "nameKo": "다나카 스테",
+            "uid": "b000c61eb2254c5fa84cb6941f60cd9b",
+            "descEn": "1874 - certain 1937",
+            "nationality": "Japan",
+            "modified": "2025-11-17T09:48:53.488Z",
+            "relationCount": 3,
+            "nameJa": "田中壽天",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1835-12-14T00:00:00Z",
+            "descJa": "日本の陸軍軍人",
+            "nativeName": "大築尚志",
+            "descZhhans": "日本军事人员（1835年至1900年）",
+            "gender": "male",
+            "nameZhhans": "大月孝之",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Takayuki Ōtsuki",
+            "descAr": "عسكري ياباني",
+            "source": "https://www.wikidata.org/wiki/Q11438459",
+            "oid": "Q11438459",
+            "protectedLevel": 99,
+            "nameKo": "오쓰키 다카유키",
+            "uid": "401eacfd5dd448119f1db2a94392d19d",
+            "nameRu": "Такаюки Ооцуки",
+            "descEn": "Japanese military personnel (1835-1900)",
+            "nationality": "Japan",
+            "descFr": "militaire japonais",
+            "modified": "2025-11-17T09:48:54.414Z",
+            "relationCount": 1,
+            "descKo": "일본 군인",
+            "nameJa": "大築尚志",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "624d4234bbf244fc8ec91025357ceacb",
+            "target": "65d293df0cbe48e6a3cbf5a42abb7907",
+            "relation": "CHILD"
+        },
+        {
+            "source": "624d4234bbf244fc8ec91025357ceacb",
+            "target": "b000c61eb2254c5fa84cb6941f60cd9b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b000c61eb2254c5fa84cb6941f60cd9b",
+            "target": "65d293df0cbe48e6a3cbf5a42abb7907",
+            "relation": "CHILD"
+        },
+        {
+            "source": "401eacfd5dd448119f1db2a94392d19d",
+            "target": "b000c61eb2254c5fa84cb6941f60cd9b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b000c61eb2254c5fa84cb6941f60cd9b",
+            "target": "624d4234bbf244fc8ec91025357ceacb",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,153 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1958-03-18T00:00:00Z",
+            "nativeName": "冯小刚",
+            "descZhhans": "中国大陆电影导演",
+            "gender": "male",
+            "nameFr": "Feng Xiaogang",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "مخرج أفلام صيني",
+            "oid": "Q716114",
+            "source": "https://www.wikidata.org/wiki/Q716114",
+            "uid": "6902b4eb791f4148be8c446d1002b87c",
+            "nameRu": "Фэн Сяоган",
+            "descFr": "réalisateur chinois",
+            "modified": "2025-10-02T00:02:13.795Z",
+            "nameJa": "馮小剛",
+            "descRu": "китайский кинорежиссёр и актёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363330044_8388.jpg",
+            "nameZh": "冯小刚",
+            "nameZhhans": "冯小刚",
+            "nameEn": "Feng Xiaogang",
+            "protectedLevel": "1",
+            "nameKo": "펑샤오강",
+            "descEn": "Chinese filmmaker and actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中國電影導演",
+            "relationCount": 3,
+            "descKo": "중국의 영화 감독이자 배우"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张娣",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "北京医院护士",
+            "gender": "female",
+            "nameZhhans": "张娣",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%A8%A3/13353313",
+            "nameEn": "Zhang Di",
+            "protectedLevel": 1,
+            "uid": "6abe3169237f40e4a45cd6b993fe59ad",
+            "descEn": "Nurse at Beijing Hospital",
+            "createDateUTC": "2025-10-02T00:02:06.441Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:52.667Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1990-09-28",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363321448_6937.jpg",
+            "nativeName": "冯思羽",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "冯小刚的女儿",
+            "gender": "female",
+            "nameZhhans": "冯思羽",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Feng Siyu",
+            "source": "https://baike.baidu.com/item/%E5%86%AF%E6%80%9D%E7%BE%BD/2608107",
+            "protectedLevel": 1,
+            "uid": "f13f10b41caf48068276ca4648820556",
+            "descEn": "Feng Xiaogang's daughter",
+            "createDateUTC": "2025-10-02T00:02:04.718Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:53.409Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1967-08-16T00:00:00Z",
+            "nativeName": "徐帆",
+            "descZhhans": "中国女演员",
+            "gender": "female",
+            "nameFr": "Xu Fan",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q510789",
+            "source": "https://www.wikidata.org/wiki/Q510789",
+            "uid": "c97e81b47e5e48fa9b3bed7b53aa1e58",
+            "nameRu": "Сюй Фань",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-02T00:02:12.366Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363328667_7342.jpg",
+            "nameAr": "فان شو",
+            "nameZh": "徐帆",
+            "nameZhhans": "徐帆",
+            "nameEn": "Xu Fan",
+            "protectedLevel": "1",
+            "nameKo": "쉬판",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女演员",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363328868_9742.jpg",
+            "nativeName": "徐大树",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国楚剧男演员、楚剧小生",
+            "gender": "",
+            "nameZhhans": "徐大树",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xu Dashu",
+            "source": "https://baike.baidu.com/item/%E5%BE%90%E5%A4%A7%E6%A0%91/6504755",
+            "protectedLevel": 1,
+            "uid": "c46402e1dc6e4a1999bf42e4d5bb8488",
+            "descEn": "Chinese Chu opera male actor, Chu opera young male performer",
+            "createDateUTC": "2025-10-02T00:02:09.684Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:54.191Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "6902b4eb791f4148be8c446d1002b87c",
+            "target": "6abe3169237f40e4a45cd6b993fe59ad",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6902b4eb791f4148be8c446d1002b87c",
+            "target": "f13f10b41caf48068276ca4648820556",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6902b4eb791f4148be8c446d1002b87c",
+            "target": "c97e81b47e5e48fa9b3bed7b53aa1e58",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6abe3169237f40e4a45cd6b993fe59ad",
+            "target": "f13f10b41caf48068276ca4648820556",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6abe3169237f40e4a45cd6b993fe59ad",
+            "target": "6902b4eb791f4148be8c446d1002b87c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c46402e1dc6e4a1999bf42e4d5bb8488",
+            "target": "c97e81b47e5e48fa9b3bed7b53aa1e58",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c97e81b47e5e48fa9b3bed7b53aa1e58",
+            "target": "6902b4eb791f4148be8c446d1002b87c",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

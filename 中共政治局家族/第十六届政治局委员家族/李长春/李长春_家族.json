@@ -1,0 +1,152 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1944-02-01T00:00:00Z",
+            "nativeName": "李长春",
+            "descJa": "中華人民共和国の政治家",
+            "descZhhans": "原中国共产党中央政治局常务委员会委员",
+            "gender": "male",
+            "nameFr": "Li Changchun",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q560391",
+            "source": "https://www.wikidata.org/wiki/Q560391",
+            "uid": "f7c4ef2aa8934daebe17d07e0557f047",
+            "nameRu": "Ли Чанчунь",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:43:22.730Z",
+            "nameJa": "李長春",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f7c4ef2aa8934daebe17d07e0557f047.jpg",
+            "nameAr": "لي تشانغ تشون",
+            "nameZh": "李长春",
+            "nameZhhans": "李长春",
+            "nameEn": "Li Changchun",
+            "protectedLevel": "1",
+            "nameKo": "리창춘",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descZh": "原中国共产党中央政治局常务委员会委员",
+            "relationCount": 4,
+            "descKo": "중화인민공화국의 정치인"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李素敏",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李长春次女",
+            "gender": "female",
+            "nameZhhans": "李素敏",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Sumin",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%95%BF%E6%98%A5#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "14a5563174de4ba7b179939b8e9deda5",
+            "descEn": "Li Changchun's second daughter",
+            "createDateUTC": "2025-06-13T10:09:31.813Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:01.648Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1970-11",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749809265819_7154.jpg",
+            "nativeName": "李彤",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中银国际执行总裁",
+            "gender": "female",
+            "nameZhhans": "李彤",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E5%BD%A4/2734191",
+            "nameEn": "Li Tong",
+            "protectedLevel": 1,
+            "uid": "2e378556bc2e483c9a0e043f3f0ff36f",
+            "descEn": "Chief Executive Officer of Bank of China International",
+            "createDateUTC": "2025-06-13T10:07:48.475Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:02.468Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1968-11",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749808334123_6312.jpg",
+            "nativeName": "李慧镝",
+            "descZhhans": "中国移动集团公司副总经理、首席网络安全官",
+            "gender": "male",
+            "nameZh": "李慧镝",
+            "nameZhhans": "李慧镝",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Huidi",
+            "oid": "Q8994947",
+            "source": "https://www.wikidata.org/wiki/Q8994947",
+            "protectedLevel": "1",
+            "uid": "2246ed8713a24372932eca54ef44c36b",
+            "descEn": "Deputy General Manager and Chief Network Security Officer of China Mobile Group Corporation",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:03.308Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749808239443_1760.jpg",
+            "nativeName": "张淑荣",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李长春的妻子",
+            "gender": "female",
+            "nameZhhans": "张淑荣",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Shurong",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E6%B7%91%E8%8D%A3/16499914",
+            "protectedLevel": 1,
+            "uid": "10b3a4f344d2452d9901c6330e43a9f0",
+            "descEn": "Li Changchun's wife",
+            "createDateUTC": "2025-06-13T09:50:42.035Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:04.188Z",
+            "relationCount": 4
+        }
+    ],
+    "edges": [
+        {
+            "source": "f7c4ef2aa8934daebe17d07e0557f047",
+            "target": "14a5563174de4ba7b179939b8e9deda5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f7c4ef2aa8934daebe17d07e0557f047",
+            "target": "2e378556bc2e483c9a0e043f3f0ff36f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f7c4ef2aa8934daebe17d07e0557f047",
+            "target": "2246ed8713a24372932eca54ef44c36b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f7c4ef2aa8934daebe17d07e0557f047",
+            "target": "10b3a4f344d2452d9901c6330e43a9f0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "10b3a4f344d2452d9901c6330e43a9f0",
+            "target": "14a5563174de4ba7b179939b8e9deda5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10b3a4f344d2452d9901c6330e43a9f0",
+            "target": "2e378556bc2e483c9a0e043f3f0ff36f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10b3a4f344d2452d9901c6330e43a9f0",
+            "target": "2246ed8713a24372932eca54ef44c36b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "10b3a4f344d2452d9901c6330e43a9f0",
+            "target": "f7c4ef2aa8934daebe17d07e0557f047",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,110 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1916-05-04T00:00:00Z",
+            "nativeName": "李德生",
+            "descZhhans": "原中国共产党中央委员会副主席，中共中央政治局常委",
+            "gender": "male",
+            "nameFr": "Li Desheng",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q562587",
+            "source": "https://www.wikidata.org/wiki/Q562587",
+            "uid": "24c760bd58bd4acd9ab4751f6db80603",
+            "nameRu": "Ли Дэшэн",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:44:08.677Z",
+            "nameJa": "李徳生",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/24c760bd58bd4acd9ab4751f6db80603.jpg",
+            "nameZh": "李德生",
+            "nameZhhans": "李德生",
+            "nameEn": "Li Desheng",
+            "protectedLevel": "1",
+            "nameKo": "리더성",
+            "descEn": "Chinese general (1916-2011)",
+            "nationality": "People's Republic of China",
+            "descZh": "中国共产党中央委员会原副主席，中国共产党中央政治局常务委员会原委员",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1926-11",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "曹云莲",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "李德生夫人",
+            "gender": "female",
+            "nameZhhans": "曹云莲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cao Yunlian",
+            "source": "https://baike.baidu.com/item/%E6%9B%B9%E4%BA%91%E8%8E%B2/6095209",
+            "protectedLevel": 1,
+            "uid": "40b9cb1f9cf64658bc8fe090ebb29fbd",
+            "descEn": "Mrs. Li Desheng",
+            "createDateUTC": "2025-10-03T12:11:10.138Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:52.277Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1949",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759493468106_5063.jpg",
+            "nativeName": "李南征",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "上将李德生之子",
+            "gender": "",
+            "nameZhhans": "李南征",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Nanzheng",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E5%8D%97%E5%BE%81/4816974",
+            "protectedLevel": 1,
+            "uid": "9413802741a04dc4bf54f91a08894c02",
+            "descEn": "Son of General Li Desheng",
+            "createDateUTC": "2025-10-03T12:11:08.940Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:53.169Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759493464449_8734.jpg",
+            "nativeName": "liheping",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "《祖国》杂志社编委会执行主任",
+            "gender": "male",
+            "nameZhhans": "李和平",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Heping",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E5%92%8C%E5%B9%B3/180303",
+            "protectedLevel": 1,
+            "uid": "c89eddff575442ed869b0cbcf381908c",
+            "descEn": "Executive Director of the Editorial Committee of \"Motherland\" Magazine",
+            "createDateUTC": "2025-10-03T12:11:05.557Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:53.917Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "24c760bd58bd4acd9ab4751f6db80603",
+            "target": "40b9cb1f9cf64658bc8fe090ebb29fbd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "24c760bd58bd4acd9ab4751f6db80603",
+            "target": "9413802741a04dc4bf54f91a08894c02",
+            "relation": "CHILD"
+        },
+        {
+            "source": "24c760bd58bd4acd9ab4751f6db80603",
+            "target": "c89eddff575442ed869b0cbcf381908c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "40b9cb1f9cf64658bc8fe090ebb29fbd",
+            "target": "24c760bd58bd4acd9ab4751f6db80603",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

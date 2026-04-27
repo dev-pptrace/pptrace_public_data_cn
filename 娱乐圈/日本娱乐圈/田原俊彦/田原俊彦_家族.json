@@ -1,0 +1,158 @@
+{
+    "nodes": [
+        {
+            "birthday": "1961-02-28",
+            "nativeName": "田原 俊彦",
+            "descJa": "日本の歌手、俳優、タレント (1961-)",
+            "descZhhans": "日本男歌手、演员",
+            "gender": "male",
+            "nameFr": "Toshihiko Tahara",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "مغني ياباني",
+            "source": "https://www.wikidata.org/wiki/Q11576237",
+            "oid": "Q11576237",
+            "uid": "406e8b6597264e409c039f6e349e3eca",
+            "nameRu": "Тосихико Тахара",
+            "descFr": "chanteur japonais",
+            "modified": "2025-10-17T04:59:23.987Z",
+            "nameJa": "田原俊彦",
+            "descRu": "японский певец",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677162988_5343.jpg",
+            "nameZh": "田原俊彦",
+            "nameZhhans": "田原俊彦",
+            "nameEn": "Toshihiko Tahara",
+            "protectedLevel": 99,
+            "descEn": "Japanese singer, actor and talent (1961-)",
+            "nationality": "Japan",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "nativeName": "绫乃美花",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677251001_9676.jpg",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "2011日本动漫小姐大赛亚军",
+            "gender": "female",
+            "nameZhhans": "绫乃美花",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%BB%AB%E4%B9%83%E7%BE%8E%E8%8A%B1/2672985",
+            "nameEn": "Ayano Mika",
+            "protectedLevel": 99,
+            "uid": "b2cf97b91ab64c5eb83a24179ee06c53",
+            "descEn": "Runner-up in the 2011 Japan Anime Girl Contest.",
+            "createDateUTC": "2025-10-17T05:00:51.996Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:56.249Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1994-02-14",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677223922_6354.jpg",
+            "descJa": "日本の女優、歌手 (1994-)",
+            "nativeName": "田原 可南子",
+            "descZhhans": "日本女演员、歌手，田原俊彦长女",
+            "gender": "female",
+            "nameZhhans": "田原可南子",
+            "nameFr": "Mika Ayano",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Mika Ayano",
+            "oid": "Q11607272",
+            "source": "https://www.wikidata.org/wiki/Q11607272",
+            "protectedLevel": 99,
+            "uid": "02dbd996e5a444fba8ddae60f8322593",
+            "nameRu": "Канако Тахара",
+            "descEn": "Japanese gravure idol",
+            "nationality": "Japan",
+            "modified": "2025-10-17T05:00:24.920Z",
+            "relationCount": 3,
+            "nameJa": "田原可南子"
+        },
+        {
+            "birthday": "1971-09-23",
+            "descJa": "日本の元女性モデル (1971-)",
+            "nativeName": "向井田彩子",
+            "descZhhans": "演员",
+            "gender": "female",
+            "nameZhhans": "向井田彩子",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Ayako Mukaida",
+            "oid": "Q113566345",
+            "source": "https://www.wikidata.org/wiki/Q113566345",
+            "protectedLevel": 99,
+            "uid": "72c17618c7974021b52807e8a6c5ece9",
+            "descEn": "Japanese model",
+            "nationality": "Japan",
+            "modified": "2025-10-17T04:59:30.989Z",
+            "relationCount": 2,
+            "nameJa": "向井田彩子",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "1987-11-12",
+            "descJa": "日本の俳優、タレント (1987-)",
+            "nativeName": "高良健吾",
+            "descZhhans": "日本演员",
+            "gender": "male",
+            "nameFr": "Kengo Kōra",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل ياباني",
+            "oid": "Q873277",
+            "source": "https://www.wikidata.org/wiki/Q873277",
+            "uid": "0f605752204e4e108e00fcc4b953aa81",
+            "nameRu": "Кэнго Кора",
+            "descFr": "acteur japonais",
+            "modified": "2025-10-17T04:59:43.326Z",
+            "nameJa": "高良健吾",
+            "descRu": "японский актёр",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677182326_7926.jpg",
+            "nameAr": "كينجو كورا",
+            "nameZh": "高良健吾",
+            "nameZhhans": "高良健吾",
+            "nameEn": "Kengo Kōra",
+            "protectedLevel": 99,
+            "nameKo": "고라 겐고",
+            "descEn": "Japanese actor",
+            "nationality": "Japan",
+            "descZh": "日本演員",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "406e8b6597264e409c039f6e349e3eca",
+            "target": "b2cf97b91ab64c5eb83a24179ee06c53",
+            "relation": "CHILD"
+        },
+        {
+            "source": "406e8b6597264e409c039f6e349e3eca",
+            "target": "02dbd996e5a444fba8ddae60f8322593",
+            "relation": "CHILD"
+        },
+        {
+            "source": "406e8b6597264e409c039f6e349e3eca",
+            "target": "72c17618c7974021b52807e8a6c5ece9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "02dbd996e5a444fba8ddae60f8322593",
+            "target": "0f605752204e4e108e00fcc4b953aa81",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "72c17618c7974021b52807e8a6c5ece9",
+            "target": "02dbd996e5a444fba8ddae60f8322593",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0f605752204e4e108e00fcc4b953aa81",
+            "target": "02dbd996e5a444fba8ddae60f8322593",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "72c17618c7974021b52807e8a6c5ece9",
+            "target": "406e8b6597264e409c039f6e349e3eca",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

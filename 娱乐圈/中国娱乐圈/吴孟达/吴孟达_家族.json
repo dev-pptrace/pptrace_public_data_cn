@@ -1,0 +1,180 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418414318_1317.jpg",
+            "nativeName": "侯珊燕",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴孟达的第三任妻子",
+            "gender": "female",
+            "nameZhhans": "侯珊燕",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E4%BE%AF%E7%8F%8A%E7%87%95/17183188",
+            "nameEn": "Hou Shanyan",
+            "protectedLevel": 99,
+            "uid": "1e6a34900c874e728fcdbb6c2bdbc9e4",
+            "descEn": "Ng Man-tat's third wife",
+            "createDateUTC": "2025-10-14T05:06:57.398Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:35:59.015Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1952-01-02",
+            "nativeName": "吳孟達",
+            "descZhhans": "香港演员 (1952–2021)",
+            "gender": "male",
+            "nameFr": "Ng Man-tat",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q707229",
+            "source": "https://www.wikidata.org/wiki/Q707229",
+            "uid": "3c15f7e8057d47ce9964c7fa683b7143",
+            "nameRu": "Ман Тат Нг",
+            "descFr": "acteur hongkongais (1952–2021)",
+            "modified": "2025-10-14T05:06:44.510Z",
+            "nameJa": "ン・マンタ",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418400997_9926.jpg",
+            "nameAr": "نج مان تات",
+            "nameZh": "吳孟達",
+            "nameZhhans": "吴孟达",
+            "nameEn": "Ng Man-tat",
+            "protectedLevel": 99,
+            "nameKo": "우멍다",
+            "descEn": "Hong Kong actor (1952–2021)",
+            "nationality": "People's Republic of China",
+            "descZh": "香港男演員 (1952–2021)",
+            "relationCount": 5,
+            "descKo": "홍콩의 배우 (1952-2021)"
+        },
+        {
+            "birthday": "1996",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418423967_1978.jpg",
+            "nativeName": "吴楚妮",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴孟达与侯珊燕所生的长女",
+            "gender": "female",
+            "nameZhhans": "吴楚妮",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E6%A5%9A%E5%A6%AE/56159349",
+            "nameEn": "Wu Chuxi",
+            "protectedLevel": 99,
+            "uid": "e86c9669451649c486d983f306d67a95",
+            "descEn": "Wu Mengda and Hou Shanyan's eldest daughter.",
+            "createDateUTC": "2025-10-14T05:07:04.780Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:35:59.785Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2003",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418420159_8601.jpg",
+            "nativeName": "吴韦仑",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴孟达的小儿子",
+            "gender": "male",
+            "nameZhhans": "吴韦仑",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E9%9F%A6%E4%BB%91/56159173",
+            "nameEn": "Wu Weilu",
+            "protectedLevel": 99,
+            "uid": "2a84c47f69804dcebcbf4cad04a7da5f",
+            "descEn": "Ng Man-tat's youngest son.",
+            "createDateUTC": "2025-10-14T05:07:00.995Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:00.605Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418431571_2466.jpg",
+            "nativeName": "Lo Siu Chi",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴孟达的第二任妻子",
+            "gender": "female",
+            "nameZhhans": "卢少慈",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%8D%A2%E5%B0%91%E6%85%88/17183260",
+            "nameEn": "Lu Shaoci",
+            "protectedLevel": 99,
+            "uid": "367ce3e0195d43cda47b75b183e9eec0",
+            "descEn": "Wu Mengda's second wife.",
+            "createDateUTC": "2025-10-14T05:07:12.358Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:01.384Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418427287_4413.jpg",
+            "nativeName": "麦莉莉",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "吴孟达的第一任妻子",
+            "gender": "female",
+            "nameZhhans": "麦莉莉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mài Lìlì (Miley Lili)",
+            "source": "https://baike.baidu.com/item/%E9%BA%A6%E8%8E%89%E8%8E%89/17183247",
+            "protectedLevel": 99,
+            "uid": "c44b31db1556446d90d21b636fd76ced",
+            "descEn": "Wu Mengda's first wife (also known as Ng Man-tat's first wife)",
+            "createDateUTC": "2025-10-14T05:07:08.177Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:02.185Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "1e6a34900c874e728fcdbb6c2bdbc9e4",
+            "target": "3c15f7e8057d47ce9964c7fa683b7143",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1e6a34900c874e728fcdbb6c2bdbc9e4",
+            "target": "e86c9669451649c486d983f306d67a95",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1e6a34900c874e728fcdbb6c2bdbc9e4",
+            "target": "2a84c47f69804dcebcbf4cad04a7da5f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3c15f7e8057d47ce9964c7fa683b7143",
+            "target": "2a84c47f69804dcebcbf4cad04a7da5f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3c15f7e8057d47ce9964c7fa683b7143",
+            "target": "e86c9669451649c486d983f306d67a95",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3c15f7e8057d47ce9964c7fa683b7143",
+            "target": "367ce3e0195d43cda47b75b183e9eec0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3c15f7e8057d47ce9964c7fa683b7143",
+            "target": "c44b31db1556446d90d21b636fd76ced",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3c15f7e8057d47ce9964c7fa683b7143",
+            "target": "1e6a34900c874e728fcdbb6c2bdbc9e4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c44b31db1556446d90d21b636fd76ced",
+            "target": "3c15f7e8057d47ce9964c7fa683b7143",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "367ce3e0195d43cda47b75b183e9eec0",
+            "target": "3c15f7e8057d47ce9964c7fa683b7143",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

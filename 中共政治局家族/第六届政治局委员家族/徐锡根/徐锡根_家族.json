@@ -1,0 +1,24 @@
+{
+    "nodes": [
+        {
+            "birthday": "1903-00-00",
+            "nativeName": "徐锡根",
+            "descZhhans": "革命叛徒",
+            "gender": "male",
+            "nameZh": "徐锡根",
+            "nameZhhans": "徐锡根",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xu Xigen",
+            "oid": "Q8293464",
+            "source": "https://www.wikidata.org/wiki/Q8293464",
+            "protectedLevel": 99,
+            "uid": "398c5f45866f4b99a2552e51e47aa471",
+            "descEn": "revolutionary traitor",
+            "modified": "2025-10-18T22:32:34.408Z",
+            "relationCount": 0,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

@@ -1,0 +1,1660 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1858-09-16T00:00:00Z",
+            "descJa": "イギリスの首相",
+            "nativeName": "Bonar Law",
+            "descZhhans": "英国前首相（1858-1923）",
+            "gender": "male",
+            "nameFr": "Andrew Bonar Law",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q166663",
+            "descAr": "رئيس وزراء بريطاني سابق",
+            "source": "https://www.wikidata.org/wiki/Q166663",
+            "uid": "58edd16816484c778d84aaef01569b68",
+            "nameRu": "Бонар Лоу, Эндрю",
+            "descFr": "homme d’État britannique, Premier ministre du Royaume-Uni de 1922 à 1923",
+            "modified": "2025-11-26T23:31:54.503Z",
+            "descRu": "54-й Премьер-министр Великобритании",
+            "nameJa": "アンドルー・ボナー・ロー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/58edd16816484c778d84aaef01569b68.webp",
+            "nameAr": "أندرو بونار لو",
+            "nameZh": "安德魯·博納·勞",
+            "nameZhhans": "安德鲁·博纳·劳",
+            "nameEn": "Bonar Law",
+            "protectedLevel": 99,
+            "nameKo": "앤드루 보너 로",
+            "descEn": "former Prime Minister of the United Kingdom (1858-1923)",
+            "nationality": "United Kingdom of Great Britain and Ireland",
+            "relationCount": 9
+        },
+        {
+            "birthday": "+1905-00-00T00:00:00Z",
+            "descZhhans": "1905-1992",
+            "gender": "female",
+            "nameZhhans": "凯瑟琳·伊迪丝·玛丽·劳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Catherine Edith Mary Law",
+            "oid": "Q75294139",
+            "source": "https://www.wikidata.org/wiki/Q75294139",
+            "protectedLevel": 99,
+            "uid": "7f41f10bc0314fd48b24957717f56c23",
+            "descEn": "(1905-1992)",
+            "modified": "2025-11-26T12:52:19.993Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1893-01-01T00:00:00Z",
+            "descZhhans": "（1893-1917）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·基德斯顿·劳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Kidston Law",
+            "source": "https://www.wikidata.org/wiki/Q75611061",
+            "oid": "Q75611061",
+            "protectedLevel": 99,
+            "uid": "647e82cab2934f87b52d83a6104b5e14",
+            "descEn": "(1893-1917)",
+            "modified": "2025-11-26T12:52:20.816Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1901-02-27T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3529db04b0f54a538b047f5597a71d30.webp",
+            "nativeName": "Richard Law, 1st Baron Coleraine",
+            "descZhhans": "英国保守党政治家（1901-1980）",
+            "gender": "male",
+            "nameZh": "第一代科爾雷恩男爵理查·勞",
+            "nameZhhans": "第一代科尔雷恩男爵理查·劳",
+            "nameFr": "Richard Law",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Law, 1st Baron Coleraine",
+            "source": "https://www.wikidata.org/wiki/Q12411364",
+            "oid": "Q12411364",
+            "descAr": "سياسي من المملكة المتحدة",
+            "protectedLevel": 99,
+            "uid": "3529db04b0f54a538b047f5597a71d30",
+            "descEn": "British Conservative politician (1901-1980)",
+            "nationality": "United Kingdom",
+            "descFr": "personnalité politique britannique, 1er baron de Colerain",
+            "modified": "2025-11-26T23:31:55.371Z",
+            "relationCount": 5,
+            "nameJa": "リチャード・ロー (初代コールレーン男爵)"
+        },
+        {
+            "birthday": "+1897-01-01T00:00:00Z",
+            "descZhhans": "1897年至1917年",
+            "gender": "male",
+            "nameZhhans": "查尔斯定律",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Law",
+            "source": "https://www.wikidata.org/wiki/Q75611062",
+            "oid": "Q75611062",
+            "protectedLevel": 99,
+            "uid": "68e90f112e144df0b5412476a3fbc1f4",
+            "nameRu": "Чарльз Лоу",
+            "descEn": "(1897-1917)",
+            "modified": "2025-11-26T12:52:22.651Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1823-00-00T00:00:00Z",
+            "descZhhans": "贵族成员编号=243753",
+            "gender": "female",
+            "nameZhhans": "伊丽莎·基德斯顿",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75611490",
+            "nameEn": "Eliza Kidston",
+            "source": "https://www.wikidata.org/wiki/Q75611490",
+            "protectedLevel": 99,
+            "uid": "cb730df6975545688256dd4044ed64b6",
+            "nameRu": "Элиза Кидстон",
+            "descEn": "Peerage person ID=243753",
+            "modified": "2025-11-26T12:52:23.580Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1895-00-00T00:00:00Z",
+            "descZhhans": "（1895-1969）",
+            "gender": "female",
+            "nameZhhans": "伊莎贝尔·哈灵顿·劳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isabel Harrington Law",
+            "oid": "Q75358594",
+            "source": "https://www.wikidata.org/wiki/Q75358594",
+            "protectedLevel": 99,
+            "uid": "91467a3cad3e451289f17fb9b573c076",
+            "descEn": "(1895-1969)",
+            "modified": "2025-11-26T12:52:24.497Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1822-00-00T00:00:00Z",
+            "descZhhans": "贵族成员编号=243751",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·罗",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75611487",
+            "nameEn": "James Law",
+            "source": "https://www.wikidata.org/wiki/Q75611487",
+            "protectedLevel": 99,
+            "uid": "b2bfb0c837bc4ebeb11c3a8970876627",
+            "nameRu": "Джеймс Лоу",
+            "descEn": "Peerage person ID=243751",
+            "modified": "2025-11-26T12:52:25.422Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1899-01-01T00:00:00Z",
+            "descZhhans": "(1899-1958)",
+            "gender": "male",
+            "nameZhhans": "哈林顿律师",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Harrington Law",
+            "source": "https://www.wikidata.org/wiki/Q75611496",
+            "oid": "Q75611496",
+            "protectedLevel": 99,
+            "uid": "eb9bd2e462354ec2b467da5dae6a12b8",
+            "descEn": "(1899-1958)",
+            "modified": "2025-11-26T12:52:26.214Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1866-01-02T00:00:00Z",
+            "descZhhans": "（卒于1909年）",
+            "gender": "female",
+            "nameZhhans": "安妮·皮特克恩·罗布利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Annie Pitcairn Robley",
+            "oid": "Q75611495",
+            "source": "https://www.wikidata.org/wiki/Q75611495",
+            "protectedLevel": 99,
+            "uid": "07b3281bdc64499aaff06355827ea9e6",
+            "descEn": "(died 1909)",
+            "modified": "2025-11-26T12:52:26.978Z",
+            "relationCount": 9,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1898-07-21T00:00:00Z",
+            "nativeName": "George Archibald, 1st Baron Archibald",
+            "descZhhans": "英国政治家",
+            "gender": "male",
+            "nameZhhans": "乔治·阿奇博尔德 一世阿奇博尔德男爵",
+            "nameFr": "George Archibald",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي بريطاني",
+            "oid": "Q5536395",
+            "nameEn": "George Archibald, 1st Baron Archibald",
+            "source": "https://www.wikidata.org/wiki/Q5536395",
+            "protectedLevel": 99,
+            "uid": "b6f5812b131e4f49a903533cfe691149",
+            "descEn": "British politician",
+            "nationality": "United Kingdom",
+            "descFr": "personnalité politique britannique",
+            "modified": "2025-11-26T12:52:27.779Z",
+            "relationCount": 4,
+            "nameJa": "ジョージ・アーチボルド (初代アーチボルド男爵)",
+            "descRu": "британский политик",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=44138",
+            "gender": "male",
+            "nameZhhans": "肯特·科尔韦尔",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75294140",
+            "nameEn": "Kent Colwell",
+            "source": "https://www.wikidata.org/wiki/Q75294140",
+            "protectedLevel": 99,
+            "uid": "30e7077fbe254eec923ed912d9f25b97",
+            "descEn": "Peerage person ID=44138",
+            "modified": "2025-11-26T13:13:08.766Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1933-07-27T00:00:00Z",
+            "descZhhans": "出生于1933年",
+            "gender": "male",
+            "nameZhhans": "安德鲁·罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew Law",
+            "source": "https://www.wikidata.org/wiki/Q75611509",
+            "oid": "Q75611509",
+            "protectedLevel": 99,
+            "uid": "abafafcccf3247c0b1e1376477bfe6eb",
+            "descEn": "(born 1933)",
+            "modified": "2025-11-26T12:52:28.592Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1931-08-08T00:00:00Z",
+            "nativeName": "James Law, 2nd Baron Coleraine",
+            "descZhhans": "同行（1931-2020）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·劳爵士",
+            "nameFr": "James Law",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q26000776",
+            "nameEn": "James Law, 2nd Baron Coleraine",
+            "source": "https://www.wikidata.org/wiki/Q26000776",
+            "protectedLevel": 99,
+            "uid": "0510a245e0794858ad05ba9d6f662fc8",
+            "descEn": "peer (1931-2020)",
+            "descFr": "personnalité politique britannique, 2e baron Coleraine",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T12:52:29.407Z",
+            "relationCount": 10,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "（1978年去世）",
+            "gender": "female",
+            "nameZhhans": "玛丽·弗吉尼亚·内利斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Virginia Nellis",
+            "oid": "Q75611506",
+            "source": "https://www.wikidata.org/wiki/Q75611506",
+            "protectedLevel": 99,
+            "uid": "784dbd1eb5184b7eb3f8ea6c7ff85e77",
+            "descEn": "(died 1978)",
+            "modified": "2025-11-26T13:13:09.706Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1788-00-00T00:00:00Z",
+            "descZhhans": "贵族身份编号=243752",
+            "gender": "male",
+            "nameZhhans": "威廉·基德斯顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Kidston",
+            "oid": "Q75611489",
+            "source": "https://www.wikidata.org/wiki/Q75611489",
+            "protectedLevel": 99,
+            "uid": "5860e7f2c2c64cbaa1af54897c1dcdc7",
+            "nameRu": "Уильям Кидстон",
+            "descEn": "Peerage person ID=243752",
+            "modified": "2025-11-26T12:52:30.160Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1922-12-20T00:00:00Z",
+            "nativeName": "Bonar Hugh Charles Sykes",
+            "descZhhans": "（1922-1998）",
+            "gender": "male",
+            "nameZhhans": "邦纳·休·查尔斯·赛克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Bonar Hugh Charles Sykes",
+            "oid": "Q75358586",
+            "source": "https://www.wikidata.org/wiki/Q75358586",
+            "protectedLevel": 99,
+            "uid": "ead6de625a0944949bbfb9ed6626df90",
+            "descEn": "(1922-1998)",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T12:52:30.903Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1877-07-23T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/faf77dcec8a341509f9ed0858ee640de.webp",
+            "nativeName": "Frederick Sykes",
+            "descZhhans": "英国陆军将军（1877-1954）",
+            "gender": "male",
+            "nameZh": "弗雷德里克·赛克斯",
+            "nameZhhans": "弗雷德里克·赛克斯",
+            "nameFr": "Frederick Sykes",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frederick Sykes",
+            "oid": "Q3087169",
+            "source": "https://www.wikidata.org/wiki/Q3087169",
+            "protectedLevel": 99,
+            "uid": "faf77dcec8a341509f9ed0858ee640de",
+            "descEn": "British Army general (1877-1954)",
+            "nationality": "United Kingdom",
+            "descFr": "général de l'armée britannique",
+            "modified": "2025-11-26T23:31:56.285Z",
+            "relationCount": 3,
+            "nameJa": "フレデリック・サイクス"
+        },
+        {
+            "birthday": "+1824-00-00T00:00:00Z",
+            "descZhhans": "去世于1895年",
+            "gender": "male",
+            "nameZhhans": "哈林顿·罗布利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Harrington Robley",
+            "source": "https://www.wikidata.org/wiki/Q75611492",
+            "oid": "Q75611492",
+            "protectedLevel": 99,
+            "uid": "3f19352ec2ac4f6099cbfba83d50d58b",
+            "descEn": "(died 1895)",
+            "modified": "2025-11-26T12:52:32.585Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1831-00-00T00:00:00Z",
+            "descZhhans": "贵族成员编号=487760",
+            "gender": "female",
+            "nameZhhans": "伊莎贝尔·皮特凯恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isabel Pitcairn",
+            "source": "https://www.wikidata.org/wiki/Q76040368",
+            "oid": "Q76040368",
+            "protectedLevel": 99,
+            "uid": "b84d0196de9540e090a25287b7b799d8",
+            "descEn": "Peerage person ID=487760",
+            "modified": "2025-11-26T12:52:33.434Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1964-04-02T00:00:00Z",
+            "descZhhans": "出生于1964年",
+            "gender": "female",
+            "nameZhhans": "夏洛特·玛丽·德蒙莫兰西·洛",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charlotte Mary de Montmorency Law",
+            "source": "https://www.wikidata.org/wiki/Q75611515",
+            "oid": "Q75611515",
+            "protectedLevel": 99,
+            "uid": "112ca0fa32134a46a5becdff0f3c2a7a",
+            "descEn": "(born 1964)",
+            "modified": "2025-11-26T12:52:34.329Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1963-02-19T00:00:00Z",
+            "descZhhans": "出生于1963年",
+            "gender": "male",
+            "nameZhhans": "理查德·皮特克恩·邦纳·劳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Pitcairn Bonar Law",
+            "oid": "Q75611512",
+            "source": "https://www.wikidata.org/wiki/Q75611512",
+            "protectedLevel": 99,
+            "uid": "d8dd12ef1de84d3f9ac1bd0ce094e7ce",
+            "descEn": "(born 1963)",
+            "modified": "2025-11-26T12:52:35.141Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=243769",
+            "gender": "female",
+            "nameZhhans": "乔安娜·玛格丽特·尼尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joanna Margarette Neill",
+            "oid": "Q75611511",
+            "source": "https://www.wikidata.org/wiki/Q75611511",
+            "protectedLevel": 99,
+            "uid": "1b4cb1cb237549f8b297e5d445b0a935",
+            "descEn": "Peerage person ID=243769",
+            "modified": "2025-11-26T13:13:10.608Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1968-11-17T00:00:00Z",
+            "descZhhans": "(1968-1993)",
+            "gender": "female",
+            "nameZhhans": "亨丽埃塔·玛格丽特·洛",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Henrietta Margaret Law",
+            "oid": "Q75611485",
+            "source": "https://www.wikidata.org/wiki/Q75611485",
+            "protectedLevel": 99,
+            "uid": "7f297059f9184d159c421f96f501bca3",
+            "descEn": "(1968-1993)",
+            "modified": "2025-11-26T12:52:36.000Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1964-07-12T00:00:00Z",
+            "descZhhans": "出生于1964年",
+            "gender": "female",
+            "nameZhhans": "索菲娅·安妮·劳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sophia Anne Law",
+            "oid": "Q75611481",
+            "source": "https://www.wikidata.org/wiki/Q75611481",
+            "protectedLevel": 99,
+            "uid": "6d11c927d51942878a329bc6133aef98",
+            "descEn": "(born 1964)",
+            "modified": "2025-11-26T12:52:36.747Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1975-02-23T00:00:00Z",
+            "nativeName": "Andrew Bonar LAW 3rd Baron Coleraine",
+            "descZhhans": "英国贵族；（生于1975年）",
+            "gender": "male",
+            "nameZhhans": "安德鲁·博纳·劳第三代科莱恩男爵",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew Bonar LAW 3rd Baron Coleraine",
+            "oid": "Q75611483",
+            "source": "https://www.wikidata.org/wiki/Q75611483",
+            "protectedLevel": 99,
+            "uid": "56e867ec7b184cdfb04001ba2dd3d067",
+            "descEn": "British peer; (born 1975)",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T12:52:37.493Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1961-02-04T00:00:00Z",
+            "descZhhans": "（生于1961年）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·玛丽·劳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Mary Law",
+            "oid": "Q75611478",
+            "source": "https://www.wikidata.org/wiki/Q75611478",
+            "protectedLevel": 99,
+            "uid": "7229a372f144411190eddfc8fbdd821f",
+            "descEn": "(born 1961)",
+            "modified": "2025-11-26T12:52:38.283Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1971-06-19T00:00:00Z",
+            "descZhhans": "出生于1971年",
+            "gender": "female",
+            "nameZhhans": "朱莉安娜·卡罗琳·马蒂尔达·劳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Juliana Caroline Matilda Law",
+            "oid": "Q75611486",
+            "source": "https://www.wikidata.org/wiki/Q75611486",
+            "protectedLevel": 99,
+            "uid": "6fa9c429fe1f4f10b353c21c2dd19cc8",
+            "descEn": "(born 1971)",
+            "modified": "2025-11-26T12:52:39.071Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "（于1993年去世）",
+            "gender": "female",
+            "nameZhhans": "安妮·帕特丽夏·法兰特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Patricia Farrant",
+            "oid": "Q75611030",
+            "source": "https://www.wikidata.org/wiki/Q75611030",
+            "protectedLevel": 99,
+            "uid": "16a50afaeb454fbea1c53e5586cef3b2",
+            "descEn": "(died 1993)",
+            "modified": "2025-11-26T13:13:11.533Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=243433",
+            "gender": "female",
+            "nameZhhans": "玛丽恩·罗比娜·费伦斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Marion Robina Ferrens",
+            "oid": "Q75611056",
+            "source": "https://www.wikidata.org/wiki/Q75611056",
+            "protectedLevel": 99,
+            "uid": "df576099c9504e65b5c8f2b4759ba600",
+            "descEn": "Peerage person ID=243433",
+            "modified": "2025-11-26T13:13:12.413Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族人士编号=243743",
+            "gender": "female",
+            "nameZhhans": "艾玛·伊丽莎白·理查兹",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Emma Elizabeth Richards",
+            "oid": "Q75611476",
+            "source": "https://www.wikidata.org/wiki/Q75611476",
+            "protectedLevel": 99,
+            "uid": "c70d3c5d21f649659b8c10b683d8557f",
+            "descEn": "Peerage person ID=243743",
+            "modified": "2025-11-26T13:13:13.382Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=243764",
+            "gender": "male",
+            "nameZhhans": "艾布拉姆·福克斯·内利斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Abram Fox Nellis",
+            "oid": "Q75611505",
+            "source": "https://www.wikidata.org/wiki/Q75611505",
+            "protectedLevel": 99,
+            "uid": "dda65bc8fc1c4543ac0d85689db1947b",
+            "descEn": "Peerage person ID=243764",
+            "modified": "2025-11-26T13:13:14.293Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=44132",
+            "gender": "male",
+            "nameZhhans": "乔治·W·阿奇博尔德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George W. Archibald",
+            "source": "https://www.wikidata.org/wiki/Q75294132",
+            "oid": "Q75294132",
+            "protectedLevel": 99,
+            "uid": "4d6558c0abaf4cf0b4e8afed75b29abb",
+            "descEn": "Peerage person ID=44132",
+            "modified": "2025-11-26T13:13:15.222Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1926-12-30T00:00:00Z",
+            "nativeName": "George Christopher Archibald",
+            "descZhhans": "英国经济学家、研究员兼教授（1926-1996）",
+            "nameAr": "جورج كريستوفر أرشيبالد",
+            "gender": "male",
+            "nameZhhans": "乔治·克里斯多福·阿尔奇博德",
+            "nameFr": "George Christopher Archibald",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Christopher Archibald",
+            "descAr": "اقتصادي كندي",
+            "source": "https://www.wikidata.org/wiki/Q5537902",
+            "oid": "Q5537902",
+            "protectedLevel": 99,
+            "uid": "d65b7f24b20741ab8b159d69e05f887f",
+            "descEn": "British economist, a researcher and professor (1926-1996)",
+            "nationality": "Canada",
+            "modified": "2025-11-26T12:52:39.959Z",
+            "relationCount": 4,
+            "nameJa": "ジョージ・クリストファー・アーチボルド",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "（于1960年去世）",
+            "gender": "female",
+            "nameZhhans": "多萝西·霍尔罗伊德·爱德华兹",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dorothy Holroyd Edwards",
+            "oid": "Q75294133",
+            "source": "https://www.wikidata.org/wiki/Q75294133",
+            "protectedLevel": 99,
+            "uid": "2e566af726a54a6c847ab4733ed7f14d",
+            "descEn": "(died 1960)",
+            "modified": "2025-11-26T13:13:16.084Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1960-12-29T00:00:00Z",
+            "nativeName": "Alan Geoffrey Sykes",
+            "descZhhans": "出生于1960年",
+            "gender": "male",
+            "nameZhhans": "艾伦·杰弗里·赛克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alan Geoffrey Sykes",
+            "oid": "Q75358604",
+            "source": "https://www.wikidata.org/wiki/Q75358604",
+            "protectedLevel": 99,
+            "uid": "878d4c1ac52e4592a984c5a43ed8cafc",
+            "descEn": "(born 1960)",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T12:52:40.880Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1950-09-17T00:00:00Z",
+            "descZhhans": "出生于1950年",
+            "gender": "male",
+            "nameZhhans": "休·邦纳·赛克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hugh Bonar Sykes",
+            "source": "https://www.wikidata.org/wiki/Q75358599",
+            "oid": "Q75358599",
+            "protectedLevel": 99,
+            "uid": "d0d08d7b111b48bba9eadb70d53ff5e5",
+            "descEn": "(born 1950)",
+            "modified": "2025-11-26T12:52:41.704Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1953-09-21T00:00:00Z",
+            "descZhhans": "（1953-2000）",
+            "gender": "male",
+            "nameZhhans": "大卫·埃里克·赛克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Eric Sykes",
+            "source": "https://www.wikidata.org/wiki/Q75358600",
+            "oid": "Q75358600",
+            "protectedLevel": 99,
+            "uid": "a314b6f8280c4162b9e4f4f2ce85ba4b",
+            "descEn": "(1953-2000)",
+            "modified": "2025-11-26T12:52:42.518Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1956-06-03T00:00:00Z",
+            "nativeName": "James Richard Sykes",
+            "descZhhans": "出生于1956年",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·理查德·赛克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Richard Sykes",
+            "oid": "Q75358602",
+            "source": "https://www.wikidata.org/wiki/Q75358602",
+            "protectedLevel": 99,
+            "uid": "742a886f3acc48ebadf914078fbd5870",
+            "descEn": "(born 1956)",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T12:52:43.448Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1923-05-07T00:00:00Z",
+            "descZhhans": "(1923-2009)",
+            "gender": "female",
+            "nameZhhans": "玛丽·菲普斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75358584",
+            "nameEn": "Mary Phipps",
+            "source": "https://www.wikidata.org/wiki/Q75358584",
+            "protectedLevel": 99,
+            "uid": "d565c55720294169a97da5ccd1096c6f",
+            "descEn": "(1923-2009)",
+            "modified": "2025-11-26T12:52:44.218Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1822-04-27T00:00:00Z",
+            "descZhhans": "贵族身份编号=86332",
+            "gender": "male",
+            "nameZhhans": "亨利·赛克斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75358592",
+            "nameEn": "Henry Sykes",
+            "source": "https://www.wikidata.org/wiki/Q75358592",
+            "protectedLevel": 99,
+            "uid": "55817d4898ba4a378961e9c4831d9c97",
+            "descEn": "Peerage person ID=86332",
+            "modified": "2025-11-26T12:52:45.089Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1870-05-03T00:00:00Z",
+            "descZhhans": "（1870-1945）",
+            "gender": "female",
+            "nameZhhans": "伊莎贝尔·罗布利",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q76040381",
+            "nameEn": "Isabel Robley",
+            "source": "https://www.wikidata.org/wiki/Q76040381",
+            "protectedLevel": 99,
+            "uid": "87da3ee7e09b44e3924f458acea93991",
+            "descEn": "(1870-1945)",
+            "modified": "2025-11-26T12:52:45.955Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1785-05-22T00:00:00Z",
+            "descZhhans": "贵族人士编号=487769",
+            "gender": "male",
+            "nameZhhans": "安德鲁·皮特克恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew Pitcairn",
+            "oid": "Q76040380",
+            "source": "https://www.wikidata.org/wiki/Q76040380",
+            "protectedLevel": 99,
+            "uid": "97c71a2443874bc7a0d625bf40d5ad18",
+            "descEn": "Peerage person ID=487769",
+            "modified": "2025-11-26T12:52:46.863Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1898-09-18T00:00:00Z",
+            "descZhhans": "1898-1968",
+            "gender": "male",
+            "nameZhhans": "马尔科姆·詹姆斯·哈林顿·麦格雷格",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Malcolm James Harrington McGregor",
+            "oid": "Q76040431",
+            "source": "https://www.wikidata.org/wiki/Q76040431",
+            "protectedLevel": 99,
+            "uid": "b5062e799769483887740e0d9d145350",
+            "descEn": "(1898-1968)",
+            "modified": "2025-11-26T12:52:47.843Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1868-03-22T00:00:00Z",
+            "descZhhans": "1868-1944",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·斯特兰·麦格雷戈",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Strang McGregor",
+            "oid": "Q76040423",
+            "source": "https://www.wikidata.org/wiki/Q76040423",
+            "protectedLevel": 99,
+            "uid": "e024ff161db148568939e7f0b8f44973",
+            "descEn": "(1868-1944)",
+            "modified": "2025-11-26T12:52:48.768Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1928-00-00T00:00:00Z",
+            "nativeName": "Liliana Leah Archibald",
+            "descZhhans": "劳埃德保险经纪公司",
+            "gender": "female",
+            "nameZhhans": "莉莉安娜·莉娅·阿奇博尔德",
+            "nameFr": "Liliana Leah Archibald",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liliana Leah Archibald",
+            "oid": "Q51374960",
+            "source": "https://www.wikidata.org/wiki/Q51374960",
+            "protectedLevel": 99,
+            "uid": "304957de6ee346b98ba8029b9f6d0c82",
+            "descEn": "Lloyds insurance broker",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T12:52:49.686Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=44143",
+            "gender": "female",
+            "nameZhhans": "达芙妮·梅·文森特·亨曼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Daphne May Vincent Henman",
+            "oid": "Q75294146",
+            "source": "https://www.wikidata.org/wiki/Q75294146",
+            "protectedLevel": 99,
+            "uid": "bf3fd74646d745b78fcb43e0d256b145",
+            "descEn": "Peerage person ID=44143",
+            "modified": "2025-11-26T13:13:16.955Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=44134",
+            "gender": "male",
+            "nameZhhans": "乔治·亨利·爱德华兹",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Henry Edwards",
+            "source": "https://www.wikidata.org/wiki/Q75294135",
+            "oid": "Q75294135",
+            "protectedLevel": 99,
+            "uid": "54687f881bf84bb189f0f77c69e50a2a",
+            "descEn": "Peerage person ID=44134",
+            "modified": "2025-11-26T13:13:17.761Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1990-03-12T00:00:00Z",
+            "descZhhans": "出生于1990年",
+            "gender": "female",
+            "nameZhhans": "爱丽丝·奥克塔维亚·路易丝·艾恩赛德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alice Octavia Louise Ironside",
+            "oid": "Q75677501",
+            "source": "https://www.wikidata.org/wiki/Q75677501",
+            "protectedLevel": 99,
+            "uid": "ac05ddfa1a3f471e94e371022ed8611e",
+            "descEn": "(born 1990)",
+            "modified": "2025-11-26T12:52:50.605Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1988-10-23T00:00:00Z",
+            "descZhhans": "（出生于1988年）",
+            "gender": "female",
+            "nameZhhans": "艾米丽·夏洛特·奥利维亚·艾恩赛德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Emily Charlotte Olivia Ironside",
+            "source": "https://www.wikidata.org/wiki/Q75677498",
+            "oid": "Q75677498",
+            "protectedLevel": 99,
+            "uid": "ae665500991f4a4baa7a04762e172aa4",
+            "descEn": "(born 1988)",
+            "modified": "2025-11-26T12:52:51.526Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1991-04-22T00:00:00Z",
+            "descZhhans": "出生于1991年",
+            "gender": "male",
+            "nameZhhans": "弗雷德里克·托马斯·格伦维尔·艾恩赛德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frederick Thomas Grenville Ironside",
+            "oid": "Q75677495",
+            "source": "https://www.wikidata.org/wiki/Q75677495",
+            "protectedLevel": 99,
+            "uid": "7acb63c5864d4acf834b3a71b53ad7ab",
+            "descEn": "(born 1991)",
+            "modified": "2025-11-26T12:52:52.351Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1956-07-01T00:00:00Z",
+            "nativeName": "Charles Ironside, 3rd Baron Ironside",
+            "descZhhans": "英国贵族",
+            "gender": "male",
+            "nameZhhans": "查尔斯·艾恩赛德三世爵士",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75611480",
+            "source": "https://www.wikidata.org/wiki/Q75611480",
+            "nameEn": "Charles Ironside, 3rd Baron Ironside",
+            "protectedLevel": 99,
+            "uid": "9dcc575c1f204aedb0d3f65c4ee786c7",
+            "descEn": "British peer",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T12:52:53.221Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族人士编号=243432",
+            "gender": "male",
+            "nameZhhans": "拉尔夫·亨利·法兰特",
+            "nameFr": "Ralph Henry Farrant",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ralph Henry Farrant",
+            "oid": "Q75611054",
+            "source": "https://www.wikidata.org/wiki/Q75611054",
+            "protectedLevel": 99,
+            "uid": "5a57bb501de64567af031a6c78b9d74f",
+            "descEn": "Peerage person ID=243432",
+            "modified": "2025-11-26T13:13:18.698Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=243435",
+            "gender": "male",
+            "nameZhhans": "托马斯·费伦斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sir Thomas Ferrens",
+            "source": "https://www.wikidata.org/wiki/Q75611059",
+            "oid": "Q75611059",
+            "protectedLevel": 99,
+            "uid": "3e1ef2369ce9422897500cb6e9829cbf",
+            "descEn": "Peerage person ID=243435",
+            "modified": "2025-11-26T13:13:19.620Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=243434",
+            "gender": "male",
+            "nameZhhans": "彼得·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75611057",
+            "nameEn": "Peter Smyth",
+            "source": "https://www.wikidata.org/wiki/Q75611057",
+            "protectedLevel": 99,
+            "uid": "744bf8d926a44af19f0d983740d1103c",
+            "descEn": "Peerage person ID=243434",
+            "modified": "2025-11-26T13:13:20.492Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=243742",
+            "gender": "male",
+            "nameZhhans": "奈杰尔·理查兹",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75611474",
+            "nameEn": "Nigel Richards",
+            "source": "https://www.wikidata.org/wiki/Q75611474",
+            "protectedLevel": 99,
+            "uid": "87069d7b61bf4c1bb970337a1cd1affd",
+            "descEn": "Peerage person ID=243742",
+            "modified": "2025-11-26T13:13:21.463Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=243768",
+            "gender": "male",
+            "nameZhhans": "雷蒙·尼尔",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75611510",
+            "nameEn": "Raymond Neill",
+            "source": "https://www.wikidata.org/wiki/Q75611510",
+            "protectedLevel": 99,
+            "uid": "5126890f57fc42b0bec81ea75bdcfb76",
+            "descEn": "Peerage person ID=243768",
+            "modified": "2025-11-26T13:13:22.385Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1992-05-04T00:00:00Z",
+            "descZhhans": "（出生于1992年）",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·罗兰·查尔斯·赛克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Roland Charles Sykes",
+            "oid": "Q76019510",
+            "source": "https://www.wikidata.org/wiki/Q76019510",
+            "protectedLevel": 99,
+            "uid": "65e818b3483949f2a464a1935446984b",
+            "descEn": "(born 1992)",
+            "modified": "2025-11-26T12:52:54.090Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1955-12-14T00:00:00Z",
+            "descZhhans": "出生于1955年",
+            "gender": "female",
+            "nameZhhans": "哈丽雅特·苏珊·迪恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Harriet Susan Dean",
+            "oid": "Q76019509",
+            "source": "https://www.wikidata.org/wiki/Q76019509",
+            "protectedLevel": 99,
+            "uid": "5509bda81dc24ca2872b523524d7172f",
+            "descEn": "(born 1955)",
+            "modified": "2025-11-26T12:52:55.015Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=661884",
+            "gender": "female",
+            "nameZhhans": "凯特·朱迪思·休斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Kate Judith Hughes",
+            "oid": "Q76284434",
+            "source": "https://www.wikidata.org/wiki/Q76284434",
+            "protectedLevel": 99,
+            "uid": "0c4d0996311043edbe58d9ac9bc2d414",
+            "descEn": "Peerage person ID=661884",
+            "modified": "2025-11-26T13:13:23.306Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族人士编号=704314",
+            "gender": "male",
+            "nameZhhans": "尼古拉斯·萨克斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q76346898",
+            "nameEn": "Nicholas Sykes",
+            "source": "https://www.wikidata.org/wiki/Q76346898",
+            "protectedLevel": 99,
+            "uid": "edc573dad29d42148fd0a12bd3916090",
+            "descEn": "Peerage person ID=704314",
+            "modified": "2025-11-26T13:13:24.232Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族身份编号=661883",
+            "gender": "female",
+            "nameZhhans": "玛丽-奥迪尔·道尔顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Marie-Odile Daulton",
+            "oid": "Q76284433",
+            "source": "https://www.wikidata.org/wiki/Q76284433",
+            "protectedLevel": 99,
+            "uid": "ca2992bbc205443aab0c35ad787a694e",
+            "descEn": "Peerage person ID=661883",
+            "modified": "2025-11-26T13:13:25.148Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1892-00-00T00:00:00Z",
+            "descZhhans": "（于1988年去世）",
+            "gender": "female",
+            "nameZhhans": "弗朗西斯·沃德",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75358551",
+            "nameEn": "Frances Ward",
+            "source": "https://www.wikidata.org/wiki/Q75358551",
+            "protectedLevel": 99,
+            "uid": "c373c3f5d8dd41ce9965d2bcb9a67dfa",
+            "descEn": "(died 1988)",
+            "modified": "2025-11-26T12:52:55.931Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1875-10-27T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6b76d4ffef1b4a2aa272eb0545471fe4.webp",
+            "nativeName": "Eric Phipps",
+            "descZhhans": "英国外交官（1875-1945）",
+            "gender": "male",
+            "nameZh": "艾瑞克·菲普斯",
+            "nameZhhans": "艾瑞克·菲普斯",
+            "nameFr": "Eric Phipps",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eric Phipps",
+            "descAr": "دبلوماسي بريطاني",
+            "oid": "Q831031",
+            "source": "https://www.wikidata.org/wiki/Q831031",
+            "protectedLevel": 99,
+            "uid": "6b76d4ffef1b4a2aa272eb0545471fe4",
+            "nameRu": "Эрик Фиппс",
+            "descEn": "British diplomat (1875-1945)",
+            "nationality": "United Kingdom",
+            "descFr": "diplomate britannique",
+            "modified": "2025-11-26T23:31:57.089Z",
+            "relationCount": 10,
+            "nameJa": "エリック・フィップス"
+        }
+    ],
+    "edges": [
+        {
+            "source": "58edd16816484c778d84aaef01569b68",
+            "target": "7f41f10bc0314fd48b24957717f56c23",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58edd16816484c778d84aaef01569b68",
+            "target": "647e82cab2934f87b52d83a6104b5e14",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58edd16816484c778d84aaef01569b68",
+            "target": "3529db04b0f54a538b047f5597a71d30",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58edd16816484c778d84aaef01569b68",
+            "target": "68e90f112e144df0b5412476a3fbc1f4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb730df6975545688256dd4044ed64b6",
+            "target": "58edd16816484c778d84aaef01569b68",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58edd16816484c778d84aaef01569b68",
+            "target": "91467a3cad3e451289f17fb9b573c076",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b2bfb0c837bc4ebeb11c3a8970876627",
+            "target": "58edd16816484c778d84aaef01569b68",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58edd16816484c778d84aaef01569b68",
+            "target": "eb9bd2e462354ec2b467da5dae6a12b8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "58edd16816484c778d84aaef01569b68",
+            "target": "07b3281bdc64499aaff06355827ea9e6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "07b3281bdc64499aaff06355827ea9e6",
+            "target": "7f41f10bc0314fd48b24957717f56c23",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f41f10bc0314fd48b24957717f56c23",
+            "target": "b6f5812b131e4f49a903533cfe691149",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7f41f10bc0314fd48b24957717f56c23",
+            "target": "30e7077fbe254eec923ed912d9f25b97",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "07b3281bdc64499aaff06355827ea9e6",
+            "target": "647e82cab2934f87b52d83a6104b5e14",
+            "relation": "CHILD"
+        },
+        {
+            "source": "07b3281bdc64499aaff06355827ea9e6",
+            "target": "3529db04b0f54a538b047f5597a71d30",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3529db04b0f54a538b047f5597a71d30",
+            "target": "abafafcccf3247c0b1e1376477bfe6eb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3529db04b0f54a538b047f5597a71d30",
+            "target": "0510a245e0794858ad05ba9d6f662fc8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3529db04b0f54a538b047f5597a71d30",
+            "target": "784dbd1eb5184b7eb3f8ea6c7ff85e77",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "07b3281bdc64499aaff06355827ea9e6",
+            "target": "68e90f112e144df0b5412476a3fbc1f4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5860e7f2c2c64cbaa1af54897c1dcdc7",
+            "target": "cb730df6975545688256dd4044ed64b6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb730df6975545688256dd4044ed64b6",
+            "target": "b2bfb0c837bc4ebeb11c3a8970876627",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "91467a3cad3e451289f17fb9b573c076",
+            "target": "ead6de625a0944949bbfb9ed6626df90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "07b3281bdc64499aaff06355827ea9e6",
+            "target": "91467a3cad3e451289f17fb9b573c076",
+            "relation": "CHILD"
+        },
+        {
+            "source": "91467a3cad3e451289f17fb9b573c076",
+            "target": "faf77dcec8a341509f9ed0858ee640de",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b2bfb0c837bc4ebeb11c3a8970876627",
+            "target": "cb730df6975545688256dd4044ed64b6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "07b3281bdc64499aaff06355827ea9e6",
+            "target": "eb9bd2e462354ec2b467da5dae6a12b8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3f19352ec2ac4f6099cbfba83d50d58b",
+            "target": "07b3281bdc64499aaff06355827ea9e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b84d0196de9540e090a25287b7b799d8",
+            "target": "07b3281bdc64499aaff06355827ea9e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "07b3281bdc64499aaff06355827ea9e6",
+            "target": "58edd16816484c778d84aaef01569b68",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "784dbd1eb5184b7eb3f8ea6c7ff85e77",
+            "target": "abafafcccf3247c0b1e1376477bfe6eb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abafafcccf3247c0b1e1376477bfe6eb",
+            "target": "112ca0fa32134a46a5becdff0f3c2a7a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abafafcccf3247c0b1e1376477bfe6eb",
+            "target": "d8dd12ef1de84d3f9ac1bd0ce094e7ce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abafafcccf3247c0b1e1376477bfe6eb",
+            "target": "1b4cb1cb237549f8b297e5d445b0a935",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0510a245e0794858ad05ba9d6f662fc8",
+            "target": "7f297059f9184d159c421f96f501bca3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0510a245e0794858ad05ba9d6f662fc8",
+            "target": "6d11c927d51942878a329bc6133aef98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "784dbd1eb5184b7eb3f8ea6c7ff85e77",
+            "target": "0510a245e0794858ad05ba9d6f662fc8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0510a245e0794858ad05ba9d6f662fc8",
+            "target": "56e867ec7b184cdfb04001ba2dd3d067",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0510a245e0794858ad05ba9d6f662fc8",
+            "target": "7229a372f144411190eddfc8fbdd821f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0510a245e0794858ad05ba9d6f662fc8",
+            "target": "6fa9c429fe1f4f10b353c21c2dd19cc8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0510a245e0794858ad05ba9d6f662fc8",
+            "target": "16a50afaeb454fbea1c53e5586cef3b2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0510a245e0794858ad05ba9d6f662fc8",
+            "target": "df576099c9504e65b5c8f2b4759ba600",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0510a245e0794858ad05ba9d6f662fc8",
+            "target": "c70d3c5d21f649659b8c10b683d8557f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "dda65bc8fc1c4543ac0d85689db1947b",
+            "target": "784dbd1eb5184b7eb3f8ea6c7ff85e77",
+            "relation": "CHILD"
+        },
+        {
+            "source": "784dbd1eb5184b7eb3f8ea6c7ff85e77",
+            "target": "3529db04b0f54a538b047f5597a71d30",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4d6558c0abaf4cf0b4e8afed75b29abb",
+            "target": "b6f5812b131e4f49a903533cfe691149",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b6f5812b131e4f49a903533cfe691149",
+            "target": "d65b7f24b20741ab8b159d69e05f887f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b6f5812b131e4f49a903533cfe691149",
+            "target": "7f41f10bc0314fd48b24957717f56c23",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b6f5812b131e4f49a903533cfe691149",
+            "target": "2e566af726a54a6c847ab4733ed7f14d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "30e7077fbe254eec923ed912d9f25b97",
+            "target": "7f41f10bc0314fd48b24957717f56c23",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ead6de625a0944949bbfb9ed6626df90",
+            "target": "878d4c1ac52e4592a984c5a43ed8cafc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ead6de625a0944949bbfb9ed6626df90",
+            "target": "d0d08d7b111b48bba9eadb70d53ff5e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ead6de625a0944949bbfb9ed6626df90",
+            "target": "a314b6f8280c4162b9e4f4f2ce85ba4b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ead6de625a0944949bbfb9ed6626df90",
+            "target": "742a886f3acc48ebadf914078fbd5870",
+            "relation": "CHILD"
+        },
+        {
+            "source": "faf77dcec8a341509f9ed0858ee640de",
+            "target": "ead6de625a0944949bbfb9ed6626df90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ead6de625a0944949bbfb9ed6626df90",
+            "target": "d565c55720294169a97da5ccd1096c6f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "55817d4898ba4a378961e9c4831d9c97",
+            "target": "faf77dcec8a341509f9ed0858ee640de",
+            "relation": "CHILD"
+        },
+        {
+            "source": "faf77dcec8a341509f9ed0858ee640de",
+            "target": "91467a3cad3e451289f17fb9b573c076",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3f19352ec2ac4f6099cbfba83d50d58b",
+            "target": "87da3ee7e09b44e3924f458acea93991",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3f19352ec2ac4f6099cbfba83d50d58b",
+            "target": "b84d0196de9540e090a25287b7b799d8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b84d0196de9540e090a25287b7b799d8",
+            "target": "87da3ee7e09b44e3924f458acea93991",
+            "relation": "CHILD"
+        },
+        {
+            "source": "97c71a2443874bc7a0d625bf40d5ad18",
+            "target": "b84d0196de9540e090a25287b7b799d8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b84d0196de9540e090a25287b7b799d8",
+            "target": "3f19352ec2ac4f6099cbfba83d50d58b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "87da3ee7e09b44e3924f458acea93991",
+            "target": "b5062e799769483887740e0d9d145350",
+            "relation": "CHILD"
+        },
+        {
+            "source": "87da3ee7e09b44e3924f458acea93991",
+            "target": "e024ff161db148568939e7f0b8f44973",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2e566af726a54a6c847ab4733ed7f14d",
+            "target": "d65b7f24b20741ab8b159d69e05f887f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d65b7f24b20741ab8b159d69e05f887f",
+            "target": "304957de6ee346b98ba8029b9f6d0c82",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d65b7f24b20741ab8b159d69e05f887f",
+            "target": "bf3fd74646d745b78fcb43e0d256b145",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "54687f881bf84bb189f0f77c69e50a2a",
+            "target": "2e566af726a54a6c847ab4733ed7f14d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e566af726a54a6c847ab4733ed7f14d",
+            "target": "b6f5812b131e4f49a903533cfe691149",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "16a50afaeb454fbea1c53e5586cef3b2",
+            "target": "7f297059f9184d159c421f96f501bca3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c70d3c5d21f649659b8c10b683d8557f",
+            "target": "6d11c927d51942878a329bc6133aef98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "16a50afaeb454fbea1c53e5586cef3b2",
+            "target": "56e867ec7b184cdfb04001ba2dd3d067",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c70d3c5d21f649659b8c10b683d8557f",
+            "target": "7229a372f144411190eddfc8fbdd821f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7229a372f144411190eddfc8fbdd821f",
+            "target": "ac05ddfa1a3f471e94e371022ed8611e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7229a372f144411190eddfc8fbdd821f",
+            "target": "ae665500991f4a4baa7a04762e172aa4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7229a372f144411190eddfc8fbdd821f",
+            "target": "7acb63c5864d4acf834b3a71b53ad7ab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7229a372f144411190eddfc8fbdd821f",
+            "target": "9dcc575c1f204aedb0d3f65c4ee786c7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "16a50afaeb454fbea1c53e5586cef3b2",
+            "target": "6fa9c429fe1f4f10b353c21c2dd19cc8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a57bb501de64567af031a6c78b9d74f",
+            "target": "16a50afaeb454fbea1c53e5586cef3b2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "16a50afaeb454fbea1c53e5586cef3b2",
+            "target": "0510a245e0794858ad05ba9d6f662fc8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3e1ef2369ce9422897500cb6e9829cbf",
+            "target": "df576099c9504e65b5c8f2b4759ba600",
+            "relation": "CHILD"
+        },
+        {
+            "source": "df576099c9504e65b5c8f2b4759ba600",
+            "target": "0510a245e0794858ad05ba9d6f662fc8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "df576099c9504e65b5c8f2b4759ba600",
+            "target": "744bf8d926a44af19f0d983740d1103c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "87069d7b61bf4c1bb970337a1cd1affd",
+            "target": "c70d3c5d21f649659b8c10b683d8557f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c70d3c5d21f649659b8c10b683d8557f",
+            "target": "0510a245e0794858ad05ba9d6f662fc8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1b4cb1cb237549f8b297e5d445b0a935",
+            "target": "112ca0fa32134a46a5becdff0f3c2a7a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b4cb1cb237549f8b297e5d445b0a935",
+            "target": "d8dd12ef1de84d3f9ac1bd0ce094e7ce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5126890f57fc42b0bec81ea75bdcfb76",
+            "target": "1b4cb1cb237549f8b297e5d445b0a935",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b4cb1cb237549f8b297e5d445b0a935",
+            "target": "abafafcccf3247c0b1e1376477bfe6eb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d565c55720294169a97da5ccd1096c6f",
+            "target": "878d4c1ac52e4592a984c5a43ed8cafc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "878d4c1ac52e4592a984c5a43ed8cafc",
+            "target": "65e818b3483949f2a464a1935446984b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "878d4c1ac52e4592a984c5a43ed8cafc",
+            "target": "5509bda81dc24ca2872b523524d7172f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "878d4c1ac52e4592a984c5a43ed8cafc",
+            "target": "0c4d0996311043edbe58d9ac9bc2d414",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d565c55720294169a97da5ccd1096c6f",
+            "target": "d0d08d7b111b48bba9eadb70d53ff5e5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d0d08d7b111b48bba9eadb70d53ff5e5",
+            "target": "edc573dad29d42148fd0a12bd3916090",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d0d08d7b111b48bba9eadb70d53ff5e5",
+            "target": "ca2992bbc205443aab0c35ad787a694e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d565c55720294169a97da5ccd1096c6f",
+            "target": "a314b6f8280c4162b9e4f4f2ce85ba4b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d565c55720294169a97da5ccd1096c6f",
+            "target": "742a886f3acc48ebadf914078fbd5870",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c373c3f5d8dd41ce9965d2bcb9a67dfa",
+            "target": "d565c55720294169a97da5ccd1096c6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6b76d4ffef1b4a2aa272eb0545471fe4",
+            "target": "d565c55720294169a97da5ccd1096c6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d565c55720294169a97da5ccd1096c6f",
+            "target": "ead6de625a0944949bbfb9ed6626df90",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e024ff161db148568939e7f0b8f44973",
+            "target": "b5062e799769483887740e0d9d145350",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e024ff161db148568939e7f0b8f44973",
+            "target": "87da3ee7e09b44e3924f458acea93991",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "304957de6ee346b98ba8029b9f6d0c82",
+            "target": "d65b7f24b20741ab8b159d69e05f887f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bf3fd74646d745b78fcb43e0d256b145",
+            "target": "d65b7f24b20741ab8b159d69e05f887f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ca2992bbc205443aab0c35ad787a694e",
+            "target": "edc573dad29d42148fd0a12bd3916090",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ca2992bbc205443aab0c35ad787a694e",
+            "target": "d0d08d7b111b48bba9eadb70d53ff5e5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "744bf8d926a44af19f0d983740d1103c",
+            "target": "df576099c9504e65b5c8f2b4759ba600",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5509bda81dc24ca2872b523524d7172f",
+            "target": "65e818b3483949f2a464a1935446984b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5509bda81dc24ca2872b523524d7172f",
+            "target": "878d4c1ac52e4592a984c5a43ed8cafc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0c4d0996311043edbe58d9ac9bc2d414",
+            "target": "878d4c1ac52e4592a984c5a43ed8cafc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c373c3f5d8dd41ce9965d2bcb9a67dfa",
+            "target": "6b76d4ffef1b4a2aa272eb0545471fe4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6b76d4ffef1b4a2aa272eb0545471fe4",
+            "target": "c373c3f5d8dd41ce9965d2bcb9a67dfa",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9dcc575c1f204aedb0d3f65c4ee786c7",
+            "target": "ac05ddfa1a3f471e94e371022ed8611e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9dcc575c1f204aedb0d3f65c4ee786c7",
+            "target": "ae665500991f4a4baa7a04762e172aa4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9dcc575c1f204aedb0d3f65c4ee786c7",
+            "target": "7acb63c5864d4acf834b3a71b53ad7ab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9dcc575c1f204aedb0d3f65c4ee786c7",
+            "target": "7229a372f144411190eddfc8fbdd821f",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

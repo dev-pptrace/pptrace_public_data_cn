@@ -1,0 +1,189 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1955-01-17T00:00:00Z",
+            "nativeName": "张国立",
+            "descZhhans": "中国演员",
+            "gender": "male",
+            "nameFr": "Zhang Guoli",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q4243707",
+            "source": "https://www.wikidata.org/wiki/Q4243707",
+            "uid": "3960dae8796043848241c8d66ca290fb",
+            "nameRu": "Чжан Голи",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-01T23:36:02.646Z",
+            "nameJa": "張国立",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361761694_2117.jpg",
+            "nameZh": "张国立",
+            "nameZhhans": "张国立",
+            "nameEn": "Zhang Guoli",
+            "protectedLevel": "1",
+            "nameKo": "장궈리",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国演员",
+            "relationCount": 3,
+            "descKo": "중국 배우"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361733793_2770.jpg",
+            "nativeName": "罗秀春",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员、张国立的前妻、张默的母亲",
+            "gender": "female",
+            "nameZhhans": "罗秀春",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Luo Xiuchun",
+            "source": "https://baike.baidu.com/item/%E7%BD%97%E7%A7%80%E6%98%A5/10488707",
+            "protectedLevel": 1,
+            "uid": "b7e440844d1344ea803f60d05f1c1596",
+            "descEn": "Mainland Chinese actress, former wife of Zhang Guoli, and mother of Zhang Mo.",
+            "createDateUTC": "2025-10-01T23:35:34.715Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:41.287Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1982-07-28T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361745206_2115.jpg",
+            "nativeName": "张默",
+            "descZhhans": "中国演员",
+            "gender": "male",
+            "nameZh": "张默",
+            "nameZhhans": "张默",
+            "nameFr": "Zhang Mo",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhang Mo",
+            "descAr": "ممثل صيني",
+            "oid": "Q9137627",
+            "source": "https://www.wikidata.org/wiki/Q9137627",
+            "protectedLevel": "1",
+            "uid": "bf1f883b211041d1837430b737e61b42",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descFr": "acteur chinois",
+            "descZh": "中国演员",
+            "modified": "2025-10-01T23:35:46.214Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1958-10-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759361751127_5085.jpg",
+            "nativeName": "邓婕",
+            "descZhhans": "中国演员",
+            "gender": "female",
+            "nameZh": "邓婕",
+            "nameZhhans": "邓婕",
+            "nameFr": "Deng Jie",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Deng Jie",
+            "descAr": "ممثلة صينية",
+            "oid": "Q835057",
+            "source": "https://www.wikidata.org/wiki/Q835057",
+            "protectedLevel": "1",
+            "uid": "7592181bedd04c9b83dae931b4762a60",
+            "nameRu": "Джи Ден",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice chinoise",
+            "descZh": "中国女演员",
+            "modified": "2025-10-01T23:35:51.965Z",
+            "relationCount": 3,
+            "nameJa": "鄧婕"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "邹开琼",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国川剧演员，邓婕母亲",
+            "gender": "",
+            "nameZhhans": "邹开琼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zou Kaiqiong",
+            "source": "https://baike.baidu.com/item/%E9%82%B9%E5%BC%80%E7%90%BC/64972948",
+            "protectedLevel": 1,
+            "uid": "de0c4e92d3d447249fd1d18f6d48e501",
+            "descEn": "Chinese Sichuan opera actress, Deng Jie’s mother",
+            "createDateUTC": "2025-10-01T23:35:37.031Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:42.152Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "邓渠如",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "川剧院男旦角演员",
+            "gender": "male",
+            "nameZhhans": "邓渠如",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Deng Quru",
+            "source": "https://baike.baidu.com/item/%E9%82%93%E6%B8%A0%E5%A6%82/64957503",
+            "protectedLevel": 1,
+            "uid": "cc75975da0a44c1eb6484d4b68dab30a",
+            "descEn": "Sichuan Opera male dan role actor",
+            "createDateUTC": "2025-10-01T23:35:35.955Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:42.933Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "3960dae8796043848241c8d66ca290fb",
+            "target": "b7e440844d1344ea803f60d05f1c1596",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3960dae8796043848241c8d66ca290fb",
+            "target": "bf1f883b211041d1837430b737e61b42",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3960dae8796043848241c8d66ca290fb",
+            "target": "7592181bedd04c9b83dae931b4762a60",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b7e440844d1344ea803f60d05f1c1596",
+            "target": "bf1f883b211041d1837430b737e61b42",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b7e440844d1344ea803f60d05f1c1596",
+            "target": "3960dae8796043848241c8d66ca290fb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "de0c4e92d3d447249fd1d18f6d48e501",
+            "target": "7592181bedd04c9b83dae931b4762a60",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cc75975da0a44c1eb6484d4b68dab30a",
+            "target": "7592181bedd04c9b83dae931b4762a60",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7592181bedd04c9b83dae931b4762a60",
+            "target": "3960dae8796043848241c8d66ca290fb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cc75975da0a44c1eb6484d4b68dab30a",
+            "target": "de0c4e92d3d447249fd1d18f6d48e501",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "de0c4e92d3d447249fd1d18f6d48e501",
+            "target": "cc75975da0a44c1eb6484d4b68dab30a",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,204 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435565798_5450.jpg",
+            "nativeName": "石磊",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国企业家，江南石肆会所总裁",
+            "gender": "male",
+            "nameZhhans": "石磊",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%9F%B3%E7%A3%8A/838367",
+            "nameEn": "Shi Lei",
+            "protectedLevel": 99,
+            "uid": "4e225f35a56e4940b3fbc29e7b837b60",
+            "descEn": "Chinese entrepreneur, President of Jiangnan Shisi Club.",
+            "createDateUTC": "2025-10-14T09:52:46.735Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:47.086Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1983-02-13",
+            "nativeName": "潘阳",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435455449_1329.jpg",
+            "descZhhans": "中国内地女歌手、演员、主持人",
+            "gender": "female",
+            "nameZh": "潘阳",
+            "nameZhhans": "潘阳",
+            "nameFr": "Pan Yang",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Pan Yang",
+            "oid": "Q8267610",
+            "source": "https://www.wikidata.org/wiki/Q8267610",
+            "protectedLevel": 99,
+            "uid": "fc05cd33a710485a988b95e7a5cb4766",
+            "descEn": "Chinese actress and singer",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女演员、歌手",
+            "modified": "2025-10-14T09:50:56.385Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2013-01-15",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435569699_4752.jpg",
+            "nativeName": "石全",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "潘阳与石磊之子，2013年出生",
+            "gender": "male",
+            "nameZhhans": "石全",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%9F%B3%E5%85%A8/6381574",
+            "nameEn": "Shi Quan",
+            "protectedLevel": 99,
+            "uid": "25ab39975fb4409ab7eb9d8171be2253",
+            "descEn": "Pan Yang and Shi Lei's son, born in 2013.",
+            "createDateUTC": "2025-10-14T09:52:50.505Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:47.814Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1957-07-01",
+            "nativeName": "潘长江",
+            "descZhhans": "中国内地男演员、导演、主持人、歌手，喜剧表演艺术家，中国人民解放军二炮政治部文工团一级演员",
+            "gender": "male",
+            "nameFr": "Pan Chang-Jiang",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q7129633",
+            "source": "https://www.wikidata.org/wiki/Q7129633",
+            "uid": "b4da35672c1d4efaaa42c383198a2832",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-14T09:50:42.111Z",
+            "nameJa": "潘長江",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435441057_4470.jpg",
+            "nameZh": "潘长江",
+            "nameZhhans": "潘长江",
+            "nameEn": "Pan Changjiang",
+            "protectedLevel": 99,
+            "nameKo": "판창장",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国喜剧演员",
+            "relationCount": 3,
+            "descKo": "중국 배우"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435573870_9906.jpg",
+            "nativeName": "潘林生",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地男演员、评剧艺人",
+            "gender": "male",
+            "nameZhhans": "潘林生",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%BD%98%E6%9E%97%E7%94%9F/8154430",
+            "nameEn": "Pan Linsheng",
+            "protectedLevel": 99,
+            "uid": "67f44c55a7914924a85863b769a96514",
+            "descEn": "Mainland Chinese male actor and Pingju (Ping opera) performer.",
+            "createDateUTC": "2025-10-14T09:52:54.681Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:48.585Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王晶",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地评剧演员，潘长江之母",
+            "gender": "female",
+            "nameZhhans": "王晶",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E6%99%B6/7368137",
+            "nameEn": "Wang Jing",
+            "protectedLevel": 99,
+            "uid": "e40f0f5bce5b4365be9dd09c36e4b368",
+            "descEn": "A Pingju (northern-style Chinese opera) actress from mainland China, mother of Pan Changjiang.",
+            "createDateUTC": "2025-10-14T09:52:51.652Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:49.355Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1968",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435577272_1650.jpg",
+            "nativeName": "潘长甬",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地影视制片人",
+            "gender": "male",
+            "nameZhhans": "潘长甬",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%BD%98%E9%95%BF%E7%94%AC/1825540",
+            "nameEn": "Pan Changyong",
+            "protectedLevel": 99,
+            "uid": "6caaf0026c344960af64d920eaf69a70",
+            "descEn": "Mainland Chinese film and television producer",
+            "createDateUTC": "2025-10-14T09:52:58.061Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:50.126Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "4e225f35a56e4940b3fbc29e7b837b60",
+            "target": "fc05cd33a710485a988b95e7a5cb4766",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4e225f35a56e4940b3fbc29e7b837b60",
+            "target": "25ab39975fb4409ab7eb9d8171be2253",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fc05cd33a710485a988b95e7a5cb4766",
+            "target": "25ab39975fb4409ab7eb9d8171be2253",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fc05cd33a710485a988b95e7a5cb4766",
+            "target": "4e225f35a56e4940b3fbc29e7b837b60",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b4da35672c1d4efaaa42c383198a2832",
+            "target": "fc05cd33a710485a988b95e7a5cb4766",
+            "relation": "CHILD"
+        },
+        {
+            "source": "67f44c55a7914924a85863b769a96514",
+            "target": "b4da35672c1d4efaaa42c383198a2832",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e40f0f5bce5b4365be9dd09c36e4b368",
+            "target": "b4da35672c1d4efaaa42c383198a2832",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e40f0f5bce5b4365be9dd09c36e4b368",
+            "target": "6caaf0026c344960af64d920eaf69a70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e40f0f5bce5b4365be9dd09c36e4b368",
+            "target": "67f44c55a7914924a85863b769a96514",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "67f44c55a7914924a85863b769a96514",
+            "target": "e40f0f5bce5b4365be9dd09c36e4b368",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "67f44c55a7914924a85863b769a96514",
+            "target": "6caaf0026c344960af64d920eaf69a70",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

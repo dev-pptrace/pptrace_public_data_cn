@@ -1,0 +1,26 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1890-01-01T00:00:00Z",
+            "nativeName": "卢福坦",
+            "descZhhans": "中国共产党早期党员，后叛离中共",
+            "gender": "male",
+            "nameZh": "卢福坦",
+            "nameZhhans": "卢福坦",
+            "nameEn": "Lu Futan",
+            "source": "https://www.wikidata.org/wiki/Q1960088",
+            "oid": "Q1960088",
+            "protectedLevel": "1",
+            "nameKo": "루푸탄",
+            "uid": "906492ea98b4438da3e3eab7dfe1db99",
+            "descEn": "politician (1890-1969)",
+            "nationality": "People's Republic of China",
+            "descZh": "中国共产党早期党员，后叛离中共",
+            "modified": "2024-07-18T14:03:24Z",
+            "relationCount": 0,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

@@ -1,0 +1,210 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1951-02-20T00:00:00Z",
+            "descJa": "イギリスの首相",
+            "nativeName": "Gordon Brown",
+            "descZhhans": "英国政治人物",
+            "gender": "male",
+            "nameFr": "Gordon Brown",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q10648",
+            "source": "https://www.wikidata.org/wiki/Q10648",
+            "uid": "9e084a33f2204c7993cd31579cadc6f2",
+            "nameRu": "Гордон Браун",
+            "descFr": "homme d'État britannique",
+            "modified": "2025-11-26T23:33:52.239Z",
+            "nameJa": "ゴードン・ブラウン",
+            "descRu": "Британский (шотландский) политик, 74-й премьер-министр Великобритании (2007-2010)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9e084a33f2204c7993cd31579cadc6f2.webp",
+            "nameAr": "غوردون براون",
+            "nameZh": "戈登·布朗",
+            "nameZhhans": "戈登·布朗",
+            "nameEn": "Gordon Brown",
+            "protectedLevel": 99,
+            "nameKo": "고든 브라운",
+            "descEn": "Prime Minister of the United Kingdom from 2007 to 2010",
+            "nationality": "United Kingdom",
+            "descZh": "英國工黨政治人物・前任英國首相",
+            "relationCount": 6,
+            "descKo": "영국의 제55대 총리"
+        },
+        {
+            "birthday": "+2006-07-18T00:00:00Z",
+            "descZhhans": "2006年至今",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·弗雷泽·布朗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Fraser Brown",
+            "oid": "Q86826313",
+            "source": "https://www.wikidata.org/wiki/Q86826313",
+            "protectedLevel": 99,
+            "uid": "afaf22c53efb4e5783362dc6b957eb6a",
+            "descEn": "(2006- )",
+            "modified": "2025-11-26T13:03:52.423Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+2001-12-28T00:00:00Z",
+            "descZhhans": "2001年至2002年",
+            "gender": "female",
+            "nameZhhans": "珍妮弗珍妮布朗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jennifer Jane Brown",
+            "oid": "Q86826365",
+            "source": "https://www.wikidata.org/wiki/Q86826365",
+            "protectedLevel": 99,
+            "uid": "a631972bc91a4857a1e62214811957a8",
+            "descEn": "(2001-2002)",
+            "modified": "2025-11-26T13:03:53.240Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1914 - 1998",
+            "gender": "male",
+            "nameZhhans": "约翰·伊本泽尔·布朗牧师",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Rev. John Ebenezer Brown",
+            "source": "https://www.wikidata.org/wiki/Q108840908",
+            "oid": "Q108840908",
+            "protectedLevel": 99,
+            "uid": "28243696ed50422e96fe67d84fbd8192",
+            "nameRu": "Джон Эбенезер Браун",
+            "descEn": "1914 - 1998",
+            "modified": "2025-11-26T13:16:19.438Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1918-00-00T00:00:00Z",
+            "descZhhans": "1918年 - 2004年",
+            "gender": "female",
+            "nameZhhans": "班蒂·索特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Bunty Souter",
+            "oid": "Q108840909",
+            "source": "https://www.wikidata.org/wiki/Q108840909",
+            "protectedLevel": 99,
+            "uid": "21c58dfdd9a44f458720b5da461a2a20",
+            "nameRu": "Банти Соутер",
+            "descEn": "1918 - 2004",
+            "modified": "2025-11-26T13:03:54.166Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+2003-10-17T00:00:00Z",
+            "descZhhans": "2003年至今",
+            "gender": "male",
+            "nameZhhans": "约翰·麦考利·布朗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Macaulay Brown",
+            "oid": "Q86826272",
+            "source": "https://www.wikidata.org/wiki/Q86826272",
+            "protectedLevel": 99,
+            "uid": "72e83c0d58dd4cc9b2cfe5354b4dbd70",
+            "descEn": "(2003- )",
+            "modified": "2025-11-26T13:03:55.084Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1963-10-31T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/19e202b57b5b4976bb90e2ac3051ada0.webp",
+            "nativeName": "Sarah Brown",
+            "descZhhans": "英国全球健康与教育运动的倡导者",
+            "nameAr": "سارة جين براون",
+            "gender": "female",
+            "nameZh": "萨拉·麦考利",
+            "nameZhhans": "萨拉·麦考利",
+            "nameFr": "Sarah Brown",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Brown",
+            "oid": "Q2986943",
+            "source": "https://www.wikidata.org/wiki/Q2986943",
+            "descAr": "ناشطة من المملكة المتحدة",
+            "protectedLevel": 99,
+            "uid": "19e202b57b5b4976bb90e2ac3051ada0",
+            "nameRu": "Браун, Сара Джейн",
+            "descEn": "British campaigner for global health and education",
+            "nationality": "United Kingdom",
+            "descFr": "épouse de l'ancien Premier ministre du Royaume-Uni, Gordon Brown",
+            "modified": "2025-11-26T23:33:53.174Z",
+            "relationCount": 4,
+            "nameJa": "サラ・ブラウン"
+        },
+        {
+            "uid": "1cf1d26480364857b07c7bb95c24dec5",
+            "gender": "male",
+            "nameZhhans": "约翰·索特",
+            "modified": "2025-11-26T10:46:04.558Z",
+            "lastModifier": "kim@pptrace.com",
+            "relationCount": 1,
+            "nameEn": "John Souter",
+            "source": "https://www.wikidata.org/wiki/Q108840910",
+            "oid": "Q108840910",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "9e084a33f2204c7993cd31579cadc6f2",
+            "target": "afaf22c53efb4e5783362dc6b957eb6a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9e084a33f2204c7993cd31579cadc6f2",
+            "target": "a631972bc91a4857a1e62214811957a8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "28243696ed50422e96fe67d84fbd8192",
+            "target": "9e084a33f2204c7993cd31579cadc6f2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "21c58dfdd9a44f458720b5da461a2a20",
+            "target": "9e084a33f2204c7993cd31579cadc6f2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9e084a33f2204c7993cd31579cadc6f2",
+            "target": "72e83c0d58dd4cc9b2cfe5354b4dbd70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9e084a33f2204c7993cd31579cadc6f2",
+            "target": "19e202b57b5b4976bb90e2ac3051ada0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "19e202b57b5b4976bb90e2ac3051ada0",
+            "target": "afaf22c53efb4e5783362dc6b957eb6a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "19e202b57b5b4976bb90e2ac3051ada0",
+            "target": "a631972bc91a4857a1e62214811957a8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1cf1d26480364857b07c7bb95c24dec5",
+            "target": "21c58dfdd9a44f458720b5da461a2a20",
+            "relation": "CHILD"
+        },
+        {
+            "source": "19e202b57b5b4976bb90e2ac3051ada0",
+            "target": "72e83c0d58dd4cc9b2cfe5354b4dbd70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "19e202b57b5b4976bb90e2ac3051ada0",
+            "target": "9e084a33f2204c7993cd31579cadc6f2",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

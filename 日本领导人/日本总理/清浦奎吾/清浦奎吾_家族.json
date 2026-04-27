@@ -1,0 +1,67 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1850-03-27T00:00:00Z",
+            "nativeName": "清浦 奎吾",
+            "descJa": "日本の第23代内閣総理大臣（1850-1942）",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Kiyoura Keigo",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "oid": "Q381739",
+            "source": "https://www.wikidata.org/wiki/Q381739",
+            "uid": "3d0f16cb8b764560ad99f43038b6813d",
+            "nameRu": "Киёура Кэйго",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:08:28.229Z",
+            "nameJa": "清浦奎吾",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3d0f16cb8b764560ad99f43038b6813d.webp",
+            "nameAr": "كيورا كيغو",
+            "nameZh": "清浦奎吾",
+            "nameZhhans": "清浦奎吾",
+            "nameEn": "Kiyoura Keigo",
+            "protectedLevel": 99,
+            "nameKo": "기요우라 게이고",
+            "descEn": "Japanese politician (1850-1942)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제23대 내각총리대신 (1850-1942)"
+        },
+        {
+            "birthday": "+1858-03-24T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6c1e36f0be374ed6ac54dc86ef311241.webp",
+            "nativeName": "清浦錬子",
+            "descZhhans": "（1858-1944）",
+            "gender": "female",
+            "nameZh": "清浦練子",
+            "nameZhhans": "清浦练子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Kiyoura Tōko",
+            "oid": "Q11561288",
+            "source": "https://www.wikidata.org/wiki/Q11561288",
+            "protectedLevel": 99,
+            "uid": "6c1e36f0be374ed6ac54dc86ef311241",
+            "nameRu": "Токо Киёра",
+            "descEn": "(1858-1944)",
+            "nationality": "Japan",
+            "modified": "2025-11-17T10:08:29.006Z",
+            "relationCount": 1,
+            "nameJa": "清浦錬子"
+        }
+    ],
+    "edges": [
+        {
+            "source": "3d0f16cb8b764560ad99f43038b6813d",
+            "target": "6c1e36f0be374ed6ac54dc86ef311241",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6c1e36f0be374ed6ac54dc86ef311241",
+            "target": "3d0f16cb8b764560ad99f43038b6813d",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

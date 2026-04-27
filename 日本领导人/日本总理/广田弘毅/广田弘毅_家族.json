@@ -1,0 +1,68 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1878-02-14T00:00:00Z",
+            "nativeName": "広田弘毅",
+            "descJa": "日本の第32代内閣総理大臣（1878-1948）",
+            "descZhhans": "日本外交官，日本政客，日本第32任首相",
+            "gender": "male",
+            "nameFr": "Kōki Hirota",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q351652",
+            "oid": "Q351652",
+            "uid": "0c6a395ab3e04bfaad3ef61224ae58e9",
+            "nameRu": "Коки Хирота",
+            "descFr": "homme politique japonais, criminel de guerre de classe A jugé et condamné à mort, exécuté en 1948",
+            "modified": "2025-11-17T10:08:47.476Z",
+            "descRu": "японский политик (1878-1948)",
+            "nameJa": "広田弘毅",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0c6a395ab3e04bfaad3ef61224ae58e9.webp",
+            "nameAr": "كوكي هيروتا",
+            "nameZh": "广田弘毅",
+            "nameZhhans": "广田弘毅",
+            "nameEn": "Kōki Hirota",
+            "protectedLevel": 99,
+            "nameKo": "히로타 고키",
+            "descEn": "Japanese politician executed (1878-1948)",
+            "nationality": "Japan",
+            "descZh": "日本外交官，日本政客，日本第32任首相",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제32대 내각총리대신, 외교관 (1878-1948)"
+        },
+        {
+            "birthday": "+1885-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/50e0af0383f14d759968b9847d83fd79.webp",
+            "nativeName": "廣田静子",
+            "descJa": "第32代内閣総理大臣の廣田弘毅の妻",
+            "descZhhans": "广田幸己的配偶",
+            "gender": "female",
+            "nameZh": "廣田靜子",
+            "nameZhhans": "广田静子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Shizuko Hirota",
+            "oid": "Q108780268",
+            "source": "https://www.wikidata.org/wiki/Q108780268",
+            "protectedLevel": 99,
+            "uid": "50e0af0383f14d759968b9847d83fd79",
+            "descEn": "spouse of Koki Hirota",
+            "nationality": "Japan",
+            "modified": "2025-11-17T10:08:48.335Z",
+            "relationCount": 1,
+            "nameJa": "廣田静子"
+        }
+    ],
+    "edges": [
+        {
+            "source": "0c6a395ab3e04bfaad3ef61224ae58e9",
+            "target": "50e0af0383f14d759968b9847d83fd79",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "50e0af0383f14d759968b9847d83fd79",
+            "target": "0c6a395ab3e04bfaad3ef61224ae58e9",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

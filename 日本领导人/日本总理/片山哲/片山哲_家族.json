@@ -1,0 +1,66 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1887-07-28T00:00:00Z",
+            "nativeName": "片山哲",
+            "descJa": "日本の第46代内閣総理大臣 (1887-1978)",
+            "descZhhans": "日本政治家、前首相",
+            "gender": "male",
+            "nameFr": "Tetsu Katayama",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "oid": "Q335194",
+            "source": "https://www.wikidata.org/wiki/Q335194",
+            "uid": "ad187b4b9b0c42c0bab67c55da023ab3",
+            "nameRu": "Тэцу Катаяма",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:09:40.375Z",
+            "nameJa": "片山哲",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ad187b4b9b0c42c0bab67c55da023ab3.webp",
+            "nameAr": "تتسو كاتاياما",
+            "nameZh": "片山哲",
+            "nameZhhans": "片山哲",
+            "nameEn": "Tetsu Katayama",
+            "protectedLevel": 99,
+            "nameKo": "가타야마 데쓰",
+            "descEn": "Japanese politician (1887-1978)",
+            "nationality": "Japan",
+            "descZh": "日本政治家、前首相",
+            "relationCount": 1,
+            "descKo": "일본의 제46대 내각총리대신 (1887-1978)"
+        },
+        {
+            "birthday": "+1894-00-00T00:00:00Z",
+            "descJa": "片山哲の妻",
+            "nativeName": "片山菊江",
+            "descZhhans": "片山哲的妻子",
+            "gender": "female",
+            "nameZhhans": "片山菊江",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q108780148",
+            "nameEn": "Kikue Katayama",
+            "source": "https://www.wikidata.org/wiki/Q108780148",
+            "protectedLevel": 99,
+            "uid": "7ac89c842c3149febee84d9fb1b6155a",
+            "descEn": "Tetsu Katayama's wife",
+            "nationality": "Japan",
+            "modified": "2025-11-19T11:13:31.628Z",
+            "relationCount": 1,
+            "nameJa": "片山菊江",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "ad187b4b9b0c42c0bab67c55da023ab3",
+            "target": "7ac89c842c3149febee84d9fb1b6155a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7ac89c842c3149febee84d9fb1b6155a",
+            "target": "ad187b4b9b0c42c0bab67c55da023ab3",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

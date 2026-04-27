@@ -1,0 +1,2675 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1773-02-09T00:00:00Z",
+            "nativeName": "William Henry Harrison",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "第9任美国总统",
+            "gender": "male",
+            "nameFr": "William Henry Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q11869",
+            "oid": "Q11869",
+            "descAr": "رئيس أمريكي سابق",
+            "uid": "14370d8a626546cbb28bdb0ce31bd12c",
+            "nameRu": "Уильям Генри Гаррисон",
+            "descFr": "président des États-Unis en 1841 (1773-1841)",
+            "modified": "2025-11-17T06:38:38.203Z",
+            "descRu": "американский военачальник и политик, девятый президент США (1841)",
+            "nameJa": "ウィリアム・ハリソン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/14370d8a626546cbb28bdb0ce31bd12c.webp",
+            "nameAr": "ويليام هنري هاريسون",
+            "nameZh": "威廉·亨利·哈里森",
+            "nameZhhans": "威廉·亨利·哈里森",
+            "nameEn": "William Henry Harrison",
+            "protectedLevel": 99,
+            "nameKo": "윌리엄 헨리 해리슨",
+            "descEn": "president of the United States in 1841",
+            "nationality": "United States of America",
+            "descZh": "第9任美國總統",
+            "relationCount": 14,
+            "descKo": "미국의 제9대 대통령 (1773–1841)"
+        },
+        {
+            "birthday": "+1804-10-04T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/b22debe1fec345289d9a10cd1a5a499a.webp",
+            "nativeName": "John Scott Harrison",
+            "descZhhans": "美国政治家（1804年至1878年）",
+            "nameAr": "جون سكوت هاريسون",
+            "gender": "male",
+            "nameZh": "約翰·史考特·哈里森",
+            "nameZhhans": "约翰·史考特·哈里森",
+            "nameFr": "John Scott Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Scott Harrison",
+            "oid": "Q1701703",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q1701703",
+            "protectedLevel": 99,
+            "uid": "b22debe1fec345289d9a10cd1a5a499a",
+            "nameRu": "Джон Скотт Гаррисон",
+            "descEn": "American politician (1804–1878)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-17T06:38:39.077Z",
+            "relationCount": 17,
+            "nameJa": "ジョン・スコット・ハリソン"
+        },
+        {
+            "birthday": "+1840-01-01T00:00:00Z",
+            "descZhhans": "(1840-1875)",
+            "gender": "female",
+            "nameZhhans": "玛丽·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q107283625",
+            "nameEn": "Marie Harrison",
+            "source": "https://www.wikidata.org/wiki/Q107283625",
+            "protectedLevel": 99,
+            "uid": "0eca015da76449c098f030b015b2e6cb",
+            "descEn": "(1840-1875)",
+            "modified": "2025-11-16T10:06:44.457Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1809-01-28T00:00:00Z",
+            "descZhhans": "1809年至1842年",
+            "gender": "female",
+            "nameZhhans": "玛丽·辛姆斯·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Symmes Harrison",
+            "oid": "Q75765961",
+            "source": "https://www.wikidata.org/wiki/Q75765961",
+            "protectedLevel": 99,
+            "uid": "ecb6998777074e228fe25725f315005e",
+            "descEn": "(1809-1842)",
+            "modified": "2025-11-16T10:06:45.298Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1806-05-05T00:00:00Z",
+            "descZhhans": "（1806-1840）",
+            "gender": "male",
+            "nameZhhans": "本杰明·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Harrison",
+            "source": "https://www.wikidata.org/wiki/Q75765959",
+            "oid": "Q75765959",
+            "protectedLevel": 99,
+            "uid": "4eb1cd5594ad441b9e9ceff8c01c5d4e",
+            "descEn": "(1806-1840)",
+            "modified": "2025-11-16T10:06:46.177Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1813-10-28T00:00:00Z",
+            "descZhhans": "(1813-1865)",
+            "gender": "female",
+            "nameZhhans": "安娜·图希尔·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anna Tuthill Harrison",
+            "oid": "Q75765962",
+            "source": "https://www.wikidata.org/wiki/Q75765962",
+            "protectedLevel": 99,
+            "uid": "3a8b7b7db3ad4448bc0037938366d827",
+            "descEn": "(1813-1865)",
+            "modified": "2025-11-16T10:06:47.093Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1798-10-28T00:00:00Z",
+            "descZhhans": "1798-1830",
+            "gender": "male",
+            "nameZhhans": "约翰·克莱维斯·辛莫斯·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Cleves Symmes Harrison",
+            "oid": "Q75765954",
+            "source": "https://www.wikidata.org/wiki/Q75765954",
+            "protectedLevel": 99,
+            "uid": "5df6efd25d94483da367ff56f65b519f",
+            "descEn": "(1798-1830)",
+            "modified": "2025-11-16T10:06:48.018Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1726-04-05T00:00:00Z",
+            "nativeName": "Benjamin Harrison V",
+            "descZhhans": "美国种植园主和商人（1726-1791）",
+            "gender": "male",
+            "nameFr": "Benjamin Harrison V",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q387664",
+            "source": "https://www.wikidata.org/wiki/Q387664",
+            "uid": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "nameRu": "Бенджамин Харрисон V",
+            "descFr": "politicien américain",
+            "modified": "2025-11-17T06:38:39.900Z",
+            "nameJa": "ベンジャミン・ハリソン",
+            "descRu": "один из отцов-основателей США",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7e114bb2bc8d4e14878f1b2b3ce6200c.webp",
+            "nameAr": "بنجامين هاريسون الخامس",
+            "nameZh": "本杰明·哈里森五世",
+            "nameZhhans": "本杰明·哈里森五世",
+            "nameEn": "Benjamin Harrison V",
+            "protectedLevel": 99,
+            "nameKo": "벤저민 해리슨 5세",
+            "descEn": "American planter and merchant (1726-1791)",
+            "nationality": "United States of America",
+            "relationCount": 10
+        },
+        {
+            "birthday": "+1730-12-13T00:00:00Z",
+            "descZhhans": "1730年至1792年",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·贝塞特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Bassett",
+            "oid": "Q75765989",
+            "source": "https://www.wikidata.org/wiki/Q75765989",
+            "protectedLevel": 99,
+            "uid": "502ef2783fda42cbbd84e2417f2a368a",
+            "descEn": "(1730-1792)",
+            "modified": "2025-11-16T10:06:49.770Z",
+            "relationCount": 10,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1811-10-26T00:00:00Z",
+            "nativeName": "Carter Bassett Harrison",
+            "descZhhans": "美国律师，1811-1839年",
+            "nameAr": "كارتر باسيت هاريسون",
+            "gender": "male",
+            "nameZh": "卡特·巴塞特·哈里森",
+            "nameZhhans": "卡特·巴塞特·哈里森",
+            "nameFr": "Carter Bassett Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Carter Bassett Harrison",
+            "descAr": "محامي أمريكي",
+            "oid": "Q5047125",
+            "source": "https://www.wikidata.org/wiki/Q5047125",
+            "protectedLevel": 99,
+            "uid": "612b05217c924a399e6aa51ceb82bc8f",
+            "descEn": "American lawyer, 1811-1839",
+            "nationality": "United States of America",
+            "descFr": "avocat américain",
+            "modified": "2025-11-16T10:06:50.640Z",
+            "relationCount": 4,
+            "nameJa": "カーター・バセット・ハリソン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1800-09-05T00:00:00Z",
+            "descZhhans": "(1800-1826)",
+            "gender": "female",
+            "nameZhhans": "露西·辛格尔顿·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lucy Singleton Harrison",
+            "oid": "Q75765955",
+            "source": "https://www.wikidata.org/wiki/Q75765955",
+            "protectedLevel": 99,
+            "uid": "feeabfdbbc8c424fb24e20b8b8018fce",
+            "descEn": "(1800-1826)",
+            "modified": "2025-11-16T10:06:51.435Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1814-05-15T00:00:00Z",
+            "descZhhans": "（1814-1819年）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·芬德雷·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Findlay Harrison",
+            "oid": "Q75765965",
+            "source": "https://www.wikidata.org/wiki/Q75765965",
+            "protectedLevel": 99,
+            "uid": "4f680837b9184edc9968953dae92683d",
+            "descEn": "(1814-1819)",
+            "modified": "2025-11-16T10:06:52.252Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1796-09-29T00:00:00Z",
+            "descZhhans": "（1796-1846）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·巴塞特·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Bassett Harrison",
+            "oid": "Q75765951",
+            "source": "https://www.wikidata.org/wiki/Q75765951",
+            "protectedLevel": 99,
+            "uid": "b54c1e97ff1f4891b08b04e739194907",
+            "descEn": "(1796-1846)",
+            "modified": "2025-11-16T10:06:52.989Z",
+            "relationCount": 4,
+            "nameJa": "エリザベス・バセット・ハリソン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1802-09-03T00:00:00Z",
+            "descZhhans": "美国总统威廉·亨利·哈里森（1802-1838）的儿子",
+            "gender": "male",
+            "nameZhhans": "威廉·亨利·哈里森",
+            "nameFr": "William Henry Harrison Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Henry Harrison",
+            "oid": "Q75765956",
+            "source": "https://www.wikidata.org/wiki/Q75765956",
+            "protectedLevel": 99,
+            "uid": "01ef676c050c4395b7449ddcebcd3cf5",
+            "descEn": "son of U.S. president William Henry Harrison (1802-1838)",
+            "modified": "2025-11-16T10:06:53.792Z",
+            "relationCount": 3,
+            "nameJa": "ウィリアム・ヘンリー・ハリソン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1775-07-25T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a4aad2fb3ace421e8457eb95e1794916.webp",
+            "nativeName": "Anna Harrison",
+            "nameAr": "آنا هاريسون",
+            "descZhhans": "1841年至1841年美国第一夫人",
+            "gender": "female",
+            "nameZh": "安娜·哈里森",
+            "nameZhhans": "安娜·哈里森",
+            "nameFr": "Anna Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسية أمريكية",
+            "oid": "Q255190",
+            "nameEn": "Anna Harrison",
+            "source": "https://www.wikidata.org/wiki/Q255190",
+            "protectedLevel": 99,
+            "uid": "a4aad2fb3ace421e8457eb95e1794916",
+            "nameRu": "Анна Гаррисон",
+            "descEn": "First Lady of the United States from 1841 to 1841",
+            "nationality": "United States of America",
+            "descFr": "Première dame des États-Unis (1841)",
+            "modified": "2025-11-17T06:38:40.817Z",
+            "relationCount": 13,
+            "nameJa": "アナ・ハリソン"
+        },
+        {
+            "birthday": "+1849-00-00T00:00:00Z",
+            "descZhhans": "1849年-1850年",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·欧文·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Irwin Harrison",
+            "oid": "Q75766056",
+            "source": "https://www.wikidata.org/wiki/Q75766056",
+            "protectedLevel": 99,
+            "uid": "b69d67e3e74641138dc8580882b39a9a",
+            "descEn": "(1849-1850)",
+            "modified": "2025-11-16T10:06:55.398Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1827-00-00T00:00:00Z",
+            "descZhhans": "美国总统威廉·亨利·哈里森（1827-1829）的孙子",
+            "gender": "male",
+            "nameZhhans": "威廉·亨利·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Henry Harrison",
+            "source": "https://www.wikidata.org/wiki/Q75766034",
+            "oid": "Q75766034",
+            "protectedLevel": 99,
+            "uid": "f70ac8bc579840b7bc9398d39a95e184",
+            "descEn": "grandson of U.S. president William Henry Harrison (1827-1829)",
+            "modified": "2025-11-16T10:06:56.224Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1842-01-01T00:00:00Z",
+            "descZhhans": "美国总统本杰明·哈里森（1842-1926）之妹",
+            "gender": "female",
+            "nameZhhans": "安娜·西姆斯·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anna Symmes Harrison",
+            "oid": "Q75766048",
+            "source": "https://www.wikidata.org/wiki/Q75766048",
+            "protectedLevel": 99,
+            "uid": "bf65b9481fb5426385f7bc8cefec3ab0",
+            "descEn": "sister of U.S. president Benjamin Harrison (1842-1926)",
+            "modified": "2025-11-16T10:06:57.045Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1835-01-01T00:00:00Z",
+            "descZhhans": "1835年至1867年",
+            "gender": "female",
+            "nameZhhans": "玛丽·简·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Jane Harrison",
+            "oid": "Q75766030",
+            "source": "https://www.wikidata.org/wiki/Q75766030",
+            "protectedLevel": 99,
+            "uid": "81f61b7d7d434659ad385aaae46b8d6f",
+            "descEn": "(1835-1867)",
+            "modified": "2025-11-16T10:06:57.872Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1847-00-00T00:00:00Z",
+            "descZhhans": "1847年至1848年",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·芬德莱·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Findlay Harrison",
+            "oid": "Q75766053",
+            "source": "https://www.wikidata.org/wiki/Q75766053",
+            "protectedLevel": 99,
+            "uid": "3383880d3d6149fda829b5e29ee8718a",
+            "descEn": "(1847-1848)",
+            "modified": "2025-11-16T10:06:58.697Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1840-01-01T00:00:00Z",
+            "descZhhans": "美国总统本杰明·哈里森（1840-1905）的兄弟",
+            "gender": "male",
+            "nameZhhans": "卡特·巴塞特·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Carter Bassett Harrison",
+            "source": "https://www.wikidata.org/wiki/Q75766046",
+            "oid": "Q75766046",
+            "protectedLevel": 99,
+            "uid": "0493dceb4ee9477d92e6bc97de1afdfd",
+            "descEn": "brother of U.S. president Benjamin Harrison (1840-1905)",
+            "modified": "2025-11-16T10:06:59.478Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1837-00-00T00:00:00Z",
+            "descZhhans": "1837年至1838年",
+            "gender": "female",
+            "nameZhhans": "安娜·辛姆斯·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anna Symmes Harrison",
+            "oid": "Q75766028",
+            "source": "https://www.wikidata.org/wiki/Q75766028",
+            "protectedLevel": 99,
+            "uid": "a8ed8f973b4d42adbfea7f10a0f207c8",
+            "descEn": "(1837-1838)",
+            "modified": "2025-11-16T10:07:00.240Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1833-08-20T00:00:00Z",
+            "nativeName": "Benjamin Harrison",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "美国第23任总统",
+            "gender": "male",
+            "nameFr": "Benjamin Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q35678",
+            "oid": "Q35678",
+            "descAr": "سياسي ورئيس أمريكي سابق",
+            "uid": "5ead752f41684a28946f0081812bfbd4",
+            "nameRu": "Бенджамин Гаррисон",
+            "descFr": "président des États-Unis de 1889 à 1893",
+            "modified": "2025-11-17T06:38:41.642Z",
+            "descRu": "23-й Президент США",
+            "nameJa": "ベンジャミン・ハリソン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/5ead752f41684a28946f0081812bfbd4.webp",
+            "nameAr": "بنجامين هاريسون",
+            "nameZh": "本杰明·哈里森",
+            "nameZhhans": "本杰明·哈里森",
+            "nameEn": "Benjamin Harrison",
+            "protectedLevel": 99,
+            "nameKo": "벤저민 해리슨",
+            "descEn": "American politician (1833–1901); President of the United States from 1889 to 1893",
+            "nationality": "United States of America",
+            "descZh": "美國第23任總統",
+            "relationCount": 8,
+            "descKo": "미국의 23대 대통령 (1833–1901)"
+        },
+        {
+            "birthday": "+1832-06-09T00:00:00Z",
+            "descZhhans": "美国总统本杰明·哈里森（1832-1901）的兄弟",
+            "gender": "male",
+            "nameZhhans": "阿奇博尔德·欧文·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Archibald Irwin Harrison",
+            "source": "https://www.wikidata.org/wiki/Q105107056",
+            "oid": "Q105107056",
+            "protectedLevel": 99,
+            "uid": "da294813392b46569a3217fd93493193",
+            "descEn": "brother of U.S. president Benjamin Harrison (1832-1870)",
+            "modified": "2025-11-16T10:07:00.998Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1825-01-01T00:00:00Z",
+            "descZhhans": "美国总统本杰明·哈里森（1825-1904）的小姑妈",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·肖尔·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Short Harrison",
+            "oid": "Q75766031",
+            "source": "https://www.wikidata.org/wiki/Q75766031",
+            "protectedLevel": 99,
+            "uid": "6801ec2604dd460b8e8718db459c706a",
+            "descEn": "half-sister of U.S. president Benjamin Harrison (1825-1904)",
+            "modified": "2025-11-16T10:07:01.772Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1829-01-01T00:00:00Z",
+            "descZhhans": "美国总统本杰明·哈里森（1829-1917）的同父异母姐妹",
+            "gender": "female",
+            "nameZhhans": "莎拉·鲁克丽西亚·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Lucretia Harrison",
+            "oid": "Q75766036",
+            "source": "https://www.wikidata.org/wiki/Q75766036",
+            "protectedLevel": 99,
+            "uid": "ae6fba5dca854897855fecb346fa88bc",
+            "descEn": "half-sister of U.S. president Benjamin Harrison (1829-1917)",
+            "modified": "2025-11-16T10:07:02.526Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1839-00-00T00:00:00Z",
+            "descZhhans": "（1839-1839）",
+            "gender": "male",
+            "nameZhhans": "约翰·欧文·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Irwin Harrison",
+            "oid": "Q75766045",
+            "source": "https://www.wikidata.org/wiki/Q75766045",
+            "protectedLevel": 99,
+            "uid": "e985e8ea822f445da807754e9f4635ff",
+            "descEn": "(1839-1839)",
+            "modified": "2025-11-16T10:07:03.298Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1844-01-01T00:00:00Z",
+            "descZhhans": "美国总统本杰明·哈里森（1844-1926）的兄弟",
+            "gender": "male",
+            "nameZhhans": "约翰·斯科特·哈里森二世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Scott Harrison Jr.",
+            "source": "https://www.wikidata.org/wiki/Q75766051",
+            "oid": "Q75766051",
+            "protectedLevel": 99,
+            "uid": "3d3fd085a9b84b93920a2467747d3c42",
+            "descEn": "brother of U.S. president Benjamin Harrison (1844-1926)",
+            "modified": "2025-11-16T10:07:04.075Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1804-09-16T00:00:00Z",
+            "descZhhans": "1804-1830",
+            "gender": "female",
+            "nameZhhans": "卢克雷蒂娅·克纳普·约翰逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lucretia Knapp Johnson",
+            "oid": "Q75765974",
+            "source": "https://www.wikidata.org/wiki/Q75765974",
+            "protectedLevel": 99,
+            "uid": "e2bb5c62b5664559b3fb92d15119bc30",
+            "descEn": "(1804-1830)",
+            "modified": "2025-11-16T10:07:04.891Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1810-07-18T00:00:00Z",
+            "descZhhans": "美国总统本杰明·哈里森（1810-1850）的母亲",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·拉姆齐·欧文",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Ramsey Irwin",
+            "oid": "Q75765977",
+            "source": "https://www.wikidata.org/wiki/Q75765977",
+            "protectedLevel": 99,
+            "uid": "0a50f45f56df497bb88dac4cca60215b",
+            "descEn": "mother of US President Benjamin Harrison (1810-1850)",
+            "modified": "2025-11-16T10:07:05.744Z",
+            "relationCount": 13,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "被总统威廉·亨利·哈里森奴役的男性，与他有子女",
+            "gender": "female",
+            "nameZhhans": "迪尔西亚",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dilsia",
+            "oid": "Q107102400",
+            "source": "https://www.wikidata.org/wiki/Q107102400",
+            "protectedLevel": 99,
+            "uid": "e196e8c7346045e083f7c9e31c9d1523",
+            "descEn": "person enslaved by President William Henry Harrison, with whom he had children",
+            "modified": "2025-11-16T10:37:00.096Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1862-01-01T00:00:00Z",
+            "descZhhans": "1862年2月26日 - 1940年7月18日",
+            "gender": "female",
+            "nameZhhans": "玛德琳·哈里森",
+            "nameFr": "Madeline Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Madeline Harrison",
+            "oid": "Q117000723",
+            "source": "https://www.wikidata.org/wiki/Q117000723",
+            "protectedLevel": 99,
+            "uid": "021154f8b0f04527b131cfec845d3f3b",
+            "descEn": "26 Feb 1862 - 18 Jul 1940",
+            "modified": "2025-11-16T10:07:06.576Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1798-06-08T00:00:00Z",
+            "descZhhans": "1798-1871",
+            "gender": "male",
+            "nameZhhans": "约翰·亨利·菲茨胡格·桑顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Henry Fitzhugh Thornton",
+            "oid": "Q75765983",
+            "source": "https://www.wikidata.org/wiki/Q75765983",
+            "protectedLevel": 99,
+            "uid": "c2d73aa4ad1843bb92e6dbd3bfa992d8",
+            "descEn": "(1798-1871)",
+            "modified": "2025-11-16T10:07:07.412Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1813-01-01T00:00:00Z",
+            "descZhhans": "明尼苏达州州立图书馆馆长（1813-1894）",
+            "gender": "male",
+            "nameZhhans": "威廉·亨利·哈里森·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Henry Harrison Taylor",
+            "source": "https://www.wikidata.org/wiki/Q75765987",
+            "oid": "Q75765987",
+            "protectedLevel": 99,
+            "uid": "bf8d7c1eb82d498aa1aec0038c8236e9",
+            "descEn": "State Librarian in Minnesota (1813-1894)",
+            "modified": "2025-11-16T10:07:08.300Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1803-02-24T00:00:00Z",
+            "descZhhans": "1823年至1837年",
+            "gender": "female",
+            "nameZhhans": "克拉丽莎·派克",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75765969",
+            "nameEn": "Clarissa Pike",
+            "source": "https://www.wikidata.org/wiki/Q75765969",
+            "protectedLevel": 99,
+            "uid": "6d63cd472c904b1cbced5a49f1cb0eec",
+            "descEn": "(1803-1837)",
+            "modified": "2025-11-16T10:07:09.092Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1693-00-00T00:00:00Z",
+            "nativeName": "Benjamin Harrison IV",
+            "descZhhans": "弗吉尼亚州议员",
+            "gender": "male",
+            "nameZhhans": "本杰明·哈里森四世",
+            "nameFr": "Benjamin Harrison IV",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Harrison IV",
+            "source": "https://www.wikidata.org/wiki/Q4888787",
+            "oid": "Q4888787",
+            "protectedLevel": 99,
+            "uid": "da17d88fd1c74ee880437960d47e2c75",
+            "nameRu": "Бенджамин Харрисон IV",
+            "descEn": "member of the Virginia House of Burgesses",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:07:09.852Z",
+            "relationCount": 10,
+            "nameJa": "ベンジャミン・ハリソン4世",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1751-01-01T00:00:00Z",
+            "descZhhans": "（出生于1751年）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Harrison",
+            "oid": "Q75765991",
+            "source": "https://www.wikidata.org/wiki/Q75765991",
+            "protectedLevel": 99,
+            "uid": "f5b84ab365c946c3bd3edbe988e74656",
+            "descEn": "(born 1751)",
+            "modified": "2025-11-16T10:07:10.620Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1702-00-00T00:00:00Z",
+            "descZhhans": "1702年 - 1743年8月12日",
+            "gender": "female",
+            "nameZhhans": "安妮·卡特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Carter",
+            "source": "https://www.wikidata.org/wiki/Q84462781",
+            "oid": "Q84462781",
+            "protectedLevel": 99,
+            "uid": "8cfd9e83d5294609bf374e229d793e17",
+            "descEn": "(1702 - 12 Aug 1743)",
+            "modified": "2025-11-16T10:07:11.407Z",
+            "relationCount": 10,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1755-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/573ebc2981c74f4291765fa5818c09d2.webp",
+            "nativeName": "Benjamin Harrison VI",
+            "descZhhans": "美国革命者",
+            "gender": "male",
+            "nameZhhans": "本杰明·哈里森六世",
+            "nameFr": "Benjamin Harrison VI",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Harrison VI",
+            "oid": "Q16230352",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q16230352",
+            "protectedLevel": 99,
+            "uid": "573ebc2981c74f4291765fa5818c09d2",
+            "nameRu": "Харрисон, Бенджамин VI",
+            "descEn": "American revolutionary",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:38:42.502Z",
+            "relationCount": 4,
+            "nameJa": "ベンジャミン・ハリソン6世"
+        },
+        {
+            "birthday": "+1749-00-00T00:00:00Z",
+            "descZhhans": "（卒于1809年）",
+            "gender": "female",
+            "nameZhhans": "露西·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75765994",
+            "nameEn": "Lucy Harrison",
+            "source": "https://www.wikidata.org/wiki/Q75765994",
+            "protectedLevel": 99,
+            "uid": "67ccded6fc91496eb6d5e6b85274b75f",
+            "descEn": "(died 1809)",
+            "modified": "2025-11-16T10:07:12.939Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1756-01-01T00:00:00Z",
+            "nativeName": "Carter Bassett Harrison",
+            "descZhhans": "弗吉尼亚州的政治家，1756-1808",
+            "nameAr": "كارتر باسيت هاريسون",
+            "gender": "male",
+            "nameZhhans": "卡特·贝塞特·哈里森",
+            "nameFr": "Carter Bassett Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Carter Bassett Harrison",
+            "oid": "Q1045838",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q1045838",
+            "protectedLevel": 99,
+            "uid": "ac0c6acc6d9b4be49d47edd5e9c63e86",
+            "nameRu": "Картер Бассет Харрисон",
+            "descEn": "politician from the U.S. state of Virginia, 1756-1808",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-16T10:07:13.777Z",
+            "relationCount": 2,
+            "nameJa": "カーター・バセット・ハリソン",
+            "descRu": "американский политик",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1753-01-01T00:00:00Z",
+            "descZhhans": "(1753-1821)",
+            "gender": "female",
+            "nameZhhans": "安妮·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75765993",
+            "nameEn": "Anne Harrison",
+            "source": "https://www.wikidata.org/wiki/Q75765993",
+            "protectedLevel": 99,
+            "uid": "d5390f90d2544e8e89cac07d8d683410",
+            "descEn": "(1753-1821)",
+            "modified": "2025-11-16T10:07:14.612Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1770-01-01T00:00:00Z",
+            "descZhhans": " (1770-1812)",
+            "gender": "female",
+            "nameZhhans": "莎拉·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75765999",
+            "nameEn": "Sarah Harrison",
+            "source": "https://www.wikidata.org/wiki/Q75765999",
+            "protectedLevel": 99,
+            "uid": "6240370e88d94666a0f1854a73fc1de5",
+            "descEn": "(1770-1812)",
+            "modified": "2025-11-16T10:07:15.432Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1709-00-00T00:00:00Z",
+            "descZhhans": "贵族人士编号=490395",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·丘吉尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Churchill",
+            "oid": "Q76043879",
+            "source": "https://www.wikidata.org/wiki/Q76043879",
+            "protectedLevel": 99,
+            "uid": "3fb3b2e449f8481b9aff449f122b95b7",
+            "descEn": "Peerage person ID=490395",
+            "modified": "2025-11-16T10:07:16.260Z",
+            "relationCount": 5,
+            "nameJa": "エリザベス・チャーチル",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1709-01-01T00:00:00Z",
+            "descZhhans": "出生于1709年",
+            "gender": "male",
+            "nameZhhans": "威廉·巴塞特四世",
+            "nameFr": "William Bassett IV",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Bassett IV",
+            "oid": "Q76043878",
+            "source": "https://www.wikidata.org/wiki/Q76043878",
+            "protectedLevel": 99,
+            "uid": "4b0eb6ae492e4b29af63ff84dfe7f2fd",
+            "descEn": "(born 1709)",
+            "modified": "2025-11-16T10:07:17.113Z",
+            "relationCount": 5,
+            "nameJa": "ウィリアム・バセット4世",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1837-00-00T00:00:00Z",
+            "descZhhans": "美国总统威廉·亨利·哈里森的孙女",
+            "gender": "female",
+            "nameZhhans": "安娜·卡特·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anna Carter Harrison",
+            "oid": "Q100144883",
+            "source": "https://www.wikidata.org/wiki/Q100144883",
+            "protectedLevel": 99,
+            "uid": "2895ef33986548d1b1da5d5e8dc7a193",
+            "descEn": "granddaughter of U.S. president William Henry Harrison",
+            "modified": "2025-11-16T10:07:17.932Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1814-01-01T00:00:00Z",
+            "descZhhans": "(1814-1893)",
+            "gender": "female",
+            "nameZhhans": "玛丽·安妮·萨瑟兰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Anne Sutherland",
+            "oid": "Q75765984",
+            "source": "https://www.wikidata.org/wiki/Q75765984",
+            "protectedLevel": 99,
+            "uid": "e92ff06392c84eb0b7415bf68133f577",
+            "descEn": "(1814-1893)",
+            "modified": "2025-11-16T10:07:18.697Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1785-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/37714834adb54b5e83efa25ae0341a8e.webp",
+            "descZhhans": "法学家，1785年10月在新泽西州莫里斯敦出生；1875年4月1日在俄亥俄州辛辛那提去世。他是舰长的儿子。",
+            "gender": "male",
+            "nameZhhans": "大卫·柯克帕特里克",
+            "nameFr": "David Kirkpatrick Este",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Kirkpatrick Este",
+            "source": "https://www.wikidata.org/wiki/Q18819017",
+            "oid": "Q18819017",
+            "protectedLevel": 99,
+            "uid": "37714834adb54b5e83efa25ae0341a8e",
+            "descEn": "jurist, b. in Morristown, N.J., in October, 1785; d. in Cincinnati, Ohio, 1 April, 1875. He was the son of Capt",
+            "modified": "2025-11-17T06:38:43.284Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1815-04-09T00:00:00Z",
+            "nativeName": "Mary Short",
+            "descZhhans": "美国总统威廉·亨利·哈里森（1815-1816）的孙女",
+            "gender": "female",
+            "nameZhhans": "玛丽·朔特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Short",
+            "oid": "Q105110058",
+            "source": "https://www.wikidata.org/wiki/Q105110058",
+            "protectedLevel": 99,
+            "uid": "0a1072731a044fb7903f97949e484d9a",
+            "descEn": "granddaughter of U.S. president William Henry Harrison (1815-1816)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:07:20.332Z",
+            "relationCount": 2,
+            "nameJa": "メアリー・ショート",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1792-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0b3f81196aed4d05bf5ee9b60f3a6416.webp",
+            "nativeName": "John Cleves Short",
+            "descJa": "アメリカ合衆国の裁判官 (1792-1864)",
+            "descZhhans": "美国法官（1792-1864）",
+            "gender": "male",
+            "nameZhhans": "约翰·克利夫斯·肖特",
+            "nameFr": "John Cleves Short",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Cleves Short",
+            "source": "https://www.wikidata.org/wiki/Q75765967",
+            "oid": "Q75765967",
+            "protectedLevel": 99,
+            "uid": "0b3f81196aed4d05bf5ee9b60f3a6416",
+            "descEn": "American judge (1792-1864)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:38:44.064Z",
+            "relationCount": 5,
+            "nameJa": "ジョン・クリーヴズ・ショート"
+        },
+        {
+            "birthday": "+1804-07-23T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0263387860544bc8905e0145ce710934.webp",
+            "nativeName": "Jane Harrison",
+            "nameAr": "جين هاريسون",
+            "descZhhans": "美国第一夫人（1804-1846）",
+            "gender": "female",
+            "nameZh": "简·欧文·哈里森",
+            "nameZhhans": "简·欧文·哈里森",
+            "nameFr": "Jane Irwin Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Irwin Harrison",
+            "oid": "Q444555",
+            "source": "https://www.wikidata.org/wiki/Q444555",
+            "protectedLevel": 99,
+            "uid": "0263387860544bc8905e0145ce710934",
+            "nameRu": "Джейн Гаррисон",
+            "descEn": "First Lady of the United States (1804-1846)",
+            "nationality": "United States of America",
+            "descFr": "femme politique américaine",
+            "modified": "2025-11-17T06:38:44.817Z",
+            "relationCount": 1,
+            "nameJa": "ジェーン・アーウィン・ハリソン"
+        },
+        {
+            "birthday": "+1742-07-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9a31e0eb789f4d2a888c8a8da17bc9d5.webp",
+            "nativeName": "John Cleves Symmes",
+            "descJa": "アメリカ合衆国の政治家、裁判官、不動産業者 (1742-1814)",
+            "descZhhans": "美国政治家（1742-1814）",
+            "gender": "male",
+            "nameZh": "约翰·克里夫·西姆斯",
+            "nameZhhans": "约翰·克里夫·西姆斯",
+            "nameFr": "John Cleves Symmes",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Cleves Symmes",
+            "descAr": "سياسي أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q1699623",
+            "oid": "Q1699623",
+            "protectedLevel": 99,
+            "uid": "9a31e0eb789f4d2a888c8a8da17bc9d5",
+            "descEn": "American politician (1742-1814)",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:38:45.578Z",
+            "relationCount": 3,
+            "nameJa": "ジョン・クリーヴズ・シムズ"
+        },
+        {
+            "birthday": "+1741-06-17T00:00:00Z",
+            "descZhhans": "（1741年6月17日－1776年7月25日）",
+            "gender": "female",
+            "nameZhhans": "安娜·图蒂尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anna Tuthill",
+            "source": "https://www.wikidata.org/wiki/Q96198903",
+            "oid": "Q96198903",
+            "protectedLevel": 99,
+            "uid": "a0a5862ab62c486a945d7e6ae9482499",
+            "descEn": "(17 Jun 1741 - 25 Jul 1776)",
+            "modified": "2025-11-16T10:07:23.435Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1761-12-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/892aa05f2b7846c495ad7025b570c923.webp",
+            "nativeName": "Peyton Short",
+            "descJa": "ケンタッキー州の政治家 (1761-1825)",
+            "nameAr": "بيتن شورت",
+            "descZhhans": "肯塔基州的政治家（1761-1825）",
+            "gender": "male",
+            "nameZhhans": "佩顿·肖特马",
+            "nameFr": "Peyton Short",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q7179635",
+            "nameEn": "Peyton Short",
+            "source": "https://www.wikidata.org/wiki/Q7179635",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "892aa05f2b7846c495ad7025b570c923",
+            "descEn": "politician from Kentucky (1761-1825)",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:38:46.320Z",
+            "relationCount": 6,
+            "nameJa": "ペイトン・ショート"
+        },
+        {
+            "birthday": "+1765-00-00T00:00:00Z",
+            "descZhhans": "1765年至1802年",
+            "gender": "female",
+            "nameZhhans": "玛丽亚·西姆斯·肖特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Maria Symmes Short",
+            "oid": "Q96272948",
+            "source": "https://www.wikidata.org/wiki/Q96272948",
+            "protectedLevel": 99,
+            "uid": "4d467c0d101e45daa3955fed3ba12dab",
+            "descEn": "(1765-1802)",
+            "modified": "2025-11-16T10:07:24.982Z",
+            "relationCount": 4,
+            "nameJa": "マリア・シムズ・ショート",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1851-09-15T00:00:00Z",
+            "nativeName": "Charles W. Short",
+            "descZhhans": "1851 - 1926",
+            "gender": "male",
+            "nameZhhans": "查尔斯·W·肖特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles W. Short",
+            "oid": "Q96272890",
+            "source": "https://www.wikidata.org/wiki/Q96272890",
+            "protectedLevel": 99,
+            "uid": "1ace7e9036d646dc9aad6df4960474b4",
+            "descEn": "1851 - 1926",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:07:25.762Z",
+            "relationCount": 2,
+            "nameJa": "チャールズ・W・ショート",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1673-01-01T00:00:00Z",
+            "nativeName": "Benjamin Harrison III",
+            "descZhhans": "弗吉尼亚的总检察长、财务主管和众议院议长 1673-1710",
+            "nameAr": "بنجامين هاريسون الثالث",
+            "gender": "male",
+            "nameZhhans": "本杰明·哈里森三世",
+            "nameFr": "Benjamin Harrison III",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Harrison III",
+            "descAr": "سياسي أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q4888784",
+            "oid": "Q4888784",
+            "protectedLevel": 99,
+            "uid": "1ec912cecd3a48dda8e865814b8dd01d",
+            "descEn": "Virginia's Attorney General, Treasurer, and Speaker of the House of Burgesses 1673-1710",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:07:26.533Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1736-01-01T00:00:00Z",
+            "nativeName": "Carter Henry Harrison I",
+            "descZhhans": "弗吉尼亚州众议院议员",
+            "nameAr": "كارتر هنري هاريسون الأول",
+            "gender": "male",
+            "nameZhhans": "卡特·亨利·哈里森一世",
+            "nameFr": "Carter Henry Harrison I",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Carter Henry Harrison I",
+            "source": "https://www.wikidata.org/wiki/Q5047170",
+            "oid": "Q5047170",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "30355ff99e4645f983c15d8eb6328a50",
+            "descEn": "member of the Virginia House of Delegates",
+            "descFr": "homme politique américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:07:27.314Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1722-00-00T00:00:00Z",
+            "descZhhans": "（成立于1722年——不确定的1789年3月）",
+            "gender": "female",
+            "nameZhhans": "露西·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lucy Harrison",
+            "oid": "Q87220416",
+            "source": "https://www.wikidata.org/wiki/Q87220416",
+            "protectedLevel": 99,
+            "uid": "70a91aec26d84501b81a4e27bf0db622",
+            "descEn": "(est. 1722 - uncertain Mar 1789)",
+            "modified": "2025-11-16T10:07:28.172Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1723-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/13eaa14f4b6041088f5380185996cdcb.webp",
+            "descZhhans": "1723-1745",
+            "gender": "female",
+            "nameZhhans": "安妮·哈里森·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Harrison Randolph",
+            "oid": "Q88225815",
+            "source": "https://www.wikidata.org/wiki/Q88225815",
+            "protectedLevel": 99,
+            "uid": "13eaa14f4b6041088f5380185996cdcb",
+            "descEn": "(1723-1745)",
+            "modified": "2025-11-17T06:38:47.065Z",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1677-06-00T00:00:00Z",
+            "descZhhans": "1734年12月30日",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·巴维尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Burwell",
+            "oid": "Q96198869",
+            "source": "https://www.wikidata.org/wiki/Q96198869",
+            "protectedLevel": 99,
+            "uid": "aaadf3bf198749a582c4fa188f14c128",
+            "descEn": "- 30 Dec 1734",
+            "modified": "2025-11-16T10:07:29.992Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1723-00-00T00:00:00Z",
+            "descZhhans": "（1723-1783）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Harrison",
+            "oid": "Q96083067",
+            "source": "https://www.wikidata.org/wiki/Q96083067",
+            "protectedLevel": 99,
+            "uid": "a8c637e2cf6a453f83dd5a765c0ac9be",
+            "descEn": "(1723-1783)",
+            "modified": "2025-11-16T10:07:30.892Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1740-00-00T00:00:00Z",
+            "nativeName": "Charles Harrison",
+            "descZhhans": "在美国独立战争期间担任将军",
+            "nameAr": "تشارلز هاريسون",
+            "gender": "male",
+            "nameZhhans": "查尔斯·哈里森",
+            "nameFr": "Charles Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Harrison",
+            "source": "https://www.wikidata.org/wiki/Q5078808",
+            "oid": "Q5078808",
+            "descAr": "ضابط من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "e146b1adeb06464f8797f4e05a515fc9",
+            "descEn": "general during the American Revolutionary War",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:07:31.821Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1742-09-30T00:00:00Z",
+            "descZhhans": "1742年9月30日 - 1782年12月24日",
+            "gender": "male",
+            "nameZhhans": "内森尼尔·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Nathaniel Harrison, I",
+            "source": "https://www.wikidata.org/wiki/Q99364822",
+            "oid": "Q99364822",
+            "protectedLevel": 99,
+            "uid": "7a8db48552c54d9096513cd2c621f78f",
+            "descEn": "(30 Sep 1742 - certain 24 Dec 1782)",
+            "modified": "2025-11-16T10:07:32.662Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1731-00-00T00:00:00Z",
+            "nativeName": "William Rickman",
+            "descZhhans": "美国政治领导人（卒于1783年）",
+            "gender": "male",
+            "nameZhhans": "威廉·里克曼",
+            "nameFr": "William Rickman",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Rickman",
+            "oid": "Q8017571",
+            "source": "https://www.wikidata.org/wiki/Q8017571",
+            "protectedLevel": 99,
+            "uid": "6121a5f118fa40068ecaeb19fa5f20ba",
+            "descEn": "American political leader (died 1783)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:07:33.457Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1663-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/b359e6ea660f4689903b4b8c262f586a.webp",
+            "nativeName": "Robert Carter I",
+            "descZhhans": "美国政治家（1663-1732）",
+            "nameAr": "روبرت كارتر",
+            "gender": "male",
+            "nameZhhans": "罗伯特·卡特 I",
+            "nameFr": "Robert Carter I",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Carter I",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q648281",
+            "source": "https://www.wikidata.org/wiki/Q648281",
+            "protectedLevel": 99,
+            "uid": "b359e6ea660f4689903b4b8c262f586a",
+            "nameRu": "Картер, Роберт \"Кинг\"",
+            "descEn": "American politician (1663-1732)",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:38:47.838Z",
+            "relationCount": 13,
+            "nameJa": "ロバート・カーター1世"
+        },
+        {
+            "birthday": "+1683-05-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/5e2b8327fd2a44179a825e4313465db1.webp",
+            "descZhhans": "1683年 - 1719年7月3日，弗吉尼亚州威廉斯堡",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·兰登",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Landon",
+            "oid": "Q96198878",
+            "source": "https://www.wikidata.org/wiki/Q96198878",
+            "protectedLevel": 99,
+            "uid": "5e2b8327fd2a44179a825e4313465db1",
+            "descEn": "Est 1683 - 3 Jul 1719 Williamsburg, Virginia",
+            "modified": "2025-11-17T06:38:48.617Z",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1787-08-20T00:00:00Z",
+            "descZhhans": "1787-1842",
+            "gender": "male",
+            "nameZhhans": "本杰明·哈里森七世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Harrison VII",
+            "oid": "Q106443439",
+            "source": "https://www.wikidata.org/wiki/Q106443439",
+            "protectedLevel": 99,
+            "uid": "344e318c4502448bb2493bce7351aad8",
+            "descEn": "(1787-1842)",
+            "modified": "2025-11-16T10:07:35.811Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1752-01-01T00:00:00Z",
+            "descZhhans": "本杰明·哈里森六世的妻子，是美国著名种植园主兼商人本杰明·哈里森五世的后裔，与哈里森家族的总统血统有关。",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susannah Randolph",
+            "source": "https://www.wikidata.org/wiki/Q88281596",
+            "oid": "Q88281596",
+            "protectedLevel": 99,
+            "uid": "b81b95407f624b549489723d355a19bb",
+            "descEn": "Wife of Benjamin Harrison VI, descendant of prominent American planter and merchant Benjamin Harrison V, linked to the Harrison presidential lineage.",
+            "modified": "2025-11-27T11:14:44.695Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1781-10-19T00:00:00Z",
+            "descZhhans": "1781年10月19日 - 1849年3月20日",
+            "gender": "male",
+            "nameZhhans": "理查德·基德·兰道夫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Kidder Randolph",
+            "source": "https://www.wikidata.org/wiki/Q93985137",
+            "oid": "Q93985137",
+            "protectedLevel": 99,
+            "uid": "d10c692c96824ed8bb9ef0c5df7c88e3",
+            "descEn": "(19 Oct 1781 - 20 Mar 1849)",
+            "modified": "2025-11-16T10:07:36.610Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1789-01-01T00:00:00Z",
+            "descZhhans": "1789 - 1855（66年）",
+            "gender": "female",
+            "nameZhhans": "露西·哈里森·辛格尔顿",
+            "nameFr": "Lucy Harrison Singleton",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lucy Harrison Singleton",
+            "oid": "Q113546838",
+            "source": "https://www.wikidata.org/wiki/Q113546838",
+            "protectedLevel": 99,
+            "uid": "710be1445d7c490d9c5757d538a2abfc",
+            "descEn": "1789 - 1855 &nbsp;(66 years)",
+            "modified": "2025-11-16T10:07:37.432Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1801-08-20T00:00:00Z",
+            "descZhhans": "（1801年8月20日 - 1828年2月20日）",
+            "gender": "male",
+            "nameZhhans": "本杰明·卡特·明格",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Carter Minge",
+            "source": "https://www.wikidata.org/wiki/Q102360203",
+            "oid": "Q102360203",
+            "protectedLevel": 99,
+            "uid": "ba3b51c70aff46ffab2399af0136d0de",
+            "descEn": "(20 Aug 1801 - 20 Feb 1828)",
+            "modified": "2025-11-16T10:07:38.292Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1861-06-13T00:00:00Z",
+            "descZhhans": "(1861-1861)",
+            "gender": "female",
+            "nameZhhans": "哈里森未命名的女儿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "unnamed daughter Harrison",
+            "oid": "Q75766019",
+            "source": "https://www.wikidata.org/wiki/Q75766019",
+            "protectedLevel": 99,
+            "uid": "d04f5b363ae648e1a50eb7929283153e",
+            "descEn": "(1861-1861)",
+            "modified": "2025-11-16T10:07:39.132Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1854-08-12T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/808ce3b4f031430f863be30ae01476df.webp",
+            "nativeName": "Russell Benjamin Harrison",
+            "nameAr": "راسيل بنجامين هاريسون",
+            "descZhhans": "美国商人、律师、外交官和政治家",
+            "gender": "male",
+            "nameZh": "拉塞爾·本傑明·哈里森",
+            "nameZhhans": "拉塞尔·本杰明·哈里森",
+            "nameFr": "Russell Benjamin Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Russell Benjamin Harrison",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q7381354",
+            "source": "https://www.wikidata.org/wiki/Q7381354",
+            "protectedLevel": 99,
+            "uid": "808ce3b4f031430f863be30ae01476df",
+            "descEn": "American businessman, lawyer, diplomat, and politician",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:38:49.378Z",
+            "relationCount": 5,
+            "nameJa": "ラッセル・ベンジャミン・ハリソン"
+        },
+        {
+            "birthday": "+1897-02-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6930372615554a6ba4fcee5e5b535d95.webp",
+            "nativeName": "Elizabeth Harrison Walker",
+            "descZhhans": "美国第23任总统本杰明·哈里森的女儿",
+            "nameAr": "إليزابيث هاريسون ووكر",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·哈里森·沃克",
+            "nameFr": "Elizabeth Harrison Walker",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Harrison Walker",
+            "descAr": "محامية من الولايات المتحدة الأمريكية",
+            "oid": "Q5362925",
+            "source": "https://www.wikidata.org/wiki/Q5362925",
+            "protectedLevel": 99,
+            "uid": "6930372615554a6ba4fcee5e5b535d95",
+            "descEn": "daughter of 23rd U.S. President Benjamin Harrison",
+            "nationality": "United States of America",
+            "descFr": "avocate américaine",
+            "modified": "2025-11-17T06:38:50.143Z",
+            "relationCount": 5,
+            "nameJa": "エリザベス・ハリソン・ウォーカー"
+        },
+        {
+            "birthday": "+1858-04-03T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4a3ce1d583074af3a6021f896c06ebdd.webp",
+            "nativeName": "Mary Harrison McKee",
+            "nameAr": "ماري هاريسون",
+            "descZhhans": "总统本杰明·哈里森（1858-1930）的女儿",
+            "gender": "female",
+            "nameZh": "玛丽·哈里森·麦基",
+            "nameZhhans": "玛丽·哈里森·麦基",
+            "nameFr": "Mary Harrison McKee",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Harrison McKee",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "oid": "Q254447",
+            "source": "https://www.wikidata.org/wiki/Q254447",
+            "protectedLevel": 99,
+            "uid": "4a3ce1d583074af3a6021f896c06ebdd",
+            "nameRu": "Мэри Гаррисон",
+            "descEn": "daughter of President Benjamin Harrison (1858-1930)",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:38:50.897Z",
+            "relationCount": 5,
+            "nameJa": "メアリー・ハリソン・マッキー"
+        },
+        {
+            "birthday": "+1858-04-30T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4f8c49b32b1c47b986468472c66a343d.webp",
+            "nativeName": "Mary Dimmick Harrison",
+            "descZhhans": "美国第23任总统本杰明·哈里森的第二任妻子",
+            "nameAr": "ماري ديميك هاريسون",
+            "gender": "female",
+            "nameZhhans": "玛丽·迪米克·哈里森",
+            "nameFr": "Mary Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Dimmick Harrison",
+            "oid": "Q2421426",
+            "descAr": "الزوجة الثانية للرئيس الأمريكي ال23 بنجامين هاريسون",
+            "source": "https://www.wikidata.org/wiki/Q2421426",
+            "protectedLevel": 99,
+            "uid": "4f8c49b32b1c47b986468472c66a343d",
+            "descEn": "second wife of the 23rd United States president Benjamin Harrison",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:38:51.657Z",
+            "relationCount": 5,
+            "nameJa": "メアリー・ディミック・ハリソン"
+        },
+        {
+            "birthday": "+1832-10-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/94bde515c52b41cc9f9eb8a2cfc83820.webp",
+            "nativeName": "Caroline Harrison",
+            "descZhhans": "美国第一夫人，1890年至1893年",
+            "nameAr": "كارولين هاريسون",
+            "gender": "female",
+            "nameZh": "卡羅琳·哈里森",
+            "nameZhhans": "卡罗琳·哈里森",
+            "nameFr": "Caroline Harrison",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Caroline Harrison",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "oid": "Q234263",
+            "source": "https://www.wikidata.org/wiki/Q234263",
+            "protectedLevel": 99,
+            "uid": "94bde515c52b41cc9f9eb8a2cfc83820",
+            "nameRu": "Кэролайн Гаррисон",
+            "descEn": "First Lady of the United States from 1889 to 1892",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:38:52.424Z",
+            "relationCount": 5,
+            "nameJa": "キャロライン・ハリソン"
+        },
+        {
+            "descZhhans": "阿奇博尔德·欧文·哈里森的女儿，与总统本杰明·哈里森有关联，以其显赫的家族血统而闻名。",
+            "gender": "female",
+            "nameZhhans": "玛丽·兰道夫·尼克尔斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Randolph Nickels",
+            "source": "https://www.wikidata.org/wiki/Q113951994",
+            "oid": "Q113951994",
+            "protectedLevel": 99,
+            "uid": "9329145007444e6e945a325e4834fc23",
+            "descEn": "Daughter of Archibald Irwin Harrison and related to President Benjamin Harrison, known for her notable family lineage.",
+            "modified": "2025-11-27T11:16:42.129Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1781-03-30T00:00:00Z",
+            "descZhhans": "1781-1813",
+            "gender": "female",
+            "nameZhhans": "玛丽·拉姆齐",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96198906",
+            "nameEn": "Mary Ramsey",
+            "source": "https://www.wikidata.org/wiki/Q96198906",
+            "protectedLevel": 99,
+            "uid": "153d735d20274a8d81d87e88d90b3386",
+            "descEn": "(1781-1813)",
+            "modified": "2025-11-16T10:07:43.972Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1772-02-13T00:00:00Z",
+            "descZhhans": "1772-1840",
+            "gender": "male",
+            "nameZhhans": "阿奇博尔德·欧文",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Archibald Irwin",
+            "source": "https://www.wikidata.org/wiki/Q96198905",
+            "oid": "Q96198905",
+            "protectedLevel": 99,
+            "uid": "838d927f45c742b89004a230a0da8b8f",
+            "descEn": "(1772-1840)",
+            "modified": "2025-11-16T10:07:44.752Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1835-00-00T00:00:00Z",
+            "descZhhans": "1835",
+            "gender": "female",
+            "nameZhhans": "路易莎·费舍尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Louisa Fisher",
+            "oid": "Q101402570",
+            "source": "https://www.wikidata.org/wiki/Q101402570",
+            "protectedLevel": 99,
+            "uid": "7b702a2986c24c0dba9303e04b2e88bd",
+            "descEn": "1835",
+            "modified": "2025-11-16T10:07:45.547Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1752-01-07T00:00:00Z",
+            "descZhhans": "（1752年1月7日－1836年2月5日）",
+            "gender": "male",
+            "nameZhhans": "摩西·艾斯特 少校",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Capt. Moses Este, Jr.",
+            "source": "https://www.wikidata.org/wiki/Q101402585",
+            "oid": "Q101402585",
+            "protectedLevel": 99,
+            "uid": "caed780e3185442380b21789c772b312",
+            "descEn": "(7 Jan 1752 - certain 5 Feb 1836)",
+            "modified": "2025-11-16T10:07:46.348Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1714-05-27T00:00:00Z",
+            "descZhhans": "(1714-1756)",
+            "gender": "male",
+            "nameZhhans": "蒂莫西·辛姆斯二世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Timothy Symmes, Jr.",
+            "source": "https://www.wikidata.org/wiki/Q99979947",
+            "oid": "Q99979947",
+            "protectedLevel": 99,
+            "uid": "9b49f2362bb34269a71786c3d88b4e55",
+            "descEn": "(1714-1756)",
+            "modified": "2025-11-16T10:07:47.212Z",
+            "relationCount": 3,
+            "nameJa": "ティモシー・シムズ・ジュニア",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1893-07-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3e11cf7244014d4083b978909253c614.webp",
+            "nativeName": "Walter White",
+            "descZhhans": "美国民权活动家（1893-1955）",
+            "nameAr": "والتر فرانسيس وايت",
+            "gender": "male",
+            "nameZh": "沃尔特·弗朗西斯·怀特",
+            "nameZhhans": "沃尔特·弗朗西斯·怀特",
+            "nameFr": "Walter White",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Walter White",
+            "oid": "Q3565918",
+            "source": "https://www.wikidata.org/wiki/Q3565918",
+            "protectedLevel": 99,
+            "uid": "3e11cf7244014d4083b978909253c614",
+            "nameRu": "Уолтер Фрэнсис Уайт",
+            "descEn": "American civil rights activist (1893-1955)",
+            "nationality": "United States of America",
+            "descFr": "Militant et universitaire afro-américain",
+            "modified": "2025-11-17T06:38:53.220Z",
+            "relationCount": 3,
+            "nameJa": "ウォルター・フランシス・ホワイト"
+        },
+        {
+            "descZhhans": "1767 - 1832",
+            "gender": "male",
+            "nameZhhans": "托马斯·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Taylor",
+            "source": "https://www.wikidata.org/wiki/Q113551789",
+            "oid": "Q113551789",
+            "protectedLevel": 99,
+            "uid": "9fa329f3638a41e08f44ee2d8f2485f7",
+            "descEn": "1767 - 1832",
+            "modified": "2025-11-16T10:37:01.018Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "威廉和伊丽莎白·贝塞特的女儿，与美国著名的政治和总统世系有关联。",
+            "gender": "female",
+            "nameZhhans": "乔安娜·斯蒂斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joanna Stith",
+            "source": "https://www.wikidata.org/wiki/Q126711012",
+            "oid": "Q126711012",
+            "protectedLevel": 99,
+            "uid": "4ae66e19e2274784bb986e4a099853d7",
+            "descEn": "Daughter of William and Elizabeth Bassett, connected to prominent American political and presidential lineage.",
+            "modified": "2025-11-27T11:16:42.994Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1649-12-02T00:00:00Z",
+            "descZhhans": "估计1649年 - 1710年11月18日 / 1711年3月10日",
+            "gender": "male",
+            "nameZhhans": "威廉·丘吉尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Churchill",
+            "oid": "Q96198894",
+            "source": "https://www.wikidata.org/wiki/Q96198894",
+            "protectedLevel": 99,
+            "uid": "9fc35dd706ad47d3a63b2c1d565cc60f",
+            "descEn": "Est 1649 - 18 Nov 1710/10 Mar 1711",
+            "modified": "2025-11-16T10:07:48.899Z",
+            "relationCount": 3,
+            "nameJa": "ウィリアム・チャーチル",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1667-00-00T00:00:00Z",
+            "descZhhans": "1716年11月16日",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·阿米斯蒂德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Armistead",
+            "oid": "Q96198896",
+            "source": "https://www.wikidata.org/wiki/Q96198896",
+            "protectedLevel": 99,
+            "uid": "e15d7ddcc28642a9bf982bdbfff991cd",
+            "descEn": "- 16 Nov 1716",
+            "modified": "2025-11-16T10:07:49.819Z",
+            "relationCount": 6,
+            "nameJa": "エリザベス・アーミステッド",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1671-01-01T00:00:00Z",
+            "descZhhans": "1671 - 1723",
+            "gender": "male",
+            "nameZhhans": "威廉·贝塞特三世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Bassett III",
+            "source": "https://www.wikidata.org/wiki/Q96198884",
+            "oid": "Q96198884",
+            "protectedLevel": 99,
+            "uid": "ddf391a8485e4e4ca357582357e03fbf",
+            "descEn": "1671 - 1723",
+            "modified": "2025-11-16T10:07:50.612Z",
+            "relationCount": 5,
+            "nameJa": "ウィリアム・バセット3世",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1675-00-00T00:00:00Z",
+            "descZhhans": "（约1675年—1727年10月7日）",
+            "gender": "female",
+            "nameZhhans": "乔安娜·伯韦尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joanna Burwell",
+            "source": "https://www.wikidata.org/wiki/Q96198892",
+            "oid": "Q96198892",
+            "protectedLevel": 99,
+            "uid": "85c7e216b87c4b3aaa2541cef7ffe0b2",
+            "descEn": "(est. 1675 - 7 Oct 1727)",
+            "modified": "2025-11-16T10:07:51.369Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1630-00-00T00:00:00Z",
+            "descZhhans": "（约1630年—确切1671年）",
+            "gender": "male",
+            "nameZhhans": "威廉·巴塞特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Bassett",
+            "oid": "Q96198886",
+            "source": "https://www.wikidata.org/wiki/Q96198886",
+            "protectedLevel": 99,
+            "uid": "cb7ece382c9148a4b091fb31c40126bb",
+            "descEn": "(est. 1630 - certain 1671)",
+            "modified": "2025-11-28T20:11:51.540Z",
+            "relationCount": 1,
+            "nameJa": "ウィリアム・バセット",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1794-10-06T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/fe6e0ef52b1e4546b5d225db579aa294.webp",
+            "descJa": "アメリカ合衆国の植物学者、医師 (1794-1863)",
+            "nativeName": "Charles Wilkins Short",
+            "descZhhans": "美国植物学家和医生（1794年-1863年）",
+            "gender": "male",
+            "nameZhhans": "查尔斯·威尔金斯·肖特",
+            "nameFr": "Charles Wilkins Short",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Wilkins Short",
+            "oid": "Q15474732",
+            "source": "https://www.wikidata.org/wiki/Q15474732",
+            "protectedLevel": 99,
+            "uid": "fe6e0ef52b1e4546b5d225db579aa294",
+            "descEn": "American botanist and physician (1794-1863)",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:15.886Z",
+            "relationCount": 2,
+            "nameJa": "チャールズ・ウィルキンズ・ショート"
+        },
+        {
+            "birthday": "+1651-02-13T00:00:00Z",
+            "descZhhans": "公元1651年2月13日/1652年2月13日—公元1698年2月16日/1699年2月16日",
+            "gender": "female",
+            "nameZhhans": "汉娜",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah",
+            "oid": "Q96198868",
+            "source": "https://www.wikidata.org/wiki/Q96198868",
+            "protectedLevel": 99,
+            "uid": "08984b18beca4d06976f02cd974e421d",
+            "descEn": "13 Feb 1651/1652 - 16 Feb 1698/1699",
+            "modified": "2025-11-28T20:11:53.356Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1738-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/24e080388f4d4b12842a42d782465d91.webp",
+            "descZhhans": "1746年至1784年",
+            "gender": "male",
+            "nameZhhans": "佩顿·兰道夫",
+            "nameFr": "Peyton Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Peyton Randolph",
+            "source": "https://www.wikidata.org/wiki/Q88289275",
+            "oid": "Q88289275",
+            "protectedLevel": 99,
+            "uid": "24e080388f4d4b12842a42d782465d91",
+            "descEn": "(1746-1784)",
+            "modified": "2025-11-29T01:00:16.745Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1740-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/03066fc0023043c7b75b69fb4e3e9e9c.webp",
+            "gender": "female",
+            "nameZhhans": "安妮·兰道夫·哈里森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Randolph Harrison",
+            "oid": "Q88295537",
+            "source": "https://www.wikidata.org/wiki/Q88295537",
+            "protectedLevel": 99,
+            "uid": "03066fc0023043c7b75b69fb4e3e9e9c",
+            "modified": "2025-11-29T01:00:17.687Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1887-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/76e7561ec66e433492a858f83ce9aa12.webp",
+            "nativeName": "Benjamin Harrison McKee",
+            "descZhhans": "美国总统本杰明·哈里森的孙子",
+            "gender": "male",
+            "nameZhhans": "本杰明·哈里森·麦基",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benjamin Harrison McKee",
+            "oid": "Q75767011",
+            "source": "https://www.wikidata.org/wiki/Q75767011",
+            "protectedLevel": 99,
+            "uid": "76e7561ec66e433492a858f83ce9aa12",
+            "descEn": "grandson of U.S. President Benjamin Harrison",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:41:44.176Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1710-08-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ea232492aa2e46a38a6902276997aa9e.webp",
+            "nativeName": "Landon Carter",
+            "nameAr": "لاندون كارتر",
+            "descZhhans": "美国种植园主（1710-1778）",
+            "gender": "male",
+            "nameZhhans": "兰顿·卡特",
+            "nameFr": "Landon Carter",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q6484876",
+            "nameEn": "Landon Carter",
+            "source": "https://www.wikidata.org/wiki/Q6484876",
+            "protectedLevel": 99,
+            "uid": "ea232492aa2e46a38a6902276997aa9e",
+            "descEn": "American planter (1710-1778)",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:18.594Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1692-10-15T00:00:00Z",
+            "descZhhans": "（1692年10月15日——1734年12月30日）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·卡特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Carter",
+            "oid": "Q88629539",
+            "source": "https://www.wikidata.org/wiki/Q88629539",
+            "protectedLevel": 99,
+            "uid": "3df54f0d7d0a4367969684dfc7aa20f3",
+            "descEn": "(15 Oct 1692 - certain 30 Dec 1734)",
+            "modified": "2025-11-28T20:11:55.974Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1613-00-00T00:00:00Z",
+            "descZhhans": "大约1613年 - 1669年6月10日 维吉尼亚州科罗托曼",
+            "gender": "male",
+            "nameZhhans": "约翰·卡特",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96198876",
+            "nameEn": "John Carter",
+            "source": "https://www.wikidata.org/wiki/Q96198876",
+            "protectedLevel": 99,
+            "uid": "5325ecd0768f44b2b846208a9583d7cc",
+            "nameRu": "Джон Картер",
+            "descEn": "Abt 1613 - 10 Jun 1669 'Corotoman', Virginia",
+            "modified": "2025-11-16T10:07:54.473Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "b22debe1fec345289d9a10cd1a5a499a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "0eca015da76449c098f030b015b2e6cb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "ecb6998777074e228fe25725f315005e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "4eb1cd5594ad441b9e9ceff8c01c5d4e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "3a8b7b7db3ad4448bc0037938366d827",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "5df6efd25d94483da367ff56f65b519f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "target": "14370d8a626546cbb28bdb0ce31bd12c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "502ef2783fda42cbbd84e2417f2a368a",
+            "target": "14370d8a626546cbb28bdb0ce31bd12c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "612b05217c924a399e6aa51ceb82bc8f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "feeabfdbbc8c424fb24e20b8b8018fce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "4f680837b9184edc9968953dae92683d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "b54c1e97ff1f4891b08b04e739194907",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "01ef676c050c4395b7449ddcebcd3cf5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "14370d8a626546cbb28bdb0ce31bd12c",
+            "target": "a4aad2fb3ace421e8457eb95e1794916",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "b69d67e3e74641138dc8580882b39a9a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "f70ac8bc579840b7bc9398d39a95e184",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "bf65b9481fb5426385f7bc8cefec3ab0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "81f61b7d7d434659ad385aaae46b8d6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "3383880d3d6149fda829b5e29ee8718a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "0493dceb4ee9477d92e6bc97de1afdfd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "a8ed8f973b4d42adbfea7f10a0f207c8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "5ead752f41684a28946f0081812bfbd4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "b22debe1fec345289d9a10cd1a5a499a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "da294813392b46569a3217fd93493193",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "6801ec2604dd460b8e8718db459c706a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "ae6fba5dca854897855fecb346fa88bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "e985e8ea822f445da807754e9f4635ff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "3d3fd085a9b84b93920a2467747d3c42",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "e2bb5c62b5664559b3fb92d15119bc30",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b22debe1fec345289d9a10cd1a5a499a",
+            "target": "0a50f45f56df497bb88dac4cca60215b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e196e8c7346045e083f7c9e31c9d1523",
+            "target": "0eca015da76449c098f030b015b2e6cb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0eca015da76449c098f030b015b2e6cb",
+            "target": "021154f8b0f04527b131cfec845d3f3b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "ecb6998777074e228fe25725f315005e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ecb6998777074e228fe25725f315005e",
+            "target": "c2d73aa4ad1843bb92e6dbd3bfa992d8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "4eb1cd5594ad441b9e9ceff8c01c5d4e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "3a8b7b7db3ad4448bc0037938366d827",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3a8b7b7db3ad4448bc0037938366d827",
+            "target": "bf8d7c1eb82d498aa1aec0038c8236e9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "5df6efd25d94483da367ff56f65b519f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5df6efd25d94483da367ff56f65b519f",
+            "target": "6d63cd472c904b1cbced5a49f1cb0eec",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "da17d88fd1c74ee880437960d47e2c75",
+            "target": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "target": "f5b84ab365c946c3bd3edbe988e74656",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8cfd9e83d5294609bf374e229d793e17",
+            "target": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "target": "573ebc2981c74f4291765fa5818c09d2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "target": "67ccded6fc91496eb6d5e6b85274b75f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "target": "ac0c6acc6d9b4be49d47edd5e9c63e86",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "target": "d5390f90d2544e8e89cac07d8d683410",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "target": "6240370e88d94666a0f1854a73fc1de5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "target": "502ef2783fda42cbbd84e2417f2a368a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "502ef2783fda42cbbd84e2417f2a368a",
+            "target": "6240370e88d94666a0f1854a73fc1de5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "502ef2783fda42cbbd84e2417f2a368a",
+            "target": "ac0c6acc6d9b4be49d47edd5e9c63e86",
+            "relation": "CHILD"
+        },
+        {
+            "source": "502ef2783fda42cbbd84e2417f2a368a",
+            "target": "d5390f90d2544e8e89cac07d8d683410",
+            "relation": "CHILD"
+        },
+        {
+            "source": "502ef2783fda42cbbd84e2417f2a368a",
+            "target": "67ccded6fc91496eb6d5e6b85274b75f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fb3b2e449f8481b9aff449f122b95b7",
+            "target": "502ef2783fda42cbbd84e2417f2a368a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "502ef2783fda42cbbd84e2417f2a368a",
+            "target": "f5b84ab365c946c3bd3edbe988e74656",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4b0eb6ae492e4b29af63ff84dfe7f2fd",
+            "target": "502ef2783fda42cbbd84e2417f2a368a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "502ef2783fda42cbbd84e2417f2a368a",
+            "target": "573ebc2981c74f4291765fa5818c09d2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "502ef2783fda42cbbd84e2417f2a368a",
+            "target": "7e114bb2bc8d4e14878f1b2b3ce6200c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "612b05217c924a399e6aa51ceb82bc8f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "612b05217c924a399e6aa51ceb82bc8f",
+            "target": "2895ef33986548d1b1da5d5e8dc7a193",
+            "relation": "CHILD"
+        },
+        {
+            "source": "612b05217c924a399e6aa51ceb82bc8f",
+            "target": "e92ff06392c84eb0b7415bf68133f577",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "feeabfdbbc8c424fb24e20b8b8018fce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "feeabfdbbc8c424fb24e20b8b8018fce",
+            "target": "37714834adb54b5e83efa25ae0341a8e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "4f680837b9184edc9968953dae92683d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b54c1e97ff1f4891b08b04e739194907",
+            "target": "0a1072731a044fb7903f97949e484d9a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "b54c1e97ff1f4891b08b04e739194907",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b54c1e97ff1f4891b08b04e739194907",
+            "target": "0b3f81196aed4d05bf5ee9b60f3a6416",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "01ef676c050c4395b7449ddcebcd3cf5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "01ef676c050c4395b7449ddcebcd3cf5",
+            "target": "0263387860544bc8905e0145ce710934",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9a31e0eb789f4d2a888c8a8da17bc9d5",
+            "target": "a4aad2fb3ace421e8457eb95e1794916",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a0a5862ab62c486a945d7e6ae9482499",
+            "target": "a4aad2fb3ace421e8457eb95e1794916",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a4aad2fb3ace421e8457eb95e1794916",
+            "target": "14370d8a626546cbb28bdb0ce31bd12c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0b3f81196aed4d05bf5ee9b60f3a6416",
+            "target": "0a1072731a044fb7903f97949e484d9a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "892aa05f2b7846c495ad7025b570c923",
+            "target": "0b3f81196aed4d05bf5ee9b60f3a6416",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4d467c0d101e45daa3955fed3ba12dab",
+            "target": "0b3f81196aed4d05bf5ee9b60f3a6416",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0b3f81196aed4d05bf5ee9b60f3a6416",
+            "target": "1ace7e9036d646dc9aad6df4960474b4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0b3f81196aed4d05bf5ee9b60f3a6416",
+            "target": "b54c1e97ff1f4891b08b04e739194907",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1ec912cecd3a48dda8e865814b8dd01d",
+            "target": "da17d88fd1c74ee880437960d47e2c75",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da17d88fd1c74ee880437960d47e2c75",
+            "target": "30355ff99e4645f983c15d8eb6328a50",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da17d88fd1c74ee880437960d47e2c75",
+            "target": "70a91aec26d84501b81a4e27bf0db622",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da17d88fd1c74ee880437960d47e2c75",
+            "target": "13eaa14f4b6041088f5380185996cdcb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aaadf3bf198749a582c4fa188f14c128",
+            "target": "da17d88fd1c74ee880437960d47e2c75",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da17d88fd1c74ee880437960d47e2c75",
+            "target": "a8c637e2cf6a453f83dd5a765c0ac9be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da17d88fd1c74ee880437960d47e2c75",
+            "target": "e146b1adeb06464f8797f4e05a515fc9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da17d88fd1c74ee880437960d47e2c75",
+            "target": "7a8db48552c54d9096513cd2c621f78f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da17d88fd1c74ee880437960d47e2c75",
+            "target": "8cfd9e83d5294609bf374e229d793e17",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f5b84ab365c946c3bd3edbe988e74656",
+            "target": "6121a5f118fa40068ecaeb19fa5f20ba",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8cfd9e83d5294609bf374e229d793e17",
+            "target": "e146b1adeb06464f8797f4e05a515fc9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b359e6ea660f4689903b4b8c262f586a",
+            "target": "8cfd9e83d5294609bf374e229d793e17",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e2b8327fd2a44179a825e4313465db1",
+            "target": "8cfd9e83d5294609bf374e229d793e17",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8cfd9e83d5294609bf374e229d793e17",
+            "target": "a8c637e2cf6a453f83dd5a765c0ac9be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8cfd9e83d5294609bf374e229d793e17",
+            "target": "7a8db48552c54d9096513cd2c621f78f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8cfd9e83d5294609bf374e229d793e17",
+            "target": "30355ff99e4645f983c15d8eb6328a50",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8cfd9e83d5294609bf374e229d793e17",
+            "target": "70a91aec26d84501b81a4e27bf0db622",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8cfd9e83d5294609bf374e229d793e17",
+            "target": "13eaa14f4b6041088f5380185996cdcb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8cfd9e83d5294609bf374e229d793e17",
+            "target": "da17d88fd1c74ee880437960d47e2c75",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "573ebc2981c74f4291765fa5818c09d2",
+            "target": "344e318c4502448bb2493bce7351aad8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "573ebc2981c74f4291765fa5818c09d2",
+            "target": "b81b95407f624b549489723d355a19bb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "67ccded6fc91496eb6d5e6b85274b75f",
+            "target": "d10c692c96824ed8bb9ef0c5df7c88e3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "67ccded6fc91496eb6d5e6b85274b75f",
+            "target": "710be1445d7c490d9c5757d538a2abfc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6240370e88d94666a0f1854a73fc1de5",
+            "target": "ba3b51c70aff46ffab2399af0136d0de",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "b69d67e3e74641138dc8580882b39a9a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e2bb5c62b5664559b3fb92d15119bc30",
+            "target": "f70ac8bc579840b7bc9398d39a95e184",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "bf65b9481fb5426385f7bc8cefec3ab0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "81f61b7d7d434659ad385aaae46b8d6f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "3383880d3d6149fda829b5e29ee8718a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "0493dceb4ee9477d92e6bc97de1afdfd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "a8ed8f973b4d42adbfea7f10a0f207c8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5ead752f41684a28946f0081812bfbd4",
+            "target": "d04f5b363ae648e1a50eb7929283153e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "5ead752f41684a28946f0081812bfbd4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5ead752f41684a28946f0081812bfbd4",
+            "target": "808ce3b4f031430f863be30ae01476df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5ead752f41684a28946f0081812bfbd4",
+            "target": "6930372615554a6ba4fcee5e5b535d95",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5ead752f41684a28946f0081812bfbd4",
+            "target": "4a3ce1d583074af3a6021f896c06ebdd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5ead752f41684a28946f0081812bfbd4",
+            "target": "4f8c49b32b1c47b986468472c66a343d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5ead752f41684a28946f0081812bfbd4",
+            "target": "94bde515c52b41cc9f9eb8a2cfc83820",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "da294813392b46569a3217fd93493193",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da294813392b46569a3217fd93493193",
+            "target": "9329145007444e6e945a325e4834fc23",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e2bb5c62b5664559b3fb92d15119bc30",
+            "target": "6801ec2604dd460b8e8718db459c706a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e2bb5c62b5664559b3fb92d15119bc30",
+            "target": "ae6fba5dca854897855fecb346fa88bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "e985e8ea822f445da807754e9f4635ff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "3d3fd085a9b84b93920a2467747d3c42",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e2bb5c62b5664559b3fb92d15119bc30",
+            "target": "b22debe1fec345289d9a10cd1a5a499a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "153d735d20274a8d81d87e88d90b3386",
+            "target": "0a50f45f56df497bb88dac4cca60215b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "838d927f45c742b89004a230a0da8b8f",
+            "target": "0a50f45f56df497bb88dac4cca60215b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a50f45f56df497bb88dac4cca60215b",
+            "target": "b22debe1fec345289d9a10cd1a5a499a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "37714834adb54b5e83efa25ae0341a8e",
+            "target": "7b702a2986c24c0dba9303e04b2e88bd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "caed780e3185442380b21789c772b312",
+            "target": "37714834adb54b5e83efa25ae0341a8e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "37714834adb54b5e83efa25ae0341a8e",
+            "target": "feeabfdbbc8c424fb24e20b8b8018fce",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0263387860544bc8905e0145ce710934",
+            "target": "01ef676c050c4395b7449ddcebcd3cf5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9a31e0eb789f4d2a888c8a8da17bc9d5",
+            "target": "4d467c0d101e45daa3955fed3ba12dab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9b49f2362bb34269a71786c3d88b4e55",
+            "target": "9a31e0eb789f4d2a888c8a8da17bc9d5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6d63cd472c904b1cbced5a49f1cb0eec",
+            "target": "5df6efd25d94483da367ff56f65b519f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "021154f8b0f04527b131cfec845d3f3b",
+            "target": "3e11cf7244014d4083b978909253c614",
+            "relation": "CHILD"
+        },
+        {
+            "source": "710be1445d7c490d9c5757d538a2abfc",
+            "target": "bf8d7c1eb82d498aa1aec0038c8236e9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9fa329f3638a41e08f44ee2d8f2485f7",
+            "target": "bf8d7c1eb82d498aa1aec0038c8236e9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bf8d7c1eb82d498aa1aec0038c8236e9",
+            "target": "3a8b7b7db3ad4448bc0037938366d827",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c2d73aa4ad1843bb92e6dbd3bfa992d8",
+            "target": "ecb6998777074e228fe25725f315005e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3fb3b2e449f8481b9aff449f122b95b7",
+            "target": "4ae66e19e2274784bb986e4a099853d7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9fc35dd706ad47d3a63b2c1d565cc60f",
+            "target": "3fb3b2e449f8481b9aff449f122b95b7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e15d7ddcc28642a9bf982bdbfff991cd",
+            "target": "3fb3b2e449f8481b9aff449f122b95b7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3fb3b2e449f8481b9aff449f122b95b7",
+            "target": "4b0eb6ae492e4b29af63ff84dfe7f2fd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4b0eb6ae492e4b29af63ff84dfe7f2fd",
+            "target": "4ae66e19e2274784bb986e4a099853d7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ddf391a8485e4e4ca357582357e03fbf",
+            "target": "4b0eb6ae492e4b29af63ff84dfe7f2fd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85c7e216b87c4b3aaa2541cef7ffe0b2",
+            "target": "4b0eb6ae492e4b29af63ff84dfe7f2fd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4b0eb6ae492e4b29af63ff84dfe7f2fd",
+            "target": "3fb3b2e449f8481b9aff449f122b95b7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e92ff06392c84eb0b7415bf68133f577",
+            "target": "2895ef33986548d1b1da5d5e8dc7a193",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e92ff06392c84eb0b7415bf68133f577",
+            "target": "612b05217c924a399e6aa51ceb82bc8f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cb7ece382c9148a4b091fb31c40126bb",
+            "target": "ddf391a8485e4e4ca357582357e03fbf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4d467c0d101e45daa3955fed3ba12dab",
+            "target": "fe6e0ef52b1e4546b5d225db579aa294",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4d467c0d101e45daa3955fed3ba12dab",
+            "target": "892aa05f2b7846c495ad7025b570c923",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "08984b18beca4d06976f02cd974e421d",
+            "target": "1ec912cecd3a48dda8e865814b8dd01d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "13eaa14f4b6041088f5380185996cdcb",
+            "target": "24e080388f4d4b12842a42d782465d91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "13eaa14f4b6041088f5380185996cdcb",
+            "target": "03066fc0023043c7b75b69fb4e3e9e9c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "892aa05f2b7846c495ad7025b570c923",
+            "target": "fe6e0ef52b1e4546b5d225db579aa294",
+            "relation": "CHILD"
+        },
+        {
+            "source": "892aa05f2b7846c495ad7025b570c923",
+            "target": "4d467c0d101e45daa3955fed3ba12dab",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "94bde515c52b41cc9f9eb8a2cfc83820",
+            "target": "d04f5b363ae648e1a50eb7929283153e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "94bde515c52b41cc9f9eb8a2cfc83820",
+            "target": "808ce3b4f031430f863be30ae01476df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4f8c49b32b1c47b986468472c66a343d",
+            "target": "6930372615554a6ba4fcee5e5b535d95",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a3ce1d583074af3a6021f896c06ebdd",
+            "target": "76e7561ec66e433492a858f83ce9aa12",
+            "relation": "CHILD"
+        },
+        {
+            "source": "94bde515c52b41cc9f9eb8a2cfc83820",
+            "target": "4a3ce1d583074af3a6021f896c06ebdd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4f8c49b32b1c47b986468472c66a343d",
+            "target": "5ead752f41684a28946f0081812bfbd4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "94bde515c52b41cc9f9eb8a2cfc83820",
+            "target": "5ead752f41684a28946f0081812bfbd4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b81b95407f624b549489723d355a19bb",
+            "target": "573ebc2981c74f4291765fa5818c09d2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b359e6ea660f4689903b4b8c262f586a",
+            "target": "ea232492aa2e46a38a6902276997aa9e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b359e6ea660f4689903b4b8c262f586a",
+            "target": "3df54f0d7d0a4367969684dfc7aa20f3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5325ecd0768f44b2b846208a9583d7cc",
+            "target": "b359e6ea660f4689903b4b8c262f586a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b359e6ea660f4689903b4b8c262f586a",
+            "target": "5e2b8327fd2a44179a825e4313465db1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5e2b8327fd2a44179a825e4313465db1",
+            "target": "ea232492aa2e46a38a6902276997aa9e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5e2b8327fd2a44179a825e4313465db1",
+            "target": "b359e6ea660f4689903b4b8c262f586a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "24e080388f4d4b12842a42d782465d91",
+            "target": "d10c692c96824ed8bb9ef0c5df7c88e3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6121a5f118fa40068ecaeb19fa5f20ba",
+            "target": "f5b84ab365c946c3bd3edbe988e74656",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

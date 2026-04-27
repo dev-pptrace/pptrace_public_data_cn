@@ -1,0 +1,31 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1929-10-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a81119f4795340d5ac224204815d4b8e.webp",
+            "nativeName": "胡启立",
+            "descZhhans": "前中国共产党中央政治局常务委员会委员",
+            "gender": "male",
+            "nameZh": "胡启立",
+            "nameZhhans": "胡启立",
+            "nameFr": "Hu Qili",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hu Qili",
+            "descAr": "سياسي صيني",
+            "oid": "Q1189319",
+            "source": "https://www.wikidata.org/wiki/Q1189319",
+            "protectedLevel": 99,
+            "nameKo": "후치리",
+            "uid": "a81119f4795340d5ac224204815d4b8e",
+            "nameRu": "Ху Цили",
+            "descEn": "former Politburo Standing Committee member of the Chinese Communist Party",
+            "nationality": "People's Republic of China",
+            "descZh": "前中国共产党中央政治局常务委员会委员",
+            "modified": "2025-11-27T10:43:39.738Z",
+            "relationCount": 0,
+            "nameJa": "胡啓立"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

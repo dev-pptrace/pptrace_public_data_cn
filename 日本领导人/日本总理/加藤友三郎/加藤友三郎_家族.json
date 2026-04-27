@@ -1,0 +1,64 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1861-04-01T00:00:00Z",
+            "nativeName": "加藤友三郎",
+            "descJa": "日本の第21代内閣総理大臣 (1861-1923）",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Katō Tomosaburō",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q335203",
+            "oid": "Q335203",
+            "descAr": "رئيس وزراء اليابان",
+            "uid": "64e813cf6aac4d969ab291609e32c898",
+            "nameRu": "Като Томосабуро",
+            "modified": "2025-11-17T10:08:27.271Z",
+            "nameJa": "加藤友三郎",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/64e813cf6aac4d969ab291609e32c898.webp",
+            "nameAr": "توموسابورو كاتو",
+            "nameZh": "加藤友三郎",
+            "nameZhhans": "加藤友三郎",
+            "nameEn": "Katō Tomosaburō",
+            "protectedLevel": 99,
+            "nameKo": "가토 도모사부로",
+            "descEn": "Japanese admiral (1861-1923)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제21대 내각총리대신, 군인 (1861-1923)"
+        },
+        {
+            "birthday": "+1874-12-25T00:00:00Z",
+            "descJa": "加藤友三郎の妻",
+            "descZhhans": "加藤友三郎的妻子",
+            "gender": "female",
+            "nameZh": "加藤貴代子",
+            "nameZhhans": "加藤贵代子",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q108780342",
+            "nameEn": "Kiyoko Kato",
+            "source": "https://www.wikidata.org/wiki/Q108780342",
+            "protectedLevel": 99,
+            "uid": "931b52a548bc43bb86acd0a9e9318cc4",
+            "descEn": "Tomosaburō Kato's wife",
+            "modified": "2025-11-19T11:13:13.301Z",
+            "relationCount": 1,
+            "nameJa": "加藤キヨ子",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "64e813cf6aac4d969ab291609e32c898",
+            "target": "931b52a548bc43bb86acd0a9e9318cc4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "931b52a548bc43bb86acd0a9e9318cc4",
+            "target": "64e813cf6aac4d969ab291609e32c898",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,161 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430486716_8640.jpg",
+            "nativeName": "戴一瑜",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾女歌手、赵树海的妻子、赵又廷的母亲",
+            "gender": "female",
+            "nameZhhans": "戴一瑜",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%88%B4%E4%B8%80%E7%91%9C/12591320",
+            "nameEn": "Dai Yiyu",
+            "protectedLevel": 99,
+            "uid": "4d806f594e704d7dad79e68d6afb4502",
+            "descEn": "A Taiwanese female singer, wife of Zhao Shuhai, and mother of Zhao You-ting.",
+            "createDateUTC": "2025-10-14T08:28:07.769Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:12.224Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1951-11-16",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430480238_9844.jpg",
+            "nativeName": "趙樹海",
+            "descZhhans": "中国台湾男演员、歌手、主持人",
+            "gender": "male",
+            "nameZh": "趙樹海",
+            "nameZhhans": "赵树海",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Shu-Hai Chao",
+            "source": "https://www.wikidata.org/wiki/Q9095970",
+            "oid": "Q9095970",
+            "protectedLevel": 99,
+            "uid": "0331be39ea3e41df89c3c6b534d20e36",
+            "descEn": "Taiwanese male actor, singer, and host.",
+            "nationality": "Taiwan",
+            "modified": "2025-10-15T11:36:12.985Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1984-09-25",
+            "descJa": "台湾の俳優、モデル",
+            "nativeName": "Mark Chao",
+            "descZhhans": "台裔加拿大演员、歌手",
+            "gender": "male",
+            "nameFr": "Mark Chao",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q710955",
+            "source": "https://www.wikidata.org/wiki/Q710955",
+            "uid": "08750934ce2b4d1097e5c24685c05fbc",
+            "nameRu": "Марк Чжао",
+            "descFr": "acteur, mannequin et chanteur canado-taïwanais",
+            "modified": "2025-10-14T08:27:06.965Z",
+            "nameJa": "マーク・チャオ",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430426018_3405.jpg",
+            "nameAr": "مارك تشاو",
+            "nameZh": "趙又廷",
+            "nameZhhans": "赵又廷",
+            "nameEn": "Mark Chao",
+            "protectedLevel": 99,
+            "nameKo": "자오유팅",
+            "descEn": "Taiwanese-Canadian actor and model",
+            "nationality": "Canada",
+            "descZh": "台裔加拿大演員、歌手",
+            "relationCount": 4,
+            "descKo": "중화권 남자 배우"
+        },
+        {
+            "birthday": "2019-05-21",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "Rhea",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "赵又廷和高圆圆的女儿",
+            "gender": "female",
+            "nameZhhans": "Rhea",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Rhea",
+            "source": "https://baike.baidu.com/item/Rhea/57667428",
+            "protectedLevel": 99,
+            "uid": "6387fa9beaa54d09b6e6592ce38a84e1",
+            "descEn": "The daughter of Zhao Youting and Gao Yuanyuan.",
+            "createDateUTC": "2025-10-14T08:28:09.242Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:13.765Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1979-10-05",
+            "descJa": "中国の女優",
+            "nativeName": "高圆圆",
+            "descZhhans": "中国内地女演员、模特",
+            "gender": "female",
+            "nameFr": "Gao Yuanyuan",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q702999",
+            "source": "https://www.wikidata.org/wiki/Q702999",
+            "uid": "626861ea0f184da0ba1acc4e9b75061d",
+            "nameRu": "Гао Юаньюань",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-14T08:26:49.722Z",
+            "nameJa": "高圓圓",
+            "descRu": "китайская актриса",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430408691_6879.jpg",
+            "nameAr": "غاو يوان يوان",
+            "nameZh": "高圆圆",
+            "nameZhhans": "高圆圆",
+            "nameEn": "Gao Yuanyuan",
+            "protectedLevel": 99,
+            "nameKo": "가오위안위안",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女演员",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "4d806f594e704d7dad79e68d6afb4502",
+            "target": "0331be39ea3e41df89c3c6b534d20e36",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4d806f594e704d7dad79e68d6afb4502",
+            "target": "08750934ce2b4d1097e5c24685c05fbc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "08750934ce2b4d1097e5c24685c05fbc",
+            "target": "6387fa9beaa54d09b6e6592ce38a84e1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0331be39ea3e41df89c3c6b534d20e36",
+            "target": "08750934ce2b4d1097e5c24685c05fbc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "08750934ce2b4d1097e5c24685c05fbc",
+            "target": "626861ea0f184da0ba1acc4e9b75061d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0331be39ea3e41df89c3c6b534d20e36",
+            "target": "4d806f594e704d7dad79e68d6afb4502",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "626861ea0f184da0ba1acc4e9b75061d",
+            "target": "6387fa9beaa54d09b6e6592ce38a84e1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "626861ea0f184da0ba1acc4e9b75061d",
+            "target": "08750934ce2b4d1097e5c24685c05fbc",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

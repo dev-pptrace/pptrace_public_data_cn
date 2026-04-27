@@ -1,0 +1,155 @@
+{
+    "nodes": [
+        {
+            "birthday": "1979-02-02",
+            "descJa": "中国出身の俳優",
+            "nativeName": "邓超",
+            "descZhhans": "中国内地男演员、导演、歌手、主持人、出品人",
+            "gender": "male",
+            "nameFr": "Deng Chao",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q1140540",
+            "source": "https://www.wikidata.org/wiki/Q1140540",
+            "uid": "af3fb592a77b44e7b5d6a64ab3e0b8e5",
+            "nameRu": "Дэн Чао",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-12T09:30:04.283Z",
+            "nameJa": "鄧超",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261403235_7582.jpg",
+            "nameAr": "دينغ تشاو",
+            "nameZh": "邓超",
+            "nameZhhans": "邓超",
+            "nameEn": "Deng Chao",
+            "protectedLevel": 99,
+            "nameKo": "덩차오",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国大陆男演员",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2014-05-03",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261431659_8449.jpg",
+            "nativeName": "Deng Hanyi",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "演员邓超与孙俪的女儿",
+            "gender": "female",
+            "nameZhhans": "邓涵一",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%82%93%E6%B6%B5%E4%B8%80/18051204",
+            "nameEn": "Deng Hanyi",
+            "protectedLevel": 99,
+            "uid": "88678e7c16e041168c9978f5c4c6d71f",
+            "descEn": "Actor Deng Chao and Sun Li's daughter",
+            "createDateUTC": "2025-10-12T09:30:32.487Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:57.933Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2011-11-12",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261428532_6605.jpg",
+            "nativeName": "Hans",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "邓超和孙俪的儿子",
+            "gender": "male",
+            "nameZhhans": "邓涵之",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hans",
+            "source": "https://baike.baidu.com/item/%E9%82%93%E6%B6%B5%E4%B9%8B/16273611",
+            "protectedLevel": 99,
+            "uid": "a8ba29687e064bffb4b5943df292bdb0",
+            "descEn": "Deng Chao and Sun Li's son",
+            "createDateUTC": "2025-10-12T09:30:29.422Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:58.693Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1982-09-26",
+            "descJa": "中国の女優",
+            "nativeName": "孙俪",
+            "descZhhans": "中国内地影视女演员、流行乐歌手",
+            "gender": "female",
+            "nameFr": "Susan Sun",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q2547121",
+            "source": "https://www.wikidata.org/wiki/Q2547121",
+            "uid": "dc509bfdf5774effb0996f0b024e3aff",
+            "nameRu": "Бетти Сунь",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-12T09:30:22.804Z",
+            "nameJa": "孫儷",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760261421725_5430.jpg",
+            "nameAr": "بيتي سن",
+            "nameZh": "孙俪",
+            "nameZhhans": "孙俪",
+            "nameEn": "Susan Sun",
+            "protectedLevel": 99,
+            "nameKo": "쑨리",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中國女演員",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "邓丽芳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "孙俪的母亲",
+            "gender": "female",
+            "nameZhhans": "邓丽芳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Deng Lifang",
+            "source": "https://baike.baidu.com/item/%E9%82%93%E4%B8%BD%E8%8A%B3/19445697",
+            "protectedLevel": 99,
+            "uid": "ddf3fb481eb046e19e5a8df5262b3992",
+            "descEn": "Sun Li's mother",
+            "createDateUTC": "2025-10-12T09:30:33.585Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:59.486Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "af3fb592a77b44e7b5d6a64ab3e0b8e5",
+            "target": "88678e7c16e041168c9978f5c4c6d71f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af3fb592a77b44e7b5d6a64ab3e0b8e5",
+            "target": "a8ba29687e064bffb4b5943df292bdb0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af3fb592a77b44e7b5d6a64ab3e0b8e5",
+            "target": "dc509bfdf5774effb0996f0b024e3aff",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "dc509bfdf5774effb0996f0b024e3aff",
+            "target": "a8ba29687e064bffb4b5943df292bdb0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "dc509bfdf5774effb0996f0b024e3aff",
+            "target": "88678e7c16e041168c9978f5c4c6d71f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ddf3fb481eb046e19e5a8df5262b3992",
+            "target": "dc509bfdf5774effb0996f0b024e3aff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "dc509bfdf5774effb0996f0b024e3aff",
+            "target": "af3fb592a77b44e7b5d6a64ab3e0b8e5",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

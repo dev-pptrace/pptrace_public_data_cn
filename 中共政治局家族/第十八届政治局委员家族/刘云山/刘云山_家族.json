@@ -1,0 +1,185 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1973-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250620/1750412471455_8894.jpg",
+            "nativeName": "刘乐飞",
+            "descZhhans": "CPE源峰董事长兼CEO,刘云山的儿子",
+            "gender": "male",
+            "nameZh": "刘乐飞",
+            "nameZhhans": "刘乐飞",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Lefei",
+            "oid": "Q24836440",
+            "descAr": "رائد أعمال صيني",
+            "source": "https://www.wikidata.org/wiki/Q24836440",
+            "protectedLevel": "1",
+            "uid": "3eb75ff1aea4483ea7a14b45a8075b6b",
+            "descEn": "Chinese businessman",
+            "nationality": "People's Republic of China",
+            "descZh": "中国商人",
+            "modified": "2025-06-20T09:41:12.718Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李素芳",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "刘云山的妻子,曾任中国民用航空局直属机关党委副书记",
+            "gender": "female",
+            "nameZhhans": "李素芳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Sufang",
+            "source": "https://zh.wikipedia.org/wiki/%E5%88%98%E4%BA%91%E5%B1%B1#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "1c6867ef0db94794a488ac6efccb732e",
+            "descEn": "Liu Yunshan's wife, who served as deputy secretary of the Party Committee of the Civil Aviation Administration of China.",
+            "createDateUTC": "2025-06-20T09:38:22.269Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:35.411Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "贾丽青",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "贾春旺的女儿,刘云山儿媳",
+            "gender": "female",
+            "nameZhhans": "贾丽青",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jia Liqing",
+            "source": "https://zh.wikipedia.org/wiki/%E5%88%98%E4%BA%91%E5%B1%B1#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "a8179dfe6d3b46669cef0996224781c1",
+            "descEn": "Jia Chunwang's daughter, Liu Yunshan's daughter-in-law",
+            "createDateUTC": "2025-06-20T09:45:35.503Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:36.273Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1947-07-01T00:00:00Z",
+            "nativeName": "刘云山",
+            "descJa": "第18期中国共産党中央政治局常務委員",
+            "descZhhans": "第十八届中共中央政治局常委、中央书记处书记",
+            "gender": "male",
+            "nameFr": "Liu Yunshan",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q553121",
+            "source": "https://www.wikidata.org/wiki/Q553121",
+            "uid": "a7a88f5a38f34f0da3c1bc0c8af092e8",
+            "nameRu": "Лю Юньшань",
+            "descFr": "personnalité politique chinoise",
+            "modified": "2025-09-04T12:43:29.410Z",
+            "nameJa": "劉雲山",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a7a88f5a38f34f0da3c1bc0c8af092e8.jpg",
+            "nameZh": "刘云山",
+            "nameZhhans": "刘云山",
+            "nameEn": "Liu Yunshan",
+            "protectedLevel": "1",
+            "nameKo": "류윈산",
+            "descEn": "Politburo Standing Committee member of the Chinese Communist Party",
+            "nationality": "Republic of China",
+            "descZh": "第十八届中共中央政治局常委、中央书记处书记",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘乐亭",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "刘云山的次子",
+            "gender": "male",
+            "nameZhhans": "刘乐亭",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Leting",
+            "source": "https://zh.wikipedia.org/wiki/%E5%88%98%E4%BA%91%E5%B1%B1#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "d188d07ac6764c34a26810a40aa30491",
+            "descEn": "Liu Yunshan's second son",
+            "createDateUTC": "2025-06-20T12:16:00.708Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:37.057Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1938-01-01T00:00:00Z",
+            "nativeName": "贾春旺",
+            "descJa": "中華人民共和国の政治家",
+            "descZhhans": "第十六届中央委员，最高人民检察院原检察长、首席大检察官",
+            "gender": "male",
+            "nameFr": "Jia Chunwang",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q716939",
+            "source": "https://www.wikidata.org/wiki/Q716939",
+            "uid": "8ec8f94238364e97957a7c301785eb10",
+            "nameRu": "Цзя Чуньван",
+            "descFr": "homme politique chinois",
+            "modified": "2025-06-20T09:40:55.878Z",
+            "nameJa": "賈春旺",
+            "image": "https://blog.pptrace.com/blogs/images/20250620/1750412454894_5072.jpg",
+            "nameZh": "贾春旺",
+            "nameZhhans": "贾春旺",
+            "nameEn": "Jia Chunwang",
+            "protectedLevel": "1",
+            "nameKo": "자춘왕",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descZh": "中国政治人物",
+            "relationCount": 1,
+            "descKo": "중국 정치인"
+        }
+    ],
+    "edges": [
+        {
+            "source": "1c6867ef0db94794a488ac6efccb732e",
+            "target": "3eb75ff1aea4483ea7a14b45a8075b6b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3eb75ff1aea4483ea7a14b45a8075b6b",
+            "target": "a8179dfe6d3b46669cef0996224781c1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a7a88f5a38f34f0da3c1bc0c8af092e8",
+            "target": "3eb75ff1aea4483ea7a14b45a8075b6b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7a88f5a38f34f0da3c1bc0c8af092e8",
+            "target": "d188d07ac6764c34a26810a40aa30491",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7a88f5a38f34f0da3c1bc0c8af092e8",
+            "target": "1c6867ef0db94794a488ac6efccb732e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1c6867ef0db94794a488ac6efccb732e",
+            "target": "d188d07ac6764c34a26810a40aa30491",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c6867ef0db94794a488ac6efccb732e",
+            "target": "a7a88f5a38f34f0da3c1bc0c8af092e8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8ec8f94238364e97957a7c301785eb10",
+            "target": "a8179dfe6d3b46669cef0996224781c1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a8179dfe6d3b46669cef0996224781c1",
+            "target": "3eb75ff1aea4483ea7a14b45a8075b6b",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

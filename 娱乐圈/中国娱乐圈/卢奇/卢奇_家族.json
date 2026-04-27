@@ -1,0 +1,145 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431530887_1001.jpg",
+            "nativeName": "卢洋",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZhhans": "卢洋",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%8D%A2%E6%B4%8B/61374379",
+            "nameEn": "Lu Yang",
+            "protectedLevel": 99,
+            "uid": "37c1fb6d441a4ac48121f044bec8ef26",
+            "descEn": "Mainland Chinese actress",
+            "createDateUTC": "2025-10-14T08:45:31.810Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:22.139Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431540138_8396.jpg",
+            "nativeName": "Baixiao Xu[5]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地男演员，北京人民艺术剧院演员",
+            "gender": "male",
+            "nameZhhans": "徐白晓",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BE%90%E7%99%BD%E6%99%93/23309096",
+            "nameEn": "Xu Baixiao",
+            "protectedLevel": 99,
+            "uid": "8a935277da0d45a082dfcefee9cb685a",
+            "descEn": "Mainland Chinese male actor, actor at the Beijing People's Art Theatre.",
+            "createDateUTC": "2025-10-14T08:45:40.915Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:22.912Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2010",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431536938_7133.jpg",
+            "nativeName": "徐砡",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地影视女演员",
+            "gender": "female",
+            "nameZhhans": "徐砡",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BE%90%E7%A0%A1/57278987",
+            "nameEn": "Xu Yan",
+            "protectedLevel": 99,
+            "uid": "cfc7cbbcbdb64c3384a5723f2c1fac2b",
+            "descEn": "Mainland Chinese film and television actress",
+            "createDateUTC": "2025-10-14T08:45:37.731Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:23.689Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431534025_3658.jpg",
+            "nativeName": "唐萍",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZhhans": "唐萍",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%94%90%E8%90%8D/61374382",
+            "nameEn": "Tang Ping",
+            "protectedLevel": 99,
+            "uid": "3e9621f24daa465483e6488e1a49311d",
+            "descEn": "Mainland Chinese actress",
+            "createDateUTC": "2025-10-14T08:45:34.819Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:24.485Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1953-08-21",
+            "nativeName": "卢奇",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760431523312_7429.jpg",
+            "descZhhans": "中国内地男演员、邓小平特型演员、厦门南洋职业学院电影学院院长",
+            "gender": "male",
+            "nameZh": "卢奇",
+            "nameZhhans": "卢奇",
+            "nameFr": "Lu Qi",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Lu Qi",
+            "descAr": "ممثل صيني",
+            "source": "https://www.wikidata.org/wiki/Q8981223",
+            "oid": "Q8981223",
+            "protectedLevel": 99,
+            "uid": "6c430e53975c463c8f509cac9bea7bd5",
+            "descEn": "Chinese actor (1953- )",
+            "descFr": "acteur chinois (1953- )",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-14T08:45:24.375Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "37c1fb6d441a4ac48121f044bec8ef26",
+            "target": "8a935277da0d45a082dfcefee9cb685a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "37c1fb6d441a4ac48121f044bec8ef26",
+            "target": "cfc7cbbcbdb64c3384a5723f2c1fac2b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3e9621f24daa465483e6488e1a49311d",
+            "target": "37c1fb6d441a4ac48121f044bec8ef26",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c430e53975c463c8f509cac9bea7bd5",
+            "target": "37c1fb6d441a4ac48121f044bec8ef26",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c430e53975c463c8f509cac9bea7bd5",
+            "target": "3e9621f24daa465483e6488e1a49311d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3e9621f24daa465483e6488e1a49311d",
+            "target": "6c430e53975c463c8f509cac9bea7bd5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8a935277da0d45a082dfcefee9cb685a",
+            "target": "cfc7cbbcbdb64c3384a5723f2c1fac2b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8a935277da0d45a082dfcefee9cb685a",
+            "target": "37c1fb6d441a4ac48121f044bec8ef26",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

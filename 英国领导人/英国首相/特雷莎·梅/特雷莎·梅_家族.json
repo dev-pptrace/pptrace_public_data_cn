@@ -1,0 +1,134 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1956-10-01T00:00:00Z",
+            "nativeName": "Theresa May",
+            "descJa": "イギリスの第76代首相",
+            "descZhhans": "英国第二位女性首相",
+            "gender": "female",
+            "nameFr": "Theresa May",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q264766",
+            "descAr": "رئيسة وزراء المملكة المتحدة",
+            "source": "https://www.wikidata.org/wiki/Q264766",
+            "uid": "82a251930b30422eb48f542464355604",
+            "nameRu": "Тереса Мэй",
+            "descFr": "femme d'État britannique",
+            "modified": "2025-11-26T23:34:04.046Z",
+            "nameJa": "テリーザ・メイ",
+            "descRu": "британский политик, премьер-министр Великобритании (2016-2019)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/82a251930b30422eb48f542464355604.webp",
+            "nameAr": "تيريزا ماي",
+            "nameZh": "文翠珊",
+            "nameZhhans": "特雷莎·梅",
+            "nameEn": "Theresa May",
+            "protectedLevel": 99,
+            "nameKo": "테리사 메이",
+            "descEn": "Prime Minister of the United Kingdom from 2016 to 2019",
+            "nationality": "United Kingdom",
+            "descZh": "前任英國首相・內政大臣",
+            "relationCount": 3,
+            "descKo": "영국의 제76대 총리"
+        },
+        {
+            "birthday": "+1917-08-20T00:00:00Z",
+            "nativeName": "Hubert Brasier",
+            "descZhhans": "（1917-1981）",
+            "gender": "male",
+            "nameZhhans": "海贝尔·布拉泽",
+            "nameFr": "Hubert Brasier",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q25816604",
+            "nameEn": "Hubert Brasier",
+            "source": "https://www.wikidata.org/wiki/Q25816604",
+            "protectedLevel": 99,
+            "uid": "0eef69a954594dcb97408cd3310598be",
+            "nameRu": "Хьюбер Брейсер",
+            "descEn": "(1917-1981)",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T13:05:13.731Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1928-07-18T00:00:00Z",
+            "nativeName": "Zaidee Mary Brasier",
+            "descZhhans": "（1928-1982年）",
+            "gender": "female",
+            "nameZhhans": "泽迪·玛丽·布雷泽",
+            "nameFr": "Zaidee Mary Brasier",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zaidee Mary Brasier",
+            "oid": "Q25845772",
+            "source": "https://www.wikidata.org/wiki/Q25845772",
+            "protectedLevel": 99,
+            "uid": "38eb4585eec941a1a2a0d5b108c34434",
+            "nameRu": "Зейди Мэри Брейсер",
+            "descEn": "(1928-1982)",
+            "nationality": "United Kingdom",
+            "modified": "2025-11-26T13:05:14.687Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1957-09-18T00:00:00Z",
+            "nativeName": "Philip May",
+            "descZhhans": "英国银行家、前英国首相配偶",
+            "gender": "male",
+            "nameFr": "Philip May",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q25194731",
+            "source": "https://www.wikidata.org/wiki/Q25194731",
+            "uid": "6001399191784518bb0f18b211fd318d",
+            "nameRu": "Филипп Мэй",
+            "descFr": "personnalité politique britannique",
+            "modified": "2025-11-26T23:34:04.904Z",
+            "nameJa": "フィリップ・メイ",
+            "descRu": "супруг бывшей премьер-министра Великобритании Терезы Мэй",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6001399191784518bb0f18b211fd318d.webp",
+            "nameAr": "فيليب ماي",
+            "nameZh": "菲利浦·梅",
+            "nameZhhans": "菲利浦·梅",
+            "nameEn": "Philip May",
+            "protectedLevel": 99,
+            "nameKo": "필립 메이",
+            "descEn": "British investment manager and the husband of politician Theresa May",
+            "nationality": "United Kingdom",
+            "descZh": "英國銀行家、前英國首相配偶",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "0eef69a954594dcb97408cd3310598be",
+            "target": "82a251930b30422eb48f542464355604",
+            "relation": "CHILD"
+        },
+        {
+            "source": "38eb4585eec941a1a2a0d5b108c34434",
+            "target": "82a251930b30422eb48f542464355604",
+            "relation": "CHILD"
+        },
+        {
+            "source": "82a251930b30422eb48f542464355604",
+            "target": "6001399191784518bb0f18b211fd318d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0eef69a954594dcb97408cd3310598be",
+            "target": "38eb4585eec941a1a2a0d5b108c34434",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "38eb4585eec941a1a2a0d5b108c34434",
+            "target": "0eef69a954594dcb97408cd3310598be",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6001399191784518bb0f18b211fd318d",
+            "target": "82a251930b30422eb48f542464355604",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

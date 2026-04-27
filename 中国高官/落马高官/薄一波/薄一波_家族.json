@@ -1,0 +1,525 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1949-07-03T00:00:00Z",
+            "descJa": "中国の元政治家",
+            "nativeName": "薄熙来",
+            "descZhhans": "原中共中央政治局委员、重庆市委书记",
+            "gender": "male",
+            "nameFr": "Bo Xilai",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q21822",
+            "source": "https://www.wikidata.org/wiki/Q21822",
+            "uid": "1c913395c9294148af34cd49a421c46a",
+            "nameRu": "Бо Силай",
+            "descFr": "ancien membre du Politburo du Parti communiste de Chine",
+            "modified": "2025-09-04T12:45:14.430Z",
+            "nameJa": "薄熙来",
+            "descRu": "Бывший китайский политик и деятель правящий коммунистической партии. Состоял в 17 созыве Политбюро ЦК КПК (2007—2012).",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1c913395c9294148af34cd49a421c46a.jpg",
+            "nameZh": "薄熙来",
+            "nameZhhans": "薄熙来",
+            "nameEn": "Bo Xilai",
+            "protectedLevel": "9",
+            "nameKo": "보시라이",
+            "descEn": "former Politburo member of the Chinese Communist Party",
+            "nationality": "People's Republic of China",
+            "descZh": "中共第十七届中央政治局委员、重庆市委原书记",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1919-10-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "胡明",
+            "descZhhans": "薄一波的第二任妻子",
+            "gender": "",
+            "nameZh": "胡明",
+            "nameZhhans": "胡明",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Hu Ming",
+            "oid": "Q97346665",
+            "source": "https://www.wikidata.org/wiki/Q97346665",
+            "protectedLevel": "99",
+            "uid": "abe6af69b1ef4fd0bcbdf00baf12820d",
+            "descEn": "Bai Yibo's second wife",
+            "nationality": "People's Republic of China",
+            "descZh": "中國共產黨和中華人民共和國主要領導人薄一波第二任妻子",
+            "modified": "2025-07-11T09:17:34.627Z",
+            "relationCount": 7
+        },
+        {
+            "birthday": "1977",
+            "image": "https://blog.pptrace.com/blogs/images/李望知.jpg",
+            "nativeName": "李望知",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "薄熙来和前妻李丹宇的孩子",
+            "gender": "male",
+            "nameZhhans": "李望知",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Wangzhi",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E6%9C%9B%E7%9F%A5",
+            "protectedLevel": "99",
+            "uid": "2c266cacba234325a0b50c50b74832de",
+            "descEn": "Bo Xilai and his ex-wife Li Danyu's child",
+            "createDateUTC": "2024-12-09T08:54:38.063Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:35.452Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1950",
+            "image": "https://blog.pptrace.com/blogs/images/%E6%9D%8E%E4%B8%B9%E5%AE%87.jpg",
+            "nativeName": "李丹宇",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "中国人民解放军总医院军医,薄熙来前妻",
+            "gender": "female",
+            "nameZhhans": "李丹宇",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Danyu",
+            "source": "https://zh.wikipedia.org/wiki/%E8%96%84%E7%86%99%E6%9D%A5",
+            "protectedLevel": "99",
+            "uid": "a6237b4a39fb43fea53bd6e9b6565a04",
+            "descEn": "Military doctor at the General Hospital of the Chinese People's Liberation Army, former wife of Bo Xilai",
+            "createDateUTC": "2024-12-09T08:43:44.436Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:36.240Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1908-02-17T00:00:00Z",
+            "nativeName": "薄一波",
+            "descZhhans": "中国政治人物",
+            "gender": "male",
+            "nameFr": "Bo Yibo",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q553682",
+            "source": "https://www.wikidata.org/wiki/Q553682",
+            "uid": "d85734fef6da48e2bb96b00e05647a3d",
+            "nameRu": "Бо Ибо",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:45:15.370Z",
+            "nameJa": "薄一波",
+            "descRu": "китайский государственный деятель",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d85734fef6da48e2bb96b00e05647a3d.jpg",
+            "nameAr": "بو ييبو",
+            "nameZh": "薄一波",
+            "nameZhhans": "薄一波",
+            "nameEn": "Bo Yibo",
+            "protectedLevel": "9",
+            "nameKo": "보이보",
+            "descEn": "Chinese politician (1908-2007)",
+            "nationality": "People's Republic of China",
+            "descZh": "中國政治人物",
+            "relationCount": 9
+        },
+        {
+            "birthday": "+1987-12-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/46082c3f7fb94a118177488c9971d654.jpg",
+            "nativeName": "薄瓜瓜",
+            "descZhhans": "薄熙来之子",
+            "gender": "male",
+            "nameZh": "薄瓜瓜",
+            "nameZhhans": "薄瓜瓜",
+            "nameFr": "Bo Guagua",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Bo Guagua",
+            "oid": "Q4931095",
+            "source": "https://www.wikidata.org/wiki/Q4931095",
+            "protectedLevel": "1",
+            "uid": "46082c3f7fb94a118177488c9971d654",
+            "descEn": "second son of former Chinese politician Bo Xilai",
+            "nationality": "People's Republic of China",
+            "descFr": "personnalité politique chinoise",
+            "descZh": "薄熙来之子",
+            "modified": "2025-09-04T12:45:16.157Z",
+            "relationCount": 3,
+            "nameJa": "薄瓜瓜"
+        },
+        {
+            "birthday": "+1958-11-15T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/谷开来.jpg",
+            "nativeName": "谷開來",
+            "descZhhans": "薄熙来之妻",
+            "gender": "female",
+            "nameZh": "谷開來",
+            "nameZhhans": "谷开来",
+            "nameFr": "Gu Kailai",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Gu Kailai",
+            "oid": "Q2499132",
+            "source": "https://www.wikidata.org/wiki/Q2499132",
+            "protectedLevel": "99",
+            "nameKo": "구카이라이",
+            "uid": "6f5c146695184159ab6f8b661730b08a",
+            "nameRu": "Гу Кайлай",
+            "descEn": "lawyer",
+            "nationality": "People's Republic of China",
+            "descZh": "薄熙来之妻",
+            "modified": "2024-12-16T10:06:51.900Z",
+            "relationCount": 4,
+            "nameJa": "谷開来"
+        },
+        {
+            "birthday": "1951",
+            "image": "https://blog.pptrace.com/blogs/images/薄熙成.jpg",
+            "nativeName": "薄熙成",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "中国扶贫开发协会副会长，北京市文化和旅游局局长，北京兴大助学基金会理事长。北京六合兴饭店管理公司董事长、中信证券股份有限公司独立董事",
+            "gender": "male",
+            "nameZhhans": "薄熙成",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Bao Xicheng",
+            "source": "https://baike.baidu.com/item/%E8%96%84%E7%86%99%E6%88%90/9850847",
+            "protectedLevel": "99",
+            "uid": "f6293ec2fc6b4cd0af54524a5ca5b3ba",
+            "descEn": "Vice President of the China Poverty Alleviation and Development Association, Director of the Beijing Municipal Bureau of Culture and Tourism, and Chairman of the Beijing Xingda Student Aid Foundation. Chairman of Beijing Liuhexing Hotel Management Company and Independent Director of CITIC Securities Co., Ltd.",
+            "createDateUTC": "2024-12-16T08:14:30.404Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:37.017Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "薄洁莹",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "国务院原副总理、原中共中央顾问委员会常务副主任薄一波次女",
+            "gender": "female",
+            "nameZhhans": "薄洁莹",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Bao Jieying",
+            "source": "https://zh.wikipedia.org/wiki/%E8%96%84%E4%B8%80%E6%B3%A2#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": "99",
+            "uid": "8c209dbab3ef4f17a85f5a13854f8ac2",
+            "descEn": "The second daughter of Bo Yibo, former Vice Premier of the State Council and former Executive Deputy Director of the Central Advisory Committee of the Communist Party of China",
+            "createDateUTC": "2024-12-16T08:11:36.406Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:37.890Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1950",
+            "image": "https://blog.pptrace.com/blogs/images/薄小莹.jpg",
+            "nativeName": "薄小莹",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "北京大学中国古代史研究中心、北京大学历史系副教授，薄一波之女",
+            "gender": "female",
+            "nameZhhans": "薄小莹",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Bao Xiaoying",
+            "source": "https://baike.baidu.com/item/%E8%96%84%E5%B0%8F%E8%8E%B9/10950110",
+            "protectedLevel": "99",
+            "uid": "43395c9fdda2472795030e76bb5f6e58",
+            "descEn": "Associate Professor at the Center for Ancient Chinese History and the Department of History at Peking University; daughter of Bo Yibo.",
+            "createDateUTC": "2024-12-16T08:00:02.962Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:38.691Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1954",
+            "image": "https://blog.pptrace.com/blogs/images/薄熙宁.jpg",
+            "nativeName": "薄熙宁",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "北京六合兴集团有限公司董事长",
+            "gender": "male",
+            "nameZhhans": "薄熙宁",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Bao Xining",
+            "source": "https://baike.baidu.com/item/%E8%96%84%E7%86%99%E5%AE%81/5902697",
+            "protectedLevel": "99",
+            "uid": "ef8a343f59684ee7a6e5f86f4380830c",
+            "descEn": "Chairman of Beijing Liuhexing Group Co., Ltd.",
+            "createDateUTC": "2024-12-16T08:16:50.664Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:39.471Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1947-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/薄熙永.jpg",
+            "nativeName": "薄熙永",
+            "descZhhans": "薄一波之子,中国光大集团董事长",
+            "gender": "male",
+            "nameZh": "薄熙永",
+            "nameZhhans": "薄熙永",
+            "nameFr": "Bo Xilai Wing",
+            "lastModifier": "blog@pptrace.com",
+            "nameEn": "Bo Xiyong",
+            "oid": "Q8925023",
+            "source": "https://www.wikidata.org/wiki/Q8925023",
+            "protectedLevel": "99",
+            "uid": "f7a609c05cef4062bf8241ef9e8b6fbc",
+            "descEn": "brother of Bo Xilai",
+            "nationality": "People's Republic of China",
+            "descZh": "薄一波之子",
+            "modified": "2024-12-16T09:56:25.249Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李如明",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "薄一波的第一任妻子（1926年结婚—1945年结束）",
+            "gender": "female",
+            "nameZhhans": "李如明",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Ruming",
+            "source": "https://zh.wikipedia.org/wiki/%E8%96%84%E4%B8%80%E6%B3%A2",
+            "protectedLevel": "99",
+            "uid": "d20779a4eb63471b923388ed8bd38820",
+            "descEn": "Bó Yībō's first wife (married in 1926—ended in 1945)",
+            "createDateUTC": "2024-12-16T08:06:47.670Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:40.250Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "薄熙莹",
+            "image": "https://blog.pptrace.com/blogs/images/薄熙莹.jpg",
+            "descZhhans": "北京大学教授，曾任外交部非洲司司长。",
+            "gender": "female",
+            "nameZh": "薄熙莹",
+            "nameZhhans": "薄熙莹",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Bao Xiying",
+            "source": "https://www.wikidata.org/wiki/Q127427748",
+            "oid": "Q127427748",
+            "protectedLevel": "99",
+            "uid": "4ffc48f00d4a4d04ab54a603039a1982",
+            "descEn": "Professor at Peking University, formerly Director of the African Department at the Ministry of Foreign Affairs.",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:41.031Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/许惠瑜.jpg",
+            "nativeName": "许惠瑜",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "台湾宜兰罗东博爱医院创办人许文政孙女, 薄瓜瓜妻子",
+            "gender": "female",
+            "nameZhhans": "许惠瑜",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xu Huiyu",
+            "source": "https://zh.wikipedia.org/wiki/%E8%96%84%E7%93%9C%E7%93%9C",
+            "protectedLevel": "99",
+            "uid": "c66dc99a3ace496a9650fd70d489a3a8",
+            "descEn": "Granddaughter of Xu Wenzheng, the founder of Luodong Bo'ai Hospital in Yilan, Taiwan; wife of Bo Gua Gua",
+            "createDateUTC": "2024-12-16T08:23:06.128Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:41.871Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1922-01-01T00:00:00Z",
+            "nativeName": "范承秀",
+            "descZhhans": "谷景生的夫人",
+            "gender": "female",
+            "nameZh": "范承秀",
+            "nameZhhans": "范承秀",
+            "nameEn": "Fan Chengxiu",
+            "oid": "Q30947812",
+            "source": "https://www.wikidata.org/wiki/Q30947812",
+            "protectedLevel": "1",
+            "uid": "d5f492aa6059432aac644d4cee92e826",
+            "descEn": "mother in law of Bo Xilai",
+            "nationality": "Republic of China",
+            "descZh": "谷景生的夫人",
+            "modified": "2022-12-11T07:57:14Z",
+            "relationCount": 2,
+            "nameJa": "范承秀",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1913-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0186927ea0b5478e88d6766d12dd2d04.jpg",
+            "nativeName": "谷景生",
+            "descZhhans": "中国人民解放军将领",
+            "gender": "male",
+            "nameZh": "谷景生",
+            "nameZhhans": "谷景生",
+            "nameFr": "Gu Jingsheng",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Gu Jingsheng",
+            "oid": "Q8288192",
+            "source": "https://www.wikidata.org/wiki/Q8288192",
+            "protectedLevel": "1",
+            "uid": "0186927ea0b5478e88d6766d12dd2d04",
+            "nameRu": "Гу Цзиншэн",
+            "descEn": "Chinese general",
+            "nationality": "People's Republic of China",
+            "descZh": "中国人民解放军将领",
+            "modified": "2025-09-04T12:45:16.979Z",
+            "relationCount": 2,
+            "nameJa": "谷景生"
+        }
+    ],
+    "edges": [
+        {
+            "source": "abe6af69b1ef4fd0bcbdf00baf12820d",
+            "target": "1c913395c9294148af34cd49a421c46a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c913395c9294148af34cd49a421c46a",
+            "target": "2c266cacba234325a0b50c50b74832de",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c913395c9294148af34cd49a421c46a",
+            "target": "a6237b4a39fb43fea53bd6e9b6565a04",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d85734fef6da48e2bb96b00e05647a3d",
+            "target": "1c913395c9294148af34cd49a421c46a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c913395c9294148af34cd49a421c46a",
+            "target": "46082c3f7fb94a118177488c9971d654",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c913395c9294148af34cd49a421c46a",
+            "target": "6f5c146695184159ab6f8b661730b08a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "abe6af69b1ef4fd0bcbdf00baf12820d",
+            "target": "f6293ec2fc6b4cd0af54524a5ca5b3ba",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abe6af69b1ef4fd0bcbdf00baf12820d",
+            "target": "8c209dbab3ef4f17a85f5a13854f8ac2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abe6af69b1ef4fd0bcbdf00baf12820d",
+            "target": "43395c9fdda2472795030e76bb5f6e58",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abe6af69b1ef4fd0bcbdf00baf12820d",
+            "target": "ef8a343f59684ee7a6e5f86f4380830c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abe6af69b1ef4fd0bcbdf00baf12820d",
+            "target": "f7a609c05cef4062bf8241ef9e8b6fbc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "abe6af69b1ef4fd0bcbdf00baf12820d",
+            "target": "d85734fef6da48e2bb96b00e05647a3d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a6237b4a39fb43fea53bd6e9b6565a04",
+            "target": "2c266cacba234325a0b50c50b74832de",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a6237b4a39fb43fea53bd6e9b6565a04",
+            "target": "1c913395c9294148af34cd49a421c46a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d85734fef6da48e2bb96b00e05647a3d",
+            "target": "ef8a343f59684ee7a6e5f86f4380830c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d85734fef6da48e2bb96b00e05647a3d",
+            "target": "f6293ec2fc6b4cd0af54524a5ca5b3ba",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d85734fef6da48e2bb96b00e05647a3d",
+            "target": "8c209dbab3ef4f17a85f5a13854f8ac2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d85734fef6da48e2bb96b00e05647a3d",
+            "target": "d20779a4eb63471b923388ed8bd38820",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d85734fef6da48e2bb96b00e05647a3d",
+            "target": "43395c9fdda2472795030e76bb5f6e58",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d85734fef6da48e2bb96b00e05647a3d",
+            "target": "4ffc48f00d4a4d04ab54a603039a1982",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d85734fef6da48e2bb96b00e05647a3d",
+            "target": "abe6af69b1ef4fd0bcbdf00baf12820d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d85734fef6da48e2bb96b00e05647a3d",
+            "target": "f7a609c05cef4062bf8241ef9e8b6fbc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "46082c3f7fb94a118177488c9971d654",
+            "target": "c66dc99a3ace496a9650fd70d489a3a8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6f5c146695184159ab6f8b661730b08a",
+            "target": "46082c3f7fb94a118177488c9971d654",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d5f492aa6059432aac644d4cee92e826",
+            "target": "6f5c146695184159ab6f8b661730b08a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0186927ea0b5478e88d6766d12dd2d04",
+            "target": "6f5c146695184159ab6f8b661730b08a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6f5c146695184159ab6f8b661730b08a",
+            "target": "1c913395c9294148af34cd49a421c46a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d20779a4eb63471b923388ed8bd38820",
+            "target": "4ffc48f00d4a4d04ab54a603039a1982",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d20779a4eb63471b923388ed8bd38820",
+            "target": "d85734fef6da48e2bb96b00e05647a3d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c66dc99a3ace496a9650fd70d489a3a8",
+            "target": "46082c3f7fb94a118177488c9971d654",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d5f492aa6059432aac644d4cee92e826",
+            "target": "0186927ea0b5478e88d6766d12dd2d04",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0186927ea0b5478e88d6766d12dd2d04",
+            "target": "d5f492aa6059432aac644d4cee92e826",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,525 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1928-06-13T00:00:00Z",
+            "descJa": "香港の実業家",
+            "nativeName": "李嘉誠",
+            "descZhhans": "香港企业家",
+            "gender": "male",
+            "nameFr": "Li Ka-shing",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q20151",
+            "source": "https://www.wikidata.org/wiki/Q20151",
+            "uid": "4803f5e549e340b59df4f66646e3a35b",
+            "nameRu": "Ли Цзячэн",
+            "modified": "2025-09-04T12:47:17.937Z",
+            "nameJa": "李嘉誠",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4803f5e549e340b59df4f66646e3a35b.jpg",
+            "nameAr": "لي كا شينج",
+            "nameZh": "李嘉誠",
+            "nameZhhans": "李嘉诚",
+            "nameEn": "Li Ka-shing",
+            "protectedLevel": "9",
+            "nameKo": "리자청",
+            "descEn": "Hong Kong entrepreneur",
+            "nationality": "Canada",
+            "descZh": "香港企業家",
+            "relationCount": 5
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250323/1742717941299_4771.jpg",
+            "nativeName": "庄碧琴",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李嘉诚的母亲",
+            "gender": "female",
+            "nameZhhans": "庄碧琴",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhuang Biqin",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%98%89%E8%AA%A0",
+            "protectedLevel": "99",
+            "uid": "825708d3182540f8a7952da75ac1ee7f",
+            "descEn": "Li Ka-shing's mother",
+            "createDateUTC": "2025-03-23T08:19:02.247Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:17:58.970Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1898",
+            "nativeName": "李云经",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-23/李云经_6911572.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "亚洲首富李嘉诚之父",
+            "gender": "male",
+            "nameZhhans": "李云经",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Yunjing",
+            "source": "https://baike.baidu.com/item/李云经/6911572",
+            "protectedLevel": "99",
+            "uid": "ae26a73ce0f94623a59b13f056cc46dd",
+            "descEn": "Li Ka-shing's father, the richest man in Asia",
+            "nationality": "",
+            "createDateUTC": "2025-03-23T08:14:00.332Z",
+            "modified": "2025-07-11T09:17:59.851Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1964-08-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-23/李泽钜_10479682.jpg",
+            "nativeName": "Victor Li",
+            "descZhhans": "第十四届全国政协委员，李嘉诚长子，长江实业集团主席",
+            "nameAr": "فيكتور لي",
+            "gender": "male",
+            "nameZh": "李澤鉅",
+            "nameZhhans": "李泽钜",
+            "nameFr": "Victor Li",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Victor Li",
+            "descAr": "رجل أعمال كندي",
+            "oid": "Q700167",
+            "source": "https://www.wikidata.org/wiki/Q700167",
+            "protectedLevel": "99",
+            "uid": "5a9ed730a9574d359f6084f373f6aed6",
+            "nameRu": "Виктор Ли",
+            "descEn": "Hong Kong businessman",
+            "nationality": "Canada",
+            "descZh": "香港企業家",
+            "modified": "2025-03-23T08:13:57.867Z",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1966-11-08T00:00:00Z",
+            "nativeName": "Richard Li",
+            "descZhhans": "盈科拓展集团创办人、主席兼行政总裁",
+            "gender": "male",
+            "nameFr": "Richard Li",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "رائد أعمال كندي",
+            "oid": "Q712663",
+            "source": "https://www.wikidata.org/wiki/Q712663",
+            "uid": "f29b45581d1e426593317b9e1d0f22ee",
+            "nameRu": "Ричард Ли",
+            "modified": "2025-03-23T08:13:48.333Z",
+            "nameJa": "李沢楷",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-23/李泽楷_325054.jpg",
+            "nameAr": "ريتشارد لي",
+            "nameZh": "李澤楷",
+            "nameZhhans": "李泽楷",
+            "nameEn": "Richard Li",
+            "protectedLevel": "99",
+            "nameKo": "리처드 리",
+            "descEn": "Chairman of Pacific Century CyberWorks",
+            "nationality": "Canada",
+            "descZh": "電訊盈科董事局主席",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1933-01-01T00:00:00Z",
+            "nativeName": "庄月明",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-23/庄月明_1518709.jpg",
+            "descZhhans": "香港富商李嘉诚的表妹兼妻子",
+            "gender": "female",
+            "nameZh": "莊月明",
+            "nameZhhans": "庄月明",
+            "nameFr": "Chong Yuet Ming",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chong Yuet Ming",
+            "oid": "Q7212474",
+            "source": "https://www.wikidata.org/wiki/Q7212474",
+            "protectedLevel": "99",
+            "nameKo": "종윗밍",
+            "uid": "67e67e7b26ca4390a6ead9f03ed16729",
+            "descEn": "wife of Li Ka-shing",
+            "nationality": "Q1054923",
+            "descZh": "李嘉誠之妻",
+            "modified": "2025-03-23T08:13:56.195Z",
+            "relationCount": 5,
+            "descKo": "리자청의 부인",
+            "nameJa": "荘月明"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "李思颖",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李嘉诚家族成员",
+            "gender": "female",
+            "nameZhhans": "李思颖",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Siying",
+            "source": "https://baike.baidu.com/item/李思颖/63135724",
+            "protectedLevel": "99",
+            "uid": "80b55fbaf8cf43caa43d154813c52ecb",
+            "descEn": "Li Ka-shing family members",
+            "createDateUTC": "2025-03-23T08:14:05.279Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:00.630Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2000",
+            "image": "https://blog.pptrace.com/blogs/images/20251110/1762814311416_2136.jpg",
+            "nativeName": "李燕容",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李泽钜的女儿，李嘉诚的孙女",
+            "gender": "female",
+            "nameZhhans": "李燕容",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Yanrong",
+            "source": "https://baike.baidu.com/item/李燕容/63135799",
+            "protectedLevel": 99,
+            "uid": "ed57ff34dcd44add9c691a67dc3d4288",
+            "descEn": "Li Ka-shing family members",
+            "createDateUTC": "2025-03-23T08:14:04.461Z",
+            "nationality": "",
+            "modified": "2025-11-10T22:38:34.740Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1926-10-03T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-23/李思德_23273882.jpg",
+            "nativeName": "李思德 艾蒂安",
+            "descZhhans": "李嘉诚长孙女、长实集团企业业务发展部经理",
+            "nameAr": "ستيفانو لي سايد",
+            "gender": "male",
+            "nameZh": "李思德",
+            "nameZhhans": "李思德",
+            "nameFr": "Étienne Li Side",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Stephen Li Side",
+            "oid": "Q17101399",
+            "source": "https://www.wikidata.org/wiki/Q17101399",
+            "protectedLevel": "99",
+            "uid": "f9a12f982ed5449b883fea3113544d18",
+            "nameRu": "Иосиф Ли Сыдэ",
+            "descEn": "Chinese bishop",
+            "nationality": "People's Republic of China",
+            "descFr": "prélat catholique chinois",
+            "descZh": "天主教天津教区主教",
+            "modified": "2025-03-23T08:14:03.631Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "李长禧",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李嘉诚家族成员",
+            "gender": "male",
+            "nameZhhans": "李长禧",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Zhangxi",
+            "source": "https://baike.baidu.com/item/李长禧/63135872",
+            "protectedLevel": "99",
+            "uid": "554719bbc2904d1a9ea1649998fe6399",
+            "descEn": "Li Ka-shing family members",
+            "createDateUTC": "2025-03-23T08:14:02.004Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:02.390Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1969",
+            "nativeName": "王俪桥",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-23/王俪桥_6779679.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李泽钜之妻",
+            "gender": "",
+            "nameZhhans": "王俪桥",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Liqiao",
+            "source": "https://baike.baidu.com/item/王俪桥/6779679",
+            "protectedLevel": "99",
+            "uid": "452284551e574346940432a03f0601b5",
+            "descEn": "Li Zeju's wife",
+            "createDateUTC": "2025-03-23T08:14:06.104Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:03.210Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1988-06-23T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-23/梁洛施_734666.jpg",
+            "nativeName": "梁洛施",
+            "descZhhans": "歌手、演员",
+            "gender": "female",
+            "nameZh": "梁洛施",
+            "nameZhhans": "梁洛施",
+            "nameFr": "Isabella Leong",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isabella Leong",
+            "oid": "Q254180",
+            "source": "https://www.wikidata.org/wiki/Q254180",
+            "protectedLevel": "99",
+            "nameKo": "이사벨라 롱",
+            "uid": "1ab347189caf44c398af8e27a82b85b8",
+            "nameRu": "Изабелла Люн",
+            "descEn": "Hong Kong actress and singer",
+            "nationality": "People's Republic of China",
+            "descFr": "chanteuse, actrice et mannequin hongkongaise",
+            "descZh": "香港女歌手、演员",
+            "modified": "2025-03-23T08:13:59.502Z",
+            "relationCount": 4,
+            "nameJa": "イザベラ・リョン"
+        },
+        {
+            "birthday": "2009-4-26",
+            "nativeName": "李长治",
+            "image": "https://blog.pptrace.com/blogs/images/2025-03-23/李长治_1467484.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李嘉诚的孙子、梁洛施与李泽楷之长子",
+            "gender": "",
+            "nameZhhans": "李长治",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Ethan Li",
+            "source": "https://baike.baidu.com/item/李长治/1467484",
+            "protectedLevel": "99",
+            "uid": "cb88e08877cb484aa4bd062cb0c7fa1f",
+            "descEn": "Li Ka-shing's grandson, Leila Lo, and the eldest son of Richard Li.",
+            "nationality": "",
+            "createDateUTC": "2025-03-23T08:13:53.320Z",
+            "modified": "2025-07-11T09:18:04.151Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "李长亨",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李泽楷与梁洛施之子",
+            "gender": "male",
+            "nameZhhans": "李长亨",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Zhangheng",
+            "source": "https://baike.baidu.com/item/李长亨/63135750",
+            "protectedLevel": "99",
+            "uid": "5e5cbd11c87d44a9a1853067cb4be657",
+            "descEn": "Li Ze Kai and Leung Lok Si's son",
+            "createDateUTC": "2025-03-23T08:13:52.386Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:04.910Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "李长轩",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李泽楷与梁洛施之子",
+            "gender": "male",
+            "nameZhhans": "李长轩",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Zhangxuan",
+            "source": "https://baike.baidu.com/item/李长轩/63135767",
+            "protectedLevel": "99",
+            "uid": "ec2f6ef86efe4076b2d148569579eea0",
+            "descEn": "Li Ze Kai and Leung Lok Shi's son",
+            "createDateUTC": "2025-03-23T08:13:51.363Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:05.682Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "邱碧云",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "李嘉诚的岳母",
+            "gender": "female",
+            "nameZhhans": "邱碧云",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Qiu Biyun",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%98%89%E8%AA%A0",
+            "protectedLevel": "99",
+            "uid": "6beead12a9c44fd4970afeed85f54728",
+            "descEn": "Li Ka-shing's mother-in-law",
+            "createDateUTC": "2025-03-23T08:24:46.126Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:06.575Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1909",
+            "image": "https://blog.pptrace.com/blogs/images/20250323/1742718097977_3501.jpg",
+            "nativeName": "庄静庵",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "香港中南钟表公司创始人",
+            "gender": "male",
+            "nameZhhans": "庄静庵",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhuang Jingan",
+            "source": "https://baike.baidu.com/item/庄静庵/2704644",
+            "protectedLevel": "99",
+            "uid": "8631cf76f061467b9afa39f590242d4a",
+            "descEn": "Founder of Hong Kong Zhongnan Watch Company",
+            "nationality": "",
+            "createDateUTC": "2025-03-23T08:14:01.166Z",
+            "modified": "2025-07-11T09:18:07.391Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "825708d3182540f8a7952da75ac1ee7f",
+            "target": "4803f5e549e340b59df4f66646e3a35b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ae26a73ce0f94623a59b13f056cc46dd",
+            "target": "4803f5e549e340b59df4f66646e3a35b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4803f5e549e340b59df4f66646e3a35b",
+            "target": "5a9ed730a9574d359f6084f373f6aed6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4803f5e549e340b59df4f66646e3a35b",
+            "target": "f29b45581d1e426593317b9e1d0f22ee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4803f5e549e340b59df4f66646e3a35b",
+            "target": "67e67e7b26ca4390a6ead9f03ed16729",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "825708d3182540f8a7952da75ac1ee7f",
+            "target": "ae26a73ce0f94623a59b13f056cc46dd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ae26a73ce0f94623a59b13f056cc46dd",
+            "target": "825708d3182540f8a7952da75ac1ee7f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5a9ed730a9574d359f6084f373f6aed6",
+            "target": "80b55fbaf8cf43caa43d154813c52ecb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a9ed730a9574d359f6084f373f6aed6",
+            "target": "ed57ff34dcd44add9c691a67dc3d4288",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a9ed730a9574d359f6084f373f6aed6",
+            "target": "f9a12f982ed5449b883fea3113544d18",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a9ed730a9574d359f6084f373f6aed6",
+            "target": "554719bbc2904d1a9ea1649998fe6399",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a9ed730a9574d359f6084f373f6aed6",
+            "target": "452284551e574346940432a03f0601b5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "67e67e7b26ca4390a6ead9f03ed16729",
+            "target": "5a9ed730a9574d359f6084f373f6aed6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f29b45581d1e426593317b9e1d0f22ee",
+            "target": "1ab347189caf44c398af8e27a82b85b8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f29b45581d1e426593317b9e1d0f22ee",
+            "target": "cb88e08877cb484aa4bd062cb0c7fa1f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f29b45581d1e426593317b9e1d0f22ee",
+            "target": "5e5cbd11c87d44a9a1853067cb4be657",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f29b45581d1e426593317b9e1d0f22ee",
+            "target": "ec2f6ef86efe4076b2d148569579eea0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "67e67e7b26ca4390a6ead9f03ed16729",
+            "target": "f29b45581d1e426593317b9e1d0f22ee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6beead12a9c44fd4970afeed85f54728",
+            "target": "67e67e7b26ca4390a6ead9f03ed16729",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8631cf76f061467b9afa39f590242d4a",
+            "target": "67e67e7b26ca4390a6ead9f03ed16729",
+            "relation": "CHILD"
+        },
+        {
+            "source": "67e67e7b26ca4390a6ead9f03ed16729",
+            "target": "4803f5e549e340b59df4f66646e3a35b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6beead12a9c44fd4970afeed85f54728",
+            "target": "8631cf76f061467b9afa39f590242d4a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8631cf76f061467b9afa39f590242d4a",
+            "target": "6beead12a9c44fd4970afeed85f54728",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1ab347189caf44c398af8e27a82b85b8",
+            "target": "cb88e08877cb484aa4bd062cb0c7fa1f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1ab347189caf44c398af8e27a82b85b8",
+            "target": "5e5cbd11c87d44a9a1853067cb4be657",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1ab347189caf44c398af8e27a82b85b8",
+            "target": "ec2f6ef86efe4076b2d148569579eea0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "452284551e574346940432a03f0601b5",
+            "target": "80b55fbaf8cf43caa43d154813c52ecb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "452284551e574346940432a03f0601b5",
+            "target": "ed57ff34dcd44add9c691a67dc3d4288",
+            "relation": "CHILD"
+        },
+        {
+            "source": "452284551e574346940432a03f0601b5",
+            "target": "f9a12f982ed5449b883fea3113544d18",
+            "relation": "CHILD"
+        },
+        {
+            "source": "452284551e574346940432a03f0601b5",
+            "target": "554719bbc2904d1a9ea1649998fe6399",
+            "relation": "CHILD"
+        },
+        {
+            "source": "452284551e574346940432a03f0601b5",
+            "target": "5a9ed730a9574d359f6084f373f6aed6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1ab347189caf44c398af8e27a82b85b8",
+            "target": "f29b45581d1e426593317b9e1d0f22ee",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

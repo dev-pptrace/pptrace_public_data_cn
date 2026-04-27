@@ -1,0 +1,150 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760525444128_4695.jpg",
+            "nativeName": "王颜晴",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国航天员蔡旭哲的妻子",
+            "gender": "female",
+            "nameZhhans": "王颜晴",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E9%A2%9C%E6%99%B4/61306762",
+            "nameEn": "Wang Yanqing",
+            "protectedLevel": 99,
+            "uid": "00b256cde0664270a15d2c8fc5ef72bc",
+            "descEn": "the wife of Chinese astronaut Cai Xuzhe",
+            "createDateUTC": "2025-10-15T10:50:45.262Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:54.051Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1976-05-00",
+            "nativeName": "蔡旭哲",
+            "descJa": "中国人の軍事パイロット、宇宙飛行士である",
+            "descZhhans": "中国人民解放军航天员大队一级航天员，神舟十九号航天员乘组指令长",
+            "gender": "male",
+            "nameFr": "Cai Xuzhe",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q112206264",
+            "source": "https://www.wikidata.org/wiki/Q112206264",
+            "uid": "880226174509433db0e6f04e38521327",
+            "nameRu": "Цай Сюйчжэ",
+            "modified": "2025-10-15T10:50:38.777Z",
+            "nameJa": "蔡旭哲",
+            "descRu": "китайский космонавт",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760525437774_9808.jpg",
+            "nameZh": "蔡旭哲",
+            "nameZhhans": "蔡旭哲",
+            "nameEn": "Cai Xuzhe",
+            "protectedLevel": 99,
+            "nameKo": "차이쉬저",
+            "descEn": "Chinese astronaut",
+            "nationality": "People's Republic of China",
+            "descZh": "中国航天员",
+            "relationCount": 3,
+            "descKo": "중국의 군 조종사 겸 우주인"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈小俊",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国航天员蔡旭哲的母亲",
+            "gender": "female",
+            "nameZhhans": "陈小俊",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E5%B0%8F%E4%BF%8A/61311424",
+            "nameEn": "Chen Xiaojun",
+            "protectedLevel": 99,
+            "uid": "6dd507e6923a4c4bafdadcd3a730a1f0",
+            "descEn": "the mother of Chinese astronaut Cai Xuzhe",
+            "createDateUTC": "2025-10-15T10:50:51.841Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:54.807Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "蔡占魁",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国航天员蔡旭哲的父亲",
+            "gender": "male",
+            "nameZhhans": "蔡占魁",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%94%A1%E5%8D%A0%E9%AD%81/61311378",
+            "nameEn": "Cai Zhan Kui",
+            "protectedLevel": 99,
+            "uid": "0ba2d7aa9ef34e1180167f5e006ddca5",
+            "descEn": "the father of Chinese astronaut Cai Xuzhe",
+            "createDateUTC": "2025-10-15T10:50:46.962Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:55.591Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760525449837_9487.jpg",
+            "nativeName": "蔡旭娜",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国航天员蔡旭哲的姐姐",
+            "gender": "female",
+            "nameZhhans": "蔡旭娜",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%94%A1%E6%97%AD%E5%A8%9C/61311462",
+            "nameEn": "Cai Xuna",
+            "protectedLevel": 99,
+            "uid": "9b66c755c3e24be59e9cecc814a13945",
+            "descEn": "Cai Xuzhe's older sister (the older sister of Chinese astronaut Cai Xuzhe)",
+            "createDateUTC": "2025-10-15T10:50:50.668Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:56.365Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "00b256cde0664270a15d2c8fc5ef72bc",
+            "target": "880226174509433db0e6f04e38521327",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6dd507e6923a4c4bafdadcd3a730a1f0",
+            "target": "880226174509433db0e6f04e38521327",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0ba2d7aa9ef34e1180167f5e006ddca5",
+            "target": "880226174509433db0e6f04e38521327",
+            "relation": "CHILD"
+        },
+        {
+            "source": "880226174509433db0e6f04e38521327",
+            "target": "00b256cde0664270a15d2c8fc5ef72bc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0ba2d7aa9ef34e1180167f5e006ddca5",
+            "target": "6dd507e6923a4c4bafdadcd3a730a1f0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0ba2d7aa9ef34e1180167f5e006ddca5",
+            "target": "9b66c755c3e24be59e9cecc814a13945",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6dd507e6923a4c4bafdadcd3a730a1f0",
+            "target": "9b66c755c3e24be59e9cecc814a13945",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6dd507e6923a4c4bafdadcd3a730a1f0",
+            "target": "0ba2d7aa9ef34e1180167f5e006ddca5",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

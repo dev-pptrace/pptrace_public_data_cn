@@ -1,0 +1,155 @@
+{
+    "nodes": [
+        {
+            "birthday": "2017-06-07",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309429327_8008.jpg",
+            "nativeName": "小太阳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "金巧巧与于冬的幼子",
+            "gender": "male",
+            "nameZhhans": "小太阳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Little Sun",
+            "source": "https://baike.baidu.com/item/%E5%B0%8F%E5%A4%AA%E9%98%B3/22684319",
+            "protectedLevel": 99,
+            "uid": "60f6a8b2ed1040fb8d20eaf53984e584",
+            "descEn": "Jin Qiaoqiao and Yu Dong's youngest son",
+            "createDateUTC": "2025-10-12T22:50:30.468Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:13.306Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1975-04-21",
+            "nativeName": "金巧巧",
+            "descZhhans": "中国大陆女演员",
+            "gender": "female",
+            "nameFr": "Jin Qiaoqiao",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q8260177",
+            "source": "https://www.wikidata.org/wiki/Q8260177",
+            "uid": "f535420cb8fd4674bd6b9a16749b63e9",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-12T22:49:52.325Z",
+            "nameJa": "ジン・チャオチャオ",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309390851_8426.jpg",
+            "nameZh": "金巧巧",
+            "nameZhhans": "金巧巧",
+            "nameEn": "Jin Qiaoqiao",
+            "protectedLevel": 99,
+            "nameKo": "진차오차오",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中国大陆女演员",
+            "relationCount": 3,
+            "descKo": "중국 배우"
+        },
+        {
+            "birthday": "1971-01-01",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309411707_1464.jpg",
+            "nativeName": "于冬",
+            "nameAr": "يو دونغ",
+            "descZhhans": "中国内地男演员、博纳影业集团董事长，中国电影家协会副主席",
+            "gender": "male",
+            "nameZh": "于冬",
+            "nameZhhans": "于冬",
+            "nameFr": "Yu Dong",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Yu Dong",
+            "descAr": "منتج أفلام صيني",
+            "oid": "Q8059909",
+            "source": "https://www.wikidata.org/wiki/Q8059909",
+            "protectedLevel": 99,
+            "uid": "61b49eb452484a758a84f357905cb6d6",
+            "nameRu": "Юй Дун",
+            "descEn": "Chinese film producer",
+            "nationality": "People's Republic of China",
+            "descFr": "producteur chinois",
+            "modified": "2025-10-12T22:50:12.653Z",
+            "relationCount": 4,
+            "descRu": "китайский кинопродюсер"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309437058_4282.jpg",
+            "nativeName": "臧黎璐",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "博纳集团公司老板于冬的前妻",
+            "gender": "female",
+            "nameZhhans": "臧黎璐",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zang Lilu",
+            "source": "https://baike.baidu.com/item/%E8%87%A7%E9%BB%8E%E7%92%90/14075628",
+            "protectedLevel": 99,
+            "uid": "e34b070a155a422e9004706d75611724",
+            "descEn": "Yu Dong's ex-wife, the owner of Bona Group.",
+            "createDateUTC": "2025-10-12T22:50:37.870Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:14.106Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2013-08-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760309433464_6980.jpg",
+            "nativeName": "小西瓜",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "金巧巧、于冬的女儿",
+            "gender": "female",
+            "nameZhhans": "小西瓜",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Little Watermelon",
+            "source": "https://baike.baidu.com/item/%E5%B0%8F%E8%A5%BF%E7%93%9C/8837810",
+            "protectedLevel": 99,
+            "uid": "9e32a2fe08844b8a94c55b993dfd475d",
+            "descEn": "Jin Qiaoqiao and Yu Dong's daughter",
+            "createDateUTC": "2025-10-12T22:50:34.250Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:14.886Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "f535420cb8fd4674bd6b9a16749b63e9",
+            "target": "60f6a8b2ed1040fb8d20eaf53984e584",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61b49eb452484a758a84f357905cb6d6",
+            "target": "60f6a8b2ed1040fb8d20eaf53984e584",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61b49eb452484a758a84f357905cb6d6",
+            "target": "e34b070a155a422e9004706d75611724",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "61b49eb452484a758a84f357905cb6d6",
+            "target": "9e32a2fe08844b8a94c55b993dfd475d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61b49eb452484a758a84f357905cb6d6",
+            "target": "f535420cb8fd4674bd6b9a16749b63e9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f535420cb8fd4674bd6b9a16749b63e9",
+            "target": "61b49eb452484a758a84f357905cb6d6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f535420cb8fd4674bd6b9a16749b63e9",
+            "target": "9e32a2fe08844b8a94c55b993dfd475d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e34b070a155a422e9004706d75611724",
+            "target": "61b49eb452484a758a84f357905cb6d6",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,176 @@
+{
+    "nodes": [
+        {
+            "birthday": "1970-09-19",
+            "nativeName": "Christy Chung",
+            "descZhhans": "加拿大女演员",
+            "gender": "female",
+            "nameFr": "Christy Chung",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة كندية",
+            "oid": "Q1041384",
+            "source": "https://www.wikidata.org/wiki/Q1041384",
+            "uid": "d3521859c57d45cdb05a82f5991c9e4f",
+            "nameRu": "Кристи Чунг",
+            "descFr": "actrice",
+            "modified": "2025-10-13T02:11:32.449Z",
+            "nameJa": "クリスティ・チョン",
+            "descRu": "канадская актриса",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321489122_4616.jpg",
+            "nameAr": "كريستي تشونغ",
+            "nameZh": "鍾麗緹",
+            "nameZhhans": "钟丽缇",
+            "nameEn": "Christy Chung",
+            "protectedLevel": 99,
+            "nameKo": "종려시",
+            "descEn": "Canadian actress",
+            "nationality": "Canada",
+            "descZh": "加拿大女演員",
+            "relationCount": 5
+        },
+        {
+            "birthday": "1982-07-12",
+            "nativeName": "张伦硕",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321515039_1533.jpg",
+            "descZhhans": "中国内地男歌手、演员",
+            "gender": "male",
+            "nameZh": "张伦硕",
+            "nameZhhans": "张伦硕",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Lunshuo",
+            "oid": "Q11066484",
+            "source": "https://www.wikidata.org/wiki/Q11066484",
+            "protectedLevel": 99,
+            "uid": "8eebea085d5b4362be963622c5145bc9",
+            "descEn": "Mainland Chinese male singer and actor",
+            "nationality": "",
+            "descZh": "演员、歌手艺人",
+            "modified": "2025-10-13T06:29:00.406Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1998-01-07",
+            "nativeName": "Yasmine Ross[1-2]",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321539126_2081.jpg",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "钟丽缇的大女儿",
+            "gender": "female",
+            "nameZhhans": "严书琴",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yan Shuqin",
+            "source": "https://baike.baidu.com/item/%E4%B8%A5%E4%B9%A6%E7%90%B4/7975186",
+            "protectedLevel": 99,
+            "uid": "7d1f134655c647fda2b5a3345df7bc96",
+            "descEn": "Zhong Liti's oldest daughter",
+            "createDateUTC": "2025-10-13T02:12:19.913Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:01.166Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1967",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321536217_8311.jpg",
+            "nativeName": "Jon[14]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾音乐人",
+            "gender": "male",
+            "nameZhhans": "严铮",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E4%B8%A5%E9%93%AE/17482",
+            "nameEn": "Yan Zheng",
+            "protectedLevel": 99,
+            "uid": "5a56d243b2c6410882b1686c0028661c",
+            "descEn": "Taiwanese musician from China",
+            "createDateUTC": "2025-10-13T02:12:17.054Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:02.006Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2010-02-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321533247_4010.jpg",
+            "nativeName": "Cayla",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "钟丽缇的小女儿",
+            "gender": "female",
+            "nameZhhans": "张凯琳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Kailin Zhang",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%87%AF%E7%90%B3/52577911",
+            "protectedLevel": 99,
+            "uid": "ac8942892fba4e66b0ae6dc1eecf3c16",
+            "descEn": "Zhong Liti's youngest daughter",
+            "createDateUTC": "2025-10-13T02:12:14.036Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:02.786Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2008",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760321529382_2787.jpg",
+            "nativeName": "Jaden",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "钟丽缇的二女儿",
+            "gender": "female",
+            "nameZhhans": "Jaden",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jaden",
+            "source": "https://baike.baidu.com/item/Jaden/20191426",
+            "protectedLevel": 99,
+            "uid": "abac141a92fb48f7ae0a22ea290106ef",
+            "descEn": "Zhong Liti's second daughter",
+            "createDateUTC": "2025-10-13T02:12:10.462Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:03.522Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "d3521859c57d45cdb05a82f5991c9e4f",
+            "target": "8eebea085d5b4362be963622c5145bc9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d3521859c57d45cdb05a82f5991c9e4f",
+            "target": "7d1f134655c647fda2b5a3345df7bc96",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d3521859c57d45cdb05a82f5991c9e4f",
+            "target": "5a56d243b2c6410882b1686c0028661c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d3521859c57d45cdb05a82f5991c9e4f",
+            "target": "ac8942892fba4e66b0ae6dc1eecf3c16",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d3521859c57d45cdb05a82f5991c9e4f",
+            "target": "abac141a92fb48f7ae0a22ea290106ef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a56d243b2c6410882b1686c0028661c",
+            "target": "abac141a92fb48f7ae0a22ea290106ef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a56d243b2c6410882b1686c0028661c",
+            "target": "ac8942892fba4e66b0ae6dc1eecf3c16",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a56d243b2c6410882b1686c0028661c",
+            "target": "d3521859c57d45cdb05a82f5991c9e4f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8eebea085d5b4362be963622c5145bc9",
+            "target": "d3521859c57d45cdb05a82f5991c9e4f",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

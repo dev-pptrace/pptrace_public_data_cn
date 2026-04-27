@@ -1,0 +1,177 @@
+{
+    "nodes": [
+        {
+            "birthday": "1969-10-07",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760257081443_1146.jpg",
+            "nativeName": "陳浩民",
+            "descZhhans": "香港演员、歌手",
+            "nameAr": "بيني تشان",
+            "gender": "male",
+            "nameZh": "陳浩民",
+            "nameZhhans": "陈浩民",
+            "nameFr": "Benny Chan",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Benny Chan",
+            "oid": "Q700235",
+            "source": "https://www.wikidata.org/wiki/Q700235",
+            "protectedLevel": 99,
+            "uid": "6546fe1191a6468f82185bff07d53b31",
+            "nameRu": "Бенни Чан",
+            "descEn": "Hong Kong actor and singer",
+            "nationality": "People's Republic of China",
+            "descZh": "香港演员、歌手",
+            "modified": "2025-10-12T08:18:02.763Z",
+            "relationCount": 5,
+            "nameJa": "陳浩民"
+        },
+        {
+            "birthday": "1985-11-30",
+            "nativeName": "蔣麗莎",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760257109520_8832.jpg",
+            "descZhhans": "中国内地女模特、服装设计师",
+            "gender": "female",
+            "nameZh": "蔣麗莎",
+            "nameZhhans": "蒋丽莎",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jiang Lisha",
+            "source": "https://www.wikidata.org/wiki/Q32149484",
+            "oid": "Q32149484",
+            "protectedLevel": 99,
+            "uid": "e163713804ef4d68a28d32c3c3dadc7d",
+            "descEn": "Chinese model",
+            "descFr": "mannequin chinoise",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-13T06:21:26.429Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "2014-12-12",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760257381422_2519.jpg",
+            "nativeName": "陈若嫣",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国香港演员陈浩民与蒋丽莎的第三名女儿。",
+            "gender": "female",
+            "nameZhhans": "陈若嫣",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Ruoyan",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E8%8B%A5%E5%AB%A3/23365767",
+            "protectedLevel": 99,
+            "uid": "ca31de3a3f2e486986f0885f843338bc",
+            "descEn": "Chen Haomin, an actor from Hong Kong, and his third daughter with Jiang Lisha.",
+            "createDateUTC": "2025-10-12T08:23:02.365Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:32.087Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2011-11-30",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760257378233_2163.jpg",
+            "nativeName": "Elizabeth",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "著名演员陈浩民的女儿",
+            "gender": "female",
+            "nameZhhans": "陈雅薷",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Yarou",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E9%9B%85%E8%96%B7/1979972",
+            "protectedLevel": 99,
+            "uid": "9403b487c8234ea69d2b0471b60aeb80",
+            "descEn": "The daughter of famous actor Chen Haomin",
+            "createDateUTC": "2025-10-12T08:22:59.155Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:32.851Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2016-03-30",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "Victoria",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈浩民与蒋丽莎的第四个女儿",
+            "gender": "female",
+            "nameZhhans": "Victoria",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/Victoria/19486741",
+            "nameEn": "Victoria",
+            "protectedLevel": 99,
+            "uid": "a1dcff44ae304651b661c7fef7cc5b6a",
+            "descEn": "Chen Haomin and Jiang Lisha's fourth daughter",
+            "createDateUTC": "2025-10-12T08:22:55.315Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:33.637Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2013-09-23",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760257370644_6986.jpg",
+            "nativeName": "陈璟逸",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈浩民与蒋丽莎之子",
+            "gender": "male",
+            "nameZhhans": "陈璟逸",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Jingyi",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E7%92%9F%E9%80%B8/18894347",
+            "protectedLevel": 99,
+            "uid": "ace3911046c64c4fafeba88793f04167",
+            "descEn": "The son of Chen Haomin and Jiang Lisha",
+            "createDateUTC": "2025-10-12T08:22:53.686Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:34.394Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "6546fe1191a6468f82185bff07d53b31",
+            "target": "e163713804ef4d68a28d32c3c3dadc7d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6546fe1191a6468f82185bff07d53b31",
+            "target": "ca31de3a3f2e486986f0885f843338bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6546fe1191a6468f82185bff07d53b31",
+            "target": "9403b487c8234ea69d2b0471b60aeb80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6546fe1191a6468f82185bff07d53b31",
+            "target": "a1dcff44ae304651b661c7fef7cc5b6a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6546fe1191a6468f82185bff07d53b31",
+            "target": "ace3911046c64c4fafeba88793f04167",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e163713804ef4d68a28d32c3c3dadc7d",
+            "target": "ace3911046c64c4fafeba88793f04167",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e163713804ef4d68a28d32c3c3dadc7d",
+            "target": "a1dcff44ae304651b661c7fef7cc5b6a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e163713804ef4d68a28d32c3c3dadc7d",
+            "target": "9403b487c8234ea69d2b0471b60aeb80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e163713804ef4d68a28d32c3c3dadc7d",
+            "target": "ca31de3a3f2e486986f0885f843338bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e163713804ef4d68a28d32c3c3dadc7d",
+            "target": "6546fe1191a6468f82185bff07d53b31",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

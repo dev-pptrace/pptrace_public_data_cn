@@ -1,0 +1,69 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1838-06-14T00:00:00Z",
+            "nativeName": "山縣有朋",
+            "descJa": "日本の第3・9代内閣総理大臣（1838-1922）",
+            "descZhhans": "旧日本帝国元帅陆军大将",
+            "gender": "male",
+            "nameFr": "Yamagata Aritomo",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q297636",
+            "source": "https://www.wikidata.org/wiki/Q297636",
+            "descAr": "رئيس وزراء اليابان",
+            "uid": "136ca072b08c4246b9697a2af9cbb918",
+            "nameRu": "Ямагата Аритомо",
+            "descFr": "militaire japonais",
+            "modified": "2025-11-17T10:07:34.694Z",
+            "nameJa": "山縣有朋",
+            "descRu": "премьер-министр Японии",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/136ca072b08c4246b9697a2af9cbb918.webp",
+            "nameAr": "أريتومو ياماغاتا",
+            "nameZh": "山縣有朋",
+            "nameZhhans": "山县有朋",
+            "nameEn": "Yamagata Aritomo",
+            "protectedLevel": 99,
+            "nameKo": "야마가타 아리토모",
+            "descEn": "Prime Minister of Japan (1838-1922)",
+            "nationality": "Japan",
+            "descZh": "旧日本帝國元帥陸軍大將",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제3·9대 내각총리대신, 군인 (1838-1922)"
+        },
+        {
+            "birthday": "+1851-06-13T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0e533bbcbaa247609b885143b2337e08.webp",
+            "nativeName": "山縣友子",
+            "descJa": "元内閣総理大臣・山縣有朋夫人",
+            "descZhhans": "1851 - 某些 1893",
+            "gender": "female",
+            "nameZhhans": "山田智子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tomoko Yamagata",
+            "oid": "Q108780716",
+            "source": "https://www.wikidata.org/wiki/Q108780716",
+            "protectedLevel": 99,
+            "uid": "0e533bbcbaa247609b885143b2337e08",
+            "nameRu": "Ямагата Томоко",
+            "descEn": "1851 - certain 1893",
+            "nationality": "Japan",
+            "modified": "2025-11-17T10:07:35.509Z",
+            "relationCount": 1,
+            "nameJa": "山縣友子",
+            "descRu": "японка"
+        }
+    ],
+    "edges": [
+        {
+            "source": "136ca072b08c4246b9697a2af9cbb918",
+            "target": "0e533bbcbaa247609b885143b2337e08",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0e533bbcbaa247609b885143b2337e08",
+            "target": "136ca072b08c4246b9697a2af9cbb918",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

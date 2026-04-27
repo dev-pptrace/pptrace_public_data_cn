@@ -1,0 +1,111 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1916-01-01T00:00:00Z",
+            "nativeName": "汪东兴",
+            "descJa": "元中国共産党中央委員会副主席 (1916-2015)",
+            "descZhhans": "前中国共产党中央委员会副主席 (1916-2015)",
+            "gender": "male",
+            "nameFr": "Wang Dongxing",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q630015",
+            "source": "https://www.wikidata.org/wiki/Q630015",
+            "uid": "618f24673877460fbe6242d9b8723424",
+            "nameRu": "Ван Дунсин",
+            "descFr": "principal garde du corps de Mao Zedong durant la Révolution culturelle (1916-2015)",
+            "modified": "2025-09-04T12:44:06.329Z",
+            "nameJa": "汪東興",
+            "descRu": "китайский коммунистический политик и военный",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/618f24673877460fbe6242d9b8723424.jpg",
+            "nameZh": "汪东兴",
+            "nameZhhans": "汪东兴",
+            "nameEn": "Wang Dongxing",
+            "protectedLevel": "1",
+            "nameKo": "왕둥싱",
+            "descEn": "former Vice Chairman of the Chinese Communist Party (1916-2015)",
+            "nationality": "People's Republic of China",
+            "descZh": "前中國共產黨中央委員會副主席 (1916-2015)",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "姚湘娥",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "汪东兴的妻子",
+            "gender": "female",
+            "nameZhhans": "姚湘娥",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yao Xiang'e",
+            "source": "https://baike.baidu.com/item/%E5%A7%9A%E6%B9%98%E5%A8%A5/7539671",
+            "protectedLevel": 1,
+            "uid": "73122f9be57a4ea6aeba0ad05ae5042d",
+            "descEn": "Wang Dongxing's wife",
+            "createDateUTC": "2025-10-02T11:27:44.026Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:44.354Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "汪延群",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "汪东兴之女",
+            "gender": "",
+            "nameZhhans": "汪延群",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Yanqun",
+            "source": "https://baike.baidu.com/item/%E6%B1%AA%E5%BB%B6%E7%BE%A4/18460498",
+            "protectedLevel": 1,
+            "uid": "d10192d9d3044006b80445366a8c864d",
+            "descEn": "Wang Dongxing's daughter",
+            "createDateUTC": "2025-10-02T11:27:42.826Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:45.157Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "汪振凯",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "汪东兴之子",
+            "gender": "",
+            "nameZhhans": "汪振凯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Zenkai",
+            "source": "https://baike.baidu.com/item/%E6%B1%AA%E6%8C%AF%E5%87%AF/10956609",
+            "protectedLevel": 1,
+            "uid": "90d57b96b928466398f248a5e1c05940",
+            "descEn": "Wang Dongxing's son",
+            "createDateUTC": "2025-10-02T11:27:41.083Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:46.497Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "618f24673877460fbe6242d9b8723424",
+            "target": "73122f9be57a4ea6aeba0ad05ae5042d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "618f24673877460fbe6242d9b8723424",
+            "target": "d10192d9d3044006b80445366a8c864d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "618f24673877460fbe6242d9b8723424",
+            "target": "90d57b96b928466398f248a5e1c05940",
+            "relation": "CHILD"
+        },
+        {
+            "source": "73122f9be57a4ea6aeba0ad05ae5042d",
+            "target": "618f24673877460fbe6242d9b8723424",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

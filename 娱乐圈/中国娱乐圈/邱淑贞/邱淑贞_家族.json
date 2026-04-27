@@ -1,0 +1,177 @@
+{
+    "nodes": [
+        {
+            "birthday": "1968-05-16",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760339488019_4144.jpg",
+            "nativeName": "邱淑貞",
+            "descZhhans": "中国香港女演员",
+            "gender": "female",
+            "nameZh": "邱淑貞",
+            "nameZhhans": "邱淑贞",
+            "nameFr": "Chingmy Yau",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chingmy Yau",
+            "descAr": "ممثلة صينية",
+            "oid": "Q838209",
+            "source": "https://www.wikidata.org/wiki/Q838209",
+            "protectedLevel": 99,
+            "nameKo": "구숙정",
+            "uid": "537fa166de524002b1d7e7754c3c44bc",
+            "nameRu": "Чингми Яу",
+            "descEn": "actress from Hong Kong",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice",
+            "modified": "2025-10-13T07:11:31.674Z",
+            "relationCount": 6,
+            "nameJa": "チンミー・ヤウ"
+        },
+        {
+            "birthday": "2001-08-13",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760339521839_7529.jpg",
+            "nativeName": "Ayla",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "邱淑贞的女儿",
+            "gender": "female",
+            "nameZhhans": "Ayla",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ayla",
+            "source": "https://baike.baidu.com/item/Ayla/61017913",
+            "protectedLevel": 99,
+            "uid": "9fec9209732146b481ec926ef942ce1b",
+            "descEn": "Cherrie Ying's daughter",
+            "createDateUTC": "2025-10-13T07:12:02.714Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:45.609Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2004",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760339518456_4950.jpg",
+            "nativeName": "沈日",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "邱淑贞的二女儿",
+            "gender": "female",
+            "nameZhhans": "沈日",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%B2%88%E6%97%A5/20583741",
+            "nameEn": "Shen Ri",
+            "protectedLevel": 99,
+            "uid": "851318570d0a4dd68132ff5da963a709",
+            "descEn": "Ching Sheüng-chun's second daughter",
+            "createDateUTC": "2025-10-13T07:11:59.354Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:46.389Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760339513818_2314.jpg",
+            "nativeName": "沈晨",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "邱淑贞与沈嘉伟的小女儿",
+            "gender": "female",
+            "nameZhhans": "沈晨",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%B2%88%E6%99%A8/16510197",
+            "nameEn": "Chen Shen",
+            "protectedLevel": 99,
+            "uid": "4da8b3a55c044d4ba734a80f178811dd",
+            "descEn": "Ching Suet-yan and Shen Jiawei's youngest daughter",
+            "createDateUTC": "2025-10-13T07:11:55.055Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:47.171Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+2001-08-13T00:00:00Z",
+            "descZhhans": "香港女性模特儿",
+            "gender": "female",
+            "nameZh": "沈月",
+            "nameZhhans": "沈月",
+            "nameEn": "Ayla Sham Yuet",
+            "oid": "Q97254233",
+            "source": "https://www.wikidata.org/wiki/Q97254233",
+            "protectedLevel": "1",
+            "uid": "fe5dd019a45a4b8c8e04964dd478186e",
+            "descEn": "Hong Kong female model",
+            "nationality": "Q8646",
+            "descZh": "香港女性模特兒",
+            "modified": "2023-07-03T23:42:28Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "1968",
+            "nativeName": "沈嘉伟",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760339795127_8369.jpg",
+            "descZhhans": "中国香港企业家、I·T公司总裁、I·T时装集团创始人",
+            "gender": "male",
+            "nameZh": "沈嘉偉",
+            "nameZhhans": "沈嘉伟",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Sham Kar Wai",
+            "oid": "Q11138019",
+            "source": "https://www.wikidata.org/wiki/Q11138019",
+            "protectedLevel": 99,
+            "uid": "acb203d64d944d98b25ce6f2bcf8c210",
+            "descEn": "Hong Kong businessman",
+            "nationality": "",
+            "descZh": "香港商人",
+            "modified": "2025-10-13T07:16:36.124Z",
+            "relationCount": 5
+        }
+    ],
+    "edges": [
+        {
+            "source": "537fa166de524002b1d7e7754c3c44bc",
+            "target": "9fec9209732146b481ec926ef942ce1b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "537fa166de524002b1d7e7754c3c44bc",
+            "target": "851318570d0a4dd68132ff5da963a709",
+            "relation": "CHILD"
+        },
+        {
+            "source": "537fa166de524002b1d7e7754c3c44bc",
+            "target": "4da8b3a55c044d4ba734a80f178811dd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "537fa166de524002b1d7e7754c3c44bc",
+            "target": "fe5dd019a45a4b8c8e04964dd478186e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "537fa166de524002b1d7e7754c3c44bc",
+            "target": "acb203d64d944d98b25ce6f2bcf8c210",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "acb203d64d944d98b25ce6f2bcf8c210",
+            "target": "9fec9209732146b481ec926ef942ce1b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "acb203d64d944d98b25ce6f2bcf8c210",
+            "target": "851318570d0a4dd68132ff5da963a709",
+            "relation": "CHILD"
+        },
+        {
+            "source": "acb203d64d944d98b25ce6f2bcf8c210",
+            "target": "4da8b3a55c044d4ba734a80f178811dd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "acb203d64d944d98b25ce6f2bcf8c210",
+            "target": "fe5dd019a45a4b8c8e04964dd478186e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "acb203d64d944d98b25ce6f2bcf8c210",
+            "target": "537fa166de524002b1d7e7754c3c44bc",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

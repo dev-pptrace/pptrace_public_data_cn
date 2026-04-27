@@ -1,0 +1,70 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1838-03-11T00:00:00Z",
+            "nativeName": "大隈重信",
+            "descJa": "日本の第8・17代内閣総理大臣（1838-1922）",
+            "descZhhans": "日本武士、政治家、教育家",
+            "gender": "male",
+            "nameFr": "Ōkuma Shigenobu",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "oid": "Q243141",
+            "source": "https://www.wikidata.org/wiki/Q243141",
+            "uid": "a55c35ef782843cdbeac64647f23a0f0",
+            "nameRu": "Окума Сигэнобу",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:07:47.369Z",
+            "nameJa": "大隈重信",
+            "descRu": "Японский самурай и политик",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a55c35ef782843cdbeac64647f23a0f0.webp",
+            "nameAr": "شيغينوبو أوكوما",
+            "nameZh": "大隈重信",
+            "nameZhhans": "大隈重信",
+            "nameEn": "Ōkuma Shigenobu",
+            "protectedLevel": 99,
+            "nameKo": "오쿠마 시게노부",
+            "descEn": "Japanese politician (1838-1922)",
+            "nationality": "Japan",
+            "descZh": "日本政治家、教育家、前首相",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제8·17대 내각총리대신, 교육자 (1838-1922)"
+        },
+        {
+            "birthday": "+1850-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4a8d5099f39547bf9b722002201b92c5.webp",
+            "nativeName": "大隈綾子",
+            "descJa": "大隈重信の2番目の妻",
+            "descZhhans": "大隈重信的妻子",
+            "gender": "female",
+            "nameZh": "大隈綾子",
+            "nameZhhans": "大隈绫子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ayako Ōkuma",
+            "oid": "Q17362573",
+            "source": "https://www.wikidata.org/wiki/Q17362573",
+            "protectedLevel": 99,
+            "uid": "4a8d5099f39547bf9b722002201b92c5",
+            "nameRu": "Оокума, Аяко",
+            "descEn": "wife of Shigenobu Ōkuma",
+            "nationality": "Japan",
+            "modified": "2025-11-17T10:07:48.185Z",
+            "relationCount": 1,
+            "nameJa": "大隈綾子",
+            "descRu": "жена Сигенобу Окума"
+        }
+    ],
+    "edges": [
+        {
+            "source": "a55c35ef782843cdbeac64647f23a0f0",
+            "target": "4a8d5099f39547bf9b722002201b92c5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4a8d5099f39547bf9b722002201b92c5",
+            "target": "a55c35ef782843cdbeac64647f23a0f0",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

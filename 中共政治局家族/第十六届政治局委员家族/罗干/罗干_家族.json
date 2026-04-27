@@ -1,0 +1,33 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1935-07-18T00:00:00Z",
+            "nativeName": "罗干",
+            "descZhhans": "中国政治人物",
+            "gender": "male",
+            "nameFr": "Luo Gan",
+            "descAr": "سياسي صيني",
+            "oid": "Q705248",
+            "source": "https://www.wikidata.org/wiki/Q705248",
+            "uid": "884e13d479944209b6c80722d7dc08eb",
+            "nameRu": "Ло Гань",
+            "descFr": "homme politique chinois",
+            "modified": "2024-01-27T23:00:00Z",
+            "nameJa": "羅幹",
+            "descRu": "китайский политик",
+            "nameAr": "لو غان",
+            "nameZh": "罗干",
+            "nameZhhans": "罗干",
+            "nameEn": "Luo Gan",
+            "protectedLevel": "1",
+            "nameKo": "뤄간",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descZh": "中国政治人物",
+            "relationCount": 0,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

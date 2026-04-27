@@ -1,0 +1,461 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1942-12-03T00:00:00Z",
+            "descJa": "中国の元政治家",
+            "nativeName": "周永康",
+            "descZhhans": "第十七届中共中央政治局常委、中央政法委书记",
+            "gender": "male",
+            "nameFr": "Zhou Yongkang",
+            "lastModifier": "admin@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q198042",
+            "source": "https://www.wikidata.org/wiki/Q198042",
+            "uid": "f15ac8f4d3004699a55fc8604ee5f8c5",
+            "nameRu": "Чжоу Юнкан",
+            "descFr": "homme politique chinois",
+            "modified": "2024-12-22T22:56:43.910Z",
+            "nameJa": "周永康",
+            "image": "https://blog.pptrace.com/blogs/images/周永康.jpg",
+            "nameAr": "تشو يونغ كانغ",
+            "nameZh": "周永康",
+            "nameZhhans": "周永康",
+            "nameEn": "Zhou Yongkang",
+            "protectedLevel": "99",
+            "nameKo": "저우융캉",
+            "descEn": "former Politburo Standing Committee member of the Chinese Communist Party",
+            "nationality": "People's Republic of China",
+            "descZh": "第十七屆中共中央政治局常委、中央政法委書記",
+            "relationCount": 6
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "周秀金",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "周永康的母亲",
+            "gender": "female",
+            "nameZhhans": "周秀金",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhou Xiujin",
+            "source": "https://zh.wikipedia.org/wiki/%E5%91%A8%E6%B0%B8%E5%BA%B7",
+            "protectedLevel": "99",
+            "uid": "8e17e23760164dbb944de7a05fa3360f",
+            "descEn": "Zhou Yongkang's mother",
+            "createDateUTC": "2024-12-22T22:34:50.084Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:21.050Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "周义生",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "周永康的父亲",
+            "gender": "male",
+            "nameZhhans": "周义生",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhou Yisheng",
+            "source": "https://zh.wikipedia.org/wiki/%E5%91%A8%E6%B0%B8%E5%BA%B7",
+            "protectedLevel": "99",
+            "uid": "8d7d1d956bac4b3c820387791a1c0f1f",
+            "descEn": "Zhou Yongkang's father",
+            "createDateUTC": "2024-12-22T22:32:54.653Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:21.853Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1972-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/周滨.jpg",
+            "nativeName": "周滨",
+            "descZhhans": "周永康长子",
+            "gender": "male",
+            "nameZh": "周滨",
+            "nameZhhans": "周滨",
+            "nameFr": "Zhou Bin",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Zhou Bin",
+            "oid": "Q15904745",
+            "source": "https://www.wikidata.org/wiki/Q15904745",
+            "protectedLevel": "99",
+            "uid": "53d8b612ecb34fe7a344a688a4602d91",
+            "nameRu": "Чжоу Бинь",
+            "descEn": "Chinese businessman, son of Zhou Yongkang",
+            "nationality": "People's Republic of China",
+            "descZh": "周永康长子",
+            "modified": "2024-12-22T22:55:06.303Z",
+            "relationCount": 3,
+            "descRu": "сын Чжоу Юнкана"
+        },
+        {
+            "birthday": "+1975-01-01T00:00:00Z",
+            "nativeName": "周涵",
+            "descZhhans": "周永康次子",
+            "gender": "male",
+            "nameZh": "周涵",
+            "nameZhhans": "周涵",
+            "nameFr": "Zhou Han",
+            "nameEn": "Zhou Han",
+            "oid": "Q17023447",
+            "source": "https://www.wikidata.org/wiki/Q17023447",
+            "protectedLevel": "1",
+            "uid": "13a268f88949476c9907c89a406df584",
+            "nameRu": "Чжоу Хань",
+            "descEn": "Chinese businessman, son of Zhou Yongkang",
+            "nationality": "People's Republic of China",
+            "descZh": "周永康次子",
+            "modified": "2024-09-06T22:19:44Z",
+            "relationCount": 2,
+            "descRu": "сын Чжоу Юнкана",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1970-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/贾晓晔.jpg",
+            "nativeName": "贾晓晔",
+            "descZhhans": "周永康之妻",
+            "gender": "female",
+            "nameZh": "贾晓烨",
+            "nameZhhans": "贾晓晔",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Jia Xiaoye",
+            "oid": "Q15954024",
+            "source": "https://www.wikidata.org/wiki/Q15954024",
+            "protectedLevel": "99",
+            "uid": "30c50d0a71c54082be9d07edcba5312b",
+            "nameRu": "Цзя Сяое",
+            "descEn": "wife of Zhou Yongkang",
+            "nationality": "People's Republic of China",
+            "descZh": "周永康之妻",
+            "modified": "2024-12-22T22:51:06.026Z",
+            "relationCount": 1,
+            "descRu": "2-я жена Чжоу Юнкана"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/王淑华.jpg",
+            "nativeName": "王淑华",
+            "descZhhans": "周永康之妻",
+            "gender": "female",
+            "nameZh": "王淑华",
+            "nameZhhans": "王淑华",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Wang Shuhua",
+            "oid": "Q16603522",
+            "source": "https://www.wikidata.org/wiki/Q16603522",
+            "protectedLevel": "99",
+            "uid": "97c26d47e151438cb2dd5eeeef3a4ec8",
+            "nameRu": "Ван Шухуа",
+            "descEn": "wife of Zhou Yongkanng",
+            "nationality": "People's Republic of China",
+            "descZh": "周永康之妻",
+            "modified": "2024-12-22T22:55:28.733Z",
+            "relationCount": 3,
+            "descRu": "1-я жена Чжоу Юнкана"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "周元青",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "周永康的三弟",
+            "gender": "male",
+            "nameZhhans": "周元青",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhou Yuanqing",
+            "source": "https://zh.wikipedia.org/wiki/%E5%91%A8%E6%B0%B8%E5%BA%B7",
+            "protectedLevel": "99",
+            "uid": "145db50ef1224aedb0a79fed5d19eaf7",
+            "descEn": "Zhou Yongkang's third brother",
+            "createDateUTC": "2024-12-22T23:04:59.792Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:22.628Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "周元兴",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "周永康的二弟",
+            "gender": "male",
+            "nameZhhans": "周元兴",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhou Yuanxing",
+            "source": "https://zh.wikipedia.org/wiki/%E5%91%A8%E6%B0%B8%E5%BA%B7",
+            "protectedLevel": "99",
+            "uid": "c3017f026d0246cb98a4be395370f313",
+            "descEn": "Zhou Yongkang's second brother",
+            "createDateUTC": "2024-12-22T23:03:34.751Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:23.455Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1971-01-01T00:00:00Z",
+            "nativeName": "黄婉",
+            "image": "https://blog.pptrace.com/blogs/images/黄婉.jpg",
+            "descZhhans": "周永康的儿媳，周滨的妻子",
+            "gender": "female",
+            "nameZh": "黄婉",
+            "nameZhhans": "黄婉",
+            "lastModifier": "admin@pptrace.com",
+            "nameEn": "Huang Wan",
+            "oid": "Q16908369",
+            "source": "https://www.wikidata.org/wiki/Q16908369",
+            "protectedLevel": "99",
+            "uid": "ef72183edd8b466f88840e72cd54ae0f",
+            "nameRu": "Хуан Вань",
+            "descEn": "daughter in law of Zhou Yongkang",
+            "nationality": "",
+            "descZh": "周永康儿媳",
+            "modified": "2024-12-22T22:55:13.503Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1974",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "周锋",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "周永康的侄子",
+            "gender": "male",
+            "nameZhhans": "周锋",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%91%A8%E9%94%8B/19229805",
+            "nameEn": "Zhou Feng",
+            "protectedLevel": "99",
+            "uid": "e5ff09e7ddc2426789226d16fbc0423f",
+            "descEn": "Zhou Yongkang's nephew",
+            "createDateUTC": "2024-12-22T23:10:38.946Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:24.374Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1951-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "周玲英",
+            "descZhhans": "周永康之弟周元青的妻子",
+            "gender": "female",
+            "nameZh": "周玲英",
+            "nameZhhans": "周玲英",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhou Lingying",
+            "oid": "Q16336651",
+            "source": "https://www.wikidata.org/wiki/Q16336651",
+            "protectedLevel": "99",
+            "uid": "7c14f2af8dd949beb772a4c9aa00b5b5",
+            "descEn": "The wife of Zhou Yuankang's younger brother, Zhou Yuanqing",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:25.271Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1944-10-01T00:00:00Z",
+            "nativeName": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "descZhhans": "中共前政法委书记周永康亲家，前美国海斯科公司主席、北京中旭阳光能源科技股份有限公司董事",
+            "gender": "male",
+            "nameZh": "黄渝生",
+            "nameZhhans": "黄渝生",
+            "nameFr": "Huang Yusheng",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Huang Yusheng",
+            "source": "https://www.wikidata.org/wiki/Q16336176",
+            "oid": "Q16336176",
+            "protectedLevel": "1",
+            "uid": "8712445a0dfd48f9b0d5143a36fcc0be",
+            "descEn": "Zhou Yongkang, former Party Committee Secretary of the Political and Legal Affairs Commission of the CCP and father-in-law, former chairman of Haisco Corporation in the United States, and director of Beijing Zhongxu Sunshine Energy Technology Co., Ltd.",
+            "nationality": "",
+            "descZh": "中共前政法委书记周永康亲家，前美国海斯科公司主席、北京中旭阳光能源科技股份有限公司董事",
+            "modified": "2025-07-11T09:11:26.212Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1942-01-01T00:00:00Z",
+            "nativeName": "詹敏利",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "descZhhans": "周永康儿媳黄婉的母亲",
+            "gender": "female",
+            "nameZh": "詹敏利",
+            "nameZhhans": "詹敏利",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zan Minli",
+            "oid": "Q16336303",
+            "source": "https://www.wikidata.org/wiki/Q16336303",
+            "protectedLevel": 99,
+            "uid": "1454fed670894b8c99034c192e5cde76",
+            "descEn": "Zhou Yongkang's son-in-law Huang Wan's mother",
+            "nationality": "",
+            "modified": "2025-10-27T06:00:11.849Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1904-03-30T00:00:00Z",
+            "nativeName": "黄汲清",
+            "descZhhans": "中国地质学家（1904—1995）",
+            "gender": "male",
+            "nameFr": "Huang Jiqing",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "جيولوجي صيني",
+            "oid": "Q379407",
+            "source": "https://www.wikidata.org/wiki/Q379407",
+            "uid": "22f998afac5d45a8a9eae9cdaa683155",
+            "nameRu": "Хуан Цзыцинь",
+            "descFr": "géologue chinois",
+            "modified": "2025-09-04T12:43:28.550Z",
+            "descRu": "Китайский учёный",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/22f998afac5d45a8a9eae9cdaa683155.jpg",
+            "nameZh": "黄汲清",
+            "nameZhhans": "黄汲清",
+            "nameEn": "Huang Jiqing",
+            "protectedLevel": "1",
+            "nameKo": "황지칭",
+            "descEn": "Chinese geologist",
+            "nationality": "People's Republic of China",
+            "descZh": "中国地质学家（1904—1995）",
+            "relationCount": 1,
+            "descKo": "중국 지질학자"
+        }
+    ],
+    "edges": [
+        {
+            "source": "8e17e23760164dbb944de7a05fa3360f",
+            "target": "f15ac8f4d3004699a55fc8604ee5f8c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8d7d1d956bac4b3c820387791a1c0f1f",
+            "target": "f15ac8f4d3004699a55fc8604ee5f8c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f15ac8f4d3004699a55fc8604ee5f8c5",
+            "target": "53d8b612ecb34fe7a344a688a4602d91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f15ac8f4d3004699a55fc8604ee5f8c5",
+            "target": "13a268f88949476c9907c89a406df584",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f15ac8f4d3004699a55fc8604ee5f8c5",
+            "target": "30c50d0a71c54082be9d07edcba5312b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f15ac8f4d3004699a55fc8604ee5f8c5",
+            "target": "97c26d47e151438cb2dd5eeeef3a4ec8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8e17e23760164dbb944de7a05fa3360f",
+            "target": "145db50ef1224aedb0a79fed5d19eaf7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e17e23760164dbb944de7a05fa3360f",
+            "target": "c3017f026d0246cb98a4be395370f313",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8e17e23760164dbb944de7a05fa3360f",
+            "target": "8d7d1d956bac4b3c820387791a1c0f1f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8d7d1d956bac4b3c820387791a1c0f1f",
+            "target": "145db50ef1224aedb0a79fed5d19eaf7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8d7d1d956bac4b3c820387791a1c0f1f",
+            "target": "c3017f026d0246cb98a4be395370f313",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8d7d1d956bac4b3c820387791a1c0f1f",
+            "target": "8e17e23760164dbb944de7a05fa3360f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "97c26d47e151438cb2dd5eeeef3a4ec8",
+            "target": "53d8b612ecb34fe7a344a688a4602d91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "53d8b612ecb34fe7a344a688a4602d91",
+            "target": "ef72183edd8b466f88840e72cd54ae0f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "97c26d47e151438cb2dd5eeeef3a4ec8",
+            "target": "13a268f88949476c9907c89a406df584",
+            "relation": "CHILD"
+        },
+        {
+            "source": "30c50d0a71c54082be9d07edcba5312b",
+            "target": "f15ac8f4d3004699a55fc8604ee5f8c5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "97c26d47e151438cb2dd5eeeef3a4ec8",
+            "target": "f15ac8f4d3004699a55fc8604ee5f8c5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "145db50ef1224aedb0a79fed5d19eaf7",
+            "target": "e5ff09e7ddc2426789226d16fbc0423f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "145db50ef1224aedb0a79fed5d19eaf7",
+            "target": "7c14f2af8dd949beb772a4c9aa00b5b5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7c14f2af8dd949beb772a4c9aa00b5b5",
+            "target": "e5ff09e7ddc2426789226d16fbc0423f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7c14f2af8dd949beb772a4c9aa00b5b5",
+            "target": "145db50ef1224aedb0a79fed5d19eaf7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8712445a0dfd48f9b0d5143a36fcc0be",
+            "target": "ef72183edd8b466f88840e72cd54ae0f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1454fed670894b8c99034c192e5cde76",
+            "target": "ef72183edd8b466f88840e72cd54ae0f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ef72183edd8b466f88840e72cd54ae0f",
+            "target": "53d8b612ecb34fe7a344a688a4602d91",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "22f998afac5d45a8a9eae9cdaa683155",
+            "target": "8712445a0dfd48f9b0d5143a36fcc0be",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8712445a0dfd48f9b0d5143a36fcc0be",
+            "target": "1454fed670894b8c99034c192e5cde76",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1454fed670894b8c99034c192e5cde76",
+            "target": "8712445a0dfd48f9b0d5143a36fcc0be",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

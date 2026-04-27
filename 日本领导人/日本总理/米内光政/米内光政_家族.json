@@ -1,0 +1,67 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1880-03-02T00:00:00Z",
+            "nativeName": "米内光政",
+            "descJa": "日本の政治家、軍人、第37代内閣総理大臣 (1880-1948)",
+            "descZhhans": "日本内阁总理大臣（首相）",
+            "gender": "male",
+            "nameFr": "Mitsumasa Yonai",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q715231",
+            "oid": "Q715231",
+            "uid": "629564aee96e48219c18909441094792",
+            "nameRu": "Мицумаса Ёнай",
+            "descFr": "homme politique japonais",
+            "modified": "2025-11-17T10:09:08.645Z",
+            "nameJa": "米内光政",
+            "descRu": "японский военный и государственный деятель, адмирал",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/629564aee96e48219c18909441094792.webp",
+            "nameAr": "ميتسوماسا يوناي",
+            "nameZh": "米內光政",
+            "nameZhhans": "米内光政",
+            "nameEn": "Mitsumasa Yonai",
+            "protectedLevel": 99,
+            "nameKo": "요나이 미쓰마사",
+            "descEn": "Prime Minister of Japan (1880-1948)",
+            "nationality": "Japan",
+            "descZh": "日本內閣總理大臣（首相）",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제37대 내각총리대신, 군인 (1880-1948)"
+        },
+        {
+            "birthday": "+1888-00-00T00:00:00Z",
+            "nativeName": "米内こま",
+            "descZhhans": "日本政治家，第二十七任日本首相的妻子，活跃于20世纪初。",
+            "gender": "female",
+            "nameZh": "米內小真",
+            "nameZhhans": "米内小真",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Koma Yonai",
+            "oid": "Q108780338",
+            "source": "https://www.wikidata.org/wiki/Q108780338",
+            "protectedLevel": 99,
+            "uid": "04300b8c007f415d8d7d844b331d9d44",
+            "descEn": "Japanese politician and wife of the 37th Prime Minister of Japan, active in early 20th century.",
+            "nationality": "Japan",
+            "modified": "2025-11-27T11:15:44.157Z",
+            "relationCount": 1,
+            "nameJa": "米内こま",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "629564aee96e48219c18909441094792",
+            "target": "04300b8c007f415d8d7d844b331d9d44",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "04300b8c007f415d8d7d844b331d9d44",
+            "target": "629564aee96e48219c18909441094792",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

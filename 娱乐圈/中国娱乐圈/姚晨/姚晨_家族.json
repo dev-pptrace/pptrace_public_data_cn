@@ -1,0 +1,241 @@
+{
+    "nodes": [
+        {
+            "birthday": "1979-10-05",
+            "nativeName": "姚晨",
+            "descZhhans": "中国内地影视女演员",
+            "gender": "female",
+            "nameFr": "Yao Chen",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q970019",
+            "source": "https://www.wikidata.org/wiki/Q970019",
+            "uid": "61e72c09c2dc4bd7b9532201cbf0ad89",
+            "nameRu": "Яо Чэнь",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-12T23:32:52.982Z",
+            "nameJa": "姚晨",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311971904_6186.jpg",
+            "nameAr": "ياو تشن",
+            "nameZh": "姚晨",
+            "nameZhhans": "姚晨",
+            "nameEn": "Yao Chen",
+            "protectedLevel": 99,
+            "nameKo": "야오천",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中國女演員",
+            "relationCount": 5
+        },
+        {
+            "birthday": "1974-08-15",
+            "nativeName": "曹郁",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312005424_4651.jpg",
+            "descZhhans": "中国摄影师，代表作《南京！南京！》《八佰》",
+            "gender": "male",
+            "nameZh": "曹郁",
+            "nameZhhans": "曹郁",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Cao Yu",
+            "source": "https://www.wikidata.org/wiki/Q55696518",
+            "oid": "Q55696518",
+            "protectedLevel": 99,
+            "uid": "c030758e11ac4562a8c9891dc6188379",
+            "descEn": "Chinese cinematographer",
+            "descZh": "中国摄影师，代表作《南京！南京！》《八佰》",
+            "modified": "2025-10-12T23:33:26.386Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2016-11-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312034822_6427.jpg",
+            "nativeName": "小茉莉",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "姚晨二胎女儿",
+            "gender": "female",
+            "nameZhhans": "小茉莉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Little Jasmine",
+            "source": "https://baike.baidu.com/item/%E5%B0%8F%E8%8C%89%E8%8E%89/20195801",
+            "protectedLevel": 99,
+            "uid": "0b4d1ffee793428da9ac78fea6b1c8ec",
+            "descEn": "Yao Chen's second daughter",
+            "createDateUTC": "2025-10-12T23:33:55.603Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:23.347Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2013-07-15",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312031537_9796.jpg",
+            "nativeName": "小土豆",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "姚晨与曹郁的儿子，2013年出生",
+            "gender": "male",
+            "nameZhhans": "小土豆",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Little Potato",
+            "source": "https://baike.baidu.com/item/%E5%B0%8F%E5%9C%9F%E8%B1%86/19714343",
+            "protectedLevel": 99,
+            "uid": "e0c2d32f0df94f97bc12907ebb8272ec",
+            "descEn": "Yao Chen and Cao Yu's son, born in 2013.",
+            "createDateUTC": "2025-10-12T23:33:52.470Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:24.094Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1980-05-22",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760311988778_2940.jpg",
+            "nativeName": "凌潇肃",
+            "descZhhans": "中国内地男演员",
+            "gender": "male",
+            "nameZh": "凌潇肃",
+            "nameZhhans": "凌潇肃",
+            "nameFr": "Ling Xiaosu",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Ling Xiaosu",
+            "descAr": "ممثل صيني",
+            "oid": "Q9109748",
+            "source": "https://www.wikidata.org/wiki/Q9109748",
+            "protectedLevel": 99,
+            "uid": "a3c00f10e8814c35b1c9f046810acba7",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descFr": "acteur chinois",
+            "descZh": "中国演员",
+            "modified": "2025-10-12T23:33:09.722Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312041279_3743.jpg",
+            "nativeName": "付小健",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国导演，演员凌潇肃母亲",
+            "gender": "female",
+            "nameZhhans": "付小健",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Fu Xiaojian",
+            "source": "https://baike.baidu.com/item/%E4%BB%98%E5%B0%8F%E5%81%A5/63710496",
+            "protectedLevel": 99,
+            "uid": "64b970af22fe487fbf68d09728e37fa1",
+            "descEn": "Chinese director and actor Ling Xiaosu's mother",
+            "createDateUTC": "2025-10-12T23:34:02.134Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:24.854Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2015-12-01",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312038243_3479.jpg",
+            "nativeName": "凌听",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "凌潇肃与唐一菲的儿子",
+            "gender": "male",
+            "nameZhhans": "凌听",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%87%8C%E5%90%AC/18901293",
+            "nameEn": "Ling Ting",
+            "protectedLevel": 99,
+            "uid": "e8e10ef6791445c2a2315837be2235e6",
+            "descEn": "Ling Xiaosu and Tang Yifei's son",
+            "createDateUTC": "2025-10-12T23:33:59.067Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:25.615Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1983-05-27",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760312022409_7035.jpg",
+            "nativeName": "唐一菲",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZh": "唐一菲",
+            "nameZhhans": "唐一菲",
+            "nameFr": "Tang Yifei",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Tang Yifei",
+            "descAr": "ممثلة صينية",
+            "oid": "Q8259933",
+            "source": "https://www.wikidata.org/wiki/Q8259933",
+            "protectedLevel": 99,
+            "nameKo": "탕이페이",
+            "uid": "38524f00bb24498991a54cedb1e59314",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice chinoise",
+            "descZh": "中國女演員",
+            "modified": "2025-10-12T23:33:43.348Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "61e72c09c2dc4bd7b9532201cbf0ad89",
+            "target": "c030758e11ac4562a8c9891dc6188379",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "61e72c09c2dc4bd7b9532201cbf0ad89",
+            "target": "0b4d1ffee793428da9ac78fea6b1c8ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61e72c09c2dc4bd7b9532201cbf0ad89",
+            "target": "e0c2d32f0df94f97bc12907ebb8272ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61e72c09c2dc4bd7b9532201cbf0ad89",
+            "target": "a3c00f10e8814c35b1c9f046810acba7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c030758e11ac4562a8c9891dc6188379",
+            "target": "e0c2d32f0df94f97bc12907ebb8272ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c030758e11ac4562a8c9891dc6188379",
+            "target": "0b4d1ffee793428da9ac78fea6b1c8ec",
+            "relation": "CHILD"
+        },
+        {
+            "source": "64b970af22fe487fbf68d09728e37fa1",
+            "target": "a3c00f10e8814c35b1c9f046810acba7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a3c00f10e8814c35b1c9f046810acba7",
+            "target": "e8e10ef6791445c2a2315837be2235e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a3c00f10e8814c35b1c9f046810acba7",
+            "target": "61e72c09c2dc4bd7b9532201cbf0ad89",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a3c00f10e8814c35b1c9f046810acba7",
+            "target": "38524f00bb24498991a54cedb1e59314",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "38524f00bb24498991a54cedb1e59314",
+            "target": "e8e10ef6791445c2a2315837be2235e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "38524f00bb24498991a54cedb1e59314",
+            "target": "a3c00f10e8814c35b1c9f046810acba7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c030758e11ac4562a8c9891dc6188379",
+            "target": "61e72c09c2dc4bd7b9532201cbf0ad89",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

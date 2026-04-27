@@ -1,0 +1,160 @@
+{
+    "nodes": [
+        {
+            "birthday": "1952",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677091823_8472.jpg",
+            "nativeName": "姚志源",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "篮球运动员姚明父亲",
+            "gender": "male",
+            "nameZhhans": "姚志源",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%A7%9A%E5%BF%97%E6%BA%90/6281475",
+            "nameEn": "Zhiyuan Yao",
+            "protectedLevel": 99,
+            "uid": "10527d96eea14617857ba72784301043",
+            "descEn": "Yao Ming's father",
+            "createDateUTC": "2025-10-17T04:58:12.747Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:53.919Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1949",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677095219_8127.jpg",
+            "nativeName": "方凤娣",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "姚明母亲、前中国女子篮球运动员",
+            "gender": "female",
+            "nameZhhans": "方凤娣",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%96%B9%E5%87%A4%E5%A8%A3/1142236",
+            "nameEn": "Fang Fengdi",
+            "protectedLevel": 99,
+            "uid": "664cfb9a2ac54c568b1b952692b96b9d",
+            "descEn": "Yao Ming's mother, former Chinese women's basketball player.",
+            "createDateUTC": "2025-10-17T04:58:16.051Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:54.694Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1980-09-12",
+            "nativeName": "姚明",
+            "descJa": "中国のバスケットボール選手 (1980 - )",
+            "descZhhans": "中国前职业篮球运动员、亚洲篮球联合会主席、中国篮球协会原主席",
+            "gender": "male",
+            "nameFr": "Yao Ming",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q58590",
+            "source": "https://www.wikidata.org/wiki/Q58590",
+            "descAr": "لاعب كرة سلة صيني",
+            "uid": "64c9a8940b5f420d8be204affced57f1",
+            "nameRu": "Яо Мин",
+            "descFr": "joueur de basket-ball chinois",
+            "modified": "2025-10-17T04:57:35.901Z",
+            "nameJa": "姚明",
+            "descRu": "китайский баскетболист",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677054927_7800.jpg",
+            "nameAr": "ياو مينغ",
+            "nameZh": "姚明",
+            "nameZhhans": "姚明",
+            "nameEn": "Yao Ming",
+            "protectedLevel": 99,
+            "nameKo": "야오밍",
+            "descEn": "Chinese basketball player",
+            "nationality": "People's Republic of China",
+            "descZh": "中國籃球運動員",
+            "relationCount": 4,
+            "descKo": "중국의 前 농구 선수"
+        },
+        {
+            "birthday": "2010-05-22",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677098331_7067.jpg",
+            "nativeName": "Amy",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "篮球明星姚明的女儿",
+            "gender": "female",
+            "nameZhhans": "姚沁蕾",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%A7%9A%E6%B2%81%E8%95%BE/531809",
+            "nameEn": "Qinlei Yao",
+            "protectedLevel": 99,
+            "uid": "99fd06ad1be4405ab069d54af6cbef2c",
+            "descEn": "Yao Ming's daughter.",
+            "createDateUTC": "2025-10-17T04:58:19.169Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:55.500Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1981-11-20",
+            "nativeName": "叶莉",
+            "descZhhans": "中国女子篮球运动员",
+            "gender": "female",
+            "nameFr": "Ye Li",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q986169",
+            "source": "https://www.wikidata.org/wiki/Q986169",
+            "descAr": "لاعبة كرة سلة صينية",
+            "uid": "99223682d99d4cb681a82564ea14a024",
+            "descFr": "joueuse de basket-ball chinoise",
+            "modified": "2025-10-17T04:58:03.403Z",
+            "nameJa": "葉莉",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760677082431_4876.jpg",
+            "nameAr": "يي لي",
+            "nameZh": "叶莉",
+            "nameZhhans": "叶莉",
+            "nameEn": "Ye Li",
+            "protectedLevel": 99,
+            "nameKo": "예리",
+            "descEn": "Chinese basketball player",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女子篮球运动员",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "10527d96eea14617857ba72784301043",
+            "target": "664cfb9a2ac54c568b1b952692b96b9d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "10527d96eea14617857ba72784301043",
+            "target": "64c9a8940b5f420d8be204affced57f1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "64c9a8940b5f420d8be204affced57f1",
+            "target": "99fd06ad1be4405ab069d54af6cbef2c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "664cfb9a2ac54c568b1b952692b96b9d",
+            "target": "64c9a8940b5f420d8be204affced57f1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "64c9a8940b5f420d8be204affced57f1",
+            "target": "99223682d99d4cb681a82564ea14a024",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "664cfb9a2ac54c568b1b952692b96b9d",
+            "target": "10527d96eea14617857ba72784301043",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "99223682d99d4cb681a82564ea14a024",
+            "target": "99fd06ad1be4405ab069d54af6cbef2c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "99223682d99d4cb681a82564ea14a024",
+            "target": "64c9a8940b5f420d8be204affced57f1",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

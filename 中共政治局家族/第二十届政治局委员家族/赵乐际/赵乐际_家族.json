@@ -1,0 +1,35 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1957-03-08T00:00:00Z",
+            "nativeName": "赵乐际",
+            "descJa": "全国人民代表大会常務委員長、元党中規委書記",
+            "descZhhans": "全国人大常委会委员长，前任中共中央纪委书记",
+            "gender": "male",
+            "nameFr": "Zhao Leji",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q127295",
+            "source": "https://www.wikidata.org/wiki/Q127295",
+            "uid": "fc7df58d416d4d398de42e3d68ea0d7b",
+            "nameRu": "Чжао Лэцзи",
+            "descFr": "personnalité politique chinoise",
+            "modified": "2025-09-04T12:43:45.109Z",
+            "nameJa": "趙楽際",
+            "descRu": "Председатель ПК ВСНП",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/fc7df58d416d4d398de42e3d68ea0d7b.jpg",
+            "nameZh": "赵乐际",
+            "nameZhhans": "赵乐际",
+            "nameEn": "Zhao Leji",
+            "protectedLevel": "1",
+            "nameKo": "자오러지",
+            "descEn": "Chairman of the Standing Committee of the National People's Congress of the People's Republic of China",
+            "nationality": "People's Republic of China",
+            "descZh": "中共第十九、二十届中央政治局常委，第十四届全国人大常委会委员长，第十九届中共中央纪委书记",
+            "relationCount": 0,
+            "descKo": "중화인민공화국의 정치인"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

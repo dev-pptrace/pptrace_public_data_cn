@@ -1,0 +1,205 @@
+{
+    "nodes": [
+        {
+            "birthday": "2018-02-01",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318027758_8021.jpg",
+            "nativeName": "跳跳俏俏",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "歌手张杰和谢娜的双胞胎女儿",
+            "gender": "female",
+            "nameZhhans": "跳跳俏俏",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tiao Tiao Qiao Qiao",
+            "source": "https://baike.baidu.com/item/%E8%B7%B3%E8%B7%B3%E4%BF%8F%E4%BF%8F/23219611",
+            "protectedLevel": 99,
+            "uid": "b1b2224173404da08dbe826e7428c61f",
+            "descEn": "Singer Zhang Jie and Xie Na's twin daughters",
+            "createDateUTC": "2025-10-13T01:13:48.708Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:42.410Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1981-05-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318000220_6976.jpg",
+            "nativeName": "谢娜",
+            "descZhhans": "中国女演员、主持人、歌手",
+            "gender": "female",
+            "nameZh": "谢娜",
+            "nameZhhans": "谢娜",
+            "nameFr": "Xie Na",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Xie Na",
+            "oid": "Q8044373",
+            "source": "https://www.wikidata.org/wiki/Q8044373",
+            "protectedLevel": 99,
+            "nameKo": "셰나",
+            "uid": "b4b1851fc6fb481aafa1779fe6e5c19f",
+            "descEn": "Chinese host, singer and actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女演员、主持人、歌手",
+            "modified": "2025-10-13T01:13:21.273Z",
+            "relationCount": 4,
+            "nameJa": "謝娜"
+        },
+        {
+            "birthday": "1982-12-20",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318019164_7262.jpg",
+            "nativeName": "张杰",
+            "descZhhans": "中国大陆歌手",
+            "nameAr": "جايسون تشانغ",
+            "gender": "male",
+            "nameZh": "张杰",
+            "nameZhhans": "张杰",
+            "nameFr": "Zhang Jie",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Jason Zhang",
+            "descAr": "مغني صيني",
+            "oid": "Q493196",
+            "source": "https://www.wikidata.org/wiki/Q493196",
+            "protectedLevel": 99,
+            "nameKo": "장지에",
+            "uid": "a07053f5feb84bc884d674b418c3c17d",
+            "descEn": "Chinese pop singer and actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国大陆歌手",
+            "modified": "2025-10-13T01:13:40.198Z",
+            "relationCount": 5,
+            "nameJa": "張杰"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张良君",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国歌手张杰的父亲",
+            "gender": "male",
+            "nameZhhans": "张良君",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Liangjun",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E8%89%AF%E5%90%9B/64272503",
+            "protectedLevel": 99,
+            "uid": "fa5dd8c575254573b5a0d0dbae10d94e",
+            "descEn": "The father of Chinese singer Zhang Jie",
+            "createDateUTC": "2025-10-13T01:14:00.034Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:43.165Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318038123_6705.jpg",
+            "nativeName": "郝启玲",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "歌手张杰母亲",
+            "gender": "female",
+            "nameZhhans": "郝启玲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hao Qiling",
+            "source": "https://baike.baidu.com/item/%E9%83%9D%E5%90%AF%E7%8E%B2/64256104",
+            "protectedLevel": 99,
+            "uid": "9bb0c89a6b0b4609a9bcfe16b788ee5b",
+            "descEn": "Singer Zhang Jie’s mother",
+            "createDateUTC": "2025-10-13T01:13:58.938Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:43.908Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2021-05-11",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318035071_2676.jpg",
+            "nativeName": "小咘芽",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "张杰谢娜二胎女儿",
+            "gender": "female",
+            "nameZhhans": "小咘芽",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xiao Buya",
+            "source": "https://baike.baidu.com/item/%E5%B0%8F%E5%92%98%E8%8A%BD/64232672",
+            "protectedLevel": 99,
+            "uid": "91d01a6ccb1944b695355241b4fb9b51",
+            "descEn": "Zhang Jie and Xie Na's second daughter",
+            "createDateUTC": "2025-10-13T01:13:55.872Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:44.648Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1947",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318031349_4552.jpg",
+            "nativeName": "谢扬功",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "原中江县曲艺团团长",
+            "gender": "male",
+            "nameZhhans": "谢扬功",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xie Yanggong",
+            "source": "https://baike.baidu.com/item/%E8%B0%A2%E6%89%AC%E5%8A%9F/63714561",
+            "protectedLevel": 99,
+            "uid": "b1d2dd7ab1f647b2a0d4b457d18548a3",
+            "descEn": "Former Director of the Quyi Troupe of Zhongjiang County",
+            "createDateUTC": "2025-10-13T01:13:52.157Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:45.386Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "b4b1851fc6fb481aafa1779fe6e5c19f",
+            "target": "b1b2224173404da08dbe826e7428c61f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a07053f5feb84bc884d674b418c3c17d",
+            "target": "b1b2224173404da08dbe826e7428c61f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fa5dd8c575254573b5a0d0dbae10d94e",
+            "target": "a07053f5feb84bc884d674b418c3c17d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9bb0c89a6b0b4609a9bcfe16b788ee5b",
+            "target": "a07053f5feb84bc884d674b418c3c17d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a07053f5feb84bc884d674b418c3c17d",
+            "target": "91d01a6ccb1944b695355241b4fb9b51",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a07053f5feb84bc884d674b418c3c17d",
+            "target": "b4b1851fc6fb481aafa1779fe6e5c19f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b4b1851fc6fb481aafa1779fe6e5c19f",
+            "target": "91d01a6ccb1944b695355241b4fb9b51",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b1d2dd7ab1f647b2a0d4b457d18548a3",
+            "target": "b4b1851fc6fb481aafa1779fe6e5c19f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b4b1851fc6fb481aafa1779fe6e5c19f",
+            "target": "a07053f5feb84bc884d674b418c3c17d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9bb0c89a6b0b4609a9bcfe16b788ee5b",
+            "target": "fa5dd8c575254573b5a0d0dbae10d94e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fa5dd8c575254573b5a0d0dbae10d94e",
+            "target": "9bb0c89a6b0b4609a9bcfe16b788ee5b",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

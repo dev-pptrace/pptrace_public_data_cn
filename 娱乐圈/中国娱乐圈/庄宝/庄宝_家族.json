@@ -1,0 +1,152 @@
+{
+    "nodes": [
+        {
+            "birthday": "1987-02-15",
+            "nativeName": "莊思明",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760339986147_4849.jpg",
+            "descZhhans": "马来西亚女演员、模特",
+            "gender": "female",
+            "nameZh": "莊思明",
+            "nameZhhans": "庄思明",
+            "nameFr": "Lisa Ch'ng",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Lisa Ch'ng",
+            "oid": "Q8260384",
+            "source": "https://www.wikidata.org/wiki/Q8260384",
+            "protectedLevel": 99,
+            "uid": "9a4374b2d2744c83a6d464950836f7cd",
+            "descEn": "Hong Kong actress",
+            "nationality": "Q8646",
+            "descZh": "香港女藝人",
+            "modified": "2025-10-13T07:19:47.051Z",
+            "relationCount": 2,
+            "nameJa": "リサ・チョン"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340007082_4952.jpg",
+            "nativeName": "江玉珠",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国光大控股有限公司的创办人",
+            "gender": "female",
+            "nameZhhans": "江玉珠",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jiang Yuzhu",
+            "source": "https://baike.baidu.com/item/%E6%B1%9F%E7%8E%89%E7%8F%A0/2607476",
+            "protectedLevel": 99,
+            "uid": "37a539e38121406dad659c3d0cafac22",
+            "descEn": "The founder of China Everbright Holdings Limited",
+            "createDateUTC": "2025-10-13T07:20:10.043Z",
+            "nationality": "",
+            "modified": "2025-10-14T04:58:47.931Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1939-06-15",
+            "nativeName": "莊寶",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760339952332_1316.jpg",
+            "descZhhans": "马来西亚华侨富商",
+            "gender": "male",
+            "nameZh": "莊寶",
+            "nameZhhans": "庄宝",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ch'ng Poh",
+            "source": "https://www.wikidata.org/wiki/Q10506087",
+            "oid": "Q10506087",
+            "protectedLevel": 99,
+            "uid": "f205d7f0bd0343b282eda27245d670c6",
+            "descEn": "Malaysian Chinese millionaire businessman",
+            "modified": "2025-10-14T04:58:48.690Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1987-02-15",
+            "nativeName": "莊思華",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760339969905_3294.jpg",
+            "descZhhans": "明辉发展创办人",
+            "gender": "female",
+            "nameZh": "莊思華",
+            "nameZhhans": "庄思华",
+            "nameFr": "Mona Ch'ng",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Mona Ch'ng",
+            "oid": "Q11344413",
+            "source": "https://www.wikidata.org/wiki/Q11344413",
+            "protectedLevel": 99,
+            "uid": "8c71d420f3fc47f183da0049101e5757",
+            "descEn": "Hong Kong actress",
+            "descFr": "actrice",
+            "nationality": "Q8646",
+            "modified": "2025-10-13T07:19:30.845Z",
+            "relationCount": 2,
+            "nameJa": "モナ・チョン"
+        },
+        {
+            "birthday": "1980-05-01",
+            "nativeName": "莊鍶敏",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760340002578_7008.jpg",
+            "descZhhans": "香港女艺人",
+            "gender": "female",
+            "nameZh": "莊鍶敏",
+            "nameZhhans": "庄思敏",
+            "nameFr": "Jacquelin Ch'ng",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Jacquelin Ch'ng",
+            "oid": "Q4263481",
+            "source": "https://www.wikidata.org/wiki/Q4263481",
+            "protectedLevel": 99,
+            "uid": "61ddf8bfa18846e1b5eb703ed27d4a80",
+            "nameRu": "Жаклин Чонг",
+            "descEn": "Hong Kong actress",
+            "nationality": "Q8646",
+            "descFr": "actrice",
+            "descZh": "香港女藝人",
+            "modified": "2025-10-13T07:20:03.506Z",
+            "relationCount": 2,
+            "nameJa": "ジャクリーン・チョン"
+        }
+    ],
+    "edges": [
+        {
+            "source": "37a539e38121406dad659c3d0cafac22",
+            "target": "9a4374b2d2744c83a6d464950836f7cd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f205d7f0bd0343b282eda27245d670c6",
+            "target": "9a4374b2d2744c83a6d464950836f7cd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f205d7f0bd0343b282eda27245d670c6",
+            "target": "37a539e38121406dad659c3d0cafac22",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f205d7f0bd0343b282eda27245d670c6",
+            "target": "8c71d420f3fc47f183da0049101e5757",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f205d7f0bd0343b282eda27245d670c6",
+            "target": "61ddf8bfa18846e1b5eb703ed27d4a80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "37a539e38121406dad659c3d0cafac22",
+            "target": "8c71d420f3fc47f183da0049101e5757",
+            "relation": "CHILD"
+        },
+        {
+            "source": "37a539e38121406dad659c3d0cafac22",
+            "target": "61ddf8bfa18846e1b5eb703ed27d4a80",
+            "relation": "CHILD"
+        },
+        {
+            "source": "37a539e38121406dad659c3d0cafac22",
+            "target": "f205d7f0bd0343b282eda27245d670c6",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

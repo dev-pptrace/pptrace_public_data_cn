@@ -1,0 +1,510 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1971-06-29T00:00:00Z",
+            "nativeName": "汪峰",
+            "descZhhans": "中国内地男歌手、音乐人",
+            "gender": "male",
+            "nameFr": "Wang Feng",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "مغني صيني",
+            "oid": "Q7967432",
+            "source": "https://www.wikidata.org/wiki/Q7967432",
+            "uid": "26afebfb704645049c642f5c52d06053",
+            "nameRu": "Wang feng",
+            "descFr": "chanteur chinois",
+            "modified": "2025-02-04T07:39:48.284Z",
+            "nameJa": "汪峰",
+            "image": "https://blog.pptrace.com/blogs/images/汪峰_13081.jpg",
+            "nameAr": "وانغ فنغ",
+            "nameZh": "汪峰",
+            "nameZhhans": "汪峰",
+            "nameEn": "Wang Feng",
+            "protectedLevel": "99",
+            "nameKo": "왕펑",
+            "descEn": "Chinese rock musician and composer (born 1971)",
+            "nationality": "People's Republic of China",
+            "descZh": "中国歌手",
+            "relationCount": 11,
+            "descKo": "중국 록 음악가, 작곡가"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250204/1738656974063_8335.jpg",
+            "nativeName": "汪璟怡",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "汪峰的女儿",
+            "gender": "female",
+            "nameZhhans": "汪璟怡",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Jingyi",
+            "source": "https://www.sohu.com/a/756541001_121647992",
+            "protectedLevel": "99",
+            "uid": "244af1bafb144921b316391a2416e788",
+            "descEn": "Wang Feng's daughter",
+            "createDateUTC": "2025-02-04T08:15:10.368Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:29.708Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250204/1738655798308_7049.jpg",
+            "nativeName": "顾月珍",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "汪峰的妈妈",
+            "gender": "female",
+            "nameZhhans": "顾月珍",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Gu Yuezhen",
+            "source": "https://www.sohu.com/a/516626459_120617247",
+            "protectedLevel": "99",
+            "uid": "35f3691821a24084a698715089032273",
+            "descEn": "Wang Feng's mother",
+            "createDateUTC": "2025-02-04T07:56:39.219Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:30.489Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250204/1738655745327_8060.jpg",
+            "nativeName": "汪继军",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "汪峰的父亲",
+            "gender": "male",
+            "nameZhhans": "汪继军",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Jijun",
+            "source": "https://zhidao.baidu.com/question/368768709",
+            "protectedLevel": "99",
+            "uid": "4bf64c246c5b4fbd944770571b938355",
+            "descEn": "Wang Feng's father",
+            "createDateUTC": "2025-02-04T07:55:46.379Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:31.315Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2020",
+            "image": "https://blog.pptrace.com/blogs/images/20250204/1738655526427_3931.jpg",
+            "nativeName": "弟弟",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "章子怡和汪峰的儿子",
+            "gender": "male",
+            "nameZhhans": "弟弟",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Di Di",
+            "source": "https://zh.wikipedia.org/wiki/%E7%AB%A0%E5%AD%90%E6%80%A1",
+            "protectedLevel": "99",
+            "uid": "d3ca711de3994f37a3d660ece9150b8f",
+            "descEn": "Zhang Ziyi and Wang Feng's son",
+            "createDateUTC": "2025-02-04T07:52:09.025Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:32.149Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250204/1738654995081_1741.jpg",
+            "nativeName": "李巧",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "宿行中国组委会秘书长、新疆维吾尔自治区旅游协会秘书长",
+            "gender": "female",
+            "nameZhhans": "李巧",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E5%B7%A7/62975926",
+            "nameEn": "Li Qiao",
+            "protectedLevel": "99",
+            "uid": "e837069df7b04d4c9bfea599eaee4572",
+            "descEn": "Secretary-General of the China Hostel Association and Secretary-General of the Xinjiang Uygur Autonomous Region Tourism Association",
+            "createDateUTC": "2025-02-04T07:42:42.841Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:33.049Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1987-02-22T00:00:00Z",
+            "nativeName": "葛荟婕",
+            "image": "https://blog.pptrace.com/blogs/images/葛荟婕_8461002.jpg",
+            "descZhhans": "中国著名女模特",
+            "gender": "female",
+            "nameZh": "葛荟婕",
+            "nameZhhans": "葛荟婕",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ge Huijie",
+            "oid": "Q17238708",
+            "source": "https://www.wikidata.org/wiki/Q17238708",
+            "protectedLevel": "99",
+            "uid": "cfb683bef9ac49f4b241eb43a7e57088",
+            "descEn": "Chinese model (born 1987)",
+            "nationality": "",
+            "modified": "2025-02-04T07:39:46.486Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "齐丹",
+            "image": "https://blog.pptrace.com/blogs/images/齐丹_16750151.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国主持人、汪峰的第一任妻子",
+            "gender": "female",
+            "nameZhhans": "齐丹",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/齐丹/16750151",
+            "nameEn": "Qi Dan",
+            "protectedLevel": "99",
+            "uid": "ddb2980b6f274beeac9de0d0cf64a683",
+            "descEn": "Chinese host and Wang Feng's first wife",
+            "nationality": "",
+            "createDateUTC": "2025-02-04T07:39:42.531Z",
+            "modified": "2025-07-11T09:13:33.889Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/康作如_12002765.jpg",
+            "nativeName": "康作如",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "汪峰的第二任妻子",
+            "gender": "female",
+            "nameZhhans": "康作如",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Kang Zuoru",
+            "source": "https://baike.baidu.com/item/康作如/12002765",
+            "protectedLevel": "99",
+            "uid": "1a459b07793943f69752c92c264a392d",
+            "descEn": "Wang Feng's second wife",
+            "createDateUTC": "2025-02-04T07:39:41.628Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:34.669Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2005",
+            "image": "https://blog.pptrace.com/blogs/images/汪曼熙_19394013.jpg",
+            "nativeName": "汪曼熙",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "汪峰大女儿",
+            "gender": "female",
+            "nameZhhans": "汪曼熙",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Manxi",
+            "source": "https://baike.baidu.com/item/汪曼熙/19394013",
+            "protectedLevel": "99",
+            "uid": "c7cacc3b7d654b5e99f89a68f50fa3ea",
+            "descEn": "Wang Feng's eldest daughter",
+            "nationality": "",
+            "createDateUTC": "2025-02-04T07:39:40.731Z",
+            "modified": "2025-07-11T09:13:35.537Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2015-12-27",
+            "image": "https://blog.pptrace.com/blogs/images/醒醒_19317769.jpg",
+            "nativeName": "醒醒",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "章子怡和汪峰的女儿",
+            "gender": "female",
+            "nameZhhans": "醒醒",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xing Xing",
+            "source": "https://baike.baidu.com/item/醒醒/19317769",
+            "protectedLevel": "99",
+            "uid": "192a681df9e94a9080e159b1fd9a0054",
+            "descEn": "Cheng Ziyi and Wang Feng's daughter",
+            "createDateUTC": "2025-02-04T07:39:39.265Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:36.329Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1979-02-09T00:00:00Z",
+            "nativeName": "章子怡",
+            "descJa": "中国の女優、モデル (1979-)",
+            "descZhhans": "中国电影女演员",
+            "gender": "female",
+            "nameFr": "Zhang Ziyi",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q180852",
+            "descAr": "ممثلة وموديل صينية",
+            "source": "https://www.wikidata.org/wiki/Q180852",
+            "uid": "f6f3ce87619544158998cc3088f4f792",
+            "nameRu": "Чжан Цзыи",
+            "descFr": "actrice chinoise",
+            "modified": "2025-09-04T12:44:14.415Z",
+            "nameJa": "章子怡",
+            "descRu": "китайская актриса и модель",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f6f3ce87619544158998cc3088f4f792.jpg",
+            "nameAr": "زانج زيي",
+            "nameZh": "章子怡",
+            "nameZhhans": "章子怡",
+            "nameEn": "Zhang Ziyi",
+            "protectedLevel": "9",
+            "nameKo": "장쯔이",
+            "descEn": "Chinese actress and model",
+            "nationality": "People's Republic of China",
+            "descZh": "中國女演員",
+            "relationCount": 5,
+            "descKo": "중국 배우"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250204/1738655881073_7923.jpg",
+            "nativeName": "汪清",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "汪峰的姐姐",
+            "gender": "female",
+            "nameZhhans": "汪清",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://k.sina.cn/article_6343369625_17a18239900101hfl6.html?from=ent&subch=star",
+            "nameEn": "Wang Qing",
+            "protectedLevel": "99",
+            "uid": "a323249c581945dd922276ba15a8f620",
+            "descEn": "Wang Feng's sister",
+            "createDateUTC": "2025-02-04T07:58:01.980Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:13:37.177Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1949",
+            "nativeName": "李涿生",
+            "image": "https://blog.pptrace.com/blogs/images/李涿生_15839499.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "章子怡的母亲",
+            "gender": "female",
+            "nameZhhans": "李涿生",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Li Zhuosheng",
+            "source": "https://baike.baidu.com/item/李涿生/15839499",
+            "protectedLevel": "99",
+            "uid": "d5b02a1b0c5343d49ebfc1a480ad5e88",
+            "descEn": "Zhang Ziyi's mother",
+            "nationality": "",
+            "createDateUTC": "2025-02-04T07:39:50.121Z",
+            "modified": "2025-07-11T09:13:38.017Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "nativeName": "章元孝",
+            "image": "https://blog.pptrace.com/blogs/images/20250204/1738655089329_2173.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "章子怡父亲",
+            "gender": "male",
+            "nameZhhans": "章元孝",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Yuanxiao",
+            "source": "https://baike.baidu.com/item/章元孝/16767075",
+            "protectedLevel": "99",
+            "uid": "e1df4e30e6fa4edf99e7773ec62c588c",
+            "descEn": "Zhang Ziyi's father",
+            "nationality": "",
+            "createDateUTC": "2025-02-04T07:39:49.202Z",
+            "modified": "2025-07-11T09:13:38.810Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1973",
+            "nativeName": "章子男",
+            "image": "https://blog.pptrace.com/blogs/images/章子男_2745343.jpg",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "章子怡的哥哥",
+            "gender": "male",
+            "nameZhhans": "章子男",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Zinan",
+            "source": "https://baike.baidu.com/item/章子男/2745343",
+            "protectedLevel": "99",
+            "uid": "d1b5bb0dc6454f45bf6ff8e6b7c304d2",
+            "descEn": "Zhang Ziyi's brother",
+            "nationality": "",
+            "createDateUTC": "2025-02-04T07:39:51.028Z",
+            "modified": "2025-07-11T09:13:39.589Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1983-8-15",
+            "image": "https://blog.pptrace.com/blogs/images/殷旭_4234276.jpg",
+            "nativeName": "殷旭",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZhhans": "殷旭",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Xu Yin[20]",
+            "source": "https://baike.baidu.com/item/殷旭/4234276",
+            "protectedLevel": "99",
+            "uid": "cf26de70a70343e79751941ca6ba6d40",
+            "descEn": "Mainland Chinese Actress",
+            "nationality": "",
+            "createDateUTC": "2025-02-04T07:39:51.871Z",
+            "modified": "2025-07-11T09:13:40.369Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "26afebfb704645049c642f5c52d06053",
+            "target": "244af1bafb144921b316391a2416e788",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35f3691821a24084a698715089032273",
+            "target": "26afebfb704645049c642f5c52d06053",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4bf64c246c5b4fbd944770571b938355",
+            "target": "26afebfb704645049c642f5c52d06053",
+            "relation": "CHILD"
+        },
+        {
+            "source": "26afebfb704645049c642f5c52d06053",
+            "target": "d3ca711de3994f37a3d660ece9150b8f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "26afebfb704645049c642f5c52d06053",
+            "target": "e837069df7b04d4c9bfea599eaee4572",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "26afebfb704645049c642f5c52d06053",
+            "target": "cfb683bef9ac49f4b241eb43a7e57088",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "26afebfb704645049c642f5c52d06053",
+            "target": "ddb2980b6f274beeac9de0d0cf64a683",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "26afebfb704645049c642f5c52d06053",
+            "target": "1a459b07793943f69752c92c264a392d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "26afebfb704645049c642f5c52d06053",
+            "target": "c7cacc3b7d654b5e99f89a68f50fa3ea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "26afebfb704645049c642f5c52d06053",
+            "target": "192a681df9e94a9080e159b1fd9a0054",
+            "relation": "CHILD"
+        },
+        {
+            "source": "26afebfb704645049c642f5c52d06053",
+            "target": "f6f3ce87619544158998cc3088f4f792",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1a459b07793943f69752c92c264a392d",
+            "target": "244af1bafb144921b316391a2416e788",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35f3691821a24084a698715089032273",
+            "target": "4bf64c246c5b4fbd944770571b938355",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "35f3691821a24084a698715089032273",
+            "target": "a323249c581945dd922276ba15a8f620",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4bf64c246c5b4fbd944770571b938355",
+            "target": "35f3691821a24084a698715089032273",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4bf64c246c5b4fbd944770571b938355",
+            "target": "a323249c581945dd922276ba15a8f620",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f6f3ce87619544158998cc3088f4f792",
+            "target": "d3ca711de3994f37a3d660ece9150b8f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e837069df7b04d4c9bfea599eaee4572",
+            "target": "26afebfb704645049c642f5c52d06053",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cfb683bef9ac49f4b241eb43a7e57088",
+            "target": "26afebfb704645049c642f5c52d06053",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cfb683bef9ac49f4b241eb43a7e57088",
+            "target": "c7cacc3b7d654b5e99f89a68f50fa3ea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ddb2980b6f274beeac9de0d0cf64a683",
+            "target": "26afebfb704645049c642f5c52d06053",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1a459b07793943f69752c92c264a392d",
+            "target": "26afebfb704645049c642f5c52d06053",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f6f3ce87619544158998cc3088f4f792",
+            "target": "192a681df9e94a9080e159b1fd9a0054",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d5b02a1b0c5343d49ebfc1a480ad5e88",
+            "target": "f6f3ce87619544158998cc3088f4f792",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e1df4e30e6fa4edf99e7773ec62c588c",
+            "target": "f6f3ce87619544158998cc3088f4f792",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f6f3ce87619544158998cc3088f4f792",
+            "target": "26afebfb704645049c642f5c52d06053",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d5b02a1b0c5343d49ebfc1a480ad5e88",
+            "target": "d1b5bb0dc6454f45bf6ff8e6b7c304d2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d5b02a1b0c5343d49ebfc1a480ad5e88",
+            "target": "e1df4e30e6fa4edf99e7773ec62c588c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e1df4e30e6fa4edf99e7773ec62c588c",
+            "target": "d1b5bb0dc6454f45bf6ff8e6b7c304d2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e1df4e30e6fa4edf99e7773ec62c588c",
+            "target": "d5b02a1b0c5343d49ebfc1a480ad5e88",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d1b5bb0dc6454f45bf6ff8e6b7c304d2",
+            "target": "cf26de70a70343e79751941ca6ba6d40",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cf26de70a70343e79751941ca6ba6d40",
+            "target": "d1b5bb0dc6454f45bf6ff8e6b7c304d2",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

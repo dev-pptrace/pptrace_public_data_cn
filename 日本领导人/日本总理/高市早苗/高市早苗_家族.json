@@ -1,0 +1,131 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1961-03-07T00:00:00Z",
+            "nativeName": "高市早苗",
+            "descJa": "日本の女性政治家 (1961-)",
+            "descZhhans": "日本女性政治人物",
+            "gender": "female",
+            "nameFr": "Sanae Takaichi",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "سياسية يابانية",
+            "source": "https://www.wikidata.org/wiki/Q1705028",
+            "oid": "Q1705028",
+            "uid": "3453eadee17a4f59979fad1669e8f7ea",
+            "nameRu": "Санаэ Такаити",
+            "descFr": "femme politique japonaise",
+            "modified": "2025-10-05T06:54:36.324Z",
+            "nameJa": "高市早苗",
+            "image": "https://blog.pptrace.com/blogs/images/20251005/1759647272768_3123.jpg",
+            "nameAr": "ساناي تاكياتشي",
+            "nameZh": "高市早苗",
+            "nameZhhans": "高市早苗",
+            "nameEn": "Sanae Takaichi",
+            "protectedLevel": "1",
+            "nameKo": "다카이치 사나에",
+            "descEn": "Japanese politician (born 1961)",
+            "nationality": "Japan",
+            "descZh": "日本女性政治人物",
+            "relationCount": 3,
+            "descKo": "일본의 정치인"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "たかいち かずこ",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "高市早苗的母亲，警察",
+            "gender": "female",
+            "nameZhhans": "高市和子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yoshiko Takashi",
+            "source": "https://zh.wikipedia.org/wiki/%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97",
+            "protectedLevel": 1,
+            "uid": "7e054053858b40b7aecb15d3ce8d5cb4",
+            "descEn": "Ms. Sanae Takashi's mother, police officer",
+            "createDateUTC": "2025-10-05T06:58:59.528Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:12.617Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "たかいち だいきゅう",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "高市早苗的父亲",
+            "gender": "male",
+            "nameZhhans": "高市大休",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Gao Shi Da Xiu",
+            "source": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97",
+            "protectedLevel": 1,
+            "uid": "b7604babaddb43bd8f2362ea8b7abd39",
+            "descEn": "Takashi Sakai's father",
+            "createDateUTC": "2025-10-05T06:57:42.569Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:39:13.437Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1952-07-07T00:00:00Z",
+            "descJa": "日本の政治家 (1952-)",
+            "nativeName": "山本拓",
+            "descZhhans": "日本政治人物",
+            "gender": "male",
+            "nameFr": "Taku Yamamoto",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "oid": "Q7678543",
+            "source": "https://www.wikidata.org/wiki/Q7678543",
+            "uid": "bb8db6e3300042bfb2986309fb550430",
+            "nameRu": "Таку Ямамото",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-10-27T03:39:36.332Z",
+            "nameJa": "山本拓",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/bb8db6e3300042bfb2986309fb550430.jpg",
+            "nameZhhans": "山本拓",
+            "nameEn": "Taku Yamamoto",
+            "protectedLevel": 99,
+            "nameKo": "야마모토 타쿠",
+            "descEn": "Japanese politician",
+            "nationality": "Japan",
+            "descZh": "日本政治人物",
+            "relationCount": 1,
+            "descKo": "일본의 정치인"
+        }
+    ],
+    "edges": [
+        {
+            "source": "7e054053858b40b7aecb15d3ce8d5cb4",
+            "target": "3453eadee17a4f59979fad1669e8f7ea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b7604babaddb43bd8f2362ea8b7abd39",
+            "target": "3453eadee17a4f59979fad1669e8f7ea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3453eadee17a4f59979fad1669e8f7ea",
+            "target": "bb8db6e3300042bfb2986309fb550430",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bb8db6e3300042bfb2986309fb550430",
+            "target": "3453eadee17a4f59979fad1669e8f7ea",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b7604babaddb43bd8f2362ea8b7abd39",
+            "target": "7e054053858b40b7aecb15d3ce8d5cb4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7e054053858b40b7aecb15d3ce8d5cb4",
+            "target": "b7604babaddb43bd8f2362ea8b7abd39",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

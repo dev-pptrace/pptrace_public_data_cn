@@ -1,0 +1,35 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1962-09-13T00:00:00Z",
+            "nativeName": "丁薛祥",
+            "descZhhans": "中共中央办公厅主任、中国共产党第十九届中央政治局委员",
+            "gender": "male",
+            "nameFr": "Ding Xuexiang",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q8292421",
+            "source": "https://www.wikidata.org/wiki/Q8292421",
+            "uid": "8225dc3e207e4b48886a76815a877341",
+            "nameRu": "Дин Сюэсян",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:43:45.870Z",
+            "nameJa": "丁薛祥",
+            "descRu": "китайский политический деятель",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/8225dc3e207e4b48886a76815a877341.jpg",
+            "nameAr": "دينغ شيوشيانغ",
+            "nameZh": "丁薛祥",
+            "nameZhhans": "丁薛祥",
+            "nameEn": "Ding Xuexiang",
+            "protectedLevel": "1",
+            "nameKo": "딩쉐샹",
+            "descEn": "First-ranked Vice Premier of the People's Republic of China",
+            "nationality": "People's Republic of China",
+            "descZh": "第二十届中共中央政治局常委、国务院副总理兼党组副书记",
+            "relationCount": 0,
+            "descKo": "중국의 정치인"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

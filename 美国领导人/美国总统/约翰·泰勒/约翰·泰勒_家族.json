@@ -1,0 +1,2543 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1790-03-29T00:00:00Z",
+            "nativeName": "John Tyler",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "第10任美国总统",
+            "gender": "male",
+            "nameFr": "John Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q11881",
+            "source": "https://www.wikidata.org/wiki/Q11881",
+            "descAr": "رئيس الولايات المتحدة الأمريكية الأسبق",
+            "uid": "edf1f345b59c4212a6b0bc934dd5761d",
+            "nameRu": "Джон Тайлер",
+            "descFr": "10e président des États-Unis d'Amérique",
+            "modified": "2025-11-17T06:38:58.177Z",
+            "nameJa": "ジョン・タイラー",
+            "descRu": "американский политик, 10-й президент США (1841—1845), 10-й вице-президент США (1841)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/edf1f345b59c4212a6b0bc934dd5761d.webp",
+            "nameAr": "جون تايلر",
+            "nameZh": "约翰·泰勒",
+            "nameZhhans": "约翰·泰勒",
+            "nameEn": "John Tyler",
+            "protectedLevel": 99,
+            "nameKo": "존 타일러",
+            "descEn": "president of the United States from 1841 to 1845",
+            "nationality": "United States of America",
+            "descZh": "第10任美国总统",
+            "relationCount": 19,
+            "descKo": "미국의 제10대 대통령 (1790–1862)"
+        },
+        {
+            "birthday": "+1815-04-15T00:00:00Z",
+            "descZhhans": "（1815-1848）",
+            "gender": "female",
+            "nameZhhans": "玛丽·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766285",
+            "nameEn": "Mary Tyler",
+            "source": "https://www.wikidata.org/wiki/Q75766285",
+            "protectedLevel": 99,
+            "uid": "6e63b5e2a781411f91658698edb4171d",
+            "descEn": "(1815-1848)",
+            "modified": "2025-11-16T10:07:58.627Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1856-03-12T00:00:00Z",
+            "descZhhans": "（1856-1927）",
+            "gender": "male",
+            "nameZhhans": "罗伯特·菲茨沃尔特·泰勒",
+            "nameFr": "Robert FitzWalter Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert FitzWalter Tyler",
+            "oid": "Q75766298",
+            "source": "https://www.wikidata.org/wiki/Q75766298",
+            "protectedLevel": 99,
+            "uid": "cbd3fcb9919840dd908caa70bba342bf",
+            "descEn": "(1856-1927)",
+            "modified": "2025-11-16T10:07:59.453Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1830-12-06T00:00:00Z",
+            "descZhhans": "(1830-1874)",
+            "gender": "male",
+            "nameZhhans": "塔泽韦尔·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Tazewell Tyler",
+            "source": "https://www.wikidata.org/wiki/Q75766291",
+            "oid": "Q75766291",
+            "protectedLevel": 99,
+            "uid": "6b938f6b61e6444e8f54d8399d36f062",
+            "descEn": "(1830-1874)",
+            "modified": "2025-11-16T10:08:00.332Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1825-04-05T00:00:00Z",
+            "descZhhans": "美国总统约翰·泰勒（1825年-1825年）的女儿",
+            "gender": "female",
+            "nameZhhans": "安妮·康特斯·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ann Contesse Tyler",
+            "oid": "Q75766287",
+            "source": "https://www.wikidata.org/wiki/Q75766287",
+            "protectedLevel": 99,
+            "uid": "5aabb9964b1f457ea9ae28a9305d5929",
+            "descEn": "daughter of U.S. president John Tyler (1825-1825)",
+            "modified": "2025-11-16T10:08:01.187Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1851-12-02T00:00:00Z",
+            "nativeName": "Lachlan Tyler",
+            "descZhhans": "美国医生（1851-1902）",
+            "gender": "male",
+            "nameZhhans": "拉克兰·泰勒",
+            "nameFr": "Lachlan Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766295",
+            "nameEn": "Lachlan Tyler",
+            "source": "https://www.wikidata.org/wiki/Q75766295",
+            "protectedLevel": 99,
+            "uid": "0c8dcf673c954bfc9c237bb1700df8d1",
+            "descEn": "American physician (1851-1902)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:02.034Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1860-06-13T00:00:00Z",
+            "descZhhans": "1860年至1947年",
+            "gender": "female",
+            "nameZhhans": "珍珠·泰勒",
+            "nameFr": "Pearl Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Pearl Tyler",
+            "source": "https://www.wikidata.org/wiki/Q75766301",
+            "oid": "Q75766301",
+            "protectedLevel": 99,
+            "uid": "71474ba24c3844b5a42736dac23f7567",
+            "descEn": "(1860-1947)",
+            "modified": "2025-11-16T10:08:02.872Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1848-04-07T00:00:00Z",
+            "descZhhans": "美国总统之子（1848-1883）",
+            "gender": "male",
+            "nameZh": "约翰·亚历山大·泰勒",
+            "nameZhhans": "约翰·亚历山大·泰勒",
+            "nameFr": "John Alexander Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Alexander Tyler",
+            "oid": "Q6218641",
+            "source": "https://www.wikidata.org/wiki/Q6218641",
+            "protectedLevel": 99,
+            "uid": "ebe84e25efbe4a8b984c0466bc1cafac",
+            "descEn": "Son of American President (1848-1883)",
+            "modified": "2025-11-16T10:08:03.791Z",
+            "relationCount": 2,
+            "nameJa": "ジョン・アレクサンダー・タイラー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1819-01-01T00:00:00Z",
+            "descZhhans": "（1819-1896）",
+            "gender": "male",
+            "nameZhhans": "约翰·泰勒 Jr.",
+            "nameFr": "John Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Tyler, Jr.",
+            "oid": "Q6261492",
+            "source": "https://www.wikidata.org/wiki/Q6261492",
+            "protectedLevel": 99,
+            "uid": "d8ac7f1dc8b242deaaf3209f30d1de33",
+            "descEn": "(1819-1896)",
+            "modified": "2025-11-16T10:08:04.580Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1821-05-11T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a7af71e0b74a4c4b8d7b8a901fcfe95f.webp",
+            "descZhhans": "美国总统的女儿",
+            "gender": "female",
+            "nameZh": "萊蒂茨亞·塞普爾",
+            "nameZhhans": "莱蒂茨亚·塞普尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Letitia Tyler Semple",
+            "oid": "Q6533419",
+            "source": "https://www.wikidata.org/wiki/Q6533419",
+            "protectedLevel": 99,
+            "uid": "a7af71e0b74a4c4b8d7b8a901fcfe95f",
+            "descEn": "daughter of the American president",
+            "modified": "2025-11-17T06:38:58.997Z",
+            "relationCount": 3,
+            "nameJa": "レティティア・センプル"
+        },
+        {
+            "birthday": "+1747-02-28T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2fe128ac89ee48f58c09e5523ae8d1b6.webp",
+            "nativeName": "John Tyler",
+            "nameAr": "جون تايلر",
+            "descZhhans": "美国联邦法官（1747-1813）",
+            "gender": "male",
+            "nameZh": "老约翰·泰勒",
+            "nameZhhans": "老约翰·泰勒",
+            "nameFr": "John Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Tyler",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q721855",
+            "source": "https://www.wikidata.org/wiki/Q721855",
+            "protectedLevel": 99,
+            "uid": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "descEn": "United States federal judge (1747-1813)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-17T06:38:59.797Z",
+            "relationCount": 10,
+            "nameJa": "ジョン・タイラー・シニア"
+        },
+        {
+            "birthday": "+1823-07-11T00:00:00Z",
+            "nameAr": "إليزابيث تايلر",
+            "descZhhans": "约翰·泰勒（美国第十杨）之女",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Tyler",
+            "source": "https://www.wikidata.org/wiki/Q5363652",
+            "oid": "Q5363652",
+            "protectedLevel": 99,
+            "uid": "947c0447440247aabfb65a3e4c38a1e3",
+            "descEn": "daughter of John Tyler, President of the United States (1823-1850)",
+            "modified": "2025-11-16T10:08:06.942Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1849-12-25T00:00:00Z",
+            "descZhhans": "美国总统约翰·泰勒（1849-1871）的女儿",
+            "gender": "female",
+            "nameZhhans": "茱莉亚·加德奈尔·泰勒",
+            "nameFr": "Julia Gardiner Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Julia Gardiner Tyler",
+            "oid": "Q75766293",
+            "source": "https://www.wikidata.org/wiki/Q75766293",
+            "protectedLevel": 99,
+            "uid": "63888ca516864eb6b83dc6e6fee7859c",
+            "descEn": "daughter of U.S. president John Tyler (1849-1871)",
+            "modified": "2025-11-16T10:08:07.712Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1816-09-09T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/67cdcd4404264db5b901b073287be563.webp",
+            "nameAr": "روبرت تايلر",
+            "descZhhans": "南北战争期间的联邦财政注册簿",
+            "gender": "male",
+            "nameZh": "羅伯特·泰勒",
+            "nameZhhans": "罗伯特·泰勒",
+            "nameFr": "Robert Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Tyler",
+            "oid": "Q7350517",
+            "source": "https://www.wikidata.org/wiki/Q7350517",
+            "protectedLevel": 99,
+            "uid": "67cdcd4404264db5b901b073287be563",
+            "nameRu": "Роберт Тайлер",
+            "descEn": "Confederate Register of the Treasury during the American Civil War",
+            "modified": "2025-11-17T06:39:00.577Z",
+            "relationCount": 3,
+            "nameJa": "ロバート・タイラー"
+        },
+        {
+            "birthday": "+1846-07-12T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/5a8f132f58d84db397e218de023c2379.webp",
+            "nativeName": "David Gardiner Tyler",
+            "descZhhans": "南方联邦军士兵（1846-1927）",
+            "nameAr": "ديفيد جاردنر تايلر",
+            "gender": "male",
+            "nameZh": "戴维·加德纳·泰勒",
+            "nameZhhans": "戴维·加德纳·泰勒",
+            "nameFr": "David Gardiner Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Gardiner Tyler",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1174513",
+            "source": "https://www.wikidata.org/wiki/Q1174513",
+            "protectedLevel": 99,
+            "uid": "5a8f132f58d84db397e218de023c2379",
+            "descEn": "Confederate Army soldier (1846-1927)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-17T06:39:01.345Z",
+            "relationCount": 4,
+            "nameJa": "デヴィッド・ガーディナー・タイラー"
+        },
+        {
+            "birthday": "+1827-03-23T00:00:00Z",
+            "descZhhans": "（1827-1854）",
+            "gender": "female",
+            "nameZhhans": "爱丽丝·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766288",
+            "nameEn": "Alice Tyler",
+            "source": "https://www.wikidata.org/wiki/Q75766288",
+            "protectedLevel": 99,
+            "uid": "c702177579d14f80b43ce6eeebf853da",
+            "descEn": "(1827-1854)",
+            "modified": "2025-11-16T10:08:10.105Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1761-01-01T00:00:00Z",
+            "descZhhans": "美国总统约翰·泰勒（1761-1797）的母亲",
+            "gender": "female",
+            "nameZhhans": "玛丽·马罗特·阿米斯蒂德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Marot Armistead",
+            "source": "https://www.wikidata.org/wiki/Q75766303",
+            "oid": "Q75766303",
+            "protectedLevel": 99,
+            "uid": "7f1f3aed375d431dbd1925308145dd28",
+            "descEn": "mother of U.S. president John Tyler (1761-1797)",
+            "modified": "2025-11-16T10:08:10.936Z",
+            "relationCount": 10,
+            "nameJa": "メアリー・マロット・アーミステッド",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1853-08-24T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/45f1f4ca237148d79c88b17f2a9c4dff.webp",
+            "nativeName": "Lyon Gardiner Tyler",
+            "descZhhans": "美国教育家，乔治·蒂勒总统的儿子",
+            "nameAr": "ليون جاردينر تايلر",
+            "gender": "male",
+            "nameZh": "里昂·加德纳·泰勒",
+            "nameZhhans": "里昂·加德纳·泰勒",
+            "nameFr": "Lyon Gardiner Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lyon Gardiner Tyler",
+            "oid": "Q6709631",
+            "descAr": "مؤرخ من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q6709631",
+            "protectedLevel": 99,
+            "uid": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "descEn": "American educator, son of US President John Tyler",
+            "nationality": "United States of America",
+            "descFr": "historien américain",
+            "modified": "2025-11-17T06:39:02.135Z",
+            "relationCount": 8,
+            "nameJa": "ライオン・ガーディナー・タイラー"
+        },
+        {
+            "birthday": "+1820-05-04T00:00:00Z",
+            "nativeName": "Julia Tyler",
+            "descZhhans": "美国第一夫人",
+            "gender": "female",
+            "nameFr": "Julia Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q234525",
+            "source": "https://www.wikidata.org/wiki/Q234525",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "uid": "cb7146683a5346eb884f78c40550d83d",
+            "nameRu": "Джулия Тайлер",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:39:02.878Z",
+            "nameJa": "ジュリア・ガーディナー・タイラー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/cb7146683a5346eb884f78c40550d83d.webp",
+            "nameAr": "جوليا تايلر",
+            "nameZh": "朱丽娅·加德纳·泰勒",
+            "nameZhhans": "朱丽娅·加德纳·泰勒",
+            "nameEn": "Julia Gardiner Tyler",
+            "protectedLevel": 99,
+            "descEn": "First Lady of the United States (1820–1889)",
+            "nationality": "United States of America",
+            "descZh": "美国第一夫人",
+            "relationCount": 10
+        },
+        {
+            "birthday": "+1790-11-12T00:00:00Z",
+            "nativeName": "Letitia Tyler",
+            "descZhhans": "美国第一夫人（1790-1842）",
+            "gender": "female",
+            "nameFr": "Letitia Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q24790",
+            "source": "https://www.wikidata.org/wiki/Q24790",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "uid": "35c1db7f1ab94a10ac7497c8b1348125",
+            "nameRu": "Летиция Кристиан Тайлер",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:39:03.637Z",
+            "descRu": "первая жена президента Джона Тайлера и Первая леди США",
+            "nameJa": "レティティア・タイラー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/35c1db7f1ab94a10ac7497c8b1348125.webp",
+            "nameAr": "ليتيسيا تايلر",
+            "nameZh": "莉提西婭·克里斯蒂安·泰勒",
+            "nameZhhans": "莉提西娅·克里斯蒂安·泰勒",
+            "nameEn": "Letitia Christian Tyler",
+            "protectedLevel": 99,
+            "descEn": "First Lady of the United States (1790-1842)",
+            "nationality": "United States of America",
+            "relationCount": 9
+        },
+        {
+            "birthday": "+1843-01-24T00:00:00Z",
+            "nativeName": "Robert Tyler Jones",
+            "descZhhans": "美国总统约翰·泰勒的孙子",
+            "gender": "male",
+            "nameZhhans": "罗伯特·泰勒·琼斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Tyler Jones",
+            "oid": "Q124366219",
+            "source": "https://www.wikidata.org/wiki/Q124366219",
+            "protectedLevel": 99,
+            "uid": "f0b2e88fde2549cfabc9596cc94cbd91",
+            "descEn": "grandson of U.S. president John Tyler",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:13.732Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1813-01-01T00:00:00Z",
+            "descZhhans": "（出生于1813年）",
+            "gender": "male",
+            "nameZhhans": "亨利・莱特Фут·琼斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Henry Lightfoot Jones",
+            "oid": "Q75766337",
+            "source": "https://www.wikidata.org/wiki/Q75766337",
+            "protectedLevel": 99,
+            "uid": "f97936dded5949759d96bd568c60826f",
+            "descEn": "(born 1813)",
+            "modified": "2025-11-16T10:08:14.501Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1833-02-00T00:00:00Z",
+            "descZhhans": "贵族身份编号=323116",
+            "gender": "female",
+            "nameZhhans": "南妮·布赖奇斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Nannie Brydges",
+            "source": "https://www.wikidata.org/wiki/Q75766347",
+            "oid": "Q75766347",
+            "protectedLevel": 99,
+            "uid": "57ef520fdfda403687bb954218283096",
+            "descEn": "Peerage person ID=323116",
+            "modified": "2025-11-16T10:08:15.259Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1858-05-00T00:00:00Z",
+            "descZhhans": "拉克兰·泰勒的妻子",
+            "gender": "female",
+            "nameZhhans": "乔治亚·鲍威尔",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766353",
+            "nameEn": "Georgia Powell",
+            "source": "https://www.wikidata.org/wiki/Q75766353",
+            "protectedLevel": 99,
+            "uid": "319c24850bc342d0bf50aa227a461d8d",
+            "descEn": "wife of Lachlan Tyler",
+            "modified": "2025-11-16T10:08:16.004Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1846-01-01T00:00:00Z",
+            "nativeName": "William Munford Ellis",
+            "descZhhans": "南北战争老兵和政治家（1846-1921）",
+            "gender": "male",
+            "nameZhhans": "威廉·芒福德·艾利斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Munford Ellis",
+            "oid": "Q75766360",
+            "source": "https://www.wikidata.org/wiki/Q75766360",
+            "protectedLevel": 99,
+            "uid": "dc870c2922d1406782e647b800732f04",
+            "descEn": "Confederate veteran and politician (1846-1921)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:16.757Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1820-01-23T00:00:00Z",
+            "descZhhans": "1820年至1867年",
+            "gender": "female",
+            "nameZhhans": "玛莎·罗谢尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Rochelle (?)",
+            "oid": "Q75766338",
+            "source": "https://www.wikidata.org/wiki/Q75766338",
+            "protectedLevel": 99,
+            "uid": "8df0afc94435428f9f91bdd205a5f253",
+            "descEn": "(1820-1867)",
+            "modified": "2025-11-16T10:08:17.494Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1819-02-24T00:00:00Z",
+            "descZhhans": "贵族身份编号=323113",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·A·塞姆普",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James A. Semple",
+            "oid": "Q75766341",
+            "source": "https://www.wikidata.org/wiki/Q75766341",
+            "protectedLevel": 99,
+            "uid": "d91c04107c66402cbf5a39e599d11897",
+            "descEn": "Peerage person ID=323113",
+            "modified": "2025-11-16T10:08:18.340Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1715-00-00T00:00:00Z",
+            "descZhhans": "大约1710/1715年华盛顿（？） - 1773年7月24日/9月20日华盛顿（？）",
+            "gender": "male",
+            "nameZhhans": "约翰·泰勒小",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Tyler Jr.",
+            "source": "https://www.wikidata.org/wiki/Q96199637",
+            "oid": "Q96199637",
+            "protectedLevel": 99,
+            "uid": "3c93038cc82e4dc186c48562a39d43dd",
+            "descEn": "Abt 1710/1715 Williamsburg (?) - 24 Jul 1773/20 Septe.1773 Williamsburg (?)",
+            "modified": "2025-11-16T10:08:19.172Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1791-01-01T00:00:00Z",
+            "descZhhans": "1791-1856",
+            "gender": "male",
+            "nameZhhans": "威廉·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Tyler",
+            "source": "https://www.wikidata.org/wiki/Q75766313",
+            "oid": "Q75766313",
+            "protectedLevel": 99,
+            "uid": "ecd16a9cc919430fb686ae7836a4792e",
+            "descEn": "(1791-1856)",
+            "modified": "2025-11-16T10:08:19.984Z",
+            "relationCount": 2,
+            "nameJa": "ウィリアム・タイラー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1784-01-01T00:00:00Z",
+            "descZhhans": "1784-1843",
+            "gender": "female",
+            "nameZhhans": "玛丽亚·亨利·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Maria Henry Tyler",
+            "oid": "Q75766309",
+            "source": "https://www.wikidata.org/wiki/Q75766309",
+            "protectedLevel": 99,
+            "uid": "543628bb46134b02837f0ade88242f26",
+            "descEn": "(1784-1843)",
+            "modified": "2025-11-16T10:08:20.792Z",
+            "relationCount": 3,
+            "nameJa": "マリア・ヘンリー・タイラー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1778-01-01T00:00:00Z",
+            "descZhhans": "1778年至1803年",
+            "gender": "female",
+            "nameZhhans": "安妮·康蒂斯·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Contesse Tyler",
+            "oid": "Q75766305",
+            "source": "https://www.wikidata.org/wiki/Q75766305",
+            "protectedLevel": 99,
+            "uid": "b3f8da33ddc74fc3b732c79c4784b9ff",
+            "descEn": "(1778-1803)",
+            "modified": "2025-11-16T10:08:21.659Z",
+            "relationCount": 2,
+            "nameJa": "アン・コンテス・タイラー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1788-01-01T00:00:00Z",
+            "descJa": "アメリカ合衆国の医師 (1788-1862)",
+            "descZhhans": "美国医生（1788-1862）",
+            "gender": "male",
+            "nameZhhans": "沃特·亨利·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wat Henry Tyler",
+            "source": "https://www.wikidata.org/wiki/Q75766312",
+            "oid": "Q75766312",
+            "protectedLevel": 99,
+            "uid": "f79a8a892dff4c8ca8855ae149ba2623",
+            "descEn": "American physician (1788-1862)",
+            "modified": "2025-11-16T10:08:22.476Z",
+            "relationCount": 3,
+            "nameJa": "ワット・ヘンリー・タイラー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1795-01-01T00:00:00Z",
+            "descZhhans": "（1795-1842）",
+            "gender": "female",
+            "nameZhhans": "克里斯蒂安娜·布斯·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Christiana Booth Tyler",
+            "oid": "Q75766315",
+            "source": "https://www.wikidata.org/wiki/Q75766315",
+            "protectedLevel": 99,
+            "uid": "8c4ff90b0684444e88886c3947988557",
+            "descEn": "(1795-1842)",
+            "modified": "2025-11-16T10:08:23.352Z",
+            "relationCount": 3,
+            "nameJa": "クリスティアナ・ブース・タイラー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1718-00-00T00:00:00Z",
+            "descZhhans": "（约1718年 —— 不详1774年）",
+            "gender": "female",
+            "nameZhhans": "安妮·康特斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Contesse",
+            "source": "https://www.wikidata.org/wiki/Q96199642",
+            "oid": "Q96199642",
+            "protectedLevel": 99,
+            "uid": "4d923a2ab22843fc922bd4927cd5c7e8",
+            "descEn": "(est. 1718 - uncertain 1774)",
+            "modified": "2025-11-16T10:08:24.097Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1782-00-00T00:00:00Z",
+            "nativeName": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251119/1763535164213_8680.jpg",
+            "descZhhans": "美国总统约翰·泰勒的妹妹",
+            "gender": "female",
+            "nameZhhans": "玛莎·杰斐逊·泰勒·瓦加曼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Jefferson Tyler Waggaman",
+            "oid": "Q64355237",
+            "source": "https://www.wikidata.org/wiki/Q64355237",
+            "protectedLevel": 99,
+            "uid": "8ff9eb7974c3433dbac5b1b13f44dd70",
+            "descEn": "sister of US President John Tyler",
+            "nationality": "",
+            "modified": "2025-11-19T06:52:45.177Z",
+            "relationCount": 2,
+            "nameJa": "マーサ・ジェファーソン・タイラー・ワガマン"
+        },
+        {
+            "birthday": "+1780-01-01T00:00:00Z",
+            "descZhhans": "1780年-1824年",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·阿米斯蒂德·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Armistead Tyler",
+            "oid": "Q75766307",
+            "source": "https://www.wikidata.org/wiki/Q75766307",
+            "protectedLevel": 99,
+            "uid": "2808ec3964504ec894dbcb8bd87466ee",
+            "descEn": "(1780-1824)",
+            "modified": "2025-11-16T10:08:25.612Z",
+            "relationCount": 2,
+            "nameJa": "エリザベス・アーミステッド・タイラー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族人士编号=323114",
+            "gender": "male",
+            "nameZhhans": "威廉·内维森·沃勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Nevison Waller",
+            "source": "https://www.wikidata.org/wiki/Q75766342",
+            "oid": "Q75766342",
+            "protectedLevel": 99,
+            "uid": "e1099abe976040aaa9c36ba82051d81c",
+            "descEn": "Peerage person ID=323114",
+            "modified": "2025-11-16T10:37:01.939Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1840-00-00T00:00:00Z",
+            "descZhhans": "贵族人士编号=323119",
+            "gender": "male",
+            "nameZhhans": "威廉·H·斯宾塞",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William H. Spencer",
+            "source": "https://www.wikidata.org/wiki/Q75766352",
+            "oid": "Q75766352",
+            "protectedLevel": 99,
+            "uid": "a54e428a7ae34b3b8cadc0549c00d08c",
+            "descEn": "Peerage person ID=323119",
+            "modified": "2025-11-16T10:08:26.452Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1816-06-14T00:00:00Z",
+            "nativeName": "Priscilla Cooper Tyler",
+            "descZhhans": "1842年至1844年美国第一夫人",
+            "gender": "female",
+            "nameFr": "Priscilla Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "ممثلة من الولايات المتحدة الأمريكية",
+            "oid": "Q444588",
+            "source": "https://www.wikidata.org/wiki/Q444588",
+            "uid": "99eef4d25774422c85f50186e9ede746",
+            "nameRu": "Присцилла Тайлер",
+            "descFr": "première dame des États-Unis",
+            "modified": "2025-11-17T06:39:05.310Z",
+            "nameJa": "プリシラ・タイラー",
+            "descRu": "американская актриса",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/99eef4d25774422c85f50186e9ede746.webp",
+            "nameAr": "بريسيلا تايلر",
+            "nameZh": "普丽西拉·库珀·泰勒",
+            "nameZhhans": "普丽西拉·库珀·泰勒",
+            "nameEn": "Priscilla Cooper Tyler",
+            "protectedLevel": 99,
+            "descEn": "First Lady of The United States from 1842 to 1844",
+            "nationality": "United States of America",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1899-04-04T00:00:00Z",
+            "nativeName": "David Gardiner Tyler Jr.",
+            "descZhhans": "美国总统约翰·泰勒的孙子",
+            "gender": "male",
+            "nameZhhans": "大卫·加迪纳·泰勒二世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Gardiner Tyler Jr.",
+            "oid": "Q100157363",
+            "source": "https://www.wikidata.org/wiki/Q100157363",
+            "protectedLevel": 99,
+            "uid": "7f56ac60e555417eaa55896e97e65452",
+            "descEn": "grandson of U.S. president John Tyler",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:28.192Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1865-06-01T00:00:00Z",
+            "descZhhans": "(1865-1931)",
+            "gender": "female",
+            "nameZhhans": "玛丽·莫瑞·琼斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Morris Jones",
+            "oid": "Q75766348",
+            "source": "https://www.wikidata.org/wiki/Q75766348",
+            "protectedLevel": 99,
+            "uid": "c6f8e81aca1d49e184aa7e417f0b7c7e",
+            "descEn": "(1865-1931)",
+            "modified": "2025-11-16T10:08:29.012Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1822-01-01T00:00:00Z",
+            "descZhhans": "（1822-1858）",
+            "gender": "male",
+            "nameZhhans": "亨利·曼德维尔·德尼森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Henry Mandeville Denison",
+            "oid": "Q75766344",
+            "source": "https://www.wikidata.org/wiki/Q75766344",
+            "protectedLevel": 99,
+            "uid": "a8b5758a38074fcd8a9c18b41a7a03e1",
+            "descEn": "(1822-1858)",
+            "modified": "2025-11-16T10:08:29.808Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1742-01-01T00:00:00Z",
+            "descZhhans": "1742年7月31日 格林维尔，布鲁顿教区",
+            "gender": "female",
+            "nameZhhans": "安妮·希尔兹",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Shields",
+            "source": "https://www.wikidata.org/wiki/Q96199766",
+            "oid": "Q96199766",
+            "protectedLevel": 99,
+            "uid": "c39dbf26b98c413ab8e49ea835fb77e0",
+            "descEn": "31 Jul 1742 Williamsburg, Bruton Parish -",
+            "modified": "2025-11-16T10:08:30.632Z",
+            "relationCount": 1,
+            "nameJa": "アン・シールズ",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1737-00-00T00:00:00Z",
+            "descZhhans": "美国总统约翰·泰勒的外曾祖父",
+            "gender": "male",
+            "nameZhhans": "罗伯特·布斯·阿米奇斯特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Booth Armistead",
+            "oid": "Q96199650",
+            "source": "https://www.wikidata.org/wiki/Q96199650",
+            "protectedLevel": 99,
+            "uid": "b4dc2640313f4bfda1bbe7a9fec7fc9d",
+            "descEn": "maternal grandfather of U.S. president John Tyler",
+            "modified": "2025-11-16T10:08:31.505Z",
+            "relationCount": 3,
+            "nameJa": "ロバート・ブース・アーミステッド",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1928-00-00T00:00:00Z",
+            "nativeName": "Harrison Ruffin Tyler",
+            "descZhhans": "美国化学工程师、企业家和保护主义者",
+            "gender": "male",
+            "nameZhhans": "哈里森·拉芬·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Harrison Ruffin Tyler",
+            "source": "https://www.wikidata.org/wiki/Q105142115",
+            "oid": "Q105142115",
+            "protectedLevel": 99,
+            "uid": "3363b3f23f8546feb6bb2c02fb206a36",
+            "descEn": "American chemical engineer, businessperson, and preservationist",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:32.365Z",
+            "relationCount": 2,
+            "nameJa": "ハリソン・ラフィン・タイラー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1925-01-03T00:00:00Z",
+            "nativeName": "Lyon Gardiner Tyler Jr.",
+            "descZhhans": "美国总统约翰·泰勒的孙子",
+            "gender": "male",
+            "nameZhhans": "莱昂·加德纳·泰勒 Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lyon Gardiner Tyler Jr.",
+            "oid": "Q99928375",
+            "source": "https://www.wikidata.org/wiki/Q99928375",
+            "protectedLevel": 99,
+            "uid": "a03e8df74c844f08ae2abd9a7ffd621f",
+            "descEn": "grandson of US President John Tyler",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:33.110Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1881-12-07T00:00:00Z",
+            "nativeName": "Julia Gardiner Tyler Wilson",
+            "descZhhans": "美国总统约翰·泰勒（1881-1965）的孙女",
+            "gender": "male",
+            "nameZhhans": "茱莉亚·加迪纳·泰勒·威尔逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Julia Gardiner Tyler Wilson",
+            "source": "https://www.wikidata.org/wiki/Q100157761",
+            "oid": "Q100157761",
+            "protectedLevel": 99,
+            "uid": "97a19ee7b98947e7bef7d94d49926753",
+            "descEn": "granddaughter of U.S. president John Tyler (1881-1965)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:33.865Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1885-03-13T00:00:00Z",
+            "descZhhans": "美国总统约翰·泰勒的孙女",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·吉尔默·泰勒迈尔斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Gilmer Tyler Miles",
+            "oid": "Q100157889",
+            "source": "https://www.wikidata.org/wiki/Q100157889",
+            "protectedLevel": 99,
+            "uid": "184d5f0fe8b44041bc96adcb99382599",
+            "descEn": "granddaughter of U.S. president John Tyler",
+            "modified": "2025-11-16T10:08:34.612Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1889-05-05T00:00:00Z",
+            "descZhhans": "（1889-1953）",
+            "gender": "female",
+            "nameZhhans": "苏瑞芬",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75766356",
+            "nameEn": "Sue Ruffin",
+            "source": "https://www.wikidata.org/wiki/Q75766356",
+            "protectedLevel": 99,
+            "uid": "11068a808c964325908ee5db52e68ebc",
+            "descEn": "(1889-1953)",
+            "modified": "2025-11-16T10:08:35.459Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1855-04-08T00:00:00Z",
+            "descZhhans": "（1855-1921）",
+            "gender": "female",
+            "nameZhhans": "安妮·贝克·塔克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Annie Baker Tucker",
+            "oid": "Q75766355",
+            "source": "https://www.wikidata.org/wiki/Q75766355",
+            "protectedLevel": 99,
+            "uid": "2f27548333b344f5a537f6e684f6e3f3",
+            "descEn": "(1855-1921)",
+            "modified": "2025-11-16T10:08:36.199Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1799-01-01T00:00:00Z",
+            "nativeName": "Juliana McLachlan Gardiner",
+            "descZhhans": "第一夫人朱莉亚·泰勒的母亲",
+            "gender": "female",
+            "nameZhhans": "朱莉安娜·麦克拉赫兰·加丁纳",
+            "nameFr": "Juliana McLachlan Gardiner",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Juliana McLachlan Gardiner",
+            "oid": "Q66773543",
+            "source": "https://www.wikidata.org/wiki/Q66773543",
+            "protectedLevel": 99,
+            "uid": "70885cb2cd004033b0451b90444d1255",
+            "descEn": "mother of First Lady Julia Tyler",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:36.967Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1784-05-29T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7adb2883aeea4cf1ae245bfad4bf39bf.webp",
+            "nativeName": "David Gardiner",
+            "descZhhans": "美国政治人物",
+            "nameAr": "ديفيد غاردينر",
+            "gender": "male",
+            "nameZh": "戴维·加德纳",
+            "nameZhhans": "戴维·加德纳",
+            "nameFr": "David Gardiner",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Gardiner",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q5234018",
+            "source": "https://www.wikidata.org/wiki/Q5234018",
+            "protectedLevel": 99,
+            "uid": "7adb2883aeea4cf1ae245bfad4bf39bf",
+            "descEn": "American politician",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "descZh": "美國政治人物",
+            "modified": "2025-11-17T06:39:06.178Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1816-05-23T00:00:00Z",
+            "descZhhans": "1816年5月23日 - 1892年5月9日",
+            "gender": "male",
+            "nameZhhans": "大卫·里昂·加德纳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Lyon Gardiner",
+            "source": "https://www.wikidata.org/wiki/Q99761149",
+            "oid": "Q99761149",
+            "protectedLevel": 99,
+            "uid": "f0ff3ed758804897bc80dedde30ed3e7",
+            "descEn": "23 May 1816 - 9 May 1892",
+            "modified": "2025-11-16T10:08:37.731Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1763-01-25T00:00:00Z",
+            "descZhhans": "（1763年1月25日－1796年10月12日）",
+            "gender": "male",
+            "nameZhhans": "阿布拉罕·加迪纳船长",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Capt. Abraham Gardiner",
+            "source": "https://www.wikidata.org/wiki/Q99760524",
+            "oid": "Q99760524",
+            "protectedLevel": 99,
+            "uid": "50ce35e516134e739ea66b32ed11dd0b",
+            "descEn": "(25 Jan 1763 - 12 Oct 1796)",
+            "modified": "2025-11-16T10:08:38.502Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1808-00-00T00:00:00Z",
+            "descZhhans": "1808年1月2日 - 1874年1月2日",
+            "gender": "male",
+            "nameZhhans": "约翰·泰勒·西威尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Tyler Seawell",
+            "source": "https://www.wikidata.org/wiki/Q108687671",
+            "oid": "Q108687671",
+            "protectedLevel": 99,
+            "uid": "af7f0d29e6d640b38fe5a271816212bc",
+            "descEn": "1808 - 2 Jan 1874",
+            "modified": "2025-11-16T10:08:39.292Z",
+            "relationCount": 2,
+            "nameJa": "ジョン・タイラー・シーウェル",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1792-01-01T00:00:00Z",
+            "descZhhans": "1792年3月18日－1862年7月31日",
+            "gender": "male",
+            "nameZhhans": "亨利·柯蒂斯",
+            "nameFr": "Henry Curtis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Henry Curtis",
+            "oid": "Q113374253",
+            "source": "https://www.wikidata.org/wiki/Q113374253",
+            "protectedLevel": 99,
+            "uid": "d0b6b3221b11498ba8d7ca0aa796085b",
+            "descEn": "18 Mar 1792 - 31 Jul 1862",
+            "modified": "2025-11-16T10:08:40.112Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "- 1757年12月19日之前（日期待确认）",
+            "gender": "male",
+            "nameZhhans": "艾莉森·阿米斯蒂德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ellyson Armistead",
+            "oid": "Q96199654",
+            "source": "https://www.wikidata.org/wiki/Q96199654",
+            "protectedLevel": 99,
+            "uid": "683c2822e6ee4e4cb8d85ccb7e27d59d",
+            "descEn": "- Bef 19 Dec 1757 (date will proven)",
+            "modified": "2025-11-16T10:37:02.865Z",
+            "relationCount": 3,
+            "nameJa": "エリソン・アーミステッド",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "约1703年",
+            "gender": "female",
+            "nameZhhans": "简·弗朗西斯·安德森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Frances Anderson",
+            "oid": "Q96199765",
+            "source": "https://www.wikidata.org/wiki/Q96199765",
+            "protectedLevel": 99,
+            "uid": "b12dc94b59404bbda3d53dd3314f7e7f",
+            "descEn": "(abt. 1703)",
+            "modified": "2025-11-16T10:37:03.741Z",
+            "relationCount": 1,
+            "nameJa": "ジェーン・フランセス・アンダーソン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1819-00-00T00:00:00Z",
+            "descZhhans": "1819年11月18日 - 1874年",
+            "gender": "male",
+            "nameZhhans": "沃特·亨利·泰勒二世",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Dr. Wat Henry Tyler, Jr.",
+            "oid": "Q121919855",
+            "source": "https://www.wikidata.org/wiki/Q121919855",
+            "protectedLevel": 99,
+            "uid": "914c1ab24c2843acb2090364393322a9",
+            "descEn": "1819 - 18 Nov 1874",
+            "modified": "2025-11-16T10:08:40.886Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "美国总统和著名法学家的女儿，拥有早期美国领导层和司法体系的历史家族关系。",
+            "gender": "female",
+            "nameZhhans": "乔安娜·鲍尔丁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joanna Bouldin",
+            "source": "https://www.wikidata.org/wiki/Q130742567",
+            "oid": "Q130742567",
+            "protectedLevel": 99,
+            "uid": "e525307e362441fc9c6d3a56d5c48dd5",
+            "descEn": "Daughter of a U.S. president and notable jurist, with historical family ties to early American leadership and judiciary.",
+            "modified": "2025-11-27T11:16:43.848Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "联邦法官及著名政治家族的族长，在18世纪末至19世纪初担任司法职务。",
+            "gender": "male",
+            "nameZhhans": "约翰·泰勒（老人）",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Tyler, Sr.",
+            "source": "https://www.wikidata.org/wiki/Q126733252",
+            "oid": "Q126733252",
+            "protectedLevel": 99,
+            "uid": "55efe898295a44da8c36fa6c64f646e2",
+            "descEn": "Federal judge and patriarch of a prominent political family, serving in the judiciary during the late 18th and early 19th centuries.",
+            "modified": "2025-11-27T11:16:44.756Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1912-02-24T00:00:00Z",
+            "nativeName": "Nancy Tucker Wilson",
+            "descZhhans": "美国教师，自由撰稿人，画家（1912-1995）",
+            "gender": "female",
+            "nameZhhans": "南希·塔克·威尔逊",
+            "nameFr": "Nancy Tucker Wilson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Nancy Tucker Wilson",
+            "oid": "Q111759257",
+            "source": "https://www.wikidata.org/wiki/Q111759257",
+            "protectedLevel": 99,
+            "uid": "75f22870e2fb4ba887413707111d499e",
+            "descEn": "American teacher, freelance writer, painter (1912-1995)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:41.672Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1880-01-01T00:00:00Z",
+            "nativeName": "James Southall Wilson",
+            "descZhhans": "美国编辑（1880–1963）",
+            "nameAr": "جيمس ويلسون",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·索瑟尔·威尔逊",
+            "nameFr": "James Southall Wilson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Southall Wilson",
+            "source": "https://www.wikidata.org/wiki/Q6143406",
+            "oid": "Q6143406",
+            "protectedLevel": 99,
+            "uid": "d39bb096168e4bd0a6a83aaa41fe90a4",
+            "descEn": "American editor (1880–1963)",
+            "descFr": "éditeur américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:42.480Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1853-02-25T00:00:00Z",
+            "descZhhans": "1853年2月25日 - 1926年11月3日",
+            "gender": "male",
+            "nameZhhans": "约翰·奥古斯丁·鲁芬",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Augustine Ruffin",
+            "source": "https://www.wikidata.org/wiki/Q114436922",
+            "oid": "Q114436922",
+            "protectedLevel": 99,
+            "uid": "ee121c4a4e924415acccd0031a012d07",
+            "descEn": "25 Feb 1853 - 3 Nov 1926",
+            "modified": "2025-11-16T10:08:43.430Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1776-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/18a20a0704304fb1b764dbb63bd19462.webp",
+            "nativeName": "Thomas Abthorpe Cooper",
+            "descZhhans": "美国演员",
+            "gender": "male",
+            "nameZhhans": "托马斯·阿布索尔普·库珀",
+            "nameFr": "Thomas Apthorpe Cooper",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Abthorpe Cooper",
+            "descAr": "ممثل أمريكي",
+            "oid": "Q7787105",
+            "source": "https://www.wikidata.org/wiki/Q7787105",
+            "protectedLevel": 99,
+            "uid": "18a20a0704304fb1b764dbb63bd19462",
+            "descEn": "American actor",
+            "nationality": "United States of America",
+            "descFr": "acteur américain",
+            "descZh": "美國演員",
+            "modified": "2025-11-17T06:39:07.078Z",
+            "relationCount": 2,
+            "descRu": "американский актёр"
+        },
+        {
+            "nativeName": "James Drewry",
+            "descZhhans": "南希•塔克•威尔逊的儿子，她是一位教师、作家和画家，具有总统血统，且是美国总统约翰•泰勒的后裔。",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·德鲁里",
+            "nameFr": "James Drewry",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q111759048",
+            "nameEn": "James Drewry",
+            "source": "https://www.wikidata.org/wiki/Q111759048",
+            "protectedLevel": 99,
+            "uid": "2f195b8f11dd4e78a4d0438082db0474",
+            "descEn": "Son of Nancy Tucker Wilson, a teacher, writer, and painter with presidential lineage, and descendant of U.S. President John Tyler.",
+            "nationality": "United States of America",
+            "modified": "2025-11-27T11:16:09.607Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1667-00-00T00:00:00Z",
+            "descZhhans": "- 1742年5月19日前（日期待确认）",
+            "gender": "male",
+            "nameZhhans": "罗伯特·阿米斯泰德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Armistead",
+            "oid": "Q96199658",
+            "source": "https://www.wikidata.org/wiki/Q96199658",
+            "protectedLevel": 99,
+            "uid": "98a7fecd7b2e44d9b342df7d8686faa9",
+            "descEn": "- Bef 19 May 1742 (date will proven)",
+            "modified": "2025-11-16T10:08:44.258Z",
+            "relationCount": 4,
+            "nameJa": "ロバート・アーミステッド",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "大约1694年（约克郡？）",
+            "gender": "female",
+            "nameZhhans": "玛丽·莱诺拉·布斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Lenora Booth",
+            "oid": "Q96199764",
+            "source": "https://www.wikidata.org/wiki/Q96199764",
+            "protectedLevel": 99,
+            "uid": "6218f11b494449ccad268b350995e8a6",
+            "descEn": "Abt 1694 (York County ?) -",
+            "modified": "2025-11-16T10:37:04.558Z",
+            "relationCount": 1,
+            "nameJa": "メアリー・レノラ・ブース",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1814-08-31T00:00:00Z",
+            "descZhhans": "1814年8月31日 - 1875年8月19日",
+            "gender": "male",
+            "nameZhhans": "埃德蒙二世·鲁芬",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edmund II Ruffin, Jr.",
+            "source": "https://www.wikidata.org/wiki/Q114436925",
+            "oid": "Q114436925",
+            "protectedLevel": 99,
+            "uid": "c8fd47cf4b5d4f9388360b8156c9aeb6",
+            "descEn": "31 Aug 1814 - 19 Aug 1875",
+            "modified": "2025-11-16T10:08:45.065Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1816-00-00T00:00:00Z",
+            "descZhhans": "1816年 - 某年7月28日 1857年",
+            "gender": "female",
+            "nameZhhans": "玛丽·库克·鲁芬",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Cooke Ruffin",
+            "source": "https://www.wikidata.org/wiki/Q114436954",
+            "oid": "Q114436954",
+            "protectedLevel": 99,
+            "uid": "91f3c16a8ba9420f9d89610cd71cf5e3",
+            "descEn": "1816 - certain 28 Jul 1857",
+            "modified": "2025-11-16T10:08:45.852Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1767-08-13T00:00:00Z",
+            "descZhhans": "1767年8月13日 - 不确定 1802年",
+            "gender": "female",
+            "nameZhhans": "克里斯蒂安娜·伯恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Christiana Bourne",
+            "source": "https://www.wikidata.org/wiki/Q116459698",
+            "oid": "Q116459698",
+            "protectedLevel": 99,
+            "uid": "4c3b9f42a81f443cb2c9531d54bbba41",
+            "descEn": "13 Aug 1767 - uncertain 1802",
+            "modified": "2025-11-16T10:08:46.610Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1781-01-01T00:00:00Z",
+            "nativeName": "Thomas Bouldin",
+            "descZhhans": "美国政治家（1781-1834）",
+            "gender": "male",
+            "nameZhhans": "托马斯·布尔丁",
+            "nameFr": "Thomas Bouldin",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Bouldin",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1710717",
+            "source": "https://www.wikidata.org/wiki/Q1710717",
+            "protectedLevel": 99,
+            "uid": "accfb518f161479ca18e1ba040d7f28a",
+            "nameRu": "Томас Боулдин",
+            "descEn": "American politician (1781-1834)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-16T10:08:47.372Z",
+            "relationCount": 3,
+            "descRu": "американский политик",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1792-01-01T00:00:00Z",
+            "nativeName": "James Bouldin",
+            "descZhhans": "美国政治家（1792-1854）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·博尔丁",
+            "nameFr": "James Bouldin",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1680056",
+            "nameEn": "James Bouldin",
+            "source": "https://www.wikidata.org/wiki/Q1680056",
+            "protectedLevel": 99,
+            "uid": "39f08302d99e4fd09d83f956ea46076e",
+            "descEn": "American politician (1792-1854)",
+            "descFr": "politicien américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:48.138Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1725-10-03T00:00:00Z",
+            "descZhhans": "1725年10月3日 - 1807年5月19日",
+            "gender": "female",
+            "nameZhhans": "玛丽·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Smith",
+            "source": "https://www.wikidata.org/wiki/Q109369579",
+            "oid": "Q109369579",
+            "protectedLevel": 99,
+            "uid": "d6f12bf657754d38898d11b61543cbce",
+            "descEn": "3 Oct 1725 - 19 May 1807",
+            "modified": "2025-11-16T10:08:48.984Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1720-02-19T00:00:00Z",
+            "descZhhans": "（1720年2月19日－1782年8月21日）",
+            "gender": "male",
+            "nameZhhans": "艾布拉罕·加迪纳上校",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Col. Abraham Gardiner",
+            "source": "https://www.wikidata.org/wiki/Q99760528",
+            "oid": "Q99760528",
+            "protectedLevel": 99,
+            "uid": "22b04c7e181c4ee18052c9a8845ed42a",
+            "descEn": "(19 Feb 1720 - 21 Aug 1782)",
+            "modified": "2025-11-16T10:08:49.733Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1789-05-04T00:00:00Z",
+            "descZhhans": "1789年5月4日 - 1859年3月21日",
+            "gender": "male",
+            "nameZhhans": "尊敬的 塞缪尔·史密斯·加登",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hon. Samuel Smith Gardiner",
+            "source": "https://www.wikidata.org/wiki/Q115943448",
+            "oid": "Q115943448",
+            "protectedLevel": 99,
+            "uid": "85cd7ad9744b40839ebeb907baec969f",
+            "descEn": "4 May 1789 - 21 Mar 1859",
+            "modified": "2025-11-16T10:08:50.478Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1863-10-16T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/e21c2e0298d74a0e92437925ecf1a726.webp",
+            "descZhhans": "1863年10月16日 - 1919年",
+            "gender": "male",
+            "nameZhhans": "罗伯特·亚历山大·加迪纳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Alexander Gardiner",
+            "oid": "Q99761146",
+            "source": "https://www.wikidata.org/wiki/Q99761146",
+            "protectedLevel": 99,
+            "uid": "e21c2e0298d74a0e92437925ecf1a726",
+            "descEn": "16 Oct 1863 - 1919",
+            "modified": "2025-11-27T10:43:50.437Z",
+            "relationCount": 3
+        },
+        {
+            "descZhhans": "约翰·泰勒（老一代）总统家族血统中的祖先，他的母亲。",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Tyler",
+            "source": "https://www.wikidata.org/wiki/Q126733262",
+            "oid": "Q126733262",
+            "protectedLevel": 99,
+            "uid": "7ee13f0ca1d04665b94534d5e12a70eb",
+            "descEn": "Mother of John Tyler, Sr., an ancestor in the family lineage of U.S. President John Tyler (1841-1845).",
+            "modified": "2025-11-27T11:16:45.668Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1860-10-23T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/41253bb528da46698b01cd5cf1162eab.webp",
+            "nativeName": "Molly Elliot Seawell",
+            "descJa": "アメリカ合衆国の著作家 (1860-1916)",
+            "descZhhans": "美国作家",
+            "gender": "female",
+            "nameZhhans": "莫莉·艾略特·西威尔",
+            "nameFr": "Molly Elliot Seawell",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Molly Elliot Seawell",
+            "oid": "Q6896568",
+            "source": "https://www.wikidata.org/wiki/Q6896568",
+            "descAr": "كاتبة من الولايات المتحدة",
+            "protectedLevel": 99,
+            "uid": "41253bb528da46698b01cd5cf1162eab",
+            "descEn": "United States writer",
+            "nationality": "United States of America",
+            "descFr": "écrivaine américaine",
+            "modified": "2025-11-17T06:39:07.942Z",
+            "relationCount": 1,
+            "nameJa": "モリー・エリオット・シーウェル"
+        },
+        {
+            "birthday": "+1862-06-15T00:00:00Z",
+            "nativeName": "John Poyntz Tyler",
+            "descZhhans": "美国主教",
+            "gender": "male",
+            "nameZhhans": "约翰·庞兹·泰勒",
+            "nameFr": "John Poyntz Tyler",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Poyntz Tyler",
+            "descAr": "قس من الولايات المتحدة الأمريكية",
+            "oid": "Q6253307",
+            "source": "https://www.wikidata.org/wiki/Q6253307",
+            "protectedLevel": 99,
+            "uid": "23ecd38fbf904c2e9478767028f25528",
+            "descEn": "American bishop",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:53.152Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1814-09-02T00:00:00Z",
+            "descZhhans": "多洛尼加铸币局局长（1814-1869）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·费尔利·库珀",
+            "nameFr": "James Fairlie Cooper",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Fairlie Cooper",
+            "source": "https://www.wikidata.org/wiki/Q6133751",
+            "oid": "Q6133751",
+            "protectedLevel": 99,
+            "uid": "b5f216f701544d95b6e285e281eaea33",
+            "descEn": "superintendent of the Dahlonega Mint (1814-1869)",
+            "modified": "2025-11-16T10:08:53.966Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1794-01-05T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/97bf47d30bb0488cb83676e00382dee3.webp",
+            "nativeName": "Edmund Ruffin",
+            "descZhhans": "弗吉尼亚种植园主和奴隶主",
+            "nameAr": "إدموند روفين",
+            "gender": "male",
+            "nameZh": "埃德芒德·鲁芬",
+            "nameZhhans": "埃德芒德·鲁芬",
+            "nameFr": "Edmund Ruffin",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edmund Ruffin",
+            "descAr": "عالم زراعة من الولايات المتحدة الأمريكية",
+            "oid": "Q3048129",
+            "source": "https://www.wikidata.org/wiki/Q3048129",
+            "protectedLevel": 99,
+            "uid": "97bf47d30bb0488cb83676e00382dee3",
+            "descEn": "Virginia planter and slaveholder",
+            "nationality": "United States of America",
+            "descFr": "agronome et homme politique",
+            "modified": "2025-11-17T06:39:08.778Z",
+            "relationCount": 2,
+            "nameJa": "エドマンド・ラフィン"
+        },
+        {
+            "birthday": "+1790-00-00T00:00:00Z",
+            "descZhhans": "1790年 -",
+            "gender": "female",
+            "nameZhhans": "安妮·达布尼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Dabney",
+            "oid": "Q114436982",
+            "source": "https://www.wikidata.org/wiki/Q114436982",
+            "protectedLevel": 99,
+            "uid": "efd0333e2d7a43889cb04736e124ae7f",
+            "descEn": "1790 -",
+            "modified": "2025-11-28T20:11:56.961Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1778-01-17T00:00:00Z",
+            "descZhhans": "1778年1月17日 - 1822年4月15日",
+            "gender": "male",
+            "nameZhhans": "托马斯·格雷戈里·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Maj. Thomas Gregory Smith",
+            "source": "https://www.wikidata.org/wiki/Q114436955",
+            "oid": "Q114436955",
+            "protectedLevel": 99,
+            "uid": "ffea255bbbd04094a6d399eba79743e6",
+            "descEn": "17 Jan 1778 - 15 Apr 1822",
+            "modified": "2025-11-16T10:08:55.717Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "著名子孙的母亲，包括罗伯特·亚历山大·加德纳、戴维·莱昂·加德纳和朱莉娅·加德纳·泰勒。",
+            "gender": "female",
+            "nameZhhans": "萨拉·加迪纳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Gardiner",
+            "source": "https://www.wikidata.org/wiki/Q99761212",
+            "oid": "Q99761212",
+            "protectedLevel": 99,
+            "uid": "e62009bd9ee246cb9d726bbed78582f4",
+            "descEn": "Mother of notable descendants, including Robert Alexander Gardiner, David Lyon Gardiner, and Julia Gardiner Tyler.",
+            "modified": "2025-11-27T11:16:46.567Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1650-00-00T00:00:00Z",
+            "descZhhans": "约1654/1655年—1726年10月26日/1728年10月19日，伊丽莎白市委员会",
+            "gender": "female",
+            "nameZhhans": "汉娜·艾莉森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Ellyson",
+            "source": "https://www.wikidata.org/wiki/Q96199763",
+            "oid": "Q96199763",
+            "protectedLevel": 99,
+            "uid": "8ad60d27088d4e75975c6c2f2b982cbc",
+            "descEn": "Abt 1654/1655 - 26 Oct 1726/19 Oct.1728 Elizabeth City Cty",
+            "modified": "2025-11-16T10:08:57.452Z",
+            "relationCount": 3,
+            "nameJa": "ハンナ・エリソン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1645-01-01T00:00:00Z",
+            "nativeName": "Anthony Armistead",
+            "descZhhans": "弗吉尼亚殖民地的人",
+            "gender": "male",
+            "nameZhhans": "安东尼·阿米斯塔德",
+            "nameFr": "Anthony Armistead",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anthony Armistead",
+            "oid": "Q4772013",
+            "source": "https://www.wikidata.org/wiki/Q4772013",
+            "protectedLevel": 99,
+            "uid": "ee9669a1fedb48a3a563f83e18443885",
+            "descEn": "Virginia colonial person",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:08:58.279Z",
+            "relationCount": 4,
+            "nameJa": "アンソニー・アーミステッド",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1735-00-00T00:00:00Z",
+            "descZhhans": "1735年1月10日 - 1791年1月10日",
+            "gender": "male",
+            "nameZhhans": "罗伯特·阿米斯蒂德 (Serenity Hall)",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Armistead of Serenity Hall",
+            "source": "https://www.wikidata.org/wiki/Q114738827",
+            "oid": "Q114738827",
+            "protectedLevel": 99,
+            "uid": "4982a6f19a374e11b119a47158ac1b00",
+            "descEn": "1735 - 10 Jan 1791",
+            "modified": "2025-11-16T10:08:59.152Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1844-03-26T00:00:00Z",
+            "nativeName": "John Tyler Cooper",
+            "descZhhans": "邦联军士兵（1844-1912）",
+            "nameAr": "جون تايلر كوبر",
+            "gender": "male",
+            "nameZhhans": "约翰·泰勒·库珀",
+            "nameFr": "John Tyler Cooper",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Tyler Cooper",
+            "oid": "Q6261500",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q6261500",
+            "protectedLevel": 99,
+            "uid": "4fb19451c9694c5da474896b208036bf",
+            "descEn": "Confederate Army soldier (1844-1912)",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-28T20:11:57.903Z",
+            "relationCount": 1,
+            "nameJa": "ジョン・タイラー・クーパー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "著名人物的母亲，包括一位警察局局长、一位演员和第一夫人，与美国的政治和军事历史有关联。",
+            "gender": "female",
+            "nameZhhans": "玛丽·库珀",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Cooper",
+            "source": "https://www.wikidata.org/wiki/Q124061852",
+            "oid": "Q124061852",
+            "protectedLevel": 99,
+            "uid": "9af34bac51b7459997c9d4d244affbaf",
+            "descEn": "Mother of prominent figures including a superintendent, an actor, and a First Lady, with connections to U.S. political and military history.",
+            "modified": "2025-11-27T11:16:47.439Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1800-01-01T00:00:00Z",
+            "descZhhans": "法官与律师",
+            "gender": "male",
+            "nameZhhans": "约翰·朱尼乌斯·伯克",
+            "nameFr": "John Junius Burke",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Junius Burke",
+            "source": "https://www.wikidata.org/wiki/Q116306711",
+            "oid": "Q116306711",
+            "protectedLevel": 99,
+            "uid": "8983d0b5250443e492d078e62f914e8b",
+            "descEn": "judge and lawyer",
+            "modified": "2025-11-16T10:09:00.023Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1736-02-06T00:00:00Z",
+            "descZhhans": "1736年2月6日",
+            "gender": "male",
+            "nameZhhans": "大卫·伯恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Bourne",
+            "source": "https://www.wikidata.org/wiki/Q116459737",
+            "oid": "Q116459737",
+            "protectedLevel": 99,
+            "uid": "6409cb6f5d494324a9e422d34ad27515",
+            "descEn": "6 Feb 1736 -",
+            "modified": "2025-11-16T10:09:00.779Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1775-01-01T00:00:00Z",
+            "nativeName": "John Daly Burk",
+            "descZhhans": "爱尔兰历史学家和作家",
+            "nameAr": "جون دالي بيرك",
+            "gender": "male",
+            "nameZhhans": "约翰·D·伯克",
+            "nameFr": "John Daly Burk",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Daly Burk",
+            "oid": "Q6228483",
+            "source": "https://www.wikidata.org/wiki/Q6228483",
+            "protectedLevel": 99,
+            "uid": "17c61f9ba2c240fa9bd5b96acc312ba3",
+            "descEn": "Irish historian and writer",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:09:01.546Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "美国政治家的女儿，著名历史人物的后裔，与美国政治和司法历史世代相连。",
+            "gender": "female",
+            "nameZhhans": "玛莎·比克顿·卡贝尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Bickerton Cabell",
+            "source": "https://www.wikidata.org/wiki/Q130742555",
+            "oid": "Q130742555",
+            "protectedLevel": 99,
+            "uid": "c5a2b30493cb4c398b36816a7c24d874",
+            "descEn": "Daughter of an American politician and descendant of notable historical figures, linked to U.S. political and judicial history across generations.",
+            "modified": "2025-11-27T11:16:48.248Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "詹姆斯市的居民和伊丽莎白·泰勒的父亲。",
+            "gender": "male",
+            "nameZhhans": "沃尔特·钦莱斯三世，詹姆斯城",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Walter Chiles, III, of James City",
+            "source": "https://www.wikidata.org/wiki/Q109783650",
+            "oid": "Q109783650",
+            "protectedLevel": 99,
+            "uid": "ce4c4d5d82694c6e8ccd199f22215641",
+            "descEn": "James City resident and father of Elizabeth Tyler.",
+            "modified": "2025-11-27T11:16:49.039Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1648-06-26T00:00:00Z",
+            "descZhhans": "1648年6月26日 - 不确定的1669年",
+            "gender": "female",
+            "nameZhhans": "玛丽·查尔斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Chiles",
+            "source": "https://www.wikidata.org/wiki/Q109783625",
+            "oid": "Q109783625",
+            "protectedLevel": 99,
+            "uid": "c956a1cdf98f4d758c16ef92d3d93140",
+            "descEn": "26 Jun 1648 - uncertain 1669",
+            "modified": "2025-11-16T10:09:03.066Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1698年1月30日 - 1765年3月30日",
+            "gender": "male",
+            "nameZhhans": "内森尼尔·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Nathaniel Smith",
+            "oid": "Q109369603",
+            "source": "https://www.wikidata.org/wiki/Q109369603",
+            "protectedLevel": 99,
+            "uid": "e73ec96870014dafb39d5883af8a8a65",
+            "descEn": "30 Jan 1698 - 30 Mar 1765",
+            "modified": "2025-11-16T10:37:05.520Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "艾布拉罕·加迪纳上校的女儿，与美国著名的政治和历史人物有关联。",
+            "gender": "female",
+            "nameZhhans": "玛丽·汤普森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Thompson",
+            "source": "https://www.wikidata.org/wiki/Q99761497",
+            "oid": "Q99761497",
+            "protectedLevel": 99,
+            "uid": "f0c65088714741ba8b43a3115c6d3a34",
+            "descEn": "Daughter of Col. Abraham Gardiner, connected to prominent American political and historical figures.",
+            "modified": "2025-11-27T11:16:49.907Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1691-01-03T00:00:00Z",
+            "descZhhans": "1691-1751",
+            "gender": "male",
+            "nameZhhans": "大卫·加德纳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Gardiner",
+            "source": "https://www.wikidata.org/wiki/Q99760530",
+            "oid": "Q99760530",
+            "protectedLevel": 99,
+            "uid": "feffc287333a4b808ffe2304bb354fb6",
+            "descEn": "(1691-1751)",
+            "modified": "2025-11-16T10:09:03.824Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1824-00-00T00:00:00Z",
+            "nativeName": "Mary Gardiner Horsford",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/826d73c75ad043ee971733eb2360ffba.webp",
+            "descZhhans": "美国诗人",
+            "gender": "female",
+            "nameZhhans": "玛丽·加迪纳·霍斯福德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Gardiner Horsford",
+            "descAr": "شاعرة أمريكية",
+            "oid": "Q56007462",
+            "source": "https://www.wikidata.org/wiki/Q56007462",
+            "protectedLevel": 99,
+            "uid": "826d73c75ad043ee971733eb2360ffba",
+            "descEn": "American poet",
+            "descFr": "poétesse américaine",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:39:10.457Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "6e63b5e2a781411f91658698edb4171d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "cbd3fcb9919840dd908caa70bba342bf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "6b938f6b61e6444e8f54d8399d36f062",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "5aabb9964b1f457ea9ae28a9305d5929",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "0c8dcf673c954bfc9c237bb1700df8d1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "71474ba24c3844b5a42736dac23f7567",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "ebe84e25efbe4a8b984c0466bc1cafac",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "d8ac7f1dc8b242deaaf3209f30d1de33",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "a7af71e0b74a4c4b8d7b8a901fcfe95f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "target": "edf1f345b59c4212a6b0bc934dd5761d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "947c0447440247aabfb65a3e4c38a1e3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "63888ca516864eb6b83dc6e6fee7859c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "67cdcd4404264db5b901b073287be563",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "5a8f132f58d84db397e218de023c2379",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "c702177579d14f80b43ce6eeebf853da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f1f3aed375d431dbd1925308145dd28",
+            "target": "edf1f345b59c4212a6b0bc934dd5761d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "cb7146683a5346eb884f78c40550d83d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "edf1f345b59c4212a6b0bc934dd5761d",
+            "target": "35c1db7f1ab94a10ac7497c8b1348125",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "35c1db7f1ab94a10ac7497c8b1348125",
+            "target": "6e63b5e2a781411f91658698edb4171d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6e63b5e2a781411f91658698edb4171d",
+            "target": "f0b2e88fde2549cfabc9596cc94cbd91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6e63b5e2a781411f91658698edb4171d",
+            "target": "f97936dded5949759d96bd568c60826f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cb7146683a5346eb884f78c40550d83d",
+            "target": "cbd3fcb9919840dd908caa70bba342bf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35c1db7f1ab94a10ac7497c8b1348125",
+            "target": "6b938f6b61e6444e8f54d8399d36f062",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6b938f6b61e6444e8f54d8399d36f062",
+            "target": "57ef520fdfda403687bb954218283096",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "35c1db7f1ab94a10ac7497c8b1348125",
+            "target": "5aabb9964b1f457ea9ae28a9305d5929",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb7146683a5346eb884f78c40550d83d",
+            "target": "0c8dcf673c954bfc9c237bb1700df8d1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0c8dcf673c954bfc9c237bb1700df8d1",
+            "target": "319c24850bc342d0bf50aa227a461d8d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cb7146683a5346eb884f78c40550d83d",
+            "target": "71474ba24c3844b5a42736dac23f7567",
+            "relation": "CHILD"
+        },
+        {
+            "source": "71474ba24c3844b5a42736dac23f7567",
+            "target": "dc870c2922d1406782e647b800732f04",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cb7146683a5346eb884f78c40550d83d",
+            "target": "ebe84e25efbe4a8b984c0466bc1cafac",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35c1db7f1ab94a10ac7497c8b1348125",
+            "target": "d8ac7f1dc8b242deaaf3209f30d1de33",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d8ac7f1dc8b242deaaf3209f30d1de33",
+            "target": "8df0afc94435428f9f91bdd205a5f253",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "35c1db7f1ab94a10ac7497c8b1348125",
+            "target": "a7af71e0b74a4c4b8d7b8a901fcfe95f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a7af71e0b74a4c4b8d7b8a901fcfe95f",
+            "target": "d91c04107c66402cbf5a39e599d11897",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3c93038cc82e4dc186c48562a39d43dd",
+            "target": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "target": "ecd16a9cc919430fb686ae7836a4792e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "target": "543628bb46134b02837f0ade88242f26",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "target": "b3f8da33ddc74fc3b732c79c4784b9ff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "target": "f79a8a892dff4c8ca8855ae149ba2623",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "target": "8c4ff90b0684444e88886c3947988557",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4d923a2ab22843fc922bd4927cd5c7e8",
+            "target": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "target": "8ff9eb7974c3433dbac5b1b13f44dd70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2fe128ac89ee48f58c09e5523ae8d1b6",
+            "target": "2808ec3964504ec894dbcb8bd87466ee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "35c1db7f1ab94a10ac7497c8b1348125",
+            "target": "947c0447440247aabfb65a3e4c38a1e3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "947c0447440247aabfb65a3e4c38a1e3",
+            "target": "e1099abe976040aaa9c36ba82051d81c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cb7146683a5346eb884f78c40550d83d",
+            "target": "63888ca516864eb6b83dc6e6fee7859c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "63888ca516864eb6b83dc6e6fee7859c",
+            "target": "a54e428a7ae34b3b8cadc0549c00d08c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "35c1db7f1ab94a10ac7497c8b1348125",
+            "target": "67cdcd4404264db5b901b073287be563",
+            "relation": "CHILD"
+        },
+        {
+            "source": "67cdcd4404264db5b901b073287be563",
+            "target": "99eef4d25774422c85f50186e9ede746",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5a8f132f58d84db397e218de023c2379",
+            "target": "7f56ac60e555417eaa55896e97e65452",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb7146683a5346eb884f78c40550d83d",
+            "target": "5a8f132f58d84db397e218de023c2379",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a8f132f58d84db397e218de023c2379",
+            "target": "c6f8e81aca1d49e184aa7e417f0b7c7e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "35c1db7f1ab94a10ac7497c8b1348125",
+            "target": "c702177579d14f80b43ce6eeebf853da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c702177579d14f80b43ce6eeebf853da",
+            "target": "a8b5758a38074fcd8a9c18b41a7a03e1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7f1f3aed375d431dbd1925308145dd28",
+            "target": "543628bb46134b02837f0ade88242f26",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f1f3aed375d431dbd1925308145dd28",
+            "target": "b3f8da33ddc74fc3b732c79c4784b9ff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f1f3aed375d431dbd1925308145dd28",
+            "target": "2808ec3964504ec894dbcb8bd87466ee",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c39dbf26b98c413ab8e49ea835fb77e0",
+            "target": "7f1f3aed375d431dbd1925308145dd28",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f1f3aed375d431dbd1925308145dd28",
+            "target": "8c4ff90b0684444e88886c3947988557",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f1f3aed375d431dbd1925308145dd28",
+            "target": "ecd16a9cc919430fb686ae7836a4792e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b4dc2640313f4bfda1bbe7a9fec7fc9d",
+            "target": "7f1f3aed375d431dbd1925308145dd28",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f1f3aed375d431dbd1925308145dd28",
+            "target": "f79a8a892dff4c8ca8855ae149ba2623",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f1f3aed375d431dbd1925308145dd28",
+            "target": "8ff9eb7974c3433dbac5b1b13f44dd70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "target": "3363b3f23f8546feb6bb2c02fb206a36",
+            "relation": "CHILD"
+        },
+        {
+            "source": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "target": "a03e8df74c844f08ae2abd9a7ffd621f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "target": "97a19ee7b98947e7bef7d94d49926753",
+            "relation": "CHILD"
+        },
+        {
+            "source": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "target": "184d5f0fe8b44041bc96adcb99382599",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb7146683a5346eb884f78c40550d83d",
+            "target": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "relation": "CHILD"
+        },
+        {
+            "source": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "target": "11068a808c964325908ee5db52e68ebc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "target": "2f27548333b344f5a537f6e684f6e3f3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "70885cb2cd004033b0451b90444d1255",
+            "target": "cb7146683a5346eb884f78c40550d83d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7adb2883aeea4cf1ae245bfad4bf39bf",
+            "target": "cb7146683a5346eb884f78c40550d83d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cb7146683a5346eb884f78c40550d83d",
+            "target": "edf1f345b59c4212a6b0bc934dd5761d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "35c1db7f1ab94a10ac7497c8b1348125",
+            "target": "edf1f345b59c4212a6b0bc934dd5761d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "70885cb2cd004033b0451b90444d1255",
+            "target": "f0ff3ed758804897bc80dedde30ed3e7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "70885cb2cd004033b0451b90444d1255",
+            "target": "7adb2883aeea4cf1ae245bfad4bf39bf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "50ce35e516134e739ea66b32ed11dd0b",
+            "target": "7adb2883aeea4cf1ae245bfad4bf39bf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7adb2883aeea4cf1ae245bfad4bf39bf",
+            "target": "f0ff3ed758804897bc80dedde30ed3e7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7adb2883aeea4cf1ae245bfad4bf39bf",
+            "target": "70885cb2cd004033b0451b90444d1255",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "543628bb46134b02837f0ade88242f26",
+            "target": "af7f0d29e6d640b38fe5a271816212bc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8c4ff90b0684444e88886c3947988557",
+            "target": "d0b6b3221b11498ba8d7ca0aa796085b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "683c2822e6ee4e4cb8d85ccb7e27d59d",
+            "target": "b4dc2640313f4bfda1bbe7a9fec7fc9d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b12dc94b59404bbda3d53dd3314f7e7f",
+            "target": "b4dc2640313f4bfda1bbe7a9fec7fc9d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f79a8a892dff4c8ca8855ae149ba2623",
+            "target": "914c1ab24c2843acb2090364393322a9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c6f8e81aca1d49e184aa7e417f0b7c7e",
+            "target": "7f56ac60e555417eaa55896e97e65452",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c6f8e81aca1d49e184aa7e417f0b7c7e",
+            "target": "5a8f132f58d84db397e218de023c2379",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d91c04107c66402cbf5a39e599d11897",
+            "target": "a7af71e0b74a4c4b8d7b8a901fcfe95f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3c93038cc82e4dc186c48562a39d43dd",
+            "target": "e525307e362441fc9c6d3a56d5c48dd5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "55efe898295a44da8c36fa6c64f646e2",
+            "target": "3c93038cc82e4dc186c48562a39d43dd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4d923a2ab22843fc922bd4927cd5c7e8",
+            "target": "e525307e362441fc9c6d3a56d5c48dd5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "dc870c2922d1406782e647b800732f04",
+            "target": "71474ba24c3844b5a42736dac23f7567",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "319c24850bc342d0bf50aa227a461d8d",
+            "target": "0c8dcf673c954bfc9c237bb1700df8d1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a8b5758a38074fcd8a9c18b41a7a03e1",
+            "target": "c702177579d14f80b43ce6eeebf853da",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f97936dded5949759d96bd568c60826f",
+            "target": "f0b2e88fde2549cfabc9596cc94cbd91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f97936dded5949759d96bd568c60826f",
+            "target": "6e63b5e2a781411f91658698edb4171d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e1099abe976040aaa9c36ba82051d81c",
+            "target": "947c0447440247aabfb65a3e4c38a1e3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "11068a808c964325908ee5db52e68ebc",
+            "target": "3363b3f23f8546feb6bb2c02fb206a36",
+            "relation": "CHILD"
+        },
+        {
+            "source": "11068a808c964325908ee5db52e68ebc",
+            "target": "a03e8df74c844f08ae2abd9a7ffd621f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "97a19ee7b98947e7bef7d94d49926753",
+            "target": "75f22870e2fb4ba887413707111d499e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2f27548333b344f5a537f6e684f6e3f3",
+            "target": "97a19ee7b98947e7bef7d94d49926753",
+            "relation": "CHILD"
+        },
+        {
+            "source": "97a19ee7b98947e7bef7d94d49926753",
+            "target": "d39bb096168e4bd0a6a83aaa41fe90a4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2f27548333b344f5a537f6e684f6e3f3",
+            "target": "184d5f0fe8b44041bc96adcb99382599",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ee121c4a4e924415acccd0031a012d07",
+            "target": "11068a808c964325908ee5db52e68ebc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "11068a808c964325908ee5db52e68ebc",
+            "target": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2f27548333b344f5a537f6e684f6e3f3",
+            "target": "45f1f4ca237148d79c88b17f2a9c4dff",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "18a20a0704304fb1b764dbb63bd19462",
+            "target": "99eef4d25774422c85f50186e9ede746",
+            "relation": "CHILD"
+        },
+        {
+            "source": "99eef4d25774422c85f50186e9ede746",
+            "target": "67cdcd4404264db5b901b073287be563",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a54e428a7ae34b3b8cadc0549c00d08c",
+            "target": "63888ca516864eb6b83dc6e6fee7859c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "57ef520fdfda403687bb954218283096",
+            "target": "6b938f6b61e6444e8f54d8399d36f062",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8df0afc94435428f9f91bdd205a5f253",
+            "target": "d8ac7f1dc8b242deaaf3209f30d1de33",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "75f22870e2fb4ba887413707111d499e",
+            "target": "2f195b8f11dd4e78a4d0438082db0474",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d39bb096168e4bd0a6a83aaa41fe90a4",
+            "target": "97a19ee7b98947e7bef7d94d49926753",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "98a7fecd7b2e44d9b342df7d8686faa9",
+            "target": "683c2822e6ee4e4cb8d85ccb7e27d59d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6218f11b494449ccad268b350995e8a6",
+            "target": "683c2822e6ee4e4cb8d85ccb7e27d59d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c8fd47cf4b5d4f9388360b8156c9aeb6",
+            "target": "ee121c4a4e924415acccd0031a012d07",
+            "relation": "CHILD"
+        },
+        {
+            "source": "91f3c16a8ba9420f9d89610cd71cf5e3",
+            "target": "ee121c4a4e924415acccd0031a012d07",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4c3b9f42a81f443cb2c9531d54bbba41",
+            "target": "d0b6b3221b11498ba8d7ca0aa796085b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d0b6b3221b11498ba8d7ca0aa796085b",
+            "target": "8c4ff90b0684444e88886c3947988557",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e525307e362441fc9c6d3a56d5c48dd5",
+            "target": "accfb518f161479ca18e1ba040d7f28a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e525307e362441fc9c6d3a56d5c48dd5",
+            "target": "39f08302d99e4fd09d83f956ea46076e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d6f12bf657754d38898d11b61543cbce",
+            "target": "50ce35e516134e739ea66b32ed11dd0b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "22b04c7e181c4ee18052c9a8845ed42a",
+            "target": "50ce35e516134e739ea66b32ed11dd0b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "50ce35e516134e739ea66b32ed11dd0b",
+            "target": "85cd7ad9744b40839ebeb907baec969f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f0ff3ed758804897bc80dedde30ed3e7",
+            "target": "e21c2e0298d74a0e92437925ecf1a726",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7ee13f0ca1d04665b94534d5e12a70eb",
+            "target": "55efe898295a44da8c36fa6c64f646e2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af7f0d29e6d640b38fe5a271816212bc",
+            "target": "41253bb528da46698b01cd5cf1162eab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "914c1ab24c2843acb2090364393322a9",
+            "target": "23ecd38fbf904c2e9478767028f25528",
+            "relation": "CHILD"
+        },
+        {
+            "source": "18a20a0704304fb1b764dbb63bd19462",
+            "target": "b5f216f701544d95b6e285e281eaea33",
+            "relation": "CHILD"
+        },
+        {
+            "source": "97bf47d30bb0488cb83676e00382dee3",
+            "target": "c8fd47cf4b5d4f9388360b8156c9aeb6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "efd0333e2d7a43889cb04736e124ae7f",
+            "target": "91f3c16a8ba9420f9d89610cd71cf5e3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ffea255bbbd04094a6d399eba79743e6",
+            "target": "91f3c16a8ba9420f9d89610cd71cf5e3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e62009bd9ee246cb9d726bbed78582f4",
+            "target": "e21c2e0298d74a0e92437925ecf1a726",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8ad60d27088d4e75975c6c2f2b982cbc",
+            "target": "98a7fecd7b2e44d9b342df7d8686faa9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ee9669a1fedb48a3a563f83e18443885",
+            "target": "98a7fecd7b2e44d9b342df7d8686faa9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98a7fecd7b2e44d9b342df7d8686faa9",
+            "target": "4982a6f19a374e11b119a47158ac1b00",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b5f216f701544d95b6e285e281eaea33",
+            "target": "4fb19451c9694c5da474896b208036bf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9af34bac51b7459997c9d4d244affbaf",
+            "target": "b5f216f701544d95b6e285e281eaea33",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4c3b9f42a81f443cb2c9531d54bbba41",
+            "target": "8983d0b5250443e492d078e62f914e8b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6409cb6f5d494324a9e422d34ad27515",
+            "target": "4c3b9f42a81f443cb2c9531d54bbba41",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4c3b9f42a81f443cb2c9531d54bbba41",
+            "target": "17c61f9ba2c240fa9bd5b96acc312ba3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "accfb518f161479ca18e1ba040d7f28a",
+            "target": "c5a2b30493cb4c398b36816a7c24d874",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ce4c4d5d82694c6e8ccd199f22215641",
+            "target": "7ee13f0ca1d04665b94534d5e12a70eb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c956a1cdf98f4d758c16ef92d3d93140",
+            "target": "7ee13f0ca1d04665b94534d5e12a70eb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e73ec96870014dafb39d5883af8a8a65",
+            "target": "d6f12bf657754d38898d11b61543cbce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "22b04c7e181c4ee18052c9a8845ed42a",
+            "target": "f0c65088714741ba8b43a3115c6d3a34",
+            "relation": "CHILD"
+        },
+        {
+            "source": "feffc287333a4b808ffe2304bb354fb6",
+            "target": "22b04c7e181c4ee18052c9a8845ed42a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "85cd7ad9744b40839ebeb907baec969f",
+            "target": "826d73c75ad043ee971733eb2360ffba",
+            "relation": "CHILD"
+        },
+        {
+            "source": "17c61f9ba2c240fa9bd5b96acc312ba3",
+            "target": "8983d0b5250443e492d078e62f914e8b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "17c61f9ba2c240fa9bd5b96acc312ba3",
+            "target": "4c3b9f42a81f443cb2c9531d54bbba41",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

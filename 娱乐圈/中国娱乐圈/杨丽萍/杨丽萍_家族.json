@@ -1,0 +1,133 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510595452_2249.jpg",
+            "nativeName": "刘淳晴",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "杨丽萍的前夫",
+            "gender": "male",
+            "nameZhhans": "刘淳晴",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E6%B7%B3%E6%99%B4/12716781",
+            "nameEn": "Liu Chunqing",
+            "protectedLevel": 99,
+            "uid": "642ff91a362b478c9a57e24181edae35",
+            "descEn": "Yang Liping's ex-husband.",
+            "createDateUTC": "2025-10-15T06:43:16.404Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:13.965Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1958-11-10",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510579572_2462.jpg",
+            "nativeName": "杨丽萍",
+            "descZhhans": "中国内地女舞蹈家",
+            "gender": "female",
+            "nameZh": "杨丽萍",
+            "nameZhhans": "杨丽萍",
+            "nameFr": "Yang Liping",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Yang Liping",
+            "oid": "Q8048431",
+            "source": "https://www.wikidata.org/wiki/Q8048431",
+            "protectedLevel": 99,
+            "uid": "06bd312e44654cd7a2160bd2f1a4786e",
+            "nameRu": "Ян Липин",
+            "descEn": "Chinese dancer",
+            "nationality": "People's Republic of China",
+            "descFr": "danseuse chinoise",
+            "descZh": "中国舞蹈家",
+            "modified": "2025-10-15T06:43:00.622Z",
+            "relationCount": 2,
+            "nameJa": "楊麗萍",
+            "descRu": "китайская танцовщица"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨仙果",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "杨丽萍母亲，白族女性（1935年—2024年5月27日）",
+            "gender": "female",
+            "nameZhhans": "杨仙果",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E4%BB%99%E6%9E%9C/64494324",
+            "nameEn": "Yang Xiangu",
+            "protectedLevel": 99,
+            "uid": "8d2046a6021d4f22bd24b9df3875e72a",
+            "descEn": "Yang Liping’s mother, a Bai woman (1935–May 27, 2024)",
+            "createDateUTC": "2025-10-15T06:43:17.650Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:14.735Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510600270_7580.jpg",
+            "nativeName": "杨丽梅",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女画家、艺术家",
+            "gender": "female",
+            "nameZhhans": "杨丽梅",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E4%B8%BD%E6%A2%85/50332928",
+            "nameEn": "Yang Limei",
+            "protectedLevel": 99,
+            "uid": "17dc804370ba4ffaa7b1dacd370364d9",
+            "descEn": "Mainland Chinese female painter and artist.",
+            "createDateUTC": "2025-10-15T06:43:21.120Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:15.525Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1999-01-24",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760510603300_4661.jpg",
+            "nativeName": "小彩旗",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女舞蹈演员、中国内地女演员",
+            "gender": "female",
+            "nameZhhans": "小彩旗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Little Color Flag",
+            "source": "https://baike.baidu.com/item/%E5%B0%8F%E5%BD%A9%E6%97%97/765627",
+            "protectedLevel": 99,
+            "uid": "56bddc0b543444dca69417468fafaeec",
+            "descEn": "Mainland Chinese female dancer, Mainland Chinese actress",
+            "createDateUTC": "2025-10-15T06:43:24.107Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:16.310Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "642ff91a362b478c9a57e24181edae35",
+            "target": "06bd312e44654cd7a2160bd2f1a4786e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8d2046a6021d4f22bd24b9df3875e72a",
+            "target": "06bd312e44654cd7a2160bd2f1a4786e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "06bd312e44654cd7a2160bd2f1a4786e",
+            "target": "642ff91a362b478c9a57e24181edae35",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8d2046a6021d4f22bd24b9df3875e72a",
+            "target": "17dc804370ba4ffaa7b1dacd370364d9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "17dc804370ba4ffaa7b1dacd370364d9",
+            "target": "56bddc0b543444dca69417468fafaeec",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

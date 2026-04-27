@@ -1,0 +1,382 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1892-12-04T00:00:00Z",
+            "nativeName": "劉伯承",
+            "descZhhans": "中华人民共和国元帅",
+            "gender": "male",
+            "nameFr": "Liu Bocheng",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q701507",
+            "source": "https://www.wikidata.org/wiki/Q701507",
+            "uid": "fabfb04353854820bb32999eb8380282",
+            "nameRu": "Лю Бочэн",
+            "descFr": "homme politique chinois",
+            "modified": "2025-10-01T08:04:17.441Z",
+            "nameJa": "劉伯承",
+            "descRu": "китайский полководец, маршал КНР",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759305853617_8211.jpg",
+            "nameAr": "ليو بوتشنغ",
+            "nameZh": "刘伯承",
+            "nameZhhans": "刘伯承",
+            "nameEn": "Liu Bocheng",
+            "protectedLevel": "1",
+            "nameKo": "류보청",
+            "descEn": "Marshal of the People's Republic of China (1892-1986)",
+            "nationality": "Qing dynasty",
+            "descZh": "中华人民共和国元帅",
+            "relationCount": 12
+        },
+        {
+            "birthday": "1894",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "程宜芝",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "刘伯承元帅的原配妻子",
+            "gender": "female",
+            "nameZhhans": "程宜芝",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cheng Yizhi",
+            "source": "https://baike.baidu.com/item/%E7%A8%8B%E5%AE%9C%E8%8A%9D/8305318",
+            "protectedLevel": 1,
+            "uid": "929cd2ca26204d42af45359fcc96064f",
+            "descEn": "Marshal Liu Bocheng's first wife",
+            "createDateUTC": "2025-10-01T08:07:37.806Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:26.429Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "吴景春",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "刘伯承元帅前妻",
+            "gender": "female",
+            "nameZhhans": "吴景春",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Jingchun",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E6%99%AF%E6%98%A5/64178476",
+            "protectedLevel": 1,
+            "uid": "4b12dbf06cad4e7aaeaa7604aec3e373",
+            "descEn": "Marshal Liu Bocheng's first wife",
+            "createDateUTC": "2025-10-01T08:07:36.406Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:27.250Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1944",
+            "nativeName": "刘弥群",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759305987473_6973.jpg",
+            "descZhhans": "刘伯承元帅之女",
+            "gender": "female",
+            "nameZh": "刘弥群",
+            "nameZhhans": "刘弥群",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Miqun",
+            "source": "https://www.wikidata.org/wiki/Q104722178",
+            "oid": "Q104722178",
+            "protectedLevel": "1",
+            "uid": "3367317d2acb4952897d57ad0fe4f35f",
+            "descEn": "Daughter of Marshal Liu Bocheng",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:28.208Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1912",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘俊泰",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "刘伯承元帅长子",
+            "gender": "male",
+            "nameZhhans": "刘俊泰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Juntai",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E4%BF%8A%E6%B3%B0/64178565",
+            "protectedLevel": 1,
+            "uid": "2b0bfaa1be5f45ff8812bb4d3d30848d",
+            "descEn": "Marshal Liu Bocheng's eldest son",
+            "createDateUTC": "2025-10-01T08:07:35.286Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:29.017Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘雁翎",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "北京医学会核医学专业委员会委员，刘伯承之女",
+            "gender": "",
+            "nameZhhans": "刘雁翎",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Yanling",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E9%9B%81%E7%BF%8E/59178108",
+            "protectedLevel": 1,
+            "uid": "2f4d3289250e4848916de7916ba819b3",
+            "descEn": "Member of the Beijing Medical Association Nuclear Medicine Professional Committee, daughter of Liu Bocheng",
+            "createDateUTC": "2025-10-01T08:07:34.208Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:29.888Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘华北",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "刘伯承女儿",
+            "gender": "female",
+            "nameZhhans": "刘华北",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Huabei",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E5%8D%8E%E5%8C%97/56994174",
+            "protectedLevel": 1,
+            "uid": "8205b7416b344af6a4a13ccef3c62aaa",
+            "descEn": "Liu Bocheng's daughter",
+            "createDateUTC": "2025-10-01T08:07:32.950Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:30.736Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "nativeName": "刘蒙",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759306025916_9196.jpg",
+            "descZhhans": "刘伯承次子",
+            "gender": "male",
+            "nameZh": "刘蒙",
+            "nameZhhans": "刘蒙",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Meng",
+            "source": "https://www.wikidata.org/wiki/Q104722210",
+            "oid": "Q104722210",
+            "protectedLevel": "1",
+            "uid": "e129c4dde65143e987ac2e2022a7f410",
+            "descEn": "Second son of Liu Bocheng",
+            "nationality": "",
+            "modified": "2025-10-01T11:03:05.528Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759306050733_6410.jpg",
+            "nativeName": "刘解先",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "北京总后勤医院第一门诊部医生",
+            "gender": "female",
+            "nameZhhans": "刘解先",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Jiexian",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E8%A7%A3%E5%85%88/16851711",
+            "protectedLevel": 1,
+            "uid": "4d5d131b791d4451869deed3ce7e6f91",
+            "descEn": "Doctor at the First Outpatient Department of Beijing General Logistics Hospital",
+            "createDateUTC": "2025-10-01T08:07:31.819Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:31.528Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "刘文炳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "刘伯承元帅父亲，清末失意秀才。",
+            "gender": "",
+            "nameZhhans": "刘文炳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liu Wenbing",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E6%96%87%E7%82%B3/13351927",
+            "protectedLevel": 1,
+            "uid": "48274840cb1e4b78b0ef03b911985570",
+            "descEn": "Marshal Liu Bocheng's father was a disgruntled scholar in the late Qing Dynasty.",
+            "createDateUTC": "2025-10-01T08:07:27.659Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:32.368Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1939-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759305942924_6367.jpg",
+            "nativeName": "刘太行",
+            "descZhhans": "中国政治人物",
+            "gender": "male",
+            "nameZh": "刘太行",
+            "nameZhhans": "刘太行",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Liu Taihang",
+            "descAr": "سياسي صيني",
+            "oid": "Q10897278",
+            "source": "https://www.wikidata.org/wiki/Q10897278",
+            "protectedLevel": "1",
+            "uid": "7fe001d2e6974bd59e26565480e8b1ad",
+            "descEn": "Chinese politician",
+            "nationality": "Republic of China",
+            "descFr": "homme politique chinois",
+            "descZh": "中国政治人物",
+            "modified": "2025-10-01T08:05:43.939Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1947-00-00T00:00:00Z",
+            "nativeName": "刘太迟",
+            "descZhhans": "中华人民共和国军事人物",
+            "gender": "male",
+            "nameZh": "刘太迟",
+            "nameZhhans": "刘太迟",
+            "nameEn": "Liu Taichi",
+            "source": "https://www.wikidata.org/wiki/Q104782403",
+            "oid": "Q104782403",
+            "protectedLevel": "1",
+            "uid": "889dbaf3463e40c6b26b8972037e1a66",
+            "descEn": "Chinese military personnel",
+            "nationality": "People's Republic of China",
+            "descZh": "中华人民共和国军事人物",
+            "modified": "2024-05-14T14:27:37Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1917-00-00T00:00:00Z",
+            "nativeName": "汪荣华",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759305937714_6496.jpg",
+            "descZhhans": "中华人民共和国政治人物",
+            "gender": "female",
+            "nameZh": "汪荣华",
+            "nameZhhans": "汪荣华",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Wang Ronghua",
+            "source": "https://www.wikidata.org/wiki/Q104782524",
+            "oid": "Q104782524",
+            "protectedLevel": "1",
+            "uid": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descZh": "中华人民共和国政治人物",
+            "modified": "2025-10-01T08:05:38.859Z",
+            "relationCount": 8
+        }
+    ],
+    "edges": [
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "929cd2ca26204d42af45359fcc96064f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "4b12dbf06cad4e7aaeaa7604aec3e373",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "3367317d2acb4952897d57ad0fe4f35f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "2b0bfaa1be5f45ff8812bb4d3d30848d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "2f4d3289250e4848916de7916ba819b3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "8205b7416b344af6a4a13ccef3c62aaa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "e129c4dde65143e987ac2e2022a7f410",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "4d5d131b791d4451869deed3ce7e6f91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "48274840cb1e4b78b0ef03b911985570",
+            "target": "fabfb04353854820bb32999eb8380282",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "7fe001d2e6974bd59e26565480e8b1ad",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "889dbaf3463e40c6b26b8972037e1a66",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fabfb04353854820bb32999eb8380282",
+            "target": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "929cd2ca26204d42af45359fcc96064f",
+            "target": "2b0bfaa1be5f45ff8812bb4d3d30848d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "929cd2ca26204d42af45359fcc96064f",
+            "target": "fabfb04353854820bb32999eb8380282",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4b12dbf06cad4e7aaeaa7604aec3e373",
+            "target": "fabfb04353854820bb32999eb8380282",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "target": "3367317d2acb4952897d57ad0fe4f35f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "target": "2f4d3289250e4848916de7916ba819b3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "target": "8205b7416b344af6a4a13ccef3c62aaa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "target": "e129c4dde65143e987ac2e2022a7f410",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "target": "4d5d131b791d4451869deed3ce7e6f91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "target": "7fe001d2e6974bd59e26565480e8b1ad",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "target": "889dbaf3463e40c6b26b8972037e1a66",
+            "relation": "CHILD"
+        },
+        {
+            "source": "00d1aa4f94104e0d954c21a9a990d8aa",
+            "target": "fabfb04353854820bb32999eb8380282",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

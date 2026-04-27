@@ -1,0 +1,150 @@
+{
+    "nodes": [
+        {
+            "birthday": "1977-09-13",
+            "nativeName": "黄奕",
+            "descZhhans": "中国内地影视女演员、歌手",
+            "gender": "female",
+            "nameFr": "Huang Yi",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q696649",
+            "source": "https://www.wikidata.org/wiki/Q696649",
+            "descAr": "مغنية وممثلة صينية",
+            "uid": "a906a460dbfc44d1a6dee59a4953433b",
+            "nameRu": "Хуанг И",
+            "modified": "2025-10-13T05:28:30.938Z",
+            "nameJa": "黄奕",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333307281_1053.jpg",
+            "nameAr": "هوانغ يي",
+            "nameZh": "黄奕",
+            "nameZhhans": "黄奕",
+            "nameEn": "Huang Yi",
+            "protectedLevel": 99,
+            "nameKo": "황이",
+            "descEn": "Chinese actress and musician",
+            "nationality": "People's Republic of China",
+            "descZh": "中国女演员",
+            "relationCount": 3,
+            "descKo": "중국 배우, 가수"
+        },
+        {
+            "birthday": "1976",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333356236_5135.jpg",
+            "nativeName": "Kai JIANG",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "龙基金创始人",
+            "gender": "male",
+            "nameZhhans": "姜凯",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%A7%9C%E5%87%AF/7090413",
+            "nameEn": "Jiang Kai",
+            "protectedLevel": 99,
+            "uid": "d2e323262aa24bab84fec29643ed3886",
+            "descEn": "Founder of Long Fund",
+            "createDateUTC": "2025-10-13T05:29:17.018Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:24.992Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1985-01-19",
+            "nativeName": "黄毅清",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333323386_4331.jpg",
+            "descZhhans": "SSCC上海超跑俱乐部董事长、上海市体育发展基金会理事",
+            "gender": "male",
+            "nameZh": "黄毅清",
+            "nameZhhans": "黄毅清",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Huang Yiqing",
+            "source": "https://www.wikidata.org/wiki/Q55695919",
+            "oid": "Q55695919",
+            "protectedLevel": 99,
+            "uid": "e0ca880abe0b4a389be088d6f70f893e",
+            "descEn": "Chairman of SSCC Shanghai Supercar Club, and Director of the Shanghai Sports Development Foundation",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:25.736Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2013-01-19",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333350475_4602.jpg",
+            "nativeName": "黄芊玲",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "黄奕的女儿",
+            "gender": "female",
+            "nameZhhans": "黄芊玲",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Huang Qianling",
+            "source": "https://baike.baidu.com/item/%E9%BB%84%E8%8A%8A%E7%8E%B2/22491805",
+            "protectedLevel": 99,
+            "uid": "b33f9b2555cd48a3bbbd8b0b0f633ecf",
+            "descEn": "Huang Yi's daughter",
+            "createDateUTC": "2025-10-13T05:29:13.534Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:26.476Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1981-11",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333359488_9299.jpg",
+            "nativeName": "Grace Hee",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "上海添香实业有限公司总裁、首席执行官，上海是我实业有限公司董事长，上海库清网络科技有限公司董事长",
+            "gender": "female",
+            "nameZhhans": "许涛芳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xu Taofang",
+            "source": "https://baike.baidu.com/item/%E8%AE%B8%E6%B6%9B%E8%8A%B3/10120834",
+            "protectedLevel": 99,
+            "uid": "3c59f3012c21413eb568e11328ae74c8",
+            "descEn": "President and CEO of Shanghai Tianxiang Industrial Co., Ltd., Chairman of Shanghai Wo Industrial Co., Ltd., and Chairman of Shanghai Kuaqing Network Technology Co., Ltd.",
+            "createDateUTC": "2025-10-13T05:29:20.296Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:27.250Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "a906a460dbfc44d1a6dee59a4953433b",
+            "target": "d2e323262aa24bab84fec29643ed3886",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a906a460dbfc44d1a6dee59a4953433b",
+            "target": "e0ca880abe0b4a389be088d6f70f893e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a906a460dbfc44d1a6dee59a4953433b",
+            "target": "b33f9b2555cd48a3bbbd8b0b0f633ecf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e0ca880abe0b4a389be088d6f70f893e",
+            "target": "b33f9b2555cd48a3bbbd8b0b0f633ecf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e0ca880abe0b4a389be088d6f70f893e",
+            "target": "a906a460dbfc44d1a6dee59a4953433b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d2e323262aa24bab84fec29643ed3886",
+            "target": "3c59f3012c21413eb568e11328ae74c8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d2e323262aa24bab84fec29643ed3886",
+            "target": "a906a460dbfc44d1a6dee59a4953433b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3c59f3012c21413eb568e11328ae74c8",
+            "target": "d2e323262aa24bab84fec29643ed3886",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

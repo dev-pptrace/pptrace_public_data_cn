@@ -1,0 +1,843 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1916-07-09T00:00:00Z",
+            "nativeName": "Edward Heath",
+            "descJa": "イギリスの政治家、第68代首相 (1916 - 2005)",
+            "descZhhans": "英国军事、政治人物",
+            "gender": "male",
+            "nameFr": "Edward Heath",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q128967",
+            "source": "https://www.wikidata.org/wiki/Q128967",
+            "descAr": "رئيس وزراء بريطانيا من 1970 - 1974م",
+            "uid": "072e3f8a2bea4419a235fb343ad3d0f2",
+            "nameRu": "Эдвард Хит",
+            "descFr": "homme d’État britannique, Premier ministre du Royaume-Uni de 1970 à 1974",
+            "modified": "2025-11-26T23:33:31.568Z",
+            "nameJa": "エドワード・ヒース",
+            "descRu": "британский политик, 68-й Премьер-министр Великобритании",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/072e3f8a2bea4419a235fb343ad3d0f2.webp",
+            "nameAr": "إدوارد هيث",
+            "nameZh": "爱德华·希思",
+            "nameZhhans": "爱德华·希思",
+            "nameEn": "Edward Heath",
+            "protectedLevel": 99,
+            "nameKo": "에드워드 히스",
+            "descEn": "Prime Minister of the United Kingdom from 1970 to 1974",
+            "nationality": "United Kingdom",
+            "descZh": "英国軍事、政治人物",
+            "relationCount": 2,
+            "descKo": "영국의 제49대 총리 (1916–2005)"
+        },
+        {
+            "birthday": "+1888-10-10T00:00:00Z",
+            "descZhhans": "出生于1888年",
+            "gender": "male",
+            "nameZhhans": "威廉·乔治·希思",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William George Heath",
+            "source": "https://www.wikidata.org/wiki/Q75785503",
+            "oid": "Q75785503",
+            "protectedLevel": 99,
+            "uid": "c49bd3b8f1324187a1381a385964b663",
+            "nameRu": "Уильям Джордж Хит",
+            "descEn": "(born 1888)",
+            "modified": "2025-11-26T13:01:48.722Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1888-06-06T00:00:00Z",
+            "descZhhans": "（出生于1888年）",
+            "gender": "female",
+            "nameZhhans": "艾迪丝·安妮·潘托尼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edith Anne Pantony",
+            "oid": "Q75785504",
+            "source": "https://www.wikidata.org/wiki/Q75785504",
+            "protectedLevel": 99,
+            "uid": "ad08cacc179849e69339122a75692b37",
+            "nameRu": "Эдит Энн Пантони",
+            "descEn": "(born 1888)",
+            "modified": "2025-11-26T13:01:49.544Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1863年至1951年",
+            "gender": "female",
+            "nameZhhans": "朱莉娅·路易丝·霍布迪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Julia Louise Hobday",
+            "source": "https://www.wikidata.org/wiki/Q129257346",
+            "oid": "Q129257346",
+            "protectedLevel": 99,
+            "uid": "d00f20b489b34a66b2976764c254c731",
+            "descEn": "1863 - 1951",
+            "modified": "2025-11-26T13:14:42.158Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1865 - 1944",
+            "gender": "male",
+            "nameZhhans": "史蒂芬·理查德·希斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Stephen Richard Heath",
+            "source": "https://www.wikidata.org/wiki/Q129257329",
+            "oid": "Q129257329",
+            "protectedLevel": 99,
+            "uid": "a66ad0504c3343e598647a918d81e1f8",
+            "descEn": "1865 - 1944",
+            "modified": "2025-11-26T13:14:43.080Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1859年 - 1917年3月",
+            "gender": "female",
+            "nameZhhans": "艾米莉·哈维",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Emily Harvey",
+            "source": "https://www.wikidata.org/wiki/Q129257371",
+            "oid": "Q129257371",
+            "protectedLevel": 99,
+            "uid": "c546af49edbe471e9895b7b25ae46698",
+            "descEn": "1859 - Mar 1917",
+            "modified": "2025-11-26T13:14:43.928Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1855年7月至1936年11月",
+            "gender": "male",
+            "nameZhhans": "爱德华·潘顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edward Pantony",
+            "source": "https://www.wikidata.org/wiki/Q129257360",
+            "oid": "Q129257360",
+            "protectedLevel": 99,
+            "uid": "a5f999f11c434f9bb0f830ae5e974f7f",
+            "descEn": "Jul 1855 - Nov 1936",
+            "modified": "2025-11-26T13:14:44.682Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1838年 - 1898年",
+            "gender": "female",
+            "nameZhhans": "弗朗西斯·考特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frances Court",
+            "source": "https://www.wikidata.org/wiki/Q129257354",
+            "oid": "Q129257354",
+            "protectedLevel": 99,
+            "uid": "327254e466e94468b61e8b7e9b411aac",
+            "descEn": "1838 - 1898",
+            "modified": "2025-11-26T13:14:45.465Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1839年至1892年",
+            "gender": "male",
+            "nameZhhans": "艾弗雷德·爱德华·霍布迪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Alfred Edward Hobday",
+            "source": "https://www.wikidata.org/wiki/Q129257348",
+            "oid": "Q129257348",
+            "protectedLevel": 99,
+            "uid": "c17822ee6cda4e4bb1f205f930997891",
+            "descEn": "1839 - 1892",
+            "modified": "2025-11-26T13:14:46.232Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1830 - 1899",
+            "gender": "male",
+            "nameZhhans": "乔治·韦茅斯·希斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Weymouth Heath",
+            "source": "https://www.wikidata.org/wiki/Q129257331",
+            "oid": "Q129257331",
+            "protectedLevel": 99,
+            "uid": "41e62e0072f94e30a3c8f9da8664c7b7",
+            "descEn": "1830 - 1899",
+            "modified": "2025-11-26T13:14:47.085Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1838 - 1915",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·阿诺德·纽英",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Arnold Newing",
+            "source": "https://www.wikidata.org/wiki/Q129257339",
+            "oid": "Q129257339",
+            "protectedLevel": 99,
+            "uid": "d499587a71104c01b9d35722268db148",
+            "descEn": "1838 - 1915",
+            "modified": "2025-11-26T13:14:47.826Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1818年9月25日前 - 1884",
+            "gender": "female",
+            "nameZhhans": "海丝特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hester|Esther Sayer",
+            "source": "https://www.wikidata.org/wiki/Q129257376",
+            "oid": "Q129257376",
+            "protectedLevel": 99,
+            "uid": "4c470b318bae4bb8a0f50e6cf35b894b",
+            "descEn": "Bef 25 Sep 1818 - 1884",
+            "modified": "2025-11-26T13:14:48.611Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1814年2月25日 - 1897年",
+            "gender": "male",
+            "nameZhhans": "约翰·哈维",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Harvey",
+            "source": "https://www.wikidata.org/wiki/Q129257372",
+            "oid": "Q129257372",
+            "protectedLevel": 99,
+            "uid": "e3bd5d55387d45f8ba432dd97a40b286",
+            "descEn": "1814 - 25 Feb 1897",
+            "modified": "2025-11-26T13:14:49.447Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "约1820年至1908年",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·汤普赛特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susanna Thompsett",
+            "source": "https://www.wikidata.org/wiki/Q129257365",
+            "oid": "Q129257365",
+            "protectedLevel": 99,
+            "uid": "bfb103b2d87b4eb9a55a5e47c1c99219",
+            "descEn": "Abt 1820 - 1908",
+            "modified": "2025-11-26T13:14:50.353Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "约1818年—1887年11月19日前",
+            "gender": "male",
+            "nameZhhans": "理查德·潘托尼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Pantony",
+            "source": "https://www.wikidata.org/wiki/Q129257361",
+            "oid": "Q129257361",
+            "protectedLevel": 99,
+            "uid": "8aec5633d9fb483eba753efeae01e8d7",
+            "descEn": "Abt 1818 - Bef 19 Nov 1887",
+            "modified": "2025-11-26T13:14:51.268Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1809年至1891年",
+            "gender": "male",
+            "nameZhhans": "丹尼尔·考特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Daniel Court",
+            "source": "https://www.wikidata.org/wiki/Q129257355",
+            "oid": "Q129257355",
+            "protectedLevel": 99,
+            "uid": "a47e93004f8b4928b839b86443f9b7c5",
+            "descEn": "1809 - 1891",
+            "modified": "2025-11-26T13:14:52.198Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1811年至1844年",
+            "gender": "female",
+            "nameZhhans": "莎拉·古德温",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Goodwin",
+            "source": "https://www.wikidata.org/wiki/Q129257358",
+            "oid": "Q129257358",
+            "protectedLevel": 99,
+            "uid": "8d6486c4f1d64f848d67abd1b2dbacdf",
+            "descEn": "1811 - 1844",
+            "modified": "2025-11-26T13:14:53.114Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1810年7月3日 - 1859年6月22日",
+            "gender": "male",
+            "nameZhhans": "约翰·霍布迪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Hobday",
+            "source": "https://www.wikidata.org/wiki/Q129257349",
+            "oid": "Q129257349",
+            "protectedLevel": 99,
+            "uid": "ea7752b96b514deb980209f975e831f4",
+            "descEn": "3 Jul 1810 - 22 Jun 1859",
+            "modified": "2025-11-26T13:14:54.032Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1811 - 1879",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·泰尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susannah Tell",
+            "source": "https://www.wikidata.org/wiki/Q129257352",
+            "oid": "Q129257352",
+            "protectedLevel": 99,
+            "uid": "a1af2eede9da41b198fb88cf9085c1dc",
+            "descEn": "1811 - 1879",
+            "modified": "2025-11-26T13:14:54.954Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "5a408c0486014398997fad7b3db4ec46",
+            "gender": "male",
+            "nameZhhans": "约翰·塞耶",
+            "modified": "2025-11-26T10:44:38.465Z",
+            "lastModifier": "kim@pptrace.com",
+            "relationCount": 1,
+            "nameEn": "John Sayer",
+            "source": "https://www.wikidata.org/wiki/Q129257377",
+            "oid": "Q129257377",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "2a200f4a76eb455d84df9eabc6cbbbb2",
+            "gender": "female",
+            "nameZhhans": "安妮",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-26T10:44:39.221Z",
+            "relationCount": 1,
+            "nameEn": "Anne",
+            "source": "https://www.wikidata.org/wiki/Q129257379",
+            "oid": "Q129257379",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1787年 - 1889年",
+            "gender": "male",
+            "nameZhhans": "威廉·哈维",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Harvey",
+            "source": "https://www.wikidata.org/wiki/Q129257374",
+            "oid": "Q129257374",
+            "protectedLevel": 99,
+            "uid": "209d7c907e5d4477a3defd3c7f304183",
+            "descEn": "1787 - 1889",
+            "modified": "2025-11-26T13:14:55.836Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1824",
+            "gender": "female",
+            "nameZhhans": "莎拉·英佩特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Impett",
+            "source": "https://www.wikidata.org/wiki/Q129257375",
+            "oid": "Q129257375",
+            "protectedLevel": 99,
+            "uid": "60612bb473be4b1595ead8316fb9a92c",
+            "descEn": "- 1824",
+            "modified": "2025-11-26T13:14:56.585Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1801 - 1801",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·韦茅斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susanna Weymouth",
+            "source": "https://www.wikidata.org/wiki/Q129257338",
+            "oid": "Q129257338",
+            "protectedLevel": 99,
+            "uid": "5b2d1c11b377422493e531396a137ea4",
+            "descEn": "1801 -",
+            "modified": "2025-11-26T13:14:57.448Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1797 - 1863",
+            "gender": "male",
+            "nameZhhans": "理查德·希斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Heath",
+            "source": "https://www.wikidata.org/wiki/Q129257335",
+            "oid": "Q129257335",
+            "protectedLevel": 99,
+            "uid": "9f2011ec41764ff783a2ab399f6f3bea",
+            "descEn": "1797 - 1863",
+            "modified": "2025-11-26T13:14:58.207Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1806年",
+            "gender": "male",
+            "nameZhhans": "史蒂芬 纽宁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Stephen Newing",
+            "source": "https://www.wikidata.org/wiki/Q129257341",
+            "oid": "Q129257341",
+            "protectedLevel": 99,
+            "uid": "278b0824ca70475097e88b2ef30f96fe",
+            "descEn": "1806 -",
+            "modified": "2025-11-26T13:14:59.055Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1808年",
+            "gender": "female",
+            "nameZhhans": "弗朗西丝·安妮·金斯福德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frances Anne Kingsford",
+            "source": "https://www.wikidata.org/wiki/Q129257345",
+            "oid": "Q129257345",
+            "protectedLevel": 99,
+            "uid": "38129b406e844ea1842ece5ee61ed6b5",
+            "descEn": "1808 -",
+            "modified": "2025-11-26T13:14:59.983Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1793年12月15日 - 1831年12月17日",
+            "gender": "male",
+            "nameZhhans": "威廉·汤普赛特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Thompsett",
+            "source": "https://www.wikidata.org/wiki/Q129257366",
+            "oid": "Q129257366",
+            "protectedLevel": 99,
+            "uid": "d229fbdb04dc4dd09d93b9d65477df68",
+            "descEn": "15 Dec 1793 - 17 Dec 1831",
+            "modified": "2025-11-26T13:15:00.899Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1795年9月4日 - 1866年8月28日",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·特瑞",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Terry",
+            "source": "https://www.wikidata.org/wiki/Q129257370",
+            "oid": "Q129257370",
+            "protectedLevel": 99,
+            "uid": "afe2ac3850a84f97ab6236fca858f267",
+            "descEn": "4 Sep 1795 - 28 Aug 1866",
+            "modified": "2025-11-26T13:15:01.825Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "约1785年至1870年",
+            "gender": "male",
+            "nameZhhans": "约翰·潘托尼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Pantony",
+            "source": "https://www.wikidata.org/wiki/Q129257362",
+            "oid": "Q129257362",
+            "protectedLevel": 99,
+            "uid": "b52dfc7afdde4eada22cc84543f48c75",
+            "descEn": "Abt 1785 - 1870",
+            "modified": "2025-11-26T13:15:02.639Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "约1795年至1857年",
+            "gender": "female",
+            "nameZhhans": "安妮·欣德斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Hindes",
+            "source": "https://www.wikidata.org/wiki/Q129257363",
+            "oid": "Q129257363",
+            "protectedLevel": 99,
+            "uid": "544254b3f52b4a68884d0dc0fce42031",
+            "descEn": "Abt 1795 - 1857",
+            "modified": "2025-11-26T13:15:03.454Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1774年",
+            "gender": "male",
+            "nameZhhans": "史蒂芬·霍布迪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Stephen Hobday",
+            "source": "https://www.wikidata.org/wiki/Q129257350",
+            "oid": "Q129257350",
+            "protectedLevel": 99,
+            "uid": "da4b7b6911b04c71b6bbb6402c95c375",
+            "descEn": "1774 -",
+            "modified": "2025-11-26T13:15:04.304Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "一七八五",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·克里斯蒂安",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Christian",
+            "source": "https://www.wikidata.org/wiki/Q129257351",
+            "oid": "Q129257351",
+            "protectedLevel": 99,
+            "uid": "6c733f455d9945189c7ea2b63d556d0d",
+            "descEn": "1785 -",
+            "modified": "2025-11-26T13:15:05.194Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "5b6ee5a2a1874f3485647fda25c974da",
+            "gender": "female",
+            "nameZhhans": "弗朗西斯",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-26T10:44:50.704Z",
+            "relationCount": 1,
+            "nameEn": "Frances",
+            "source": "https://www.wikidata.org/wiki/Q129257344",
+            "oid": "Q129257344",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "487a8ff73381463fab198f067a0bd4e4",
+            "gender": "male",
+            "nameZhhans": "丹尼尔·纽宁",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-26T10:44:51.558Z",
+            "relationCount": 1,
+            "nameEn": "Daniel Newing",
+            "source": "https://www.wikidata.org/wiki/Q129257343",
+            "oid": "Q129257343",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1763年",
+            "gender": "male",
+            "nameZhhans": "理查德·希思",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Heath",
+            "source": "https://www.wikidata.org/wiki/Q129257336",
+            "oid": "Q129257336",
+            "protectedLevel": 99,
+            "uid": "13539caeda4a43f0b68c54f3dde01f37",
+            "descEn": "1763 -",
+            "modified": "2025-11-26T13:15:06.118Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1764年",
+            "gender": "female",
+            "nameZhhans": "莎拉·布朗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Brown",
+            "source": "https://www.wikidata.org/wiki/Q129257337",
+            "oid": "Q129257337",
+            "protectedLevel": 99,
+            "uid": "60e8ecf397c949f58e228da9cdff5c16",
+            "descEn": "1764 -",
+            "modified": "2025-11-26T13:15:07.040Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1770 -",
+            "gender": "female",
+            "nameZhhans": "安娜·德拉·乌登",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Dela Uden",
+            "source": "https://www.wikidata.org/wiki/Q129257357",
+            "oid": "Q129257357",
+            "protectedLevel": 99,
+            "uid": "ac04ff3f592c409f82a04c2edd564ebe",
+            "descEn": "1770 -",
+            "modified": "2025-11-26T13:15:07.881Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1770年",
+            "gender": "male",
+            "nameZhhans": "约翰·考特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Court",
+            "source": "https://www.wikidata.org/wiki/Q129257356",
+            "oid": "Q129257356",
+            "protectedLevel": 99,
+            "uid": "e5b1e7bd06684f5ba5ceb922ed50a6a5",
+            "descEn": "1770 -",
+            "modified": "2025-11-26T13:15:08.779Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1771 - 一七七一",
+            "gender": "male",
+            "nameZhhans": "理查德·汤普斯特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Richard Thompsett",
+            "source": "https://www.wikidata.org/wiki/Q129257367",
+            "oid": "Q129257367",
+            "protectedLevel": 99,
+            "uid": "f983f345ee684bcb9f934961a9ed9242",
+            "descEn": "1771 -",
+            "modified": "2025-11-26T13:15:09.701Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "1769年7月26日",
+            "gender": "female",
+            "nameZhhans": "莎拉·库克·鲁布斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Cook Robus",
+            "source": "https://www.wikidata.org/wiki/Q129257368",
+            "oid": "Q129257368",
+            "protectedLevel": 99,
+            "uid": "4e3d6914e18940a99183220fc63ba35f",
+            "descEn": "26 Jul 1769 -",
+            "modified": "2025-11-26T13:15:10.625Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "c49bd3b8f1324187a1381a385964b663",
+            "target": "072e3f8a2bea4419a235fb343ad3d0f2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ad08cacc179849e69339122a75692b37",
+            "target": "072e3f8a2bea4419a235fb343ad3d0f2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d00f20b489b34a66b2976764c254c731",
+            "target": "c49bd3b8f1324187a1381a385964b663",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a66ad0504c3343e598647a918d81e1f8",
+            "target": "c49bd3b8f1324187a1381a385964b663",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c49bd3b8f1324187a1381a385964b663",
+            "target": "ad08cacc179849e69339122a75692b37",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c546af49edbe471e9895b7b25ae46698",
+            "target": "ad08cacc179849e69339122a75692b37",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a5f999f11c434f9bb0f830ae5e974f7f",
+            "target": "ad08cacc179849e69339122a75692b37",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ad08cacc179849e69339122a75692b37",
+            "target": "c49bd3b8f1324187a1381a385964b663",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "327254e466e94468b61e8b7e9b411aac",
+            "target": "d00f20b489b34a66b2976764c254c731",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c17822ee6cda4e4bb1f205f930997891",
+            "target": "d00f20b489b34a66b2976764c254c731",
+            "relation": "CHILD"
+        },
+        {
+            "source": "41e62e0072f94e30a3c8f9da8664c7b7",
+            "target": "a66ad0504c3343e598647a918d81e1f8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d499587a71104c01b9d35722268db148",
+            "target": "a66ad0504c3343e598647a918d81e1f8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4c470b318bae4bb8a0f50e6cf35b894b",
+            "target": "c546af49edbe471e9895b7b25ae46698",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e3bd5d55387d45f8ba432dd97a40b286",
+            "target": "c546af49edbe471e9895b7b25ae46698",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bfb103b2d87b4eb9a55a5e47c1c99219",
+            "target": "a5f999f11c434f9bb0f830ae5e974f7f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8aec5633d9fb483eba753efeae01e8d7",
+            "target": "a5f999f11c434f9bb0f830ae5e974f7f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a47e93004f8b4928b839b86443f9b7c5",
+            "target": "327254e466e94468b61e8b7e9b411aac",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8d6486c4f1d64f848d67abd1b2dbacdf",
+            "target": "327254e466e94468b61e8b7e9b411aac",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ea7752b96b514deb980209f975e831f4",
+            "target": "c17822ee6cda4e4bb1f205f930997891",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a1af2eede9da41b198fb88cf9085c1dc",
+            "target": "c17822ee6cda4e4bb1f205f930997891",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5a408c0486014398997fad7b3db4ec46",
+            "target": "4c470b318bae4bb8a0f50e6cf35b894b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2a200f4a76eb455d84df9eabc6cbbbb2",
+            "target": "4c470b318bae4bb8a0f50e6cf35b894b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "209d7c907e5d4477a3defd3c7f304183",
+            "target": "e3bd5d55387d45f8ba432dd97a40b286",
+            "relation": "CHILD"
+        },
+        {
+            "source": "60612bb473be4b1595ead8316fb9a92c",
+            "target": "e3bd5d55387d45f8ba432dd97a40b286",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5b2d1c11b377422493e531396a137ea4",
+            "target": "41e62e0072f94e30a3c8f9da8664c7b7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9f2011ec41764ff783a2ab399f6f3bea",
+            "target": "41e62e0072f94e30a3c8f9da8664c7b7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "278b0824ca70475097e88b2ef30f96fe",
+            "target": "d499587a71104c01b9d35722268db148",
+            "relation": "CHILD"
+        },
+        {
+            "source": "38129b406e844ea1842ece5ee61ed6b5",
+            "target": "d499587a71104c01b9d35722268db148",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d229fbdb04dc4dd09d93b9d65477df68",
+            "target": "bfb103b2d87b4eb9a55a5e47c1c99219",
+            "relation": "CHILD"
+        },
+        {
+            "source": "afe2ac3850a84f97ab6236fca858f267",
+            "target": "bfb103b2d87b4eb9a55a5e47c1c99219",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b52dfc7afdde4eada22cc84543f48c75",
+            "target": "8aec5633d9fb483eba753efeae01e8d7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "544254b3f52b4a68884d0dc0fce42031",
+            "target": "8aec5633d9fb483eba753efeae01e8d7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da4b7b6911b04c71b6bbb6402c95c375",
+            "target": "ea7752b96b514deb980209f975e831f4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c733f455d9945189c7ea2b63d556d0d",
+            "target": "ea7752b96b514deb980209f975e831f4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5b6ee5a2a1874f3485647fda25c974da",
+            "target": "278b0824ca70475097e88b2ef30f96fe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "487a8ff73381463fab198f067a0bd4e4",
+            "target": "278b0824ca70475097e88b2ef30f96fe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "13539caeda4a43f0b68c54f3dde01f37",
+            "target": "9f2011ec41764ff783a2ab399f6f3bea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "60e8ecf397c949f58e228da9cdff5c16",
+            "target": "9f2011ec41764ff783a2ab399f6f3bea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ac04ff3f592c409f82a04c2edd564ebe",
+            "target": "a47e93004f8b4928b839b86443f9b7c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e5b1e7bd06684f5ba5ceb922ed50a6a5",
+            "target": "a47e93004f8b4928b839b86443f9b7c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f983f345ee684bcb9f934961a9ed9242",
+            "target": "d229fbdb04dc4dd09d93b9d65477df68",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4e3d6914e18940a99183220fc63ba35f",
+            "target": "d229fbdb04dc4dd09d93b9d65477df68",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

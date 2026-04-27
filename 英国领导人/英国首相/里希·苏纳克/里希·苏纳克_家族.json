@@ -1,0 +1,209 @@
+{
+    "nodes": [
+        {
+            "birthday": "1980-05-12",
+            "nativeName": "Rishi Sunak",
+            "descJa": "イギリスの第79代首相",
+            "descZhhans": "英国首位非白人、亚裔、印度裔及印度教教徒的首相",
+            "gender": "male",
+            "nameFr": "Rishi Sunak",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "رئيس وزراء المملكة المتحدة منذ 2022 حتى 2024",
+            "oid": "Q20055561",
+            "source": "https://www.wikidata.org/wiki/Q20055561",
+            "uid": "161aadf064a940808f44081dd5643a0c",
+            "nameRu": "Риши Сунак",
+            "descFr": "homme d'État britannique, premier ministre du Royaume-Uni de 2022 à 2024",
+            "modified": "2025-11-26T23:34:17.643Z",
+            "nameJa": "リシ・スナク",
+            "descRu": "британский политик, премьер-министр Великобритании (2022-2024)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/161aadf064a940808f44081dd5643a0c.webp",
+            "nameAr": "ريشي سوناك",
+            "nameZh": "里希·苏纳克",
+            "nameZhhans": "里希·苏纳克",
+            "nameEn": "Rishi Sunak",
+            "protectedLevel": 99,
+            "nameKo": "리시 수낵",
+            "descEn": "Prime Minister of the United Kingdom from 2022 to 2024",
+            "nationality": "United Kingdom",
+            "descZh": "自2022年10月至2024年7月的英國首相",
+            "relationCount": 3,
+            "descKo": "영국의 제79대 총리"
+        },
+        {
+            "uid": "da626d4407fb4d2f8c6be7bb6dbc818b",
+            "nameRu": "Уша Сунак",
+            "gender": "female",
+            "nameZhhans": "苏娜",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-26T10:47:16.069Z",
+            "relationCount": 1,
+            "oid": "Q115627073",
+            "nameEn": "Usha Sunak",
+            "source": "https://www.wikidata.org/wiki/Q115627073",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "30b3dcd9483143f496b33001d33cdd7a",
+            "nameRu": "Яшвир Сунак",
+            "gender": "male",
+            "nameZhhans": "雅什维尔·苏纳克",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-26T10:47:16.881Z",
+            "relationCount": 1,
+            "oid": "Q115627072",
+            "nameEn": "Yashvir Sunak",
+            "source": "https://www.wikidata.org/wiki/Q115627072",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1980-04-01T00:00:00Z",
+            "nativeName": "Akshata Murty",
+            "descJa": "インドのファッション・デザイナー (1980-)",
+            "descZhhans": "印度女商人",
+            "gender": "female",
+            "nameFr": "Akshata Murty",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q22997426",
+            "descAr": "مصممة أزياء هندية",
+            "source": "https://www.wikidata.org/wiki/Q22997426",
+            "uid": "08792998669f47659d849cc467bb834a",
+            "nameRu": "Акшата Мурти",
+            "descFr": "femme d'affaires indienne",
+            "modified": "2025-11-26T23:34:18.563Z",
+            "nameJa": "アクシャタ・ムルティー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/08792998669f47659d849cc467bb834a.webp",
+            "nameAr": "أكشاتا مورثي",
+            "nameZh": "阿克莎塔·穆尔蒂",
+            "nameZhhans": "阿克莎塔·穆尔蒂",
+            "nameEn": "Akshata Murty",
+            "protectedLevel": 99,
+            "descEn": "Indian businesswoman",
+            "nationality": "India",
+            "descZh": "印度女商人",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1950-08-19T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/27b50b257d5543d4b9c461f86cf2de52.webp",
+            "nativeName": "ಸುಧಾ ಮೂರ್ತಿ",
+            "descZhhans": "印度作家",
+            "nameAr": "سودها مورثي",
+            "gender": "female",
+            "nameZh": "Sudha Murthy",
+            "nameZhhans": "Sudha Murthy",
+            "nameFr": "Sudha Murthy",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sudha Murthy",
+            "descAr": "كاتبة هندية",
+            "oid": "Q3520225",
+            "source": "https://www.wikidata.org/wiki/Q3520225",
+            "protectedLevel": 99,
+            "uid": "27b50b257d5543d4b9c461f86cf2de52",
+            "nameRu": "Судха Мурти",
+            "descEn": "Indian writer, philanthropist, author, motivator",
+            "nationality": "India",
+            "descFr": "écrivaine indienne",
+            "descZh": "印度作家",
+            "modified": "2025-11-26T23:34:19.378Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1946-08-20T00:00:00Z",
+            "nativeName": "N. R. Narayana Murthy",
+            "descZhhans": "印度商人",
+            "gender": "male",
+            "nameFr": "N. R. Narayana Murthy",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q1398708",
+            "descAr": "رائد أعمال هندي",
+            "source": "https://www.wikidata.org/wiki/Q1398708",
+            "uid": "92d97a92970749cfbf3d8cb24af5396e",
+            "nameRu": "Нараяна Мурти",
+            "modified": "2025-11-26T23:34:20.258Z",
+            "nameJa": "ナラヤナ・ムルティー",
+            "descRu": "индийский бизнесмен",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/92d97a92970749cfbf3d8cb24af5396e.webp",
+            "nameAr": "إن آر نارايانا مورثي",
+            "nameZh": "纳拉亚纳·穆尔蒂",
+            "nameZhhans": "纳拉亚纳·穆尔蒂",
+            "nameEn": "N. R. Narayana Murthy",
+            "protectedLevel": 99,
+            "nameKo": "나라야나 무르티",
+            "descEn": "Indian businessman",
+            "nationality": "India",
+            "descZh": "印度商人",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1983-00-00T00:00:00Z",
+            "gender": "male",
+            "nameZhhans": "罗汉·莫尔蒂",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q22997433",
+            "nameEn": "Rohan Murthy",
+            "source": "https://www.wikidata.org/wiki/Q22997433",
+            "protectedLevel": 99,
+            "uid": "ed18864ee2f74355bf4d042ee8ece9d8",
+            "nameRu": "Рохан Мурти",
+            "modified": "2025-11-26T10:36:19.476Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "da626d4407fb4d2f8c6be7bb6dbc818b",
+            "target": "161aadf064a940808f44081dd5643a0c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "30b3dcd9483143f496b33001d33cdd7a",
+            "target": "161aadf064a940808f44081dd5643a0c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "161aadf064a940808f44081dd5643a0c",
+            "target": "08792998669f47659d849cc467bb834a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "27b50b257d5543d4b9c461f86cf2de52",
+            "target": "08792998669f47659d849cc467bb834a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "92d97a92970749cfbf3d8cb24af5396e",
+            "target": "08792998669f47659d849cc467bb834a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "08792998669f47659d849cc467bb834a",
+            "target": "161aadf064a940808f44081dd5643a0c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "27b50b257d5543d4b9c461f86cf2de52",
+            "target": "ed18864ee2f74355bf4d042ee8ece9d8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "27b50b257d5543d4b9c461f86cf2de52",
+            "target": "92d97a92970749cfbf3d8cb24af5396e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "92d97a92970749cfbf3d8cb24af5396e",
+            "target": "ed18864ee2f74355bf4d042ee8ece9d8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "92d97a92970749cfbf3d8cb24af5396e",
+            "target": "27b50b257d5543d4b9c461f86cf2de52",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

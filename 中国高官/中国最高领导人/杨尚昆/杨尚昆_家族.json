@@ -1,0 +1,649 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1907-07-05T00:00:00Z",
+            "nativeName": "杨尚昆",
+            "descJa": "中国の政治家・国家主席",
+            "descZhhans": "第四任中华人民共和国主席",
+            "gender": "male",
+            "nameFr": "Yang Shangkun",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q377935",
+            "source": "https://www.wikidata.org/wiki/Q377935",
+            "uid": "3a32e2251d9a475d8f98bb68d3a11990",
+            "nameRu": "Ян Шанкунь",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:47:25.492Z",
+            "nameJa": "楊尚昆",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3a32e2251d9a475d8f98bb68d3a11990.jpg",
+            "nameAr": "يانج شانج كون",
+            "nameZh": "楊尚昆",
+            "nameZhhans": "杨尚昆",
+            "nameEn": "Yang Shangkun",
+            "protectedLevel": "1",
+            "nameKo": "양상쿤",
+            "descEn": "4th President of the People's Republic of China (1907–1998)",
+            "nationality": "People's Republic of China",
+            "descZh": "第四任中華人民共和國主席",
+            "relationCount": 6,
+            "descKo": "중화인민공화국의 제4대 주석 (1907–1998)"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨李",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "总参谋部少将，中国友联会长助理（杨尚昆女儿）",
+            "gender": "female",
+            "nameZhhans": "杨李",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://chinadigitaltimes.net/space/%E6%9D%A8%E6%9D%8E",
+            "nameEn": "Yang Li",
+            "protectedLevel": 1,
+            "uid": "08c4c778e4534c62a57025e7f5b186e8",
+            "descEn": "Major General of the General Staff Department, Assistant to the President of the Chinese Friendship Association (daughter of Yang Shangkun)",
+            "createDateUTC": "2025-08-28T09:37:51.177Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:02:52.515Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1942",
+            "nativeName": "杨绍明",
+            "image": "https://blog.pptrace.com/blogs/images/20250828/1756373725664_9143.jpg",
+            "descZhhans": "曾任中国摄影家协会副主席，中国宋庆龄基金会副主席,杨尚昆的儿子",
+            "gender": "male",
+            "nameZh": "杨绍明",
+            "nameZhhans": "杨绍明",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shaoming",
+            "source": "https://www.wikidata.org/wiki/Q104722912",
+            "oid": "Q104722912",
+            "protectedLevel": "1",
+            "uid": "49f7b9e8c18f4490bdfdc11280d2596f",
+            "descEn": "Former Vice Chairman of the Chinese Photographers Association, Vice Chairman of the China Soong Ching Ling Foundation, and son of Yang Shangkun.",
+            "nationality": "",
+            "modified": "2025-09-04T12:02:53.315Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨绍京",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "杨尚昆的儿子",
+            "gender": "male",
+            "nameZhhans": "杨绍京",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shaojing",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E5%B0%9A%E6%98%86#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "0faff136cbe443f498f7e230385f2c3a",
+            "descEn": "Yang Shangkun's son",
+            "createDateUTC": "2025-08-28T09:33:30.030Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:02:54.110Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1882",
+            "image": "https://blog.pptrace.com/blogs/images/20250828/1756369162257_2741.jpg",
+            "nativeName": "邱祖芬",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "杨尚昆、杨白冰之母，杨淮清妻子",
+            "gender": "female",
+            "nameZhhans": "邱祖芬",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Qiu Zufen",
+            "source": "https://baike.baidu.com/item/%E9%82%B1%E7%A5%96%E8%8A%AC/64987068",
+            "protectedLevel": 1,
+            "uid": "247381fb832e4440b031b3d18109f858",
+            "descEn": "Mother of Yang Shangkun and Yang Baiyin, wife of Yang Huaiqing",
+            "createDateUTC": "2025-08-28T08:19:23.062Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:02:54.916Z",
+            "relationCount": 14
+        },
+        {
+            "birthday": "1868",
+            "image": "https://blog.pptrace.com/blogs/images/20250828/1756369118031_5567.jpg",
+            "nativeName": "杨宣永",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "杨尚昆的父亲",
+            "gender": "male",
+            "nameZhhans": "杨宣永",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Xuanyong",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E5%AE%A3%E6%B0%B8/3705019",
+            "protectedLevel": 1,
+            "uid": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "descEn": "Yang Shangkun's father",
+            "createDateUTC": "2025-08-28T08:18:40.363Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:02:55.749Z",
+            "relationCount": 14
+        },
+        {
+            "birthday": "+1911-03-20T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250828/1756369066097_5413.jpg",
+            "nativeName": "李伯钊",
+            "descZhhans": "中华人民共和国前主席杨尚昆的夫人",
+            "gender": "female",
+            "nameZh": "李伯钊",
+            "nameZhhans": "李伯钊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Bozhao",
+            "oid": "Q11095325",
+            "descAr": "كاتبة مسرحية صينية",
+            "source": "https://www.wikidata.org/wiki/Q11095325",
+            "protectedLevel": "1",
+            "uid": "eebd0575abc94a1484b2818270ac8a25",
+            "descEn": "Chinese playwright",
+            "descFr": "dramaturge chinoise",
+            "nationality": "People's Republic of China",
+            "modified": "2025-08-28T08:17:49.414Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨传魁",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "杨尚昆的祖父",
+            "gender": "male",
+            "nameZhhans": "杨传魁",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Chuankui",
+            "source": "https://www.sohu.com/a/722960307_120631063",
+            "protectedLevel": 1,
+            "uid": "7754da8084a64180b0d5d0b04849ef0e",
+            "descEn": "Yang Shangkun's grandfather",
+            "createDateUTC": "2025-08-28T08:44:38.923Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:02:56.655Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1922-11",
+            "image": "https://blog.pptrace.com/blogs/images/20250828/1756370002373_5250.jpg",
+            "nativeName": "杨尚璞",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "廖汉生夫人，中共江苏省委宣传部原副部长",
+            "gender": "female",
+            "nameZhhans": "白林",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%99%BD%E6%9E%97/59358302",
+            "nameEn": "Bai Lin",
+            "protectedLevel": 1,
+            "uid": "eda31b6e2ff34b3da257fb89d8d1d267",
+            "descEn": "Mrs. Liao Hansheng, former Deputy Minister of the Propaganda Department of the Jiangsu Provincial Committee of the Communist Party of China.",
+            "createDateUTC": "2025-08-28T08:33:23.065Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:02:57.570Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1914",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨尚智",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "原重庆一小学校长, 原国家主席杨尚昆八妹",
+            "gender": "female",
+            "nameZhhans": "杨尚智",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shangzhi",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E5%B0%9A%E6%99%BA/4702603",
+            "protectedLevel": 1,
+            "uid": "e9d4fd1a38bc466dbdf80716f1b91a2e",
+            "descEn": "Former principal of a primary school in Chongqing, younger sister of former President Yang Shangkun",
+            "createDateUTC": "2025-08-28T08:31:00.083Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:02:58.374Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1908",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨尚友",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "杨尚昆七妹",
+            "gender": "female",
+            "nameZhhans": "杨尚友",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shangyou",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E5%B0%9A%E5%8F%8B/3776873",
+            "protectedLevel": 1,
+            "uid": "81550ded32074da18efcbc34fe19a941",
+            "descEn": "Yang Shangkun's seventh sister",
+            "createDateUTC": "2025-08-28T08:29:55.404Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:02:59.288Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1906",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨亚伯",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "四川省志编委会原工作人员",
+            "gender": "female",
+            "nameZhhans": "杨尚朋",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shangpeng",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E5%B0%9A%E6%9C%8B/3704484",
+            "protectedLevel": 1,
+            "uid": "613fbf418694429d928f501a65be1c33",
+            "descEn": "Former staff member of the Sichuan Provincial Chronicles Compilation Committee",
+            "createDateUTC": "2025-08-28T08:29:00.903Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:03:00.155Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1914",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨尚明",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "四川省政协原委员, 杨尚昆九弟",
+            "gender": "male",
+            "nameZhhans": "杨尚明",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shangming",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E5%B0%9A%E6%98%8E/60053217",
+            "protectedLevel": 1,
+            "uid": "f831e874e93b44bdb9af2554e6033fa3",
+            "descEn": "Former member of the Sichuan Provincial Political Consultative Conference, Yang Shangkun's ninth brother",
+            "createDateUTC": "2025-08-28T08:27:36.540Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:03:00.949Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1898-03-10",
+            "nativeName": "杨尚述",
+            "image": "https://blog.pptrace.com/blogs/images/20250828/1756369598597_9070.jpg",
+            "descZhhans": "杨尚昆之兄,革命烈士",
+            "gender": "male",
+            "nameZh": "杨闇公",
+            "nameZhhans": "杨暗公",
+            "nameFr": "Yang Angong",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Angong",
+            "oid": "Q17500653",
+            "source": "https://www.wikidata.org/wiki/Q17500653",
+            "protectedLevel": "1",
+            "uid": "cf5fd148313547de8803175bca20f526",
+            "descEn": "brother of Yang Shangkun (1898-1927)",
+            "descFr": "révolutionnaire",
+            "nationality": "",
+            "descZh": "杨尚昆之兄",
+            "modified": "2025-08-28T08:26:39.334Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1892",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨尚麟",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "四川省人民委员会参事室原副主任",
+            "gender": "male",
+            "nameZhhans": "杨尚麟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shanglin",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E5%B0%9A%E9%BA%9F/10671356",
+            "protectedLevel": 1,
+            "uid": "c22a073d5ebc4824b100ddbea08503b0",
+            "descEn": "Former Deputy Director of the Consultative Office of the Sichuan Provincial People's Committee",
+            "createDateUTC": "2025-08-28T08:24:36.020Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:03:01.749Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1910",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨尚仑",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "原四川省民政厅副厅长",
+            "gender": "male",
+            "nameZhhans": "杨尚仑",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shanglun",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E5%B0%9A%E4%BB%91/3720288",
+            "protectedLevel": 1,
+            "uid": "3c9d79184719416783dc899b2cc1aee9",
+            "descEn": "Former Deputy Director of the Sichuan Provincial Civil Affairs Department",
+            "createDateUTC": "2025-08-28T08:23:41.318Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:03:02.616Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1911",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨尚直",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "原四川省彰明县税捐处处长",
+            "gender": "male",
+            "nameZhhans": "杨尚直",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shangzhi",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E5%B0%9A%E7%9B%B4/3779789",
+            "protectedLevel": 1,
+            "uid": "822cb4c248744ddfa0629b576e688c0a",
+            "descEn": "Former Director of the Tax and Revenue Office of Zhangming County, Sichuan Province",
+            "createDateUTC": "2025-08-28T08:22:31.874Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:03:03.513Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1920-09-09T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250828/1756369297318_9422.jpg",
+            "nativeName": "楊白冰",
+            "descZhhans": "第十四届中央政治局委员、中国人民解放军总政治部原主任",
+            "gender": "male",
+            "nameZh": "杨白冰",
+            "nameZhhans": "杨白冰",
+            "nameFr": "Yang Baibing",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Baibing",
+            "descAr": "سياسي صيني",
+            "oid": "Q832352",
+            "source": "https://www.wikidata.org/wiki/Q832352",
+            "protectedLevel": "1",
+            "uid": "287519777f044291b7643f2f0a797342",
+            "nameRu": "Ян Байбин",
+            "descEn": "Chinese general (1920-2013)",
+            "nationality": "People's Republic of China",
+            "descFr": "homme politique chinois",
+            "descZh": "中国将领",
+            "modified": "2025-08-28T08:21:38.374Z",
+            "relationCount": 2,
+            "nameJa": "楊白冰"
+        },
+        {
+            "birthday": "1888",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨尚荃",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国同盟会会员, 原国家主席杨尚昆大哥",
+            "gender": "male",
+            "nameZhhans": "杨尚荃",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shangquan",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E5%B0%9A%E8%8D%83/10671429",
+            "protectedLevel": 1,
+            "uid": "dfdb545ef339421a9b65d5e1bffa2ef2",
+            "descEn": "Member of the Chinese League League, former Chairman Yang Shangkun's older brother",
+            "createDateUTC": "2025-08-28T08:20:22.763Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:03:04.410Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1911-11-14T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250828/1756370105549_7204.jpg",
+            "nativeName": "廖汉生",
+            "descZhhans": "第六、七届全国人大会常委会副委员长, 中将军衔",
+            "gender": "male",
+            "nameZh": "廖汉生",
+            "nameZhhans": "廖汉生",
+            "nameFr": "Liào Hànshēng (廖汉生)",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liào Hànshēng",
+            "descAr": "سياسي صيني",
+            "source": "https://www.wikidata.org/wiki/Q8293144",
+            "oid": "Q8293144",
+            "protectedLevel": "1",
+            "uid": "2c6f89fa8cd64ac18d821fc0a4844597",
+            "descEn": "Chinese defense minister",
+            "nationality": "People's Republic of China",
+            "descFr": "Liao Hansheng (1911 - 2006) était un militaire et ministre de la défense Chinois.",
+            "modified": "2025-08-28T08:35:06.404Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1791-5-2",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "杨世绥",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "杨尚昆的曾祖父",
+            "gender": "male",
+            "nameZhhans": "杨世绥",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yang Shisui",
+            "source": "https://baike.baidu.com/item/%E6%9D%A8%E4%B8%96%E7%BB%A5/3704757",
+            "protectedLevel": 1,
+            "uid": "e75c6d06f78a4208bb2049d309bfcab0",
+            "descEn": "Yang Shangkun's great-grandfather",
+            "createDateUTC": "2025-08-28T08:36:19.908Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:03:05.276Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1953",
+            "image": "https://blog.pptrace.com/blogs/images/20250828/1756373956517_4249.jpg",
+            "nativeName": "王小朝",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国保利集团公司党委原副书记, 杨尚昆女婿",
+            "gender": "male",
+            "nameZhhans": "王小朝",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wang Xiaochao",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E5%B0%8F%E6%9C%9D/4213457",
+            "protectedLevel": 1,
+            "uid": "00660ba46f584b7b99fd293c4efdb9d6",
+            "descEn": "Former Deputy Secretary of the Party Committee of China Poly Group Corporation, son-in-law of Yang Shangkun",
+            "createDateUTC": "2025-08-28T09:39:17.355Z",
+            "nationality": "",
+            "modified": "2025-09-04T12:03:06.056Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "3a32e2251d9a475d8f98bb68d3a11990",
+            "target": "08c4c778e4534c62a57025e7f5b186e8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3a32e2251d9a475d8f98bb68d3a11990",
+            "target": "49f7b9e8c18f4490bdfdc11280d2596f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3a32e2251d9a475d8f98bb68d3a11990",
+            "target": "0faff136cbe443f498f7e230385f2c3a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "3a32e2251d9a475d8f98bb68d3a11990",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "3a32e2251d9a475d8f98bb68d3a11990",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3a32e2251d9a475d8f98bb68d3a11990",
+            "target": "eebd0575abc94a1484b2818270ac8a25",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "eebd0575abc94a1484b2818270ac8a25",
+            "target": "49f7b9e8c18f4490bdfdc11280d2596f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "eebd0575abc94a1484b2818270ac8a25",
+            "target": "0faff136cbe443f498f7e230385f2c3a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "eebd0575abc94a1484b2818270ac8a25",
+            "target": "08c4c778e4534c62a57025e7f5b186e8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "eebd0575abc94a1484b2818270ac8a25",
+            "target": "3a32e2251d9a475d8f98bb68d3a11990",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7754da8084a64180b0d5d0b04849ef0e",
+            "target": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "eda31b6e2ff34b3da257fb89d8d1d267",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "e9d4fd1a38bc466dbdf80716f1b91a2e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "81550ded32074da18efcbc34fe19a941",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "613fbf418694429d928f501a65be1c33",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "f831e874e93b44bdb9af2554e6033fa3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "cf5fd148313547de8803175bca20f526",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "c22a073d5ebc4824b100ddbea08503b0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "3c9d79184719416783dc899b2cc1aee9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "822cb4c248744ddfa0629b576e688c0a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "287519777f044291b7643f2f0a797342",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "dfdb545ef339421a9b65d5e1bffa2ef2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "target": "247381fb832e4440b031b3d18109f858",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "eda31b6e2ff34b3da257fb89d8d1d267",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "e9d4fd1a38bc466dbdf80716f1b91a2e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "81550ded32074da18efcbc34fe19a941",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "613fbf418694429d928f501a65be1c33",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "f831e874e93b44bdb9af2554e6033fa3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "cf5fd148313547de8803175bca20f526",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "c22a073d5ebc4824b100ddbea08503b0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "3c9d79184719416783dc899b2cc1aee9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "822cb4c248744ddfa0629b576e688c0a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "287519777f044291b7643f2f0a797342",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "dfdb545ef339421a9b65d5e1bffa2ef2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "247381fb832e4440b031b3d18109f858",
+            "target": "f88a0a5430c044a5bd9d5fd6e115041a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "eda31b6e2ff34b3da257fb89d8d1d267",
+            "target": "2c6f89fa8cd64ac18d821fc0a4844597",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2c6f89fa8cd64ac18d821fc0a4844597",
+            "target": "eda31b6e2ff34b3da257fb89d8d1d267",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e75c6d06f78a4208bb2049d309bfcab0",
+            "target": "7754da8084a64180b0d5d0b04849ef0e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "08c4c778e4534c62a57025e7f5b186e8",
+            "target": "00660ba46f584b7b99fd293c4efdb9d6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "00660ba46f584b7b99fd293c4efdb9d6",
+            "target": "08c4c778e4534c62a57025e7f5b186e8",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

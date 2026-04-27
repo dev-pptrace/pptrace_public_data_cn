@@ -1,0 +1,36 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1840-10-16T00:00:00Z",
+            "nativeName": "黒田清隆",
+            "descJa": "日本の第2代内閣総理大臣（1840-1900）",
+            "descZhhans": "萨摩藩人，第二代日本内阁总理大臣",
+            "gender": "male",
+            "nameFr": "Kuroda Kiyotaka",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q714049",
+            "source": "https://www.wikidata.org/wiki/Q714049",
+            "descAr": "رئيس وزراء اليابان",
+            "uid": "a61a19bc9244406780b00d1de1e44f61",
+            "nameRu": "Курода Киётака",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:07:33.795Z",
+            "nameJa": "黒田清隆",
+            "descRu": "Японский политик, военнослужащие",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a61a19bc9244406780b00d1de1e44f61.webp",
+            "nameAr": "كيوتاكا كورودا",
+            "nameZh": "黑田清隆",
+            "nameZhhans": "黑田清隆",
+            "nameEn": "Kuroda Kiyotaka",
+            "protectedLevel": 99,
+            "nameKo": "구로다 기요타카",
+            "descEn": "Japanese general (1840-1900)",
+            "nationality": "Japan",
+            "descZh": "萨摩藩人，陸軍中將",
+            "relationCount": 0,
+            "descKo": "일본 제국의 제2대 내각총리대신, 군인 (1840-1900)"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

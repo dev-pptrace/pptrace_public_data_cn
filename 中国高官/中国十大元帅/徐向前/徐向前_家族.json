@@ -1,0 +1,295 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1901-11-08T00:00:00Z",
+            "nativeName": "徐向前",
+            "descZhhans": "中华人民共和国元帅",
+            "gender": "male",
+            "nameFr": "Xu Xiangqian",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q702194",
+            "source": "https://www.wikidata.org/wiki/Q702194",
+            "uid": "186ad80b881d488199241ad28e2a98a4",
+            "nameRu": "Сюй Сянцянь",
+            "descFr": "personnalité politique chinoise",
+            "modified": "2025-10-01T10:19:08.188Z",
+            "nameJa": "徐向前",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759313944324_3196.jpg",
+            "nameAr": "شو شانغجين",
+            "nameZh": "徐向前",
+            "nameZhhans": "徐向前",
+            "nameEn": "Xu Xiangqian",
+            "protectedLevel": "1",
+            "nameKo": "쉬샹첸",
+            "descEn": "Chinese politician and field marshal (1901-1990)",
+            "nationality": "Qing dynasty",
+            "descZh": "中国军事人物，中华人民共和国十大元帅",
+            "relationCount": 8
+        },
+        {
+            "birthday": "1901",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "朱香蝉",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "徐向前第一任妻子",
+            "gender": "",
+            "nameZhhans": "朱香蝉",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhu Xiangchan",
+            "source": "https://baike.baidu.com/item/%E6%9C%B1%E9%A6%99%E8%9D%89/9747314",
+            "protectedLevel": 1,
+            "uid": "1fac3411fb5e4174a6600ecc1ad781b9",
+            "descEn": "Xu Xiangqian's first wife",
+            "createDateUTC": "2025-10-01T10:19:50.425Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:51.508Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1921",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "王靖",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "徐向前夫人",
+            "gender": "female",
+            "nameZhhans": "王靖",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E9%9D%96/8317433",
+            "nameEn": "Wang Jing",
+            "protectedLevel": 1,
+            "uid": "b8f9b71d65e741aabbe63ad8574137be",
+            "descEn": "Madam Xu Xiangqian",
+            "createDateUTC": "2025-10-01T10:19:49.322Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:52.349Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1909-11-16",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759313987032_6433.jpg",
+            "nativeName": "Huang Jie",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "徐向前元帅第四任夫人、第三届全国人大代表",
+            "gender": "female",
+            "nameZhhans": "黄杰",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%BB%84%E6%9D%B0/7442138",
+            "nameEn": "Huang Jie",
+            "protectedLevel": 1,
+            "uid": "d7f448b85937403b97b76f76160ec40e",
+            "descEn": "Marshal Xu Xiangqian's fourth wife, and a delegate to the Third National People's Congress",
+            "createDateUTC": "2025-10-01T10:19:47.835Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:53.128Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1911",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759313983321_2623.jpg",
+            "nativeName": "程训宣",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "徐向前第二任妻子，革命烈士",
+            "gender": "",
+            "nameZhhans": "程训宣",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cheng Xunxuan",
+            "source": "https://baike.baidu.com/item/%E7%A8%8B%E8%AE%AD%E5%AE%A3/4586679",
+            "protectedLevel": 1,
+            "uid": "c56516b862f24cc8a19f3671894d3412",
+            "descEn": "Xu Xiangqian's second wife, a revolutionary martyr.",
+            "createDateUTC": "2025-10-01T10:19:44.261Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:54.099Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "徐小涛",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "医务工作者、徐向前小女儿",
+            "gender": "",
+            "nameZhhans": "徐小涛",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xu Xiaotao",
+            "source": "https://baike.baidu.com/item/%E5%BE%90%E5%B0%8F%E6%B6%9B/59143523",
+            "protectedLevel": 1,
+            "uid": "5fc5abb8609548498b362668d26eaf4a",
+            "descEn": "Medical worker, Xu Xiangqian's youngest daughter",
+            "createDateUTC": "2025-10-01T10:19:41.159Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:54.928Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "徐松枝",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "徐向前大女儿",
+            "gender": "",
+            "nameZhhans": "徐松枝",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xu Songzhi",
+            "source": "https://baike.baidu.com/item/%E5%BE%90%E6%9D%BE%E6%9E%9D/59143482",
+            "protectedLevel": 1,
+            "uid": "a63cf984c63b426da65afef0d221ee2e",
+            "descEn": "Xu Xiangqian's eldest daughter",
+            "createDateUTC": "2025-10-01T10:19:39.946Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:55.728Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "徐鲁溪",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "徐向前元帅之女，工程师，国家科技进步特等奖获得者",
+            "gender": "female",
+            "nameZhhans": "徐鲁溪",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BE%90%E9%B2%81%E6%BA%AA/4679357",
+            "nameEn": "Xu Luxi",
+            "protectedLevel": 1,
+            "uid": "bbfd60179a5b4d78954a849e938992a6",
+            "descEn": "Daughter of Marshal Xu Xiangqian, engineer, recipient of the State Scientific and Technological Progress Special Award",
+            "createDateUTC": "2025-10-01T10:19:38.084Z",
+            "nationality": "",
+            "modified": "2025-10-01T11:02:56.609Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1947-00-00T00:00:00Z",
+            "nativeName": "徐小岩",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759313969482_7187.jpg",
+            "descZhhans": "中国人民解放军将领",
+            "gender": "male",
+            "nameZh": "徐小岩",
+            "nameZhhans": "徐小岩",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Xu Xiaoyan",
+            "oid": "Q8315116",
+            "source": "https://www.wikidata.org/wiki/Q8315116",
+            "protectedLevel": "1",
+            "uid": "83b6b9122deb40a796260739a373a295",
+            "descEn": "Chinese general",
+            "nationality": "Republic of China",
+            "descZh": "中国人民解放军将领",
+            "modified": "2025-10-01T10:19:30.909Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1900-06-10T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759313956058_2177.jpg",
+            "nativeName": "曾中生",
+            "descZhhans": "无产阶级革命家、军事家，中国工农红军高级指挥员",
+            "gender": "male",
+            "nameZh": "曾中生",
+            "nameZhhans": "曾中生",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zeng Zhongsheng",
+            "source": "https://www.wikidata.org/wiki/Q8290225",
+            "oid": "Q8290225",
+            "protectedLevel": "1",
+            "uid": "03530fd70ed04be68c88f4c0ea5327ad",
+            "descEn": "Chinese Communist revolutionary",
+            "modified": "2025-10-01T10:19:17.408Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "186ad80b881d488199241ad28e2a98a4",
+            "target": "1fac3411fb5e4174a6600ecc1ad781b9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "186ad80b881d488199241ad28e2a98a4",
+            "target": "b8f9b71d65e741aabbe63ad8574137be",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "186ad80b881d488199241ad28e2a98a4",
+            "target": "d7f448b85937403b97b76f76160ec40e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "186ad80b881d488199241ad28e2a98a4",
+            "target": "c56516b862f24cc8a19f3671894d3412",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "186ad80b881d488199241ad28e2a98a4",
+            "target": "5fc5abb8609548498b362668d26eaf4a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "186ad80b881d488199241ad28e2a98a4",
+            "target": "a63cf984c63b426da65afef0d221ee2e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "186ad80b881d488199241ad28e2a98a4",
+            "target": "bbfd60179a5b4d78954a849e938992a6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "186ad80b881d488199241ad28e2a98a4",
+            "target": "83b6b9122deb40a796260739a373a295",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d7f448b85937403b97b76f76160ec40e",
+            "target": "83b6b9122deb40a796260739a373a295",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b8f9b71d65e741aabbe63ad8574137be",
+            "target": "bbfd60179a5b4d78954a849e938992a6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1fac3411fb5e4174a6600ecc1ad781b9",
+            "target": "a63cf984c63b426da65afef0d221ee2e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d7f448b85937403b97b76f76160ec40e",
+            "target": "5fc5abb8609548498b362668d26eaf4a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c56516b862f24cc8a19f3671894d3412",
+            "target": "186ad80b881d488199241ad28e2a98a4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d7f448b85937403b97b76f76160ec40e",
+            "target": "03530fd70ed04be68c88f4c0ea5327ad",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d7f448b85937403b97b76f76160ec40e",
+            "target": "186ad80b881d488199241ad28e2a98a4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "03530fd70ed04be68c88f4c0ea5327ad",
+            "target": "d7f448b85937403b97b76f76160ec40e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b8f9b71d65e741aabbe63ad8574137be",
+            "target": "186ad80b881d488199241ad28e2a98a4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1fac3411fb5e4174a6600ecc1ad781b9",
+            "target": "186ad80b881d488199241ad28e2a98a4",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

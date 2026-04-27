@@ -1,0 +1,144 @@
+{
+    "nodes": [
+        {
+            "birthday": "1962-02-14",
+            "nativeName": "馬景濤",
+            "descZhhans": "台湾男演员",
+            "gender": "male",
+            "nameFr": "Steve Ma",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q9003308",
+            "source": "https://www.wikidata.org/wiki/Q9003308",
+            "uid": "56884a218a2845249be2e23217ecdcdf",
+            "nameRu": "Стив Ма",
+            "modified": "2025-10-13T01:15:04.142Z",
+            "nameJa": "馬景涛",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318103096_4250.jpg",
+            "nameAr": "ستيف ما",
+            "nameZh": "馬景濤",
+            "nameZhhans": "马景涛",
+            "nameEn": "Steve Ma",
+            "protectedLevel": 99,
+            "nameKo": "마징타오",
+            "descEn": "actor and television actor",
+            "nationality": "Taiwan",
+            "descZh": "台湾男演员",
+            "relationCount": 4,
+            "descKo": "타이완 배우"
+        },
+        {
+            "birthday": "1991-07-19",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318119894_2036.jpg",
+            "nativeName": "马世嫒",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾女演员、马景涛的女儿",
+            "gender": "female",
+            "nameZhhans": "马世嫒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ma Shiai",
+            "source": "https://baike.baidu.com/item/%E9%A9%AC%E4%B8%96%E5%AB%92/3750988",
+            "protectedLevel": 99,
+            "uid": "6feb98c9535a4f1f9aaccb4a598b19b6",
+            "descEn": "Chinese Taiwanese actress, daughter of Ma Jingtao",
+            "createDateUTC": "2025-10-13T01:15:20.673Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:46.132Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1983-02-22",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318112826_9979.jpg",
+            "nativeName": "吴佳尼",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女演员",
+            "gender": "female",
+            "nameZhhans": "吴佳尼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Wu Jiani",
+            "source": "https://baike.baidu.com/item/%E5%90%B4%E4%BD%B3%E5%B0%BC/2110613",
+            "protectedLevel": 99,
+            "uid": "ebf8ad42017649a98a3d3168c550bff1",
+            "descEn": "Mainland Chinese actress",
+            "createDateUTC": "2025-10-13T01:15:13.622Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:46.912Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "2009-01-30",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318116123_5432.jpg",
+            "nativeName": "马世心",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "马景涛和吴佳尼的二儿子",
+            "gender": "male",
+            "nameZhhans": "马世心",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ma Shixin",
+            "source": "https://baike.baidu.com/item/%E9%A9%AC%E4%B8%96%E5%BF%83/1769968",
+            "protectedLevel": 99,
+            "uid": "5107f6e77a9f4236a2f02b3f52727742",
+            "descEn": "Ma Jingtao and Wu Jiani's second son",
+            "createDateUTC": "2025-10-13T01:15:16.913Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:47.666Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2007-06-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318109247_3338.jpg",
+            "nativeName": "Shitian Ma[1]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "马景涛的大儿子",
+            "gender": "male",
+            "nameZhhans": "马世天",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%A9%AC%E4%B8%96%E5%A4%A9/1598059",
+            "nameEn": "Ma Shitian",
+            "protectedLevel": 99,
+            "uid": "7e9689cbcaa04f74ba33acb66d0918dc",
+            "descEn": "Ma Jingtao's oldest son",
+            "createDateUTC": "2025-10-13T01:15:10.069Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:48.429Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "56884a218a2845249be2e23217ecdcdf",
+            "target": "6feb98c9535a4f1f9aaccb4a598b19b6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "56884a218a2845249be2e23217ecdcdf",
+            "target": "ebf8ad42017649a98a3d3168c550bff1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "56884a218a2845249be2e23217ecdcdf",
+            "target": "5107f6e77a9f4236a2f02b3f52727742",
+            "relation": "CHILD"
+        },
+        {
+            "source": "56884a218a2845249be2e23217ecdcdf",
+            "target": "7e9689cbcaa04f74ba33acb66d0918dc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ebf8ad42017649a98a3d3168c550bff1",
+            "target": "7e9689cbcaa04f74ba33acb66d0918dc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ebf8ad42017649a98a3d3168c550bff1",
+            "target": "56884a218a2845249be2e23217ecdcdf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ebf8ad42017649a98a3d3168c550bff1",
+            "target": "5107f6e77a9f4236a2f02b3f52727742",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

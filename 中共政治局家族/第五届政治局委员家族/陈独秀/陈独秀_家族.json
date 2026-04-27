@@ -1,0 +1,369 @@
+{
+    "nodes": [
+        {
+            "birthday": "1879-10-09",
+            "nativeName": "陈独秀",
+            "descZhhans": "首任中国共产党中央委员会总书记",
+            "gender": "male",
+            "nameFr": "Chen Duxiu",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q369681",
+            "source": "https://www.wikidata.org/wiki/Q369681",
+            "uid": "7833d8d20251494da7d1ed8ca10dd272",
+            "nameRu": "Чэнь Дусю",
+            "modified": "2025-10-19T10:54:17.339Z",
+            "nameJa": "陳独秀",
+            "descRu": "китайский политик",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760871253782_5603.jpg",
+            "nameAr": "تشين توهسيو",
+            "nameZh": "陳獨秀",
+            "nameZhhans": "陈独秀",
+            "nameEn": "Chen Duxiu",
+            "protectedLevel": 99,
+            "nameKo": "천두슈",
+            "descEn": "Chinese politician and co-founder of the Chinese Communist Party (1879–1942)",
+            "nationality": "Qing dynasty",
+            "descZh": "首任中國共產黨中央委員會總書記",
+            "relationCount": 10,
+            "descKo": "중국공산당의 영수, 정치인 (1879-1942)"
+        },
+        {
+            "birthday": "1886",
+            "nativeName": "高君曼",
+            "descZhhans": "陈独秀第二任夫人",
+            "gender": "female",
+            "nameZh": "高君曼",
+            "nameZhhans": "高君曼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Junman Gao",
+            "source": "https://www.wikidata.org/wiki/Q109174275",
+            "oid": "Q109174275",
+            "protectedLevel": 99,
+            "uid": "1c8f32bcefcf48fc82e645cd31782578",
+            "descEn": "Chen Duxiu's second wife.",
+            "modified": "2025-10-25T06:12:22.053Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "1876-03-04",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760871353133_1978.jpg",
+            "nativeName": "高晓岚",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈独秀原配夫人",
+            "gender": "female",
+            "nameZhhans": "高晓岚",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%AB%98%E6%99%93%E5%B2%9A/57894899",
+            "nameEn": "Xiaolan Gao",
+            "protectedLevel": 99,
+            "uid": "b0380fcaee41464c97cdc1cdfa3dbd70",
+            "descEn": "Chen Duxiu's first wife.",
+            "createDateUTC": "2025-10-19T10:55:54.280Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:22.834Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "1908",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760871349478_7868.jpg",
+            "nativeName": "潘兰珍",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈独秀的第三位夫人",
+            "gender": "female",
+            "nameZhhans": "潘兰珍",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%BD%98%E5%85%B0%E7%8F%8D/3478269",
+            "nameEn": "Pan Lanzhen",
+            "protectedLevel": 99,
+            "uid": "78b11e5b61dc4ff79b5ac1d4e3fcb452",
+            "descEn": "Chen Duxiu's third wife.",
+            "createDateUTC": "2025-10-19T10:55:50.388Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:23.622Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1913",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈鹤年",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈独秀最小的一个儿子",
+            "gender": "male",
+            "nameZhhans": "陈鹤年",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E9%B9%A4%E5%B9%B4/9346454",
+            "nameEn": "Chen Henian",
+            "protectedLevel": 99,
+            "uid": "a502228127094df185172c333235ad91",
+            "descEn": "Chen Duxiu's youngest son.",
+            "createDateUTC": "2025-10-19T10:55:47.203Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:24.413Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1848",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈衍中",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "清末秀才",
+            "gender": "male",
+            "nameZhhans": "陈衍中",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E8%A1%8D%E4%B8%AD/62745079",
+            "nameEn": "Chen Yanzhong",
+            "protectedLevel": 99,
+            "uid": "9353c7b4515e4f09af9721f9fe3fde0a",
+            "descEn": "a late Qing Dynasty scholar.",
+            "createDateUTC": "2025-10-19T10:55:46.096Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:25.213Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1912",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈子美",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈独秀的女儿",
+            "gender": "female",
+            "nameZhhans": "陈子美",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E5%AD%90%E7%BE%8E/6141834",
+            "nameEn": "Chen Zimei",
+            "protectedLevel": 99,
+            "uid": "ebc1745f4bb843969f36abe07dfaec2c",
+            "descEn": "Chen Duxiu's daughter",
+            "createDateUTC": "2025-10-19T10:55:44.931Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:25.993Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈玉莹",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈独秀与原配高晓岚长女",
+            "gender": "female",
+            "nameZhhans": "陈玉莹",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E7%8E%89%E8%8E%B9/57893918",
+            "nameEn": "Chen Yuying",
+            "protectedLevel": 99,
+            "uid": "834122002139463cacbea413d1584c8d",
+            "descEn": "The eldest daughter of Chen Duxiu and his first wife Gao Xiaolan.",
+            "createDateUTC": "2025-10-19T10:55:43.230Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:26.773Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1910",
+            "nativeName": "陈松年",
+            "descZhhans": "中国文史学者，陈独秀第三子",
+            "gender": "male",
+            "nameZh": "陈松年",
+            "nameZhhans": "陈松年",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chen Songnian",
+            "source": "https://www.wikidata.org/wiki/Q107524892",
+            "oid": "Q107524892",
+            "protectedLevel": 99,
+            "uid": "bb7e070871304ed0a28c556053051bb6",
+            "descEn": "Chinese scholar (1910-1990)",
+            "nationality": "People's Republic of China",
+            "descZh": "中国文史学者，陈独秀第三子",
+            "modified": "2025-10-19T10:54:23.038Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "1898-08",
+            "nativeName": "陈延年",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760871332821_3543.jpg",
+            "descZhhans": "中国共产党早期领导人、陈独秀长子",
+            "gender": "male",
+            "nameZh": "陈延年",
+            "nameZhhans": "陈延年",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chen Yannian",
+            "source": "https://www.wikidata.org/wiki/Q8297107",
+            "oid": "Q8297107",
+            "protectedLevel": 99,
+            "uid": "be2248fddf714dc687a74f23fb7b26e3",
+            "descEn": "Chinese communist (1898-1927)",
+            "descZh": "中国共产党早期领导人",
+            "modified": "2025-10-19T10:55:33.766Z",
+            "relationCount": 2,
+            "nameJa": "陳延年"
+        },
+        {
+            "birthday": "1902-09-02",
+            "nativeName": "陈乔年",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760871312195_3114.jpg",
+            "descZhhans": "中国共产党早期领导人之一、陈独秀次子",
+            "gender": "male",
+            "nameZh": "陈乔年",
+            "nameZhhans": "陈乔年",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chen Qiaonian",
+            "source": "https://www.wikidata.org/wiki/Q8295098",
+            "oid": "Q8295098",
+            "protectedLevel": 99,
+            "uid": "3d9358755003478d9cf59583231a5b35",
+            "descEn": "Chinese communist (1902-1928)",
+            "descZh": "中国共产党早期领导人",
+            "modified": "2025-10-19T10:55:13.398Z",
+            "relationCount": 2,
+            "nameJa": "陳喬年"
+        },
+        {
+            "birthday": "1947",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760871357013_4560.jpg",
+            "nativeName": "陈长琦",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈独秀的长孙",
+            "gender": "male",
+            "nameZhhans": "陈长琦",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E9%95%BF%E7%90%A6/3745758",
+            "nameEn": "Chen Changqi",
+            "protectedLevel": 99,
+            "uid": "a773836aba974e1fbb66f09a2eb00d3f",
+            "descEn": "Chen Duxiu's eldest grandson.",
+            "createDateUTC": "2025-10-19T10:55:57.808Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:27.559Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251019/1760871360031_3928.jpg",
+            "nativeName": "陈红",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "陈独秀孙女",
+            "gender": "female",
+            "nameZhhans": "陈红",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E7%BA%A2/4870809",
+            "nameEn": "Chen Hong",
+            "protectedLevel": 99,
+            "uid": "064d64d6ada247d6b3cce2846d79402d",
+            "descEn": "Chen Duxiu's granddaughter",
+            "createDateUTC": "2025-10-19T10:56:00.940Z",
+            "nationality": "",
+            "modified": "2025-10-25T06:12:28.353Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "7833d8d20251494da7d1ed8ca10dd272",
+            "target": "1c8f32bcefcf48fc82e645cd31782578",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7833d8d20251494da7d1ed8ca10dd272",
+            "target": "b0380fcaee41464c97cdc1cdfa3dbd70",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7833d8d20251494da7d1ed8ca10dd272",
+            "target": "78b11e5b61dc4ff79b5ac1d4e3fcb452",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7833d8d20251494da7d1ed8ca10dd272",
+            "target": "a502228127094df185172c333235ad91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9353c7b4515e4f09af9721f9fe3fde0a",
+            "target": "7833d8d20251494da7d1ed8ca10dd272",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7833d8d20251494da7d1ed8ca10dd272",
+            "target": "ebc1745f4bb843969f36abe07dfaec2c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7833d8d20251494da7d1ed8ca10dd272",
+            "target": "834122002139463cacbea413d1584c8d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7833d8d20251494da7d1ed8ca10dd272",
+            "target": "bb7e070871304ed0a28c556053051bb6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7833d8d20251494da7d1ed8ca10dd272",
+            "target": "be2248fddf714dc687a74f23fb7b26e3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7833d8d20251494da7d1ed8ca10dd272",
+            "target": "3d9358755003478d9cf59583231a5b35",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b0380fcaee41464c97cdc1cdfa3dbd70",
+            "target": "be2248fddf714dc687a74f23fb7b26e3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bb7e070871304ed0a28c556053051bb6",
+            "target": "a773836aba974e1fbb66f09a2eb00d3f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b0380fcaee41464c97cdc1cdfa3dbd70",
+            "target": "bb7e070871304ed0a28c556053051bb6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b0380fcaee41464c97cdc1cdfa3dbd70",
+            "target": "834122002139463cacbea413d1584c8d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c8f32bcefcf48fc82e645cd31782578",
+            "target": "ebc1745f4bb843969f36abe07dfaec2c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b0380fcaee41464c97cdc1cdfa3dbd70",
+            "target": "3d9358755003478d9cf59583231a5b35",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a502228127094df185172c333235ad91",
+            "target": "064d64d6ada247d6b3cce2846d79402d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1c8f32bcefcf48fc82e645cd31782578",
+            "target": "a502228127094df185172c333235ad91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "78b11e5b61dc4ff79b5ac1d4e3fcb452",
+            "target": "7833d8d20251494da7d1ed8ca10dd272",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b0380fcaee41464c97cdc1cdfa3dbd70",
+            "target": "7833d8d20251494da7d1ed8ca10dd272",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1c8f32bcefcf48fc82e645cd31782578",
+            "target": "7833d8d20251494da7d1ed8ca10dd272",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

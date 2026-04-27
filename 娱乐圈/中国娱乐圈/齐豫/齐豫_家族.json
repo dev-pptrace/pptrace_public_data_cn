@@ -1,0 +1,245 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1960-01-12T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363883101_8448.jpg",
+            "nativeName": "齊秦",
+            "descZhhans": "台湾男歌手",
+            "gender": "male",
+            "nameZh": "齊秦",
+            "nameZhhans": "齐秦",
+            "nameFr": "Chyi Chin",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chyi Chin",
+            "oid": "Q696711",
+            "source": "https://www.wikidata.org/wiki/Q696711",
+            "protectedLevel": "1",
+            "uid": "ca13a0ab24314a24a037bf9f513bfe50",
+            "descEn": "Taiwanese singer and songwriter",
+            "nationality": "Taiwan",
+            "descZh": "臺灣男歌手",
+            "modified": "2025-10-02T00:11:24.007Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "1983-05-15",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363880130_5151.jpg",
+            "nativeName": "孙丽雅",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女歌手、演员",
+            "gender": "",
+            "nameZhhans": "孙丽雅",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Liya",
+            "source": "https://baike.baidu.com/item/%E5%AD%99%E4%B8%BD%E9%9B%85/11056539",
+            "protectedLevel": 1,
+            "uid": "7ee82a93d58049c8834d53a85901fd0d",
+            "descEn": "Mainland Chinese female singer and actress",
+            "createDateUTC": "2025-10-02T00:11:20.930Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:25:02.347Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "方伟",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "齐秦之子",
+            "gender": "male",
+            "nameZhhans": "方伟",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%96%B9%E4%BC%9F/7851754",
+            "nameEn": "Fang Wei",
+            "protectedLevel": 1,
+            "uid": "4237d8e3891c483b89f23aae00d7a3f5",
+            "descEn": "Son of Qin Qi",
+            "createDateUTC": "2025-10-02T00:12:03.292Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:25:03.217Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2011-03-25",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "齐心",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "齐秦与孙丽雅所生的大女儿",
+            "gender": "",
+            "nameZhhans": "齐心",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%BD%90%E5%BF%83/65264681",
+            "nameEn": "Qi Xin",
+            "protectedLevel": 1,
+            "uid": "11555099e3ae4f1789164c4fec1bbb08",
+            "descEn": "The eldest daughter of Qi Qin and Sun Liya",
+            "createDateUTC": "2025-10-02T00:11:14.241Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:25:03.967Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363921116_3594.jpg",
+            "nativeName": "齐恩",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾歌手齐秦与孙丽雅之子。",
+            "gender": "",
+            "nameZhhans": "齐恩",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Qi En",
+            "source": "https://baike.baidu.com/item/%E9%BD%90%E6%81%A9/22372579",
+            "protectedLevel": 1,
+            "uid": "a92a509bc0fd4acf901c9162f6e2393d",
+            "descEn": "China's Taiwanese singer Qi Qin and Sun Liya's son.",
+            "createDateUTC": "2025-10-02T00:12:02.007Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:25:04.732Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1918-01-01T00:00:00Z",
+            "descZhhans": "中国法学家",
+            "gender": "male",
+            "nameZh": "齊濟",
+            "nameZhhans": "齐济",
+            "nameEn": "Qi Ji",
+            "oid": "Q11180161",
+            "source": "https://www.wikidata.org/wiki/Q11180161",
+            "protectedLevel": "1",
+            "nameKo": "치지",
+            "uid": "12ba24d980a6466c8191f3d146a4379a",
+            "descEn": "Chinese legal scholar",
+            "descZh": "中国法学家",
+            "modified": "2024-06-09T11:05:14Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363876963_9695.jpg",
+            "nativeName": "方美芳",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾女歌手",
+            "gender": "female",
+            "nameZhhans": "方美芳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Fang Meifang",
+            "source": "https://baike.baidu.com/item/%E6%96%B9%E7%BE%8E%E8%8A%B3/11055368",
+            "protectedLevel": 1,
+            "uid": "f1345f376b9645e09029533e7ef6c573",
+            "descEn": "Taiwanese female singer from China",
+            "createDateUTC": "2025-10-02T00:11:17.888Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:25:05.527Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1957-10-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759364029322_5849.jpg",
+            "nativeName": "齊豫",
+            "descZhhans": "台湾女歌手",
+            "gender": "female",
+            "nameZh": "齊豫",
+            "nameZhhans": "齐豫",
+            "nameFr": "Chyi Yu",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chyi Yu",
+            "descAr": "مغنية تايوانية",
+            "oid": "Q708582",
+            "source": "https://www.wikidata.org/wiki/Q708582",
+            "protectedLevel": "1",
+            "nameKo": "치위",
+            "uid": "5f877aaca5be4bba89c9bddc85393eba",
+            "descEn": "Taiwanese singer",
+            "nationality": "Taiwan",
+            "descFr": "chanteuse chinoise de Taïwan",
+            "descZh": "臺灣女歌手",
+            "modified": "2025-10-02T00:13:50.508Z",
+            "relationCount": 2,
+            "nameJa": "斉豫"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759364032507_9219.jpg",
+            "nativeName": "李泰铭",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾音乐制作人、工程师",
+            "gender": "",
+            "nameZhhans": "李泰铭",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Taiming",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E6%B3%B0%E9%93%AD/6526812",
+            "protectedLevel": 1,
+            "uid": "bb75beb30f904ef3b9c69375b1180447",
+            "descEn": "Taiwanese music producer and engineer from China",
+            "createDateUTC": "2025-10-02T00:13:53.341Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:25:06.407Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "ca13a0ab24314a24a037bf9f513bfe50",
+            "target": "7ee82a93d58049c8834d53a85901fd0d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ca13a0ab24314a24a037bf9f513bfe50",
+            "target": "4237d8e3891c483b89f23aae00d7a3f5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ca13a0ab24314a24a037bf9f513bfe50",
+            "target": "11555099e3ae4f1789164c4fec1bbb08",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ca13a0ab24314a24a037bf9f513bfe50",
+            "target": "a92a509bc0fd4acf901c9162f6e2393d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "12ba24d980a6466c8191f3d146a4379a",
+            "target": "ca13a0ab24314a24a037bf9f513bfe50",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7ee82a93d58049c8834d53a85901fd0d",
+            "target": "11555099e3ae4f1789164c4fec1bbb08",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7ee82a93d58049c8834d53a85901fd0d",
+            "target": "a92a509bc0fd4acf901c9162f6e2393d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7ee82a93d58049c8834d53a85901fd0d",
+            "target": "ca13a0ab24314a24a037bf9f513bfe50",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f1345f376b9645e09029533e7ef6c573",
+            "target": "4237d8e3891c483b89f23aae00d7a3f5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "12ba24d980a6466c8191f3d146a4379a",
+            "target": "5f877aaca5be4bba89c9bddc85393eba",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5f877aaca5be4bba89c9bddc85393eba",
+            "target": "bb75beb30f904ef3b9c69375b1180447",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bb75beb30f904ef3b9c69375b1180447",
+            "target": "5f877aaca5be4bba89c9bddc85393eba",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

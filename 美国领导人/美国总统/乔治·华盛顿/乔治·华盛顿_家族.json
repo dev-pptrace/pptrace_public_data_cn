@@ -1,0 +1,2922 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1732-02-22T00:00:00Z",
+            "nativeName": "George Washington",
+            "descJa": "アメリカ合衆国の初代大統領",
+            "descZhhans": "美国第一任总统",
+            "gender": "male",
+            "nameFr": "George Washington",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q23",
+            "oid": "Q23",
+            "descAr": "الرئيس الأول للولايات المتحدة",
+            "uid": "8aabb77e8e8d4a6a816be64ccc31e475",
+            "nameRu": "Джордж Вашингтон",
+            "descFr": "révolutionnaire américain, premier président des États-Unis d'Amérique de 1789 à 1797",
+            "modified": "2025-11-29T00:59:37.981Z",
+            "descRu": "Американский военный и политический деятель, первый президент США (1789–1797)",
+            "nameJa": "ジョージ・ワシントン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/8aabb77e8e8d4a6a816be64ccc31e475.webp",
+            "nameAr": "جورج واشنطن",
+            "nameZh": "乔治·华盛顿",
+            "nameZhhans": "乔治·华盛顿",
+            "nameEn": "George Washington",
+            "protectedLevel": 99,
+            "nameKo": "조지 워싱턴",
+            "descEn": "president of the United States from 1789 to 1797",
+            "nationality": "Great Britain",
+            "descZh": "第1任美國總統",
+            "relationCount": 4,
+            "descKo": "초대 미국 대통령 (1732–1799)"
+        },
+        {
+            "birthday": "+1781-04-30T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c3c4619dea694b6c9e68b0f57260a41f.webp",
+            "nativeName": "George Washington Parke Custis",
+            "descZhhans": "乔治·华盛顿的养子（1781-1857）",
+            "nameAr": "جورج واشنطن بارك كاستيس",
+            "gender": "male",
+            "nameZh": "乔治·华盛顿·帕克·卡斯蒂斯",
+            "nameZhhans": "乔治·华盛顿·帕克·卡斯蒂斯",
+            "nameFr": "George Washington Parke Custis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Washington Parke Custis",
+            "descAr": "كاتب من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q1508559",
+            "oid": "Q1508559",
+            "protectedLevel": 99,
+            "uid": "c3c4619dea694b6c9e68b0f57260a41f",
+            "nameRu": "Джордж Вашингтон Парк Кастис",
+            "descEn": "adopted son of George Washington (1781-1857)",
+            "nationality": "United States of America",
+            "descFr": "écrivain américain",
+            "modified": "2025-11-17T06:36:51.240Z",
+            "relationCount": 7,
+            "nameJa": "ジョージ・ワシントン・パーク・カスティス"
+        },
+        {
+            "birthday": "+1708-11-30T00:00:00Z",
+            "nativeName": "Mary Ball Washington",
+            "descJa": "ジョージ・ワシントンの母",
+            "descZhhans": "乔治·华盛顿的母亲",
+            "gender": "female",
+            "nameFr": "Mary Ball Washington",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q458119",
+            "source": "https://www.wikidata.org/wiki/Q458119",
+            "descAr": "مواطنة أمريكية وهي والدة أول رئيس للولايات المتحدة جورج واشنطن",
+            "uid": "bfdcb2e407b7468184a4f186e5bf30db",
+            "nameRu": "Мэри Бол Вашингтон",
+            "modified": "2025-11-29T00:59:39.301Z",
+            "descRu": "мать Джорджа Вашингтона",
+            "nameJa": "メアリー・ボール・ワシントン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/bfdcb2e407b7468184a4f186e5bf30db.webp",
+            "nameAr": "ماري بل واشنطن",
+            "nameZh": "瑪麗·鮑爾·華盛頓",
+            "nameZhhans": "玛丽·鲍尔·华盛顿",
+            "nameEn": "Mary Ball Washington",
+            "protectedLevel": 99,
+            "nameKo": "메리 볼 워싱턴",
+            "descEn": "mother of George Washington",
+            "nationality": "United States of America",
+            "relationCount": 9,
+            "descKo": "조지 워싱턴의 어머니"
+        },
+        {
+            "birthday": "+1694-11-12T00:00:00Z",
+            "descJa": "ジョージ・ワシントンの父",
+            "descZhhans": "(1694-1743) 英裔美國種植園主、奴隶主，喬治·華盛頓的父親",
+            "gender": "male",
+            "nameFr": "Augustine Washington",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q768342",
+            "source": "https://www.wikidata.org/wiki/Q768342",
+            "descAr": "والد أول رئيس للولايات المتحدة الأمريكية",
+            "uid": "6c27cf167e48490ab841077287d2e0f1",
+            "nameRu": "Огастин Вашингтон",
+            "descFr": "militaire américain",
+            "modified": "2025-11-17T06:36:31.864Z",
+            "descRu": "отец Джорджа Вашингтона",
+            "nameJa": "オーガスティン・ワシントン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6c27cf167e48490ab841077287d2e0f1.webp",
+            "nameAr": "أوغسطين واشنطن",
+            "nameZh": "奧古斯汀·華盛頓",
+            "nameZhhans": "奥古斯汀·华盛顿",
+            "nameEn": "Augustine Washington",
+            "protectedLevel": 99,
+            "nameKo": "오거스틴 워싱턴",
+            "descEn": "(1694-1743) British-American planter, slave owner, and the father of George Washington",
+            "nationality": "Q258532",
+            "relationCount": 14,
+            "descKo": "조지 워싱턴의 아버지"
+        },
+        {
+            "birthday": "+1731-06-13T00:00:00Z",
+            "nativeName": "Martha Washington",
+            "descZhhans": "第一届美国第一夫人",
+            "gender": "female",
+            "nameFr": "Martha Washington",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسية من الولايات المتحدة الأمريكية",
+            "oid": "Q191789",
+            "source": "https://www.wikidata.org/wiki/Q191789",
+            "uid": "39d44a23045745fe89ce94fa58ca767e",
+            "nameRu": "Марта Вашингтон",
+            "descFr": "épouse de George Washington",
+            "modified": "2025-11-17T06:44:18.471Z",
+            "nameJa": "マーサ・ワシントン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/39d44a23045745fe89ce94fa58ca767e.webp",
+            "nameAr": "مارثا واشنطن",
+            "nameZh": "马莎·华盛顿",
+            "nameZhhans": "马莎·华盛顿",
+            "nameEn": "Martha Washington",
+            "protectedLevel": 99,
+            "nameKo": "마사 워싱턴",
+            "descEn": "First Lady of the United States from 1789 to 1797",
+            "nationality": "United States of America",
+            "relationCount": 8,
+            "descKo": "미국의 초대 영부인"
+        },
+        {
+            "birthday": "+1754-11-27T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4eaeb194ae364d76af46395eeff0ae73.webp",
+            "nativeName": "John Parke Custis",
+            "descZhhans": "美国政治家（1754-1781）",
+            "gender": "male",
+            "nameZh": "约翰·帕克凯斯",
+            "nameZhhans": "约翰·帕克凯斯",
+            "nameFr": "John Parke Custis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Parke Custis",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1701323",
+            "source": "https://www.wikidata.org/wiki/Q1701323",
+            "protectedLevel": 99,
+            "uid": "4eaeb194ae364d76af46395eeff0ae73",
+            "nameRu": "Джон Парк Кастис",
+            "descEn": "American politician (1754-1781)",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:44:17.537Z",
+            "relationCount": 8,
+            "nameJa": "ジョン・パーク・カスティス"
+        },
+        {
+            "birthday": "+1806-01-01T00:00:00Z",
+            "descZhhans": "华盛顿家族的奴隶",
+            "gender": "female",
+            "nameZhhans": "露西·哈里森",
+            "nameFr": "Lucy Branham",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q104680414",
+            "nameEn": "Lucy Harrison",
+            "source": "https://www.wikidata.org/wiki/Q104680414",
+            "protectedLevel": 99,
+            "uid": "3c6fcb0ada814ea89e17d94196a4655d",
+            "descEn": "Washington family slave",
+            "modified": "2025-11-28T20:09:55.655Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1758-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0d2e64a192ac4ff6b4724908611d0ad3.webp",
+            "nativeName": "Eleanor Calvert",
+            "descZhhans": "卡尔弗特家族成员（1758-1811）",
+            "nameAr": "إليانور كالفيرت",
+            "gender": "female",
+            "nameZhhans": "埃莉诺·卡尔弗特",
+            "nameFr": "Eleanor Calvert",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eleanor Calvert",
+            "oid": "Q1325718",
+            "source": "https://www.wikidata.org/wiki/Q1325718",
+            "protectedLevel": 99,
+            "uid": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "descEn": "Calvert family member (1758-1811)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:44:21.112Z",
+            "relationCount": 10,
+            "nameJa": "エレナー・キャルバート"
+        },
+        {
+            "birthday": "+1808-10-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/98496d673da34a24a8bf664e731e6c90.webp",
+            "nativeName": "Mary Anna Custis Lee",
+            "descZhhans": "罗伯特·E·李（1808-1873）的妻子",
+            "nameAr": "ماري آنا كاستيس لي",
+            "gender": "female",
+            "nameZh": "玛丽·安娜·卡斯蒂斯·李",
+            "nameZhhans": "玛丽·安娜·卡斯蒂斯·李",
+            "nameFr": "Mary Anna Randolph Custis Lee",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Anna Custis Lee",
+            "oid": "Q299932",
+            "source": "https://www.wikidata.org/wiki/Q299932",
+            "protectedLevel": 99,
+            "uid": "98496d673da34a24a8bf664e731e6c90",
+            "nameRu": "Мэри Энн Рэндольф Кастис",
+            "descEn": "wife of Robert E. Lee (1808-1873)",
+            "nationality": "United States of America",
+            "descFr": "socialite américaine, épouse de Robert E. Lee",
+            "modified": "2025-11-17T06:36:49.601Z",
+            "relationCount": 10,
+            "nameJa": "メアリー・アンナ・カスティス・リー"
+        },
+        {
+            "birthday": "+1804-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/e920b9d67a01455b8ee1f52280e0be9f.webp",
+            "nativeName": "Maria Carter Syphax",
+            "descZhhans": "玛莎·华盛顿的曾孙女",
+            "gender": "female",
+            "nameZhhans": "玛丽亚·卡特·西法克",
+            "nameFr": "Maria Carter Custis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Maria Carter Syphax",
+            "oid": "Q83489957",
+            "source": "https://www.wikidata.org/wiki/Q83489957",
+            "protectedLevel": 99,
+            "uid": "e920b9d67a01455b8ee1f52280e0be9f",
+            "descEn": "Great granddaughter of Martha Washington",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T00:59:40.641Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1788-04-22T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0900b19bfe9b4f6bbe63098d6ee6c29b.webp",
+            "nativeName": "Mary Lee Fitzhugh Custis",
+            "descZhhans": "美國浸信會非教士領袖（1788-1853）",
+            "gender": "female",
+            "nameZh": "瑪麗·李·菲茨休·卡斯蒂斯",
+            "nameZhhans": "玛丽·李·菲茨休·卡斯蒂斯",
+            "nameFr": "Mary Lee Fitzhugh Custis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Lee Fitzhugh Custis",
+            "oid": "Q1727412",
+            "source": "https://www.wikidata.org/wiki/Q1727412",
+            "protectedLevel": 99,
+            "uid": "0900b19bfe9b4f6bbe63098d6ee6c29b",
+            "descEn": "American Episcopal lay leader (1788-1853)",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T00:59:41.640Z",
+            "relationCount": 4,
+            "nameJa": "メアリー・リー・フィッツヒュー・カスティス"
+        },
+        {
+            "birthday": "+1733-06-20T00:00:00Z",
+            "nativeName": "Betty Washington Lewis",
+            "descJa": "ジョージ・ワシントンの妹",
+            "descZhhans": "乔治·华盛顿的妹妹",
+            "gender": "female",
+            "nameFr": "Betty Washington Lewis",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q850421",
+            "source": "https://www.wikidata.org/wiki/Q850421",
+            "descAr": "أخت جورج واشنطن",
+            "uid": "25b1ddf3ab384e849ac4947ec47c912b",
+            "nameRu": "Бетти Вашингтон Льюис",
+            "descFr": "sœur de George Washington",
+            "modified": "2025-11-17T06:36:30.099Z",
+            "descRu": "сестра Джорджа Вашингтона",
+            "nameJa": "ベティ・ワシントン・ルイス",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/25b1ddf3ab384e849ac4947ec47c912b.webp",
+            "nameAr": "بيتي واشنطن لويس",
+            "nameZhhans": "贝蒂·华盛顿·刘易斯",
+            "nameEn": "Betty Washington Lewis",
+            "protectedLevel": 99,
+            "nameKo": "베티 워싱턴 루이스",
+            "descEn": "(1733-1797); sister of George Washington",
+            "nationality": "United States of America",
+            "relationCount": 8,
+            "descKo": "조지 워싱턴의 여동생"
+        },
+        {
+            "birthday": "+1734-11-16T00:00:00Z",
+            "nativeName": "Samuel Washington",
+            "descJa": "ジョージ・ワシントンの弟",
+            "descZhhans": "殖民地美国军官和政治家；乔治·华盛顿的兄弟（1734-1781）",
+            "gender": "male",
+            "nameFr": "Samuel Washington",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "source": "https://www.wikidata.org/wiki/Q7412891",
+            "oid": "Q7412891",
+            "uid": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "nameRu": "Сэмюэл Вашингтон",
+            "descFr": "frère du président américain George Washington",
+            "modified": "2025-11-17T06:36:42.484Z",
+            "nameJa": "サミュエル・ワシントン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/fe7b19ca00164a0fb4f64578eb8aa59c.webp",
+            "nameAr": "صموئيل واشنطن",
+            "nameZhhans": "塞缪尔·华盛顿",
+            "nameEn": "Samuel Washington",
+            "protectedLevel": 99,
+            "nameKo": "새뮤얼 워싱턴",
+            "descEn": "colonial American officer and politician; brother of George Washington (1734-1781)",
+            "nationality": "United States of America",
+            "relationCount": 10,
+            "descKo": "조지 워싱턴의 남동생"
+        },
+        {
+            "birthday": "+1739-00-00T00:00:00Z",
+            "descZhhans": "乔治·华盛顿的姐妹",
+            "gender": "female",
+            "nameZhhans": "米尔德里德·华盛顿",
+            "nameFr": "Mildred Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mildred Washington",
+            "oid": "Q75764188",
+            "source": "https://www.wikidata.org/wiki/Q75764188",
+            "protectedLevel": 99,
+            "uid": "e6c18c656a394f1397c4c9856ae0f6ab",
+            "nameRu": "Милдред Вашингтон",
+            "descEn": "(1739-1740); sister of George Washington",
+            "nationality": "Q258532",
+            "modified": "2025-11-28T20:09:58.263Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1649-01-01T00:00:00Z",
+            "nativeName": "Joseph Ball",
+            "descZhhans": "1649-1711",
+            "nameAr": "جوزيف بول",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·鲍尔",
+            "nameFr": "Joseph Ball",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Ball",
+            "oid": "Q16738459",
+            "source": "https://www.wikidata.org/wiki/Q16738459",
+            "protectedLevel": 99,
+            "uid": "f1382736c7be400ea6152fb6c304d065",
+            "nameRu": "Джозеф Болл",
+            "descEn": "(1649-1711)",
+            "nationality": "Kingdom of England",
+            "modified": "2025-11-28T20:09:59.189Z",
+            "relationCount": 7,
+            "descRu": "дед Джорджа Вашингтона",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1672-00-00T00:00:00Z",
+            "descZhhans": "（卒于1720年）",
+            "gender": "female",
+            "nameZhhans": "玛丽·蒙塔奇",
+            "nameFr": "Mary Montague",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q19302079",
+            "nameEn": "Mary Montague",
+            "source": "https://www.wikidata.org/wiki/Q19302079",
+            "protectedLevel": 99,
+            "uid": "ec9f911af6e840c797a1d4ea4d81ed78",
+            "nameRu": "Мэри Монтегю",
+            "descEn": "(died 1720)",
+            "modified": "2025-11-16T10:00:37.011Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1736-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/5d2755ad259a468eb671b95b58417dc2.webp",
+            "nativeName": "John Augustine Washington",
+            "descJa": "ジョージ・ワシントンの弟",
+            "descZhhans": "第五届弗吉尼亚大会成员和密西西比土地公司创始成员；乔治·华盛顿的兄弟",
+            "gender": "male",
+            "nameZhhans": "约翰·奥古斯丁·华盛顿",
+            "nameFr": "John Augustine Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Augustine Washington",
+            "source": "https://www.wikidata.org/wiki/Q6219733",
+            "oid": "Q6219733",
+            "protectedLevel": 99,
+            "nameKo": "존 오거스틴 워싱턴",
+            "uid": "5d2755ad259a468eb671b95b58417dc2",
+            "nameRu": "Джон Огастин Вашингтон",
+            "descEn": "member of the fifth Virginia Convention and founding member of the Mississippi Land Company; brother of George Washington",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T00:59:42.546Z",
+            "relationCount": 6,
+            "descKo": "조지 워싱턴의 남동생",
+            "descRu": "брат Джорджа Вашингтона",
+            "nameJa": "ジョン・オーガスティン・ワシントン"
+        },
+        {
+            "birthday": "+1738-05-02T00:00:00Z",
+            "nativeName": "Charles Washington",
+            "descJa": "ジョージ・ワシントンの弟",
+            "descZhhans": "乔治·华盛顿的最小的弟弟",
+            "gender": "male",
+            "nameFr": "Charles Washington",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q5083373",
+            "oid": "Q5083373",
+            "uid": "de093a03bd914c46b727174c0b855c90",
+            "nameRu": "Чарльз Вашингтон",
+            "descFr": "frère du président américain George Washington",
+            "modified": "2025-11-29T00:59:43.381Z",
+            "descRu": "брат Джорджа Вашингтона",
+            "nameJa": "チャールズ・ワシントン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/de093a03bd914c46b727174c0b855c90.webp",
+            "nameZhhans": "查尔斯·华盛顿",
+            "nameEn": "Charles Washington",
+            "protectedLevel": 99,
+            "nameKo": "찰스 워싱턴",
+            "descEn": "youngest brother of George Washington",
+            "nationality": "United States of America",
+            "relationCount": 4,
+            "descKo": "조지 워싱턴의 남동생"
+        },
+        {
+            "birthday": "+1671-01-01T00:00:00Z",
+            "nativeName": "Mildred Gale",
+            "descZhhans": "乔治·华盛顿的祖母",
+            "gender": "female",
+            "nameZhhans": "米尔德丽德·盖尔",
+            "nameFr": "Mildred Gale",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q3314035",
+            "nameEn": "Mildred Gale",
+            "source": "https://www.wikidata.org/wiki/Q3314035",
+            "protectedLevel": 99,
+            "uid": "4b44cc55c0b74514969a39f0222027f0",
+            "nameRu": "Милдред Гейл",
+            "descEn": "Grandmother of George Washington",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T09:59:38.633Z",
+            "relationCount": 6,
+            "nameJa": "ミルドレッド・ゲイル",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1720-01-01T00:00:00Z",
+            "descZhhans": "美国士兵、种植园主和政治家；乔治·华盛顿的异母兄弟",
+            "gender": "male",
+            "nameZhhans": "奥古斯丁·华盛顿二世",
+            "nameFr": "Augustine Washington, Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Augustine Washington Jr.",
+            "source": "https://www.wikidata.org/wiki/Q4821226",
+            "oid": "Q4821226",
+            "protectedLevel": 99,
+            "uid": "4cdb5426b5dd40a5a3fc1dd9cdf5e59e",
+            "nameRu": "Огастин Вашингтон",
+            "descEn": "American soldier, planter, and politician; half-brother of George Washington",
+            "nationality": "Q258532",
+            "modified": "2025-11-28T20:10:02.081Z",
+            "relationCount": 3,
+            "descRu": "брат Джорджа Вашингтона",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1718-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/e9e56c44814543b59a37e39f6d464633.webp",
+            "descZhhans": "美国士兵、种植园主、政治家以及殖民时期弗吉尼亚的重要地主；乔治·华盛顿的异父兄弟。",
+            "gender": "male",
+            "nameZhhans": "劳伦斯·华盛顿",
+            "nameFr": "Lawrence Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lawrence Washington",
+            "source": "https://www.wikidata.org/wiki/Q969817",
+            "oid": "Q969817",
+            "protectedLevel": 99,
+            "uid": "e9e56c44814543b59a37e39f6d464633",
+            "nameRu": "Лоуренс Вашингтон",
+            "descEn": "American soldier, planter, politician, and prominent landowner in colonial Virginia; half-brother of George Washington",
+            "nationality": "Q258532",
+            "modified": "2025-11-17T06:36:40.165Z",
+            "relationCount": 3,
+            "descRu": "брат Джорджа Вашингтона",
+            "nameJa": "ローレンス・ワシントン (1718-1752)"
+        },
+        {
+            "birthday": "+1721-01-01T00:00:00Z",
+            "descZhhans": "乔治·华盛顿的妹妹（1721-1734）",
+            "gender": "female",
+            "nameZhhans": "简·华盛顿",
+            "nameFr": "Jane Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Washington",
+            "oid": "Q75764198",
+            "source": "https://www.wikidata.org/wiki/Q75764198",
+            "protectedLevel": 99,
+            "uid": "f760e02732de416993e1faf4f57ee128",
+            "descEn": "(1721-1734); half-sister of George Washington",
+            "nationality": "Q258532",
+            "modified": "2025-11-28T20:10:03.001Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1659-09-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3d0de9556e6e4e11a47e202ade8ba14b.webp",
+            "nameAr": "لورانس واشنطن",
+            "descZhhans": "殖民时代的美国律师、种植园主、士兵、政治家，以及乔治·华盛顿的祖父",
+            "gender": "male",
+            "nameZhhans": "劳伦斯·华盛顿",
+            "nameFr": "Lawrence Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lawrence Washington",
+            "source": "https://www.wikidata.org/wiki/Q3219928",
+            "oid": "Q3219928",
+            "descAr": "محامي من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "nameKo": "로런스 워싱턴",
+            "uid": "3d0de9556e6e4e11a47e202ade8ba14b",
+            "nameRu": "Лоренс Вашингтон",
+            "descEn": "colonial-era American lawyer, planter, soldier, politician, and the grandfather of George Washington",
+            "nationality": "Q258532",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-29T00:59:44.205Z",
+            "relationCount": 6,
+            "descKo": "조지 워싱턴의 할아버지",
+            "nameJa": "ローレンス・ワシントン"
+        },
+        {
+            "birthday": "+1715-01-01T00:00:00Z",
+            "descZhhans": "乔治·华盛顿的兄弟的同父异母弟弟",
+            "gender": "male",
+            "nameZhhans": "巴特勒·华盛顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Butler Washington",
+            "oid": "Q75764192",
+            "source": "https://www.wikidata.org/wiki/Q75764192",
+            "protectedLevel": 99,
+            "uid": "f8ebead83db74aa8a20f0a22c6081c6a",
+            "descEn": "(1715/16-1716); half-brother of George Washington",
+            "nationality": "Q258532",
+            "modified": "2025-11-28T20:10:04.838Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1698-01-01T00:00:00Z",
+            "descZhhans": "奥古斯丁·华盛顿的第一任妻子",
+            "gender": "female",
+            "nameZhhans": "简·巴特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane Butler",
+            "oid": "Q75764191",
+            "source": "https://www.wikidata.org/wiki/Q75764191",
+            "protectedLevel": 99,
+            "nameKo": "제인 버틀러",
+            "uid": "a47680ede4d64de6a99f3b6ac41d259c",
+            "descEn": "first wife of Augustine Washington Sr.",
+            "modified": "2025-11-28T20:10:05.683Z",
+            "relationCount": 6,
+            "descKo": "오거스틴 워싱턴의 첫 번째 아내",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1710-04-10T00:00:00Z",
+            "descZhhans": "美国殖民时期（1710-1785）",
+            "nameAr": "فرانسيس جونز",
+            "gender": "female",
+            "nameZhhans": "弗朗西斯·琼斯",
+            "nameFr": "Frances Jones",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q5478762",
+            "nameEn": "Frances Jones",
+            "source": "https://www.wikidata.org/wiki/Q5478762",
+            "protectedLevel": 99,
+            "uid": "f3da5e3430394e13b7009bd5d686afe3",
+            "nameRu": "Френсис Джонс",
+            "descEn": "American colonial (1710-1785)",
+            "modified": "2025-11-16T10:00:25.071Z",
+            "relationCount": 7,
+            "nameJa": "フランシス・ジョーンズ (入植者)",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1751-00-00T00:00:00Z",
+            "descJa": "マーサ・ワシントンの子",
+            "descZhhans": "1751年到1754年",
+            "gender": "male",
+            "nameZhhans": "丹尼尔·帕克·卡斯蒂斯 Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Daniel Parke Custis, Jr.",
+            "source": "https://www.wikidata.org/wiki/Q21004271",
+            "oid": "Q21004271",
+            "protectedLevel": 99,
+            "uid": "28525fbff1b04caa9b37e99d8d669550",
+            "nameRu": "Дэниэл Парк Кастис — младший",
+            "descEn": "(1751-1754)",
+            "modified": "2025-11-16T10:00:14.891Z",
+            "relationCount": 2,
+            "descRu": "сын жены Джорджа Вашингтона (от другого брака)",
+            "nameJa": "ダニエル・パーク・カスティス・ジュニア",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1700-07-14T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/15f632ac168a4d71ba146eedd2bf31aa.webp",
+            "nativeName": "John Dandridge",
+            "descZhhans": "美国政治人物",
+            "gender": "male",
+            "nameZh": "约翰·丹特利奇",
+            "nameZhhans": "约翰·丹特利奇",
+            "nameFr": "John Dandridge",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Dandridge",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q6228508",
+            "source": "https://www.wikidata.org/wiki/Q6228508",
+            "protectedLevel": 99,
+            "uid": "15f632ac168a4d71ba146eedd2bf31aa",
+            "nameRu": "Джон Дэндридж",
+            "descEn": "American politician",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "descZh": "美國政治人物",
+            "modified": "2025-11-29T00:59:45.003Z",
+            "relationCount": 7,
+            "nameJa": "ジョン・ダンドリッジ"
+        },
+        {
+            "birthday": "+1755-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1b0eae814189497395b4618e0c45499a.webp",
+            "descJa": "ジョージ・ワシントンの継子",
+            "descZhhans": "玛莎·华盛顿（1755-1773）的女儿",
+            "gender": "female",
+            "nameZh": "瑪莎·帕克·卡斯蒂斯",
+            "nameZhhans": "玛莎·帕克·卡斯蒂斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Parke Custis",
+            "oid": "Q21004273",
+            "source": "https://www.wikidata.org/wiki/Q21004273",
+            "protectedLevel": 99,
+            "uid": "1b0eae814189497395b4618e0c45499a",
+            "nameRu": "Марта Парк Кастис",
+            "descEn": "daughter of Martha Washington (1755-1773)",
+            "nationality": "Q179997",
+            "modified": "2025-11-29T00:59:45.880Z",
+            "relationCount": 2,
+            "nameJa": "マーサ・パーク・カスティス"
+        },
+        {
+            "birthday": "+1753-04-12T00:00:00Z",
+            "descJa": "マーサ・ワシントンの子",
+            "descZhhans": "1753年至1757年",
+            "gender": "female",
+            "nameZhhans": "弗朗西斯·卡斯蒂斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q21004272",
+            "nameEn": "Frances Custis",
+            "source": "https://www.wikidata.org/wiki/Q21004272",
+            "protectedLevel": 99,
+            "uid": "2da290dc818c491e99fba315bc8e37b1",
+            "nameRu": "Фрэнсис Кастис",
+            "descEn": "(1753-1757)",
+            "modified": "2025-11-28T20:10:07.401Z",
+            "relationCount": 2,
+            "nameJa": "フランシス・カスティス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1711-10-15T00:00:00Z",
+            "nativeName": "Daniel Parke Custis",
+            "descZhhans": "美国园艺家和政治家",
+            "gender": "male",
+            "nameFr": "Daniel Parke Custis",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q1162023",
+            "descAr": "فلاح من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q1162023",
+            "uid": "f90401ae082a4f6980479aa7d3f4b680",
+            "nameRu": "Дэниел Парк Кастис",
+            "descFr": "riche propriétaire terrien américain",
+            "modified": "2025-11-17T06:36:38.544Z",
+            "descRu": "американский политик и землевладелец, первый муж Марты Вашингтон",
+            "nameJa": "ダニエル・パーク・カスティス",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f90401ae082a4f6980479aa7d3f4b680.webp",
+            "nameAr": "دانيال بارك كاستيس",
+            "nameZh": "丹尼尔·帕克凯斯",
+            "nameZhhans": "丹尼尔·帕克凯斯",
+            "nameEn": "Daniel Parke Custis",
+            "protectedLevel": 99,
+            "nameKo": "대니얼 파크 커스티스",
+            "descEn": "American planter and politician",
+            "nationality": "United States of America",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1642-02-10T00:00:00Z",
+            "descZhhans": "(1642-1693)",
+            "gender": "female",
+            "nameZhhans": "米尔德丽德·里德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mildred Reade",
+            "oid": "Q75494575",
+            "source": "https://www.wikidata.org/wiki/Q75494575",
+            "protectedLevel": 99,
+            "uid": "5b7071b430c740ed9dba8610bd6407e5",
+            "nameRu": "Милдред Рид",
+            "descEn": "(1642-1693)",
+            "modified": "2025-11-28T20:10:08.265Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1692-11-12T00:00:00Z",
+            "descZhhans": "1692年至1746年",
+            "gender": "male",
+            "nameZhhans": "约翰·华盛顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Washington",
+            "source": "https://www.wikidata.org/wiki/Q75966117",
+            "oid": "Q75966117",
+            "protectedLevel": 99,
+            "uid": "394faf2cd2e64834b38fc8f40c529601",
+            "descEn": "(1692-1746)",
+            "modified": "2025-11-28T20:10:09.141Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1642-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0caa493ecc6b4f3fbd26e254c71bf98c.webp",
+            "nativeName": "Augustine Warner, Jr.",
+            "descZhhans": "美国政治人物",
+            "gender": "male",
+            "nameZhhans": "奧古斯丁·华纳二世",
+            "nameFr": "Augustine Warner, Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Augustine Warner, Jr.",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q4821224",
+            "source": "https://www.wikidata.org/wiki/Q4821224",
+            "protectedLevel": 99,
+            "uid": "0caa493ecc6b4f3fbd26e254c71bf98c",
+            "nameRu": "Огастин Уорнер-младший",
+            "descEn": "American politician",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "descZh": "美國政治人物",
+            "modified": "2025-11-17T06:36:32.759Z",
+            "relationCount": 6,
+            "descRu": "американский политик"
+        },
+        {
+            "birthday": "+1696-01-01T00:00:00Z",
+            "descZhhans": "1696-1747",
+            "gender": "female",
+            "nameZhhans": "米尔德丽德·华盛顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mildred Washington",
+            "oid": "Q76240872",
+            "source": "https://www.wikidata.org/wiki/Q76240872",
+            "protectedLevel": 99,
+            "uid": "d76aeea8e98b42dca8c4598aad9df194",
+            "descEn": "(1696-1747)",
+            "modified": "2025-11-16T09:59:40.292Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1764-01-01T00:00:00Z",
+            "descZhhans": "乔治·华盛顿的侄子 1764 - 1799",
+            "gender": "male",
+            "nameZhhans": "科尔宾·华盛顿",
+            "nameFr": "Corbin Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Corbin Washington",
+            "oid": "Q83437732",
+            "source": "https://www.wikidata.org/wiki/Q83437732",
+            "protectedLevel": 99,
+            "uid": "a01a437cdc124110b6765033fe503809",
+            "descEn": "nephew of George Washington 1764 - 1799",
+            "modified": "2025-11-16T09:59:33.471Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1755-06-20T00:00:00Z",
+            "descZhhans": "1755年至1791年",
+            "gender": "female",
+            "nameZhhans": "简·华盛顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jane (Jenny) Washington",
+            "oid": "Q107722272",
+            "source": "https://www.wikidata.org/wiki/Q107722272",
+            "protectedLevel": 99,
+            "uid": "66f83d9f4b0f406aa6554c6bbe5dfbe9",
+            "descEn": "(1755-1791)",
+            "modified": "2025-11-28T20:10:09.899Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1762-06-05T00:00:00Z",
+            "nativeName": "Bushrod Washington",
+            "descZhhans": "美国律师、政治人物（1762—1829）",
+            "gender": "male",
+            "nameFr": "Bushrod Washington",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q166436",
+            "descAr": "قاضي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q166436",
+            "uid": "a1daeb1d3e604c4ab60f40858bb23643",
+            "nameRu": "Бушрод Вашингтон",
+            "descFr": "juge américain",
+            "modified": "2025-11-17T06:36:36.045Z",
+            "nameJa": "ブッシュロッド・ワシントン",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a1daeb1d3e604c4ab60f40858bb23643.webp",
+            "nameAr": "بوشرود واشنطن",
+            "nameZh": "布什罗德·华盛顿",
+            "nameZhhans": "布什罗德·华盛顿",
+            "nameEn": "Bushrod Washington",
+            "protectedLevel": 99,
+            "descEn": "Justice on the US Supreme Court",
+            "nationality": "United States of America",
+            "descZh": "美国律师、政治人物（1762—1829）",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1738-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9ae4e44b37504a7aa03c747a5626b801.webp",
+            "descZhhans": "1738-1801",
+            "gender": "female",
+            "nameZhhans": "汉娜·布什罗德",
+            "nameFr": "Hannah Bushrod Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Bushrod",
+            "oid": "Q96083076",
+            "source": "https://www.wikidata.org/wiki/Q96083076",
+            "protectedLevel": 99,
+            "uid": "9ae4e44b37504a7aa03c747a5626b801",
+            "descEn": "(1738-1801)",
+            "modified": "2025-11-17T06:36:36.898Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1774-04-11T00:00:00Z",
+            "descZhhans": "乔治·华盛顿的侄子",
+            "gender": "male",
+            "nameZhhans": "劳伦斯·奥古斯丁·华盛顿",
+            "nameFr": "Lawrence Augustine Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lawrence Augustine Washington",
+            "source": "https://www.wikidata.org/wiki/Q6503819",
+            "oid": "Q6503819",
+            "protectedLevel": 99,
+            "uid": "1481b983d3fb440595a1a12edbaece4b",
+            "descEn": "Nephew of George Washington",
+            "modified": "2025-11-28T20:10:10.762Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1771-08-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/454035518ca64c93ae70764a515fa3a0.webp",
+            "nativeName": "George Steptoe Washington",
+            "descZhhans": "乔治·华盛顿（1771-1809）的侄子",
+            "gender": "male",
+            "nameZhhans": "乔治·华盛顿",
+            "nameFr": "George Steptoe Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Steptoe Washington",
+            "source": "https://www.wikidata.org/wiki/Q5544830",
+            "oid": "Q5544830",
+            "protectedLevel": 99,
+            "uid": "454035518ca64c93ae70764a515fa3a0",
+            "descEn": "Nephew of George Washington (1771-1809)",
+            "descFr": "militaire américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:51.839Z",
+            "relationCount": 5,
+            "nameJa": "ジョージ・ステップトー・ワシントン"
+        },
+        {
+            "descZhhans": "乔治·华盛顿总统的侄子",
+            "gender": "male",
+            "nameZhhans": "桑顿·华盛顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thornton Washington",
+            "source": "https://www.wikidata.org/wiki/Q75764512",
+            "oid": "Q75764512",
+            "protectedLevel": 99,
+            "uid": "daa0caf44b3d4098a46594d5534a7db6",
+            "descEn": "Nephew of President George Washington",
+            "modified": "2025-11-28T20:17:18.282Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1724-00-00T00:00:00Z",
+            "descZhhans": "（1724–1755）；塞缪尔·华盛顿的第一任妻子",
+            "gender": "female",
+            "nameZhhans": "简·香普",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q105961124",
+            "nameEn": "Jane Champe",
+            "source": "https://www.wikidata.org/wiki/Q105961124",
+            "protectedLevel": 99,
+            "uid": "bd6ed32958854ccbaad3ce823e3f82a7",
+            "descEn": "(1724–1755); first wife of Samuel Washington",
+            "nationality": "Q258532",
+            "modified": "2025-11-16T10:00:03.364Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1753-00-00T00:00:00Z",
+            "descZhhans": "1753年至1783年；塞缪尔·华盛顿的第五任妻子",
+            "gender": "female",
+            "nameZhhans": "苏珊娜·佩林",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Susannah Perrin",
+            "oid": "Q105961247",
+            "source": "https://www.wikidata.org/wiki/Q105961247",
+            "protectedLevel": 99,
+            "uid": "b87167c0ae944be6b87d972c3e8900d5",
+            "descEn": "(1753–1783); fifth wife of Samuel Washington",
+            "nationality": "Q258532",
+            "modified": "2025-11-16T10:00:07.694Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1737-10-10T00:00:00Z",
+            "descZhhans": "贵族身份编号=323650",
+            "gender": "female",
+            "nameZhhans": "安妮·斯蒂普托",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Steptoe",
+            "source": "https://www.wikidata.org/wiki/Q75767077",
+            "oid": "Q75767077",
+            "protectedLevel": 99,
+            "uid": "2b115eb1cefa41f4a8776ab11978a9c1",
+            "descEn": "Peerage person ID=323650",
+            "modified": "2025-11-28T20:10:11.674Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1743-00-00T00:00:00Z",
+            "descZhhans": "1743年至1763年；塞缪尔·华盛顿的第三任妻子",
+            "gender": "female",
+            "nameZhhans": "露西·查普曼",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q105961136",
+            "nameEn": "Lucy Chapman",
+            "source": "https://www.wikidata.org/wiki/Q105961136",
+            "protectedLevel": 99,
+            "uid": "4e514c649223401c8adca1f4782c4362",
+            "descEn": "(1743–1763); third wife of Samuel Washington",
+            "nationality": "Q258532",
+            "modified": "2025-11-28T20:10:12.625Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1741-00-00T00:00:00Z",
+            "descZhhans": "约1741年至约1762年；塞缪尔·华盛顿的第二任妻子",
+            "gender": "female",
+            "nameZhhans": "米尔德丽德·桑顿",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mildred Thornton",
+            "oid": "Q75764491",
+            "source": "https://www.wikidata.org/wiki/Q75764491",
+            "protectedLevel": 99,
+            "uid": "2353002cbff3410683950443c0fe3de4",
+            "descEn": "(c. 1741–c. 1762); second wife of Samuel Washington",
+            "nationality": "Q258532",
+            "modified": "2025-11-28T20:10:13.541Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1757-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251129/1764377942197_3496.jpg",
+            "nativeName": "William Augustine Washington",
+            "descZhhans": "弗吉尼亚的种植园主和政治家",
+            "gender": "male",
+            "nameZhhans": "威廉·奥古斯丁·华盛顿",
+            "nameFr": "William Augustine Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Augustine Washington",
+            "oid": "Q83424268",
+            "source": "https://www.wikidata.org/wiki/Q83424268",
+            "protectedLevel": 99,
+            "uid": "99233aea4afb49769cb9a3bc76afe217",
+            "descEn": "Virginia planter and politician",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T00:59:05.679Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1728-01-01T00:00:00Z",
+            "descZhhans": "1728年至1761年；威廉·费尔法克斯上校的女儿，劳伦斯·华盛顿的妻子",
+            "gender": "female",
+            "nameZhhans": "安妮·费尔法克斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Fairfax",
+            "oid": "Q75764514",
+            "source": "https://www.wikidata.org/wiki/Q75764514",
+            "protectedLevel": 99,
+            "uid": "3913a4f17fd24b2b9b288d23d9aa2546",
+            "descEn": "(1728-1761); daughter of Colonel William Fairfax and wife of Lawrence Washington",
+            "modified": "2025-11-16T09:59:53.331Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1763-06-04T00:00:00Z",
+            "descZhhans": "(1763-1815)",
+            "gender": "female",
+            "nameZhhans": "弗朗西丝·桑顿·华盛顿",
+            "nameFr": "Frances Thornton Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frances Thornton Washington",
+            "oid": "Q111767367",
+            "source": "https://www.wikidata.org/wiki/Q111767367",
+            "protectedLevel": 99,
+            "uid": "6cf011a9bc774de08f2ed0f8da5e2f04",
+            "descEn": "(1763-1815)",
+            "modified": "2025-11-16T09:59:31.715Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1763-01-01T00:00:00Z",
+            "descZhhans": "1763-1793",
+            "gender": "male",
+            "nameZhhans": "乔治·奥古斯丁·华盛顿",
+            "nameFr": "George Augustine Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Augustine Washington",
+            "oid": "Q107741919",
+            "source": "https://www.wikidata.org/wiki/Q107741919",
+            "protectedLevel": 99,
+            "uid": "ff5a371aa90a4650a4fe49b48fb4fca9",
+            "descEn": "1763-1793",
+            "modified": "2025-11-28T20:10:15.231Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1633-01-01T00:00:00Z",
+            "nativeName": "John Washington",
+            "descJa": "Grear-grandfather of George Washington",
+            "nameAr": "جون واشنطن",
+            "descZhhans": "英语种植者、士兵、政治家，也是乔治·华盛顿的曾曾祖父",
+            "gender": "male",
+            "nameZh": "约翰·华盛顿",
+            "nameZhhans": "约翰·华盛顿",
+            "nameFr": "John Washington",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Washington",
+            "source": "https://www.wikidata.org/wiki/Q3182695",
+            "oid": "Q3182695",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "protectedLevel": 99,
+            "uid": "3e236b11579c4c559968f0d0171fd094",
+            "nameRu": "Джон Вашингтон",
+            "descEn": "English planter, soldier, politician, and the great-grandfather of George Washington",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-16T10:00:05.910Z",
+            "relationCount": 6,
+            "nameJa": "ジョン・ワシントン",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1638-00-00T00:00:00Z",
+            "descZhhans": "贵族人士编号=179898",
+            "gender": "female",
+            "nameZhhans": "安妮·波普",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75501098",
+            "nameEn": "Anne Pope",
+            "source": "https://www.wikidata.org/wiki/Q75501098",
+            "protectedLevel": 99,
+            "uid": "df78e1d8e7b049efae839d06997b750c",
+            "nameRu": "Анна Поуп",
+            "descEn": "Peerage person ID=179898",
+            "modified": "2025-11-28T20:10:16.119Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1769-06-25T00:00:00Z",
+            "descZhhans": "1769年6月25日，弗雷德里克斯堡，弗吉尼亚州——1829年1月16日，弗雷德里克斯堡",
+            "gender": "male",
+            "nameZhhans": "罗伯特·刘易斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert Lewis",
+            "source": "https://www.wikidata.org/wiki/Q99102428",
+            "oid": "Q99102428",
+            "protectedLevel": 99,
+            "uid": "d9899d68528046f0ac5917ea67e7e2b5",
+            "descEn": "25 Jun 1769 Fredericksburg, Virginia - 16 Jan 1829 Fredericksburg",
+            "modified": "2025-11-16T09:59:34.414Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1767-04-04T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9e5d5b65db08434588c84a9c404143e9.webp",
+            "nameAr": "لورانس لويس",
+            "descZhhans": "乔治·华盛顿（1767-1839）的侄子",
+            "gender": "male",
+            "nameZhhans": "劳伦斯·刘易斯",
+            "nameFr": "Lawrence Lewis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lawrence Lewis",
+            "oid": "Q6504330",
+            "source": "https://www.wikidata.org/wiki/Q6504330",
+            "protectedLevel": 99,
+            "uid": "9e5d5b65db08434588c84a9c404143e9",
+            "descEn": "Nephew of George Washington (1767-1839)",
+            "modified": "2025-11-17T06:36:34.378Z",
+            "relationCount": 5,
+            "nameJa": "ローレンス・ルイス"
+        },
+        {
+            "birthday": "+1765-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2068c0ba091a43738277d5303ed96152.webp",
+            "descZhhans": "1765-1830",
+            "gender": "female",
+            "nameZhhans": "贝蒂·刘易斯",
+            "nameFr": "Betty Lewis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Betty Lewis",
+            "source": "https://www.wikidata.org/wiki/Q93122028",
+            "oid": "Q93122028",
+            "protectedLevel": 99,
+            "uid": "2068c0ba091a43738277d5303ed96152",
+            "descEn": "(1765-1830)",
+            "modified": "2025-11-29T00:59:46.841Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1751-02-14T00:00:00Z",
+            "descZhhans": "1750 - 1803",
+            "gender": "male",
+            "nameZhhans": "菲尔丁·刘易斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Fielding Lewis",
+            "source": "https://www.wikidata.org/wiki/Q96243305",
+            "oid": "Q96243305",
+            "protectedLevel": 99,
+            "uid": "1f72cd5a28da4ded934b94585a31f34e",
+            "descEn": "1750 - 1803",
+            "modified": "2025-11-28T20:10:17.912Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1757-03-13T00:00:00Z",
+            "descZhhans": "菲尔丁·路易斯和贝蒂·华盛顿的儿子",
+            "gender": "male",
+            "nameZhhans": "乔治·华盛顿·刘易斯",
+            "nameFr": "George Washington Lewis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Washington Lewis",
+            "oid": "Q20931381",
+            "source": "https://www.wikidata.org/wiki/Q20931381",
+            "protectedLevel": 99,
+            "uid": "2d6e3eb316e64e74a8aae26f5fae9c98",
+            "descEn": "son of Fielding Lewis and Betty Washington",
+            "modified": "2025-11-16T09:59:42.670Z",
+            "relationCount": 5,
+            "nameJa": "ジョージ・ワシントン・ルイス",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1725-07-07T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/972fb9abc70a4281931e0d0c97e5ecf8.webp",
+            "descZhhans": "乔治·华盛顿的妹夫",
+            "gender": "male",
+            "nameZhhans": "菲尔丁·刘易斯",
+            "nameFr": "Fielding Lewis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Fielding Lewis",
+            "source": "https://www.wikidata.org/wiki/Q5447176",
+            "oid": "Q5447176",
+            "protectedLevel": 99,
+            "uid": "972fb9abc70a4281931e0d0c97e5ecf8",
+            "descEn": "Brother in law of George Washington",
+            "modified": "2025-11-17T06:36:30.999Z",
+            "relationCount": 10,
+            "nameJa": "フィールディング・ルイス"
+        },
+        {
+            "birthday": "+1660-00-00T00:00:00Z",
+            "descZhhans": "(1660-1709)",
+            "gender": "male",
+            "nameZhhans": "卡legend 博特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Caleb Butler",
+            "source": "https://www.wikidata.org/wiki/Q98545377",
+            "oid": "Q98545377",
+            "protectedLevel": 99,
+            "uid": "0555b72d48e443b390677df07a2255ed",
+            "descEn": "(1660-1709)",
+            "modified": "2025-11-16T10:00:09.233Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1615-01-01T00:00:00Z",
+            "descZhhans": "（1615-1695）",
+            "gender": "female",
+            "nameZhhans": "汉娜·鲍尔",
+            "nameFr": "Hannah Ball",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Ball",
+            "oid": "Q16738453",
+            "source": "https://www.wikidata.org/wiki/Q16738453",
+            "protectedLevel": 99,
+            "uid": "84e74b5ad4814bd3984f22b28650b10d",
+            "nameRu": "Ханна Атерольд",
+            "descEn": "(1615-1695)",
+            "modified": "2025-11-16T09:59:59.228Z",
+            "relationCount": 5,
+            "descRu": "прабабушка Джорджа Вашингтона",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "（1685年之前 - 1748年11月12日）",
+            "gender": "female",
+            "nameZhhans": "汉娜·皮尔逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Pearson",
+            "source": "https://www.wikidata.org/wiki/Q101402224",
+            "oid": "Q101402224",
+            "protectedLevel": 99,
+            "uid": "9711da89877e468b98161aeb151a1ef3",
+            "descEn": "(bef. 1685 - 12 Nov 1748)",
+            "modified": "2025-11-16T10:36:27.125Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1686-10-03T00:00:00Z",
+            "descZhhans": "1686年10月3日 - 1764年10月3日",
+            "gender": "female",
+            "nameZhhans": "安妮·康威",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Conway",
+            "source": "https://www.wikidata.org/wiki/Q114440710",
+            "oid": "Q114440710",
+            "protectedLevel": 99,
+            "uid": "b9984c9f9fd34e468b56ec278ac3bed8",
+            "descEn": "3 Oct 1686 - 3 Oct 1764",
+            "modified": "2025-11-16T09:59:37.890Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1655-01-01T00:00:00Z",
+            "descZhhans": "1655年至1703年",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·朱莉娅·罗姆尼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Julia Romney",
+            "oid": "Q96076831",
+            "source": "https://www.wikidata.org/wiki/Q96076831",
+            "protectedLevel": 99,
+            "uid": "a1f12b4763c64c41a8115e980b892bcd",
+            "descEn": "(1655-1703)",
+            "modified": "2025-11-16T09:59:37.136Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "2ee9e537fb564f4791d673ea3adeb2be",
+            "gender": "female",
+            "nameZhhans": "玛丽·杜德斯",
+            "nameFr": "Mary Doodes",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:03:25.716Z",
+            "relationCount": 4,
+            "oid": "Q19302099",
+            "nameEn": "Mary Doodes",
+            "source": "https://www.wikidata.org/wiki/Q19302099",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "d5d5049028084ebb9b3f0b46b4f44a99",
+            "gender": "male",
+            "nameZhhans": "彼得·蒙塔奇",
+            "nameFr": "Peter Montague",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:03:26.591Z",
+            "relationCount": 4,
+            "nameEn": "Peter Montague",
+            "oid": "Q19302102",
+            "source": "https://www.wikidata.org/wiki/Q19302102",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1776-08-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9ebd32a4b3b64c41af943f324981d819.webp",
+            "nativeName": "Elizabeth Parke Custis Law",
+            "descZhhans": "美国社会领袖（1776-1831）",
+            "nameAr": "إليزابيث بارك كاستيس لو",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·派克·卡斯蒂斯·罗",
+            "nameFr": "Elizabeth Parke Custis Law",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Parke Custis Law",
+            "oid": "Q1331290",
+            "source": "https://www.wikidata.org/wiki/Q1331290",
+            "protectedLevel": 99,
+            "uid": "9ebd32a4b3b64c41af943f324981d819",
+            "descEn": "American social leader (1776-1831)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:38:06.778Z",
+            "relationCount": 4,
+            "nameJa": "エリザベス・パーク・カスティス・ロー"
+        },
+        {
+            "birthday": "+1777-12-31T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9591c27c663f452880ef7e1e3aa901f0.webp",
+            "nativeName": "Martha Parke Custis Peter",
+            "descZhhans": "美国名流",
+            "nameAr": "مارثا بارك كاستيس بيتر",
+            "gender": "female",
+            "nameZhhans": "玛莎·帕克·卡斯蒂斯·彼得",
+            "nameFr": "Martha Parke Custis Peter",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Parke Custis Peter",
+            "oid": "Q1733526",
+            "source": "https://www.wikidata.org/wiki/Q1733526",
+            "protectedLevel": 99,
+            "uid": "9591c27c663f452880ef7e1e3aa901f0",
+            "descEn": "American socialite",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:44:19.255Z",
+            "relationCount": 6,
+            "nameJa": "マーサ・パーク・カスティス・ピーター"
+        },
+        {
+            "birthday": "+1732-00-00T00:00:00Z",
+            "descZhhans": "1783年在弗吉尼亚州——大约1863年在肯塔基州",
+            "gender": "male",
+            "nameZhhans": "威廉·特鲁门 Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Truman Jr.",
+            "source": "https://www.wikidata.org/wiki/Q96198414",
+            "oid": "Q96198414",
+            "protectedLevel": 99,
+            "uid": "4a7ecd685a3542b993a412ea73ebc482",
+            "descEn": "1783 in Virginia - Abt 1863 in Kentucky",
+            "modified": "2025-11-16T10:26:56.956Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1779-03-31T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f4085e5c36b94922a923258e652217ce.webp",
+            "nativeName": "Eleanor Parke Custis Lewis",
+            "descZhhans": "玛莎·华盛顿的孙女",
+            "nameAr": "إليانور بارك كاستيس لويس",
+            "gender": "female",
+            "nameZhhans": "埃莉诺·帕克·卡斯蒂斯·刘易斯",
+            "nameFr": "Eleanor Parke Custis Lewis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eleanor Parke Custis Lewis",
+            "oid": "Q1325736",
+            "source": "https://www.wikidata.org/wiki/Q1325736",
+            "protectedLevel": 99,
+            "uid": "f4085e5c36b94922a923258e652217ce",
+            "descEn": "Granddaughter of Martha Washington",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:44:20.181Z",
+            "relationCount": 5,
+            "nameJa": "エレノア・パーク・カスティス"
+        },
+        {
+            "birthday": "+1824-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/13c543f372f94d019b5e7ebe07ab718f.webp",
+            "nativeName": "Robert H. Robinson",
+            "descZhhans": "美国卫理公会牧师（1824-1909）",
+            "gender": "male",
+            "nameZhhans": "罗伯特·H·鲁宾逊",
+            "nameFr": "Robert H. Robinson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Robert H. Robinson",
+            "oid": "Q104680500",
+            "source": "https://www.wikidata.org/wiki/Q104680500",
+            "protectedLevel": 99,
+            "uid": "13c543f372f94d019b5e7ebe07ab718f",
+            "descEn": "American Methodist minister (1824-1909)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:36:33.579Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1764-01-01T00:00:00Z",
+            "descZhhans": "在蒙特维尔的奴隶",
+            "gender": "female",
+            "nameZhhans": "卡罗琳·布拉纳姆",
+            "nameFr": "Caroline Branham",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Caroline Branham",
+            "oid": "Q104680031",
+            "source": "https://www.wikidata.org/wiki/Q104680031",
+            "protectedLevel": 99,
+            "uid": "034dc5a3951640928d0e070b8427baed",
+            "descEn": "slave at Mount Vernon",
+            "modified": "2025-11-28T20:10:18.847Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1731-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/beb68fd4efda46469754db25682148ee.webp",
+            "nativeName": "Elizabeth Calvert",
+            "descZhhans": "殖民时期马里兰的女继承人（1731–1788）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·卡尔弗\n\n",
+            "nameFr": "Elizabeth Calvert",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Calvert",
+            "oid": "Q5362524",
+            "source": "https://www.wikidata.org/wiki/Q5362524",
+            "protectedLevel": 99,
+            "uid": "beb68fd4efda46469754db25682148ee",
+            "descEn": "Heiress in colonial Maryland (1731–1788)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:36:45.759Z",
+            "relationCount": 10
+        },
+        {
+            "birthday": "+1784-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ed0a281ca1d94c23b47956c8e6e7c18c.webp",
+            "descZhhans": "出生于1784年",
+            "gender": "female",
+            "nameZhhans": "安妮·卡尔弗特·斯图尔特·鲁宾逊",
+            "nameFr": "Ann Calvert Stuart Robinson",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ann Calvert Stuart Robinson",
+            "oid": "Q109289476",
+            "source": "https://www.wikidata.org/wiki/Q109289476",
+            "protectedLevel": 99,
+            "uid": "ed0a281ca1d94c23b47956c8e6e7c18c",
+            "descEn": "(born 1784)",
+            "modified": "2025-11-29T00:59:47.687Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1722-01-27T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/50303804e1654f9491bf376107a61e80.webp",
+            "nativeName": "Benedict Swingate Calvert",
+            "descZhhans": "美国政治家和法官（1722-1788）",
+            "gender": "male",
+            "nameZhhans": "本尼迪克特·斯温盖特·卡尔弗特",
+            "nameFr": "Benedict Swingate Calvert",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Benedict Swingate Calvert",
+            "descAr": "قاضي أمريكي",
+            "oid": "Q4887318",
+            "source": "https://www.wikidata.org/wiki/Q4887318",
+            "protectedLevel": 99,
+            "uid": "50303804e1654f9491bf376107a61e80",
+            "nameRu": "Бенедикт Суингейт Калверт",
+            "descEn": "American politician and judge (1722-1788)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:36:44.118Z",
+            "relationCount": 10,
+            "nameJa": "ベネディクト・スウィンゲート・カルバート"
+        },
+        {
+            "birthday": "+1805-01-01T00:00:00Z",
+            "descZhhans": "卡尔弗特家族的后裔，与埃莉诺·卡尔弗特和乔治·华盛顿·帕克·卡斯蒂斯有关联，家族与美国第一任总统乔治·华盛顿有血缘关系。",
+            "gender": "female",
+            "nameZhhans": "罗斯莉·尤金尼亚·斯图尔特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Rosalie Eugenia Stuart",
+            "oid": "Q96077858",
+            "source": "https://www.wikidata.org/wiki/Q96077858",
+            "protectedLevel": 99,
+            "uid": "88e988b0bac74712bba13de7440c1b77",
+            "descEn": "Descendant of the Calvert family, linked to Eleanor Calvert and George Washington Parke Custis, with familial ties to George Washington, the first U.S. President.",
+            "modified": "2025-11-27T11:14:39.488Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1753-08-03T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/e92c365a79474399923d7846e694c541.webp",
+            "nativeName": "David Stuart",
+            "descZhhans": "美国政治家（1753-1814）",
+            "nameAr": "ديفيد ستيوارت",
+            "gender": "male",
+            "nameZhhans": "大卫·斯图尔特",
+            "nameFr": "David Stuart",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "David Stuart",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1176763",
+            "source": "https://www.wikidata.org/wiki/Q1176763",
+            "protectedLevel": 99,
+            "uid": "e92c365a79474399923d7846e694c541",
+            "nameRu": "Дэвид Стюарт",
+            "descEn": "American politician (1753-1814)",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:36:46.779Z",
+            "relationCount": 3,
+            "descRu": "американский политик"
+        },
+        {
+            "birthday": "+1835-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f4eeb5ceb0584d9fa46776baae8bd21e.webp",
+            "descZhhans": "南北战争时期的邦联财产继承人",
+            "gender": "female",
+            "nameZh": "玛丽·卡斯蒂斯·李",
+            "nameZhhans": "玛丽·卡斯蒂斯·李",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Custis Lee",
+            "oid": "Q75763254",
+            "source": "https://www.wikidata.org/wiki/Q75763254",
+            "protectedLevel": 99,
+            "uid": "f4eeb5ceb0584d9fa46776baae8bd21e",
+            "descEn": "(1835-1918) confederate heiress",
+            "modified": "2025-11-17T06:36:48.784Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1846-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/17617b99bb514e4a838a90a417e3534d.webp",
+            "descZhhans": "美国社会名媛",
+            "gender": "female",
+            "nameZh": "米爾德雷德·柴爾德·李",
+            "nameZhhans": "米尔德雷德·柴尔德·李",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mildred Childe Lee",
+            "oid": "Q75764091",
+            "source": "https://www.wikidata.org/wiki/Q75764091",
+            "protectedLevel": 99,
+            "uid": "17617b99bb514e4a838a90a417e3534d",
+            "descEn": "American society hostess",
+            "modified": "2025-11-29T00:59:48.640Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1832-09-16T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3f1c16ad8f94479fa870223a5d16fe67.webp",
+            "nativeName": "George Washington Custis Lee",
+            "nameAr": "جورج واشنطن كاستيس لي",
+            "descZhhans": "南方联盟军将军（1832-1913）",
+            "gender": "male",
+            "nameZh": "乔治·华盛顿·卡斯蒂斯·李",
+            "nameZhhans": "乔治·华盛顿·卡斯蒂斯·李",
+            "nameFr": "George Washington Custis Lee",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Washington Custis Lee",
+            "descAr": "ضابط من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q629961",
+            "oid": "Q629961",
+            "protectedLevel": 99,
+            "uid": "3f1c16ad8f94479fa870223a5d16fe67",
+            "nameRu": "Ли, Джордж Вашингтон Кастис",
+            "descEn": "Confederate Army general (1832-1913)",
+            "nationality": "United States of America",
+            "descFr": "général d'armée confédéré américain",
+            "modified": "2025-11-29T00:59:49.506Z",
+            "relationCount": 2,
+            "nameJa": "ジョージ・ワシントン・カスティス・リー"
+        },
+        {
+            "birthday": "+1843-10-27T00:00:00Z",
+            "nativeName": "Robert E. Lee, Jr.",
+            "descJa": "アメリカ合衆国の実業家、著作家 (1843-1914)",
+            "descZhhans": "美国商人和作家",
+            "gender": "male",
+            "nameFr": "Robert E. Lee, Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://www.wikidata.org/wiki/Q7343828",
+            "oid": "Q7343828",
+            "descAr": "مؤرخ من الولايات المتحدة الأمريكية",
+            "uid": "9a506c0ea66546058aaac30e11c2ee39",
+            "nameRu": "Ли, Роберт Эдвард Младший",
+            "descFr": "historien américain",
+            "modified": "2025-11-29T00:59:50.541Z",
+            "nameJa": "ロバート・E・リー・ジュニア",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9a506c0ea66546058aaac30e11c2ee39.webp",
+            "nameAr": "روبرت إي. لي جونيور",
+            "nameZh": "小羅伯特·E·李",
+            "nameZhhans": "小罗伯特·E·李",
+            "nameEn": "Robert E. Lee, Jr.",
+            "protectedLevel": 99,
+            "descEn": "American businessman and writer",
+            "nationality": "United States of America",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1839-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/22fba2ee541b4cdab4ec8a859c7df396.webp",
+            "descZhhans": "罗伯特·E·李将军和玛丽·安娜·卡斯蒂斯·李的女儿（1839–1862）",
+            "gender": "female",
+            "nameZh": "安妮·卡特·李",
+            "nameZhhans": "安妮·卡特·李",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Carter Lee",
+            "source": "https://www.wikidata.org/wiki/Q75763632",
+            "oid": "Q75763632",
+            "protectedLevel": 99,
+            "uid": "22fba2ee541b4cdab4ec8a859c7df396",
+            "descEn": "daughter of Gen. Robert E. Lee and Mary Anna Custis Lee (1839–1862)",
+            "modified": "2025-11-29T00:59:51.380Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1837-05-31T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2fa9b1616bc74c9d89d2a1e82d7d83d3.webp",
+            "nativeName": "William Henry Fitzhugh Lee",
+            "descZhhans": "南方联盟军将军（1837-1891）",
+            "nameAr": "ويليام هنري فيتزهاغ لي",
+            "gender": "male",
+            "nameZh": "威廉·亨利·菲茨休·李",
+            "nameZhhans": "威廉·亨利·菲茨休·李",
+            "nameFr": "William Henry Fitzhugh Lee",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Henry Fitzhugh Lee",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q1387911",
+            "oid": "Q1387911",
+            "protectedLevel": 99,
+            "uid": "2fa9b1616bc74c9d89d2a1e82d7d83d3",
+            "nameRu": "Ли, Уильям Генри Фицхью",
+            "descEn": "Confederate Army general (1837-1891)",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-29T00:59:52.180Z",
+            "relationCount": 4,
+            "nameJa": "W・H・F・リー"
+        },
+        {
+            "birthday": "+1841-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/bb93a88b52d34095b2a24854066257e6.webp",
+            "descZhhans": "(1841-1873)",
+            "gender": "female",
+            "nameZh": "愛蓮娜·安尼斯·李",
+            "nameZhhans": "爱莲娜·安尼斯·李",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eleanor Agnes Lee",
+            "oid": "Q75764077",
+            "source": "https://www.wikidata.org/wiki/Q75764077",
+            "protectedLevel": 99,
+            "uid": "bb93a88b52d34095b2a24854066257e6",
+            "descEn": "(1841-1873)",
+            "modified": "2025-11-29T00:59:53.060Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1807-01-19T00:00:00Z",
+            "descJa": "アメリカの軍人",
+            "nativeName": "Robert Edward Lee",
+            "descZhhans": "美国南北战争期间南方将领",
+            "gender": "male",
+            "nameFr": "Robert Lee",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q165557",
+            "source": "https://www.wikidata.org/wiki/Q165557",
+            "descAr": "قائد عسكري أمريكي",
+            "uid": "4a4abd2693b841d7a97123346fd85f54",
+            "nameRu": "Роберт Эдвард Ли",
+            "descFr": "militaire américain, commandant en chef de l'Armée confédérée (1807-1870)",
+            "modified": "2025-11-17T06:36:50.379Z",
+            "nameJa": "ロバート・E・リー",
+            "descRu": "американский военный, главнокомандующий армией Конфедерации",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4a4abd2693b841d7a97123346fd85f54.webp",
+            "nameAr": "روبرت إدوارد لي",
+            "nameZh": "羅伯特·李",
+            "nameZhhans": "罗伯特·李",
+            "nameEn": "Robert E. Lee",
+            "protectedLevel": 99,
+            "nameKo": "로버트 E. 리",
+            "descEn": "Confederate States general (1807–1870)",
+            "nationality": "United States of America",
+            "descZh": "美国南北战争期间南方将领",
+            "relationCount": 10,
+            "descKo": "미국의 군인 (1807–1870)"
+        },
+        {
+            "birthday": "+1825-04-04T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ae347bacceec46fcbe059582c566b715.webp",
+            "nativeName": "William Syphax",
+            "descZhhans": "玛莎·华盛顿的曾曾孙",
+            "gender": "male",
+            "nameZhhans": "威廉·西法克斯",
+            "nameFr": "William Syphax",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q83489864",
+            "nameEn": "William Syphax",
+            "source": "https://www.wikidata.org/wiki/Q83489864",
+            "protectedLevel": 99,
+            "uid": "ae347bacceec46fcbe059582c566b715",
+            "descEn": "Great-great-grandson of Martha Washington",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T00:59:53.940Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1835-00-00T00:00:00Z",
+            "nativeName": "John B. Syphax",
+            "descZhhans": "代表阿灵顿/亚历山大，从1874年至1875年",
+            "gender": "male",
+            "nameZhhans": "约翰·B·西法克斯",
+            "nameFr": "John B. Syphax",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q83502949",
+            "nameEn": "John B. Syphax",
+            "source": "https://www.wikidata.org/wiki/Q83502949",
+            "protectedLevel": 99,
+            "uid": "0f6b527d38b14d5ba03def6416761ba8",
+            "descEn": "Represented Arlington /Alexandria from 1874 to 1875",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:10:26.721Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1791-00-00T00:00:00Z",
+            "nativeName": "Charles Syphax",
+            "descZhhans": "（1829-1885）",
+            "gender": "male",
+            "nameZhhans": "查尔斯·西法克斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q83505327",
+            "nameEn": "Charles Syphax",
+            "source": "https://www.wikidata.org/wiki/Q83505327",
+            "protectedLevel": 99,
+            "uid": "2db841841ed8442a8fb4a9b00b40847d",
+            "descEn": "(1829-1885)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:00:11.635Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1791-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/3ebc93197aa7424d929c5b9732dbe3c2.webp",
+            "nativeName": "Charles Syphax",
+            "descZhhans": "-1869",
+            "gender": "male",
+            "nameZhhans": "查尔斯·西法克斯",
+            "nameFr": "Charles Syphax",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Charles Syphax",
+            "oid": "Q83490186",
+            "source": "https://www.wikidata.org/wiki/Q83490186",
+            "protectedLevel": 99,
+            "uid": "3ebc93197aa7424d929c5b9732dbe3c2",
+            "descEn": "-1869",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:36:56.399Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1747-05-13T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/102918f0f4d14fd0861655c1b53baf6e.webp",
+            "descZhhans": "1747-1805",
+            "gender": "female",
+            "nameZhhans": "安妮·兰道夫",
+            "nameFr": "Anne Randolph",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anne Randolph",
+            "source": "https://www.wikidata.org/wiki/Q75905787",
+            "oid": "Q75905787",
+            "protectedLevel": 99,
+            "uid": "102918f0f4d14fd0861655c1b53baf6e",
+            "descEn": "(1747-1805)",
+            "modified": "2025-11-29T00:59:54.709Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1741-08-24T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/62fc42d17dac4200a137ab73a52f0a7e.webp",
+            "nativeName": "William Fitzhugh",
+            "descZhhans": "美国政治家 1741-1809",
+            "nameAr": "ويليام فيتزهاغ",
+            "gender": "male",
+            "nameZh": "威廉·菲茨休",
+            "nameZhhans": "威廉·菲茨休",
+            "nameFr": "William Fitzhugh",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Fitzhugh",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q8009122",
+            "source": "https://www.wikidata.org/wiki/Q8009122",
+            "protectedLevel": 99,
+            "uid": "62fc42d17dac4200a137ab73a52f0a7e",
+            "descEn": "American politician 1741-1809",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "modified": "2025-11-17T06:36:40.947Z",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1739-01-01T00:00:00Z",
+            "descZhhans": "1739-1777",
+            "gender": "female",
+            "nameZhhans": "安娜 玛丽亚 丹德里奇 贝塞特",
+            "nameFr": "Anna Maria Dandridge Bassett",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Anna Maria Dandridge Bassett",
+            "oid": "Q107742106",
+            "source": "https://www.wikidata.org/wiki/Q107742106",
+            "protectedLevel": 99,
+            "uid": "17e665c6c99e4c8893654ba4b89942d0",
+            "descEn": "(1739-1777)",
+            "modified": "2025-11-28T20:10:28.401Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1737-01-01T00:00:00Z",
+            "nativeName": "Bartholomew Dandridge",
+            "descZhhans": "美国政治人物",
+            "nameAr": "بارتولوميو داندريدغ",
+            "gender": "male",
+            "nameZhhans": "巴托洛缪·丹德里奇",
+            "nameFr": "Bartholomew Dandridge",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Bartholomew Dandridge",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q4865239",
+            "source": "https://www.wikidata.org/wiki/Q4865239",
+            "protectedLevel": 99,
+            "uid": "ae3cb99df5334c9199c79ed4e7d13995",
+            "descEn": "American politician",
+            "nationality": "United States of America",
+            "descFr": "personnalité politique américaine",
+            "descZh": "美國政治人物",
+            "modified": "2025-11-28T19:57:06.303Z",
+            "relationCount": 3,
+            "descRu": "американский политик",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1687-00-00T00:00:00Z",
+            "descZhhans": "吉迪恩·马康的女儿",
+            "gender": "female",
+            "nameZhhans": "玛莎·麦肯·琼斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Martha Macon Jones",
+            "oid": "Q34564156",
+            "source": "https://www.wikidata.org/wiki/Q34564156",
+            "protectedLevel": 99,
+            "uid": "45736e0412444f538775c35385be6340",
+            "descEn": "daughter of Gideon Macon",
+            "modified": "2025-11-28T20:10:29.247Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1681-12-31T00:00:00Z",
+            "descZhhans": "弗朗西斯·琼斯的父亲",
+            "nameAr": "أورلاندو جونز",
+            "gender": "male",
+            "nameZhhans": "奥兰多·琼斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Orlando Jones",
+            "source": "https://www.wikidata.org/wiki/Q34564432",
+            "oid": "Q34564432",
+            "protectedLevel": 99,
+            "uid": "8fadd843a4cc49e39e4535afc78622ca",
+            "descEn": "father of Frances Jones",
+            "modified": "2025-11-28T20:10:30.041Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1749-05-25T00:00:00Z",
+            "descZhhans": "玛莎·华盛顿的姐妹",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·丹德里奇·艾莱特·亨利",
+            "nameFr": "Elizabeth Dandridge Aylett Henley",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Dandridge Aylett Henley",
+            "oid": "Q110628909",
+            "source": "https://www.wikidata.org/wiki/Q110628909",
+            "protectedLevel": 99,
+            "uid": "f463b5160be449d9aa67c11b57e23fb7",
+            "descEn": "sister of Martha Washington",
+            "modified": "2025-11-28T20:10:30.825Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1655-04-29T00:00:00Z",
+            "descZhhans": "1655年4月29日 - 1731年",
+            "gender": "male",
+            "nameZhhans": "约翰·丹德里奇",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q114761056",
+            "nameEn": "John Dandridge",
+            "source": "https://www.wikidata.org/wiki/Q114761056",
+            "protectedLevel": 99,
+            "uid": "3594732b503242b8b9aa3752eef5f7ff",
+            "descEn": "29 Apr 1655 - 1731",
+            "modified": "2025-11-28T20:10:31.746Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1656-00-00T00:00:00Z",
+            "uid": "4ed40fef0f214ddb862dfbc0a1f04403",
+            "gender": "female",
+            "nameZhhans": "布丽吉特·安·杜格代尔",
+            "modified": "2025-11-28T19:57:10.973Z",
+            "lastModifier": "kim@pptrace.com",
+            "relationCount": 3,
+            "nameEn": "Bridget Ann Dugdale",
+            "oid": "Q114761064",
+            "source": "https://www.wikidata.org/wiki/Q114761064",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1678-08-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/96d07426df2f4928bce7727b375343c7.webp",
+            "nativeName": "John Custis IV",
+            "descZhhans": "美国政治家",
+            "gender": "male",
+            "nameZhhans": "约翰·库斯蒂斯四世",
+            "nameFr": "John Custis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Custis IV",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q6228004",
+            "source": "https://www.wikidata.org/wiki/Q6228004",
+            "protectedLevel": 99,
+            "uid": "96d07426df2f4928bce7727b375343c7",
+            "nameRu": "Джон Кастис",
+            "descEn": "American politician",
+            "nationality": "Great Britain",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:36:29.141Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1687-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/8f55da874b714832a45681e490fbbec0.webp",
+            "descZhhans": "1687-1715",
+            "gender": "female",
+            "nameZhhans": "弗朗西丝·帕克·卡斯蒂斯",
+            "nameFr": "Frances Parke Custis",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frances Parke Custis",
+            "oid": "Q88206480",
+            "source": "https://www.wikidata.org/wiki/Q88206480",
+            "protectedLevel": 99,
+            "uid": "8f55da874b714832a45681e490fbbec0",
+            "descEn": "(1687-1715)",
+            "modified": "2025-11-29T00:59:55.560Z",
+            "relationCount": 4
+        }
+    ],
+    "edges": [
+        {
+            "source": "8aabb77e8e8d4a6a816be64ccc31e475",
+            "target": "c3c4619dea694b6c9e68b0f57260a41f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bfdcb2e407b7468184a4f186e5bf30db",
+            "target": "8aabb77e8e8d4a6a816be64ccc31e475",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "8aabb77e8e8d4a6a816be64ccc31e475",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8aabb77e8e8d4a6a816be64ccc31e475",
+            "target": "39d44a23045745fe89ce94fa58ca767e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4eaeb194ae364d76af46395eeff0ae73",
+            "target": "c3c4619dea694b6c9e68b0f57260a41f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c3c4619dea694b6c9e68b0f57260a41f",
+            "target": "3c6fcb0ada814ea89e17d94196a4655d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "target": "c3c4619dea694b6c9e68b0f57260a41f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c3c4619dea694b6c9e68b0f57260a41f",
+            "target": "98496d673da34a24a8bf664e731e6c90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c3c4619dea694b6c9e68b0f57260a41f",
+            "target": "e920b9d67a01455b8ee1f52280e0be9f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c3c4619dea694b6c9e68b0f57260a41f",
+            "target": "0900b19bfe9b4f6bbe63098d6ee6c29b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bfdcb2e407b7468184a4f186e5bf30db",
+            "target": "25b1ddf3ab384e849ac4947ec47c912b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bfdcb2e407b7468184a4f186e5bf30db",
+            "target": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bfdcb2e407b7468184a4f186e5bf30db",
+            "target": "e6c18c656a394f1397c4c9856ae0f6ab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f1382736c7be400ea6152fb6c304d065",
+            "target": "bfdcb2e407b7468184a4f186e5bf30db",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ec9f911af6e840c797a1d4ea4d81ed78",
+            "target": "bfdcb2e407b7468184a4f186e5bf30db",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bfdcb2e407b7468184a4f186e5bf30db",
+            "target": "5d2755ad259a468eb671b95b58417dc2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bfdcb2e407b7468184a4f186e5bf30db",
+            "target": "de093a03bd914c46b727174c0b855c90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bfdcb2e407b7468184a4f186e5bf30db",
+            "target": "6c27cf167e48490ab841077287d2e0f1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4b44cc55c0b74514969a39f0222027f0",
+            "target": "6c27cf167e48490ab841077287d2e0f1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "5d2755ad259a468eb671b95b58417dc2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "4cdb5426b5dd40a5a3fc1dd9cdf5e59e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "e9e56c44814543b59a37e39f6d464633",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "e6c18c656a394f1397c4c9856ae0f6ab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "de093a03bd914c46b727174c0b855c90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "f760e02732de416993e1faf4f57ee128",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3d0de9556e6e4e11a47e202ade8ba14b",
+            "target": "6c27cf167e48490ab841077287d2e0f1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "f8ebead83db74aa8a20f0a22c6081c6a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "25b1ddf3ab384e849ac4947ec47c912b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "bfdcb2e407b7468184a4f186e5bf30db",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6c27cf167e48490ab841077287d2e0f1",
+            "target": "a47680ede4d64de6a99f3b6ac41d259c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f3da5e3430394e13b7009bd5d686afe3",
+            "target": "39d44a23045745fe89ce94fa58ca767e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39d44a23045745fe89ce94fa58ca767e",
+            "target": "28525fbff1b04caa9b37e99d8d669550",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15f632ac168a4d71ba146eedd2bf31aa",
+            "target": "39d44a23045745fe89ce94fa58ca767e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39d44a23045745fe89ce94fa58ca767e",
+            "target": "4eaeb194ae364d76af46395eeff0ae73",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39d44a23045745fe89ce94fa58ca767e",
+            "target": "1b0eae814189497395b4618e0c45499a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39d44a23045745fe89ce94fa58ca767e",
+            "target": "2da290dc818c491e99fba315bc8e37b1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39d44a23045745fe89ce94fa58ca767e",
+            "target": "f90401ae082a4f6980479aa7d3f4b680",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "39d44a23045745fe89ce94fa58ca767e",
+            "target": "8aabb77e8e8d4a6a816be64ccc31e475",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5b7071b430c740ed9dba8610bd6407e5",
+            "target": "4b44cc55c0b74514969a39f0222027f0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4b44cc55c0b74514969a39f0222027f0",
+            "target": "394faf2cd2e64834b38fc8f40c529601",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0caa493ecc6b4f3fbd26e254c71bf98c",
+            "target": "4b44cc55c0b74514969a39f0222027f0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4b44cc55c0b74514969a39f0222027f0",
+            "target": "d76aeea8e98b42dca8c4598aad9df194",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4b44cc55c0b74514969a39f0222027f0",
+            "target": "3d0de9556e6e4e11a47e202ade8ba14b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5d2755ad259a468eb671b95b58417dc2",
+            "target": "a01a437cdc124110b6765033fe503809",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5d2755ad259a468eb671b95b58417dc2",
+            "target": "66f83d9f4b0f406aa6554c6bbe5dfbe9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5d2755ad259a468eb671b95b58417dc2",
+            "target": "a1daeb1d3e604c4ab60f40858bb23643",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5d2755ad259a468eb671b95b58417dc2",
+            "target": "9ae4e44b37504a7aa03c747a5626b801",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "target": "1481b983d3fb440595a1a12edbaece4b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "target": "454035518ca64c93ae70764a515fa3a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "target": "daa0caf44b3d4098a46594d5534a7db6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "target": "bd6ed32958854ccbaad3ce823e3f82a7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "target": "b87167c0ae944be6b87d972c3e8900d5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "target": "2b115eb1cefa41f4a8776ab11978a9c1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "target": "4e514c649223401c8adca1f4782c4362",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "target": "2353002cbff3410683950443c0fe3de4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a47680ede4d64de6a99f3b6ac41d259c",
+            "target": "4cdb5426b5dd40a5a3fc1dd9cdf5e59e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4cdb5426b5dd40a5a3fc1dd9cdf5e59e",
+            "target": "99233aea4afb49769cb9a3bc76afe217",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a47680ede4d64de6a99f3b6ac41d259c",
+            "target": "e9e56c44814543b59a37e39f6d464633",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e9e56c44814543b59a37e39f6d464633",
+            "target": "3913a4f17fd24b2b9b288d23d9aa2546",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "de093a03bd914c46b727174c0b855c90",
+            "target": "6cf011a9bc774de08f2ed0f8da5e2f04",
+            "relation": "CHILD"
+        },
+        {
+            "source": "de093a03bd914c46b727174c0b855c90",
+            "target": "ff5a371aa90a4650a4fe49b48fb4fca9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a47680ede4d64de6a99f3b6ac41d259c",
+            "target": "f760e02732de416993e1faf4f57ee128",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3e236b11579c4c559968f0d0171fd094",
+            "target": "3d0de9556e6e4e11a47e202ade8ba14b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "df78e1d8e7b049efae839d06997b750c",
+            "target": "3d0de9556e6e4e11a47e202ade8ba14b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3d0de9556e6e4e11a47e202ade8ba14b",
+            "target": "394faf2cd2e64834b38fc8f40c529601",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3d0de9556e6e4e11a47e202ade8ba14b",
+            "target": "d76aeea8e98b42dca8c4598aad9df194",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3d0de9556e6e4e11a47e202ade8ba14b",
+            "target": "4b44cc55c0b74514969a39f0222027f0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a47680ede4d64de6a99f3b6ac41d259c",
+            "target": "f8ebead83db74aa8a20f0a22c6081c6a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "25b1ddf3ab384e849ac4947ec47c912b",
+            "target": "d9899d68528046f0ac5917ea67e7e2b5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "25b1ddf3ab384e849ac4947ec47c912b",
+            "target": "9e5d5b65db08434588c84a9c404143e9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "25b1ddf3ab384e849ac4947ec47c912b",
+            "target": "2068c0ba091a43738277d5303ed96152",
+            "relation": "CHILD"
+        },
+        {
+            "source": "25b1ddf3ab384e849ac4947ec47c912b",
+            "target": "1f72cd5a28da4ded934b94585a31f34e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "25b1ddf3ab384e849ac4947ec47c912b",
+            "target": "2d6e3eb316e64e74a8aae26f5fae9c98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "25b1ddf3ab384e849ac4947ec47c912b",
+            "target": "972fb9abc70a4281931e0d0c97e5ecf8",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0555b72d48e443b390677df07a2255ed",
+            "target": "a47680ede4d64de6a99f3b6ac41d259c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a47680ede4d64de6a99f3b6ac41d259c",
+            "target": "6c27cf167e48490ab841077287d2e0f1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "84e74b5ad4814bd3984f22b28650b10d",
+            "target": "f1382736c7be400ea6152fb6c304d065",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f1382736c7be400ea6152fb6c304d065",
+            "target": "9711da89877e468b98161aeb151a1ef3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f1382736c7be400ea6152fb6c304d065",
+            "target": "b9984c9f9fd34e468b56ec278ac3bed8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f1382736c7be400ea6152fb6c304d065",
+            "target": "a1f12b4763c64c41a8115e980b892bcd",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f1382736c7be400ea6152fb6c304d065",
+            "target": "ec9f911af6e840c797a1d4ea4d81ed78",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2ee9e537fb564f4791d673ea3adeb2be",
+            "target": "ec9f911af6e840c797a1d4ea4d81ed78",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d5d5049028084ebb9b3f0b46b4f44a99",
+            "target": "ec9f911af6e840c797a1d4ea4d81ed78",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ec9f911af6e840c797a1d4ea4d81ed78",
+            "target": "f1382736c7be400ea6152fb6c304d065",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f90401ae082a4f6980479aa7d3f4b680",
+            "target": "4eaeb194ae364d76af46395eeff0ae73",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4eaeb194ae364d76af46395eeff0ae73",
+            "target": "9ebd32a4b3b64c41af943f324981d819",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4eaeb194ae364d76af46395eeff0ae73",
+            "target": "9591c27c663f452880ef7e1e3aa901f0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a7ecd685a3542b993a412ea73ebc482",
+            "target": "4eaeb194ae364d76af46395eeff0ae73",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4eaeb194ae364d76af46395eeff0ae73",
+            "target": "f4085e5c36b94922a923258e652217ce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4eaeb194ae364d76af46395eeff0ae73",
+            "target": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3c6fcb0ada814ea89e17d94196a4655d",
+            "target": "13c543f372f94d019b5e7ebe07ab718f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "034dc5a3951640928d0e070b8427baed",
+            "target": "3c6fcb0ada814ea89e17d94196a4655d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "target": "9591c27c663f452880ef7e1e3aa901f0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "beb68fd4efda46469754db25682148ee",
+            "target": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "target": "f4085e5c36b94922a923258e652217ce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "target": "9ebd32a4b3b64c41af943f324981d819",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "target": "ed0a281ca1d94c23b47956c8e6e7c18c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "50303804e1654f9491bf376107a61e80",
+            "target": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "target": "88e988b0bac74712bba13de7440c1b77",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "target": "e92c365a79474399923d7846e694c541",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "target": "4eaeb194ae364d76af46395eeff0ae73",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "98496d673da34a24a8bf664e731e6c90",
+            "target": "f4eeb5ceb0584d9fa46776baae8bd21e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98496d673da34a24a8bf664e731e6c90",
+            "target": "17617b99bb514e4a838a90a417e3534d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98496d673da34a24a8bf664e731e6c90",
+            "target": "3f1c16ad8f94479fa870223a5d16fe67",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98496d673da34a24a8bf664e731e6c90",
+            "target": "9a506c0ea66546058aaac30e11c2ee39",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0900b19bfe9b4f6bbe63098d6ee6c29b",
+            "target": "98496d673da34a24a8bf664e731e6c90",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98496d673da34a24a8bf664e731e6c90",
+            "target": "22fba2ee541b4cdab4ec8a859c7df396",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98496d673da34a24a8bf664e731e6c90",
+            "target": "2fa9b1616bc74c9d89d2a1e82d7d83d3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98496d673da34a24a8bf664e731e6c90",
+            "target": "bb93a88b52d34095b2a24854066257e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "98496d673da34a24a8bf664e731e6c90",
+            "target": "4a4abd2693b841d7a97123346fd85f54",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e920b9d67a01455b8ee1f52280e0be9f",
+            "target": "ae347bacceec46fcbe059582c566b715",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e920b9d67a01455b8ee1f52280e0be9f",
+            "target": "0f6b527d38b14d5ba03def6416761ba8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e920b9d67a01455b8ee1f52280e0be9f",
+            "target": "2db841841ed8442a8fb4a9b00b40847d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e920b9d67a01455b8ee1f52280e0be9f",
+            "target": "3ebc93197aa7424d929c5b9732dbe3c2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "102918f0f4d14fd0861655c1b53baf6e",
+            "target": "0900b19bfe9b4f6bbe63098d6ee6c29b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "62fc42d17dac4200a137ab73a52f0a7e",
+            "target": "0900b19bfe9b4f6bbe63098d6ee6c29b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0900b19bfe9b4f6bbe63098d6ee6c29b",
+            "target": "c3c4619dea694b6c9e68b0f57260a41f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f3da5e3430394e13b7009bd5d686afe3",
+            "target": "17e665c6c99e4c8893654ba4b89942d0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f3da5e3430394e13b7009bd5d686afe3",
+            "target": "ae3cb99df5334c9199c79ed4e7d13995",
+            "relation": "CHILD"
+        },
+        {
+            "source": "45736e0412444f538775c35385be6340",
+            "target": "f3da5e3430394e13b7009bd5d686afe3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8fadd843a4cc49e39e4535afc78622ca",
+            "target": "f3da5e3430394e13b7009bd5d686afe3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f3da5e3430394e13b7009bd5d686afe3",
+            "target": "f463b5160be449d9aa67c11b57e23fb7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f3da5e3430394e13b7009bd5d686afe3",
+            "target": "15f632ac168a4d71ba146eedd2bf31aa",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f90401ae082a4f6980479aa7d3f4b680",
+            "target": "28525fbff1b04caa9b37e99d8d669550",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3594732b503242b8b9aa3752eef5f7ff",
+            "target": "15f632ac168a4d71ba146eedd2bf31aa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15f632ac168a4d71ba146eedd2bf31aa",
+            "target": "f463b5160be449d9aa67c11b57e23fb7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15f632ac168a4d71ba146eedd2bf31aa",
+            "target": "ae3cb99df5334c9199c79ed4e7d13995",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4ed40fef0f214ddb862dfbc0a1f04403",
+            "target": "15f632ac168a4d71ba146eedd2bf31aa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15f632ac168a4d71ba146eedd2bf31aa",
+            "target": "17e665c6c99e4c8893654ba4b89942d0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "15f632ac168a4d71ba146eedd2bf31aa",
+            "target": "f3da5e3430394e13b7009bd5d686afe3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "f90401ae082a4f6980479aa7d3f4b680",
+            "target": "1b0eae814189497395b4618e0c45499a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f90401ae082a4f6980479aa7d3f4b680",
+            "target": "2da290dc818c491e99fba315bc8e37b1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "96d07426df2f4928bce7727b375343c7",
+            "target": "f90401ae082a4f6980479aa7d3f4b680",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8f55da874b714832a45681e490fbbec0",
+            "target": "f90401ae082a4f6980479aa7d3f4b680",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f90401ae082a4f6980479aa7d3f4b680",
+            "target": "39d44a23045745fe89ce94fa58ca767e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "45736e0412444f538775c35385be6340",
+            "target": "8fadd843a4cc49e39e4535afc78622ca",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a1f12b4763c64c41a8115e980b892bcd",
+            "target": "b9984c9f9fd34e468b56ec278ac3bed8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "972fb9abc70a4281931e0d0c97e5ecf8",
+            "target": "d9899d68528046f0ac5917ea67e7e2b5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3ebc93197aa7424d929c5b9732dbe3c2",
+            "target": "0f6b527d38b14d5ba03def6416761ba8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2353002cbff3410683950443c0fe3de4",
+            "target": "daa0caf44b3d4098a46594d5534a7db6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2353002cbff3410683950443c0fe3de4",
+            "target": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9ae4e44b37504a7aa03c747a5626b801",
+            "target": "66f83d9f4b0f406aa6554c6bbe5dfbe9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2ee9e537fb564f4791d673ea3adeb2be",
+            "target": "d5d5049028084ebb9b3f0b46b4f44a99",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3e236b11579c4c559968f0d0171fd094",
+            "target": "df78e1d8e7b049efae839d06997b750c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4a4abd2693b841d7a97123346fd85f54",
+            "target": "22fba2ee541b4cdab4ec8a859c7df396",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9ae4e44b37504a7aa03c747a5626b801",
+            "target": "a1daeb1d3e604c4ab60f40858bb23643",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f4085e5c36b94922a923258e652217ce",
+            "target": "9e5d5b65db08434588c84a9c404143e9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8f55da874b714832a45681e490fbbec0",
+            "target": "96d07426df2f4928bce7727b375343c7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "972fb9abc70a4281931e0d0c97e5ecf8",
+            "target": "9e5d5b65db08434588c84a9c404143e9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9e5d5b65db08434588c84a9c404143e9",
+            "target": "f4085e5c36b94922a923258e652217ce",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9ae4e44b37504a7aa03c747a5626b801",
+            "target": "a01a437cdc124110b6765033fe503809",
+            "relation": "CHILD"
+        },
+        {
+            "source": "50303804e1654f9491bf376107a61e80",
+            "target": "beb68fd4efda46469754db25682148ee",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4e514c649223401c8adca1f4782c4362",
+            "target": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9ae4e44b37504a7aa03c747a5626b801",
+            "target": "5d2755ad259a468eb671b95b58417dc2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "972fb9abc70a4281931e0d0c97e5ecf8",
+            "target": "1f72cd5a28da4ded934b94585a31f34e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "102918f0f4d14fd0861655c1b53baf6e",
+            "target": "62fc42d17dac4200a137ab73a52f0a7e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "62fc42d17dac4200a137ab73a52f0a7e",
+            "target": "102918f0f4d14fd0861655c1b53baf6e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2b115eb1cefa41f4a8776ab11978a9c1",
+            "target": "454035518ca64c93ae70764a515fa3a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8fadd843a4cc49e39e4535afc78622ca",
+            "target": "45736e0412444f538775c35385be6340",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4a4abd2693b841d7a97123346fd85f54",
+            "target": "17617b99bb514e4a838a90a417e3534d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a1f12b4763c64c41a8115e980b892bcd",
+            "target": "9711da89877e468b98161aeb151a1ef3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3ebc93197aa7424d929c5b9732dbe3c2",
+            "target": "2db841841ed8442a8fb4a9b00b40847d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3ebc93197aa7424d929c5b9732dbe3c2",
+            "target": "ae347bacceec46fcbe059582c566b715",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3ebc93197aa7424d929c5b9732dbe3c2",
+            "target": "e920b9d67a01455b8ee1f52280e0be9f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "972fb9abc70a4281931e0d0c97e5ecf8",
+            "target": "2d6e3eb316e64e74a8aae26f5fae9c98",
+            "relation": "CHILD"
+        },
+        {
+            "source": "972fb9abc70a4281931e0d0c97e5ecf8",
+            "target": "2068c0ba091a43738277d5303ed96152",
+            "relation": "CHILD"
+        },
+        {
+            "source": "972fb9abc70a4281931e0d0c97e5ecf8",
+            "target": "25b1ddf3ab384e849ac4947ec47c912b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "3913a4f17fd24b2b9b288d23d9aa2546",
+            "target": "e9e56c44814543b59a37e39f6d464633",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4a4abd2693b841d7a97123346fd85f54",
+            "target": "bb93a88b52d34095b2a24854066257e6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a4abd2693b841d7a97123346fd85f54",
+            "target": "9a506c0ea66546058aaac30e11c2ee39",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a4abd2693b841d7a97123346fd85f54",
+            "target": "3f1c16ad8f94479fa870223a5d16fe67",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a4abd2693b841d7a97123346fd85f54",
+            "target": "2fa9b1616bc74c9d89d2a1e82d7d83d3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a4abd2693b841d7a97123346fd85f54",
+            "target": "f4eeb5ceb0584d9fa46776baae8bd21e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a4abd2693b841d7a97123346fd85f54",
+            "target": "98496d673da34a24a8bf664e731e6c90",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a1f12b4763c64c41a8115e980b892bcd",
+            "target": "f1382736c7be400ea6152fb6c304d065",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "bd6ed32958854ccbaad3ce823e3f82a7",
+            "target": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2b115eb1cefa41f4a8776ab11978a9c1",
+            "target": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e92c365a79474399923d7846e694c541",
+            "target": "88e988b0bac74712bba13de7440c1b77",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5b7071b430c740ed9dba8610bd6407e5",
+            "target": "0caa493ecc6b4f3fbd26e254c71bf98c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e92c365a79474399923d7846e694c541",
+            "target": "ed0a281ca1d94c23b47956c8e6e7c18c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e92c365a79474399923d7846e694c541",
+            "target": "0d2e64a192ac4ff6b4724908611d0ad3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "96d07426df2f4928bce7727b375343c7",
+            "target": "8f55da874b714832a45681e490fbbec0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b87167c0ae944be6b87d972c3e8900d5",
+            "target": "fe7b19ca00164a0fb4f64578eb8aa59c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0caa493ecc6b4f3fbd26e254c71bf98c",
+            "target": "5b7071b430c740ed9dba8610bd6407e5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "beb68fd4efda46469754db25682148ee",
+            "target": "50303804e1654f9491bf376107a61e80",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "df78e1d8e7b049efae839d06997b750c",
+            "target": "3e236b11579c4c559968f0d0171fd094",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d5d5049028084ebb9b3f0b46b4f44a99",
+            "target": "2ee9e537fb564f4791d673ea3adeb2be",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

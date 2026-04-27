@@ -1,0 +1,92 @@
+{
+    "nodes": [
+        {
+            "birthday": "1900-08-30",
+            "nativeName": "洛甫",
+            "descZhhans": "中国共产党中央委员会总书记（1900–1976）",
+            "gender": "male",
+            "nameFr": "Zhang Wentian",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q700939",
+            "source": "https://www.wikidata.org/wiki/Q700939",
+            "uid": "c8d09ce776c748caa9742a2f969a47c7",
+            "nameRu": "Ло Фу",
+            "modified": "2025-10-18T02:58:56.297Z",
+            "nameJa": "張聞天",
+            "descRu": "китайский политик",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760756335334_4465.jpg",
+            "nameZh": "张闻天",
+            "nameZhhans": "张闻天",
+            "nameEn": "Zhang Wentian",
+            "protectedLevel": 99,
+            "nameKo": "장원톈",
+            "descEn": "General Secretary of the Chinese Communist Party (1900-1976)",
+            "nationality": "People's Republic of China",
+            "descZh": "中国共产党中央委员会总书记（1900–1976）",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1905-10",
+            "nativeName": "刘英",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760756325404_5660.jpg",
+            "descZhhans": "第五届全国政协常委，张闻天同志夫人",
+            "gender": "female",
+            "nameZh": "刘英",
+            "nameZhhans": "刘英",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Liu Ying",
+            "oid": "Q48645695",
+            "source": "https://www.wikidata.org/wiki/Q48645695",
+            "protectedLevel": 99,
+            "uid": "f39db34cfa614616b213f7bac1f43b32",
+            "descEn": "Chinese Community Party figure",
+            "descFr": "femme politique chinoise",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-18T02:58:48.938Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1939",
+            "image": "https://blog.pptrace.com/blogs/images/20251018/1760756341554_5258.jpg",
+            "nativeName": "张虹生",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "南京大学图书馆退休员工，张闻天与刘英之子",
+            "gender": "male",
+            "nameZhhans": "张虹生",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hongsheng Zhang",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E8%99%B9%E7%94%9F/54260929",
+            "protectedLevel": 99,
+            "uid": "38e3feb75b184885a4dec024968dd9da",
+            "descEn": "A retired staff member at Nanjing University Library, the son of Zhang Wentian and Liu Ying.",
+            "createDateUTC": "2025-10-18T02:59:04.671Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:32:38.263Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "c8d09ce776c748caa9742a2f969a47c7",
+            "target": "f39db34cfa614616b213f7bac1f43b32",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c8d09ce776c748caa9742a2f969a47c7",
+            "target": "38e3feb75b184885a4dec024968dd9da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f39db34cfa614616b213f7bac1f43b32",
+            "target": "38e3feb75b184885a4dec024968dd9da",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f39db34cfa614616b213f7bac1f43b32",
+            "target": "c8d09ce776c748caa9742a2f969a47c7",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

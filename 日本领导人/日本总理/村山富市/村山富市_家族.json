@@ -1,0 +1,69 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1924-03-03T00:00:00Z",
+            "nativeName": "村山富市",
+            "descJa": "日本の政治家、第81代日本国内閣総理大臣 (1924-)",
+            "descZhhans": "前日本内阁总理大臣",
+            "gender": "male",
+            "nameFr": "Tomiichi Murayama",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q310126",
+            "oid": "Q310126",
+            "uid": "d78c8f65010442b7a538e7f3492c1ddd",
+            "nameRu": "Томиити Мураяма",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T06:48:11.200Z",
+            "nameJa": "村山富市",
+            "descRu": "японский политик, премьер-министр Японии (1994-1996)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d78c8f65010442b7a538e7f3492c1ddd.webp",
+            "nameAr": "تومي-إتشي موراياما",
+            "nameZh": "村山富市",
+            "nameZhhans": "村山富市",
+            "nameEn": "Tomiichi Murayama",
+            "protectedLevel": 99,
+            "nameKo": "무라야마 도미이치",
+            "descEn": "81st Prime Minister of Japan",
+            "nationality": "Japan",
+            "descZh": "前日本內閣總理大臣",
+            "relationCount": 1,
+            "descKo": "일본의 제81대 내각총리대신"
+        },
+        {
+            "birthday": "+1926-00-00T00:00:00Z",
+            "nativeName": "村山ヨシヱ",
+            "descJa": "日本の元内閣総理大臣夫人",
+            "descZhhans": "战时护士，敬业奉献的第一夫人形象",
+            "gender": "female",
+            "nameZh": "村山芳江",
+            "nameZhhans": "村山芳江",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yoshie Murayama",
+            "oid": "Q106994688",
+            "source": "https://www.wikidata.org/wiki/Q106994688",
+            "protectedLevel": 99,
+            "uid": "a3e1f932b70c4ad18ffdda24f8d157eb",
+            "nameRu": "Йоши Мураяма",
+            "descEn": "The image of a wartime nurse, a dedicated and devoted First Lady",
+            "nationality": "Japan",
+            "modified": "2025-11-19T08:04:25.667Z",
+            "relationCount": 1,
+            "nameJa": "村山ヨシヱ",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "d78c8f65010442b7a538e7f3492c1ddd",
+            "target": "a3e1f932b70c4ad18ffdda24f8d157eb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a3e1f932b70c4ad18ffdda24f8d157eb",
+            "target": "d78c8f65010442b7a538e7f3492c1ddd",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

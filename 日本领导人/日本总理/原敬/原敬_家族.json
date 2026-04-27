@@ -1,0 +1,66 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1856-03-15T00:00:00Z",
+            "nativeName": "原敬",
+            "descJa": "日本の政治家、第19代内閣総理大臣 (1856-1921)",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Hara Takashi",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "oid": "Q315553",
+            "source": "https://www.wikidata.org/wiki/Q315553",
+            "uid": "84cfdc16ffb54b3b98db4c52a88cb545",
+            "nameRu": "Хара Такаси",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T10:08:17.298Z",
+            "nameJa": "原敬",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/84cfdc16ffb54b3b98db4c52a88cb545.webp",
+            "nameAr": "تاكاشي هارا",
+            "nameZh": "原敬",
+            "nameZhhans": "原敬",
+            "nameEn": "Hara Takashi",
+            "protectedLevel": 99,
+            "nameKo": "하라 다카시",
+            "descEn": "Prime Minister of Japan from 1918 to 1921",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 1,
+            "descKo": "일본 제국의 제19대 내각총리대신 (1856-1918)"
+        },
+        {
+            "birthday": "+1871-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ce7d351e3ec8431f95d53f612e393e02.webp",
+            "nativeName": "原浅",
+            "descZhhans": "日本首相的妻子、支持者和伙伴，在政治圈中有影响力，以其奉献精神和坚韧不拔而闻名。",
+            "gender": "female",
+            "nameZh": "原淺",
+            "nameZhhans": "原浅",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Asako Hara",
+            "oid": "Q108780556",
+            "source": "https://www.wikidata.org/wiki/Q108780556",
+            "protectedLevel": 99,
+            "uid": "ce7d351e3ec8431f95d53f612e393e02",
+            "descEn": "Japanese prime minister's wife, supporter, and partner, influential in political circles, remembered for her dedication and resilience.",
+            "nationality": "Japan",
+            "modified": "2025-11-27T11:15:32.169Z",
+            "relationCount": 1,
+            "nameJa": "原浅"
+        }
+    ],
+    "edges": [
+        {
+            "source": "84cfdc16ffb54b3b98db4c52a88cb545",
+            "target": "ce7d351e3ec8431f95d53f612e393e02",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ce7d351e3ec8431f95d53f612e393e02",
+            "target": "84cfdc16ffb54b3b98db4c52a88cb545",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,92 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1887-11-15T00:00:00Z",
+            "nativeName": "芦田均",
+            "descJa": "日本の第47代内閣総理大臣 (1887-1959)",
+            "descZhhans": "日本前首相",
+            "gender": "male",
+            "nameFr": "Hitoshi Ashida",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "oid": "Q315725",
+            "source": "https://www.wikidata.org/wiki/Q315725",
+            "uid": "bac403ed29854d94a74f7152208935f7",
+            "nameRu": "Хитоси Асида",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T06:46:12.720Z",
+            "nameJa": "芦田均",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/bac403ed29854d94a74f7152208935f7.webp",
+            "nameAr": "هيتوشي أشيدا",
+            "nameZh": "芦田均",
+            "nameZhhans": "芦田均",
+            "nameEn": "Hitoshi Ashida",
+            "protectedLevel": 99,
+            "nameKo": "아시다 히토시",
+            "descEn": "Japanese politician (1887-1959)",
+            "nationality": "Japan",
+            "descZh": "日本前首相",
+            "relationCount": 2,
+            "descKo": "일본의 제47대 내각총리대신 (1887-1957)"
+        },
+        {
+            "birthday": "+1857-08-07T00:00:00Z",
+            "nativeName": "芦田鹿之助",
+            "descJa": "明治期の地主、銀行家、政治家",
+            "descZhhans": "日本银行家和政治家",
+            "gender": "male",
+            "nameZhhans": "芦田四千助",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ashida Shikanosuke",
+            "source": "https://www.wikidata.org/wiki/Q108780498",
+            "oid": "Q108780498",
+            "protectedLevel": 99,
+            "uid": "57a470fbeb764ddb9fe7c8f7719bd759",
+            "descEn": "Japanese banker and politician",
+            "nationality": "Japan",
+            "modified": "2025-11-16T10:33:33.861Z",
+            "relationCount": 1,
+            "nameJa": "芦田鹿之助",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1895-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/99459388fed945df9768a197b149fa2f.webp",
+            "nativeName": "芦田寿美",
+            "descJa": "第47代内閣総理大臣の芦田均の妻",
+            "descZhhans": "1895年",
+            "gender": "female",
+            "nameZh": "蘆田壽美",
+            "nameZhhans": "芦田寿美",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q108777478",
+            "nameEn": "Sumi Ashida",
+            "source": "https://www.wikidata.org/wiki/Q108777478",
+            "protectedLevel": 99,
+            "uid": "99459388fed945df9768a197b149fa2f",
+            "descEn": "1895 -",
+            "nationality": "Japan",
+            "modified": "2025-11-17T06:46:13.669Z",
+            "relationCount": 1,
+            "nameJa": "芦田寿美"
+        }
+    ],
+    "edges": [
+        {
+            "source": "57a470fbeb764ddb9fe7c8f7719bd759",
+            "target": "bac403ed29854d94a74f7152208935f7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bac403ed29854d94a74f7152208935f7",
+            "target": "99459388fed945df9768a197b149fa2f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "99459388fed945df9768a197b149fa2f",
+            "target": "bac403ed29854d94a74f7152208935f7",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

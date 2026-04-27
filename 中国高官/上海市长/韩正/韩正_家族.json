@@ -1,0 +1,35 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1954-04-01T00:00:00Z",
+            "nativeName": "韩正",
+            "descJa": "中華人民共和国副主席",
+            "descZhhans": "中华人民共和国副主席",
+            "gender": "male",
+            "nameFr": "Han Zheng",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q48405",
+            "source": "https://www.wikidata.org/wiki/Q48405",
+            "uid": "1cfb75fc5dea4f18a78008d0efb549b4",
+            "nameRu": "Хань Чжэн",
+            "descFr": "personnalité politique chinoise",
+            "modified": "2025-09-04T12:43:41.770Z",
+            "nameJa": "韓正",
+            "descRu": "Заместитель председателя КНР",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1cfb75fc5dea4f18a78008d0efb549b4.jpg",
+            "nameAr": "هان زهنغ",
+            "nameZh": "韩正",
+            "nameZhhans": "韩正",
+            "nameEn": "Han Zheng",
+            "protectedLevel": "1",
+            "nameKo": "한정",
+            "descEn": "Vice President of the People's Republic of China",
+            "nationality": "People's Republic of China",
+            "descZh": "中华人民共和国副主席",
+            "relationCount": 0
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

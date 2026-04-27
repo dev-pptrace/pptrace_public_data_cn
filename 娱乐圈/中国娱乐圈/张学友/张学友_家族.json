@@ -1,0 +1,157 @@
+{
+    "nodes": [
+        {
+            "birthday": "1961-07-10",
+            "descJa": "香港の歌手",
+            "nativeName": "張學友",
+            "descZhhans": "华语流行乐男歌手、影视演员、作曲人",
+            "gender": "male",
+            "nameFr": "Jacky Cheung",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q16781",
+            "source": "https://www.wikidata.org/wiki/Q16781",
+            "uid": "7ea8582441b24ad7a35f07a573cfbf70",
+            "nameRu": "Джеки Чун",
+            "descFr": "acteur et chanteur hongkongais",
+            "modified": "2025-10-14T08:24:45.043Z",
+            "nameJa": "ジャッキー・チュン",
+            "descRu": "гонконгский актёр и певец",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430283969_5203.jpg",
+            "nameAr": "جاكي شونغ",
+            "nameZh": "張學友",
+            "nameZhhans": "张学友",
+            "nameEn": "Jacky Cheung",
+            "protectedLevel": 99,
+            "nameKo": "장학우",
+            "descEn": "Hong Kong singer and actor",
+            "nationality": "Q8646",
+            "descZh": "香港男歌手",
+            "relationCount": 4,
+            "descKo": "홍콩의 가수"
+        },
+        {
+            "birthday": "2005",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430308518_6870.jpg",
+            "nativeName": "ZhangYaoxuan",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "张学友的二女儿",
+            "gender": "female",
+            "nameZhhans": "张瑶萱",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E7%91%B6%E8%90%B1/4342703",
+            "nameEn": "Zhang Yaoxuan",
+            "protectedLevel": 99,
+            "uid": "d0136c66927e4b4a9de6ceab3ad0bc8f",
+            "descEn": "Jacky Cheung's second daughter.",
+            "createDateUTC": "2025-10-14T08:25:09.301Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:09.944Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张作琪",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "张学友的父亲",
+            "gender": "male",
+            "nameZhhans": "张作琪",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E4%BD%9C%E7%90%AA/4278129",
+            "nameEn": "Zhang Zuoqi",
+            "protectedLevel": 99,
+            "uid": "fe1bc7a328444d2d859e1def5baa437e",
+            "descEn": "Jacky Cheung's father",
+            "createDateUTC": "2025-10-14T08:25:05.902Z",
+            "nationality": "",
+            "modified": "2025-10-16T06:10:56.067Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "2001",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430303825_4338.jpg",
+            "nativeName": "ZhangYaohua",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "张学友的大女儿",
+            "gender": "female",
+            "nameZhhans": "张瑶华",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E7%91%B6%E5%8D%8E/3382184",
+            "nameEn": "Zhang Yaohua",
+            "protectedLevel": 99,
+            "uid": "1a6b0bf3dfa140fba700d3f533eadcfa",
+            "descEn": "Jacky Cheung's eldest daughter.",
+            "createDateUTC": "2025-10-14T08:25:04.729Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:11.465Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1965-09-01",
+            "nativeName": "羅美薇",
+            "descZhhans": "香港女演员",
+            "gender": "female",
+            "nameFr": "May Lo",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q5353614",
+            "source": "https://www.wikidata.org/wiki/Q5353614",
+            "uid": "52ca50f95d284706a7738228ea248c56",
+            "nameRu": "Ло, Мей",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-14T08:25:00.445Z",
+            "nameJa": "メイ・ロウ",
+            "descRu": "гонконгская актриса",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430299500_2384.jpg",
+            "nameAr": "ماي لو",
+            "nameZh": "羅美薇",
+            "nameZhhans": "罗美薇",
+            "nameEn": "May Lo",
+            "protectedLevel": 99,
+            "nameKo": "뤄메이메이",
+            "descEn": "Hong Kong actress",
+            "nationality": "People's Republic of China",
+            "descZh": "香港女演员",
+            "relationCount": 3
+        }
+    ],
+    "edges": [
+        {
+            "source": "7ea8582441b24ad7a35f07a573cfbf70",
+            "target": "d0136c66927e4b4a9de6ceab3ad0bc8f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fe1bc7a328444d2d859e1def5baa437e",
+            "target": "7ea8582441b24ad7a35f07a573cfbf70",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7ea8582441b24ad7a35f07a573cfbf70",
+            "target": "1a6b0bf3dfa140fba700d3f533eadcfa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7ea8582441b24ad7a35f07a573cfbf70",
+            "target": "52ca50f95d284706a7738228ea248c56",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "52ca50f95d284706a7738228ea248c56",
+            "target": "1a6b0bf3dfa140fba700d3f533eadcfa",
+            "relation": "CHILD"
+        },
+        {
+            "source": "52ca50f95d284706a7738228ea248c56",
+            "target": "d0136c66927e4b4a9de6ceab3ad0bc8f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "52ca50f95d284706a7738228ea248c56",
+            "target": "7ea8582441b24ad7a35f07a573cfbf70",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

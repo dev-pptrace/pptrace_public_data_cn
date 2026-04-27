@@ -1,0 +1,175 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1943-10-01T00:00:00Z",
+            "nativeName": "贺国强",
+            "descJa": "中華人民共和国の政治家",
+            "descZhhans": "中央组织部原部长，第十七届中央政治局常委",
+            "gender": "male",
+            "nameFr": "He Guoqiang",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q737894",
+            "source": "https://www.wikidata.org/wiki/Q737894",
+            "uid": "1d9f5e5879c849cd84f05db1d51adb3d",
+            "nameRu": "Хэ Гоцян",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:43:27.750Z",
+            "nameJa": "賀国強",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/1d9f5e5879c849cd84f05db1d51adb3d.jpg",
+            "nameAr": "خه غوه تشيانغ",
+            "nameZh": "贺国强",
+            "nameZhhans": "贺国强",
+            "nameEn": "He Guoqiang",
+            "protectedLevel": "1",
+            "nameKo": "허궈창",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descZh": "中华人民共和国政治人物",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1974-12",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749810137586_7845.jpg",
+            "nativeName": "贺锦雷",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "国家开发银行金融公司副总裁",
+            "gender": "male",
+            "nameZhhans": "贺锦雷",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "He Jinlei",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B4%BA%E5%9B%BD%E5%BC%BA#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "ed750d1566de4a9b80652c57c50c35a4",
+            "descEn": "Vice President of the Export-Import Bank of China's Financial Company",
+            "createDateUTC": "2025-06-13T10:22:20.186Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:17.871Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张秀玲",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "贺国强的妻子",
+            "gender": "female",
+            "nameZhhans": "张秀玲",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Xiuling",
+            "source": "https://zh.wikipedia.org/wiki/%E8%B4%BA%E5%9B%BD%E5%BC%BA#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "7b76c60087b6478aa946b2e6dab3666e",
+            "descEn": "He Guoqiang's wife",
+            "createDateUTC": "2025-06-13T10:12:35.473Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:18.652Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1971-06-07T00:00:00Z",
+            "nativeName": "贺锦涛",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749809699796_6476.jpg",
+            "descZhhans": "贺国强长子",
+            "gender": "male",
+            "nameZh": "贺锦涛",
+            "nameZhhans": "贺锦涛",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "He Jintao",
+            "source": "https://www.wikidata.org/wiki/Q19850099",
+            "oid": "Q19850099",
+            "protectedLevel": "1",
+            "uid": "39a2425149964fadb4715cc87916beb3",
+            "descEn": "He Guoqiang's eldest son",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:19.436Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749809787188_8377.jpg",
+            "nativeName": "廖颖",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "开国少将廖政国之女，贺国强儿媳",
+            "gender": "female",
+            "nameZhhans": "廖颖",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BB%96%E9%A2%96/10618740",
+            "nameEn": "Liao Ying",
+            "protectedLevel": 1,
+            "uid": "bdca76038f8f41a792e3c25378f2288a",
+            "descEn": "Daughter of founding Major General Liao Zhenguo, daughter-in-law of He Guoqiang",
+            "createDateUTC": "2025-06-13T10:16:27.872Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:20.268Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250613/1749809847927_4633.jpg",
+            "nativeName": "廖政国",
+            "descZhhans": "上海警备区副司令员，开国少将",
+            "gender": "male",
+            "nameZh": "廖政国",
+            "nameZhhans": "廖政国",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Liao Zhengguo",
+            "source": "https://www.wikidata.org/wiki/Q8324564",
+            "oid": "Q8324564",
+            "protectedLevel": "1",
+            "uid": "27137b760d624dde8577dae07ae4dac4",
+            "descEn": "Major General in the People's Liberation Army",
+            "nationality": "People's Republic of China",
+            "modified": "2025-06-13T10:17:29.151Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "1d9f5e5879c849cd84f05db1d51adb3d",
+            "target": "ed750d1566de4a9b80652c57c50c35a4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1d9f5e5879c849cd84f05db1d51adb3d",
+            "target": "7b76c60087b6478aa946b2e6dab3666e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1d9f5e5879c849cd84f05db1d51adb3d",
+            "target": "39a2425149964fadb4715cc87916beb3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "39a2425149964fadb4715cc87916beb3",
+            "target": "bdca76038f8f41a792e3c25378f2288a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7b76c60087b6478aa946b2e6dab3666e",
+            "target": "39a2425149964fadb4715cc87916beb3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b76c60087b6478aa946b2e6dab3666e",
+            "target": "ed750d1566de4a9b80652c57c50c35a4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b76c60087b6478aa946b2e6dab3666e",
+            "target": "1d9f5e5879c849cd84f05db1d51adb3d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "27137b760d624dde8577dae07ae4dac4",
+            "target": "bdca76038f8f41a792e3c25378f2288a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bdca76038f8f41a792e3c25378f2288a",
+            "target": "39a2425149964fadb4715cc87916beb3",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

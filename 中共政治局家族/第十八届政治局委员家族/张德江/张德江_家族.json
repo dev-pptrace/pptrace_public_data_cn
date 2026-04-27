@@ -1,0 +1,69 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1946-11-04T00:00:00Z",
+            "nativeName": "张德江",
+            "descJa": "中華人民共和国の政治家。第9代全国人民代表大会常務委員長",
+            "descZhhans": "全国人民代表大会常务委员会委员长",
+            "gender": "male",
+            "nameFr": "Zhang Dejiang",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q197178",
+            "source": "https://www.wikidata.org/wiki/Q197178",
+            "uid": "6ad6643fec3c4f69a4c20f684b05bf51",
+            "nameRu": "Чжан Дэцзян",
+            "descFr": "personnalité politique chinoise",
+            "modified": "2025-09-04T12:43:30.213Z",
+            "nameJa": "張徳江",
+            "descRu": "Председатель ПК ВСНП (2013—2018)",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/6ad6643fec3c4f69a4c20f684b05bf51.jpg",
+            "nameAr": "تشانغ ده جيانغ",
+            "nameZh": "张德江",
+            "nameZhhans": "张德江",
+            "nameEn": "Zhang Dejiang",
+            "protectedLevel": "1",
+            "nameKo": "장더장",
+            "descEn": "Chinese retired politician",
+            "nationality": "People's Republic of China",
+            "descZh": "第十二届全国人民代表大会常务委员会委员长",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1949-07-01T00:00:00Z",
+            "nativeName": "辛树森",
+            "image": "https://blog.pptrace.com/blogs/images/20251001/1759358643870_8174.jpg",
+            "descZhhans": "中国建设银行原执行董事、党委委员、纪委书记",
+            "gender": "female",
+            "nameZh": "辛樹森",
+            "nameZhhans": "辛树森",
+            "nameFr": "Xin Shusen",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xin Shusen",
+            "oid": "Q17432468",
+            "source": "https://www.wikidata.org/wiki/Q17432468",
+            "protectedLevel": "1",
+            "uid": "4bb7f4e40b9e453699f5e9afb11ed61a",
+            "nameRu": "Синь Шусэнь",
+            "descEn": "Former Executive Director, Party Committee Member, and Discipline Inspection Secretary of China Construction Bank",
+            "nationality": "",
+            "descFr": "femme d'affaires chinoise, épouse de Zhang Dejiang",
+            "modified": "2025-10-05T07:38:37.957Z",
+            "relationCount": 1,
+            "descRu": "китайская предпринимательница"
+        }
+    ],
+    "edges": [
+        {
+            "source": "6ad6643fec3c4f69a4c20f684b05bf51",
+            "target": "4bb7f4e40b9e453699f5e9afb11ed61a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4bb7f4e40b9e453699f5e9afb11ed61a",
+            "target": "6ad6643fec3c4f69a4c20f684b05bf51",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

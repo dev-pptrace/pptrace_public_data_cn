@@ -1,0 +1,68 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1910-03-12T00:00:00Z",
+            "nativeName": "大平正芳",
+            "descJa": "日本の第68・69代内閣総理大臣 (1910-1980)",
+            "descZhhans": "日本政治人物，前首相",
+            "gender": "male",
+            "nameFr": "Masayoshi Ōhira",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي ياباني",
+            "source": "https://www.wikidata.org/wiki/Q315568",
+            "oid": "Q315568",
+            "uid": "f2d1879e1b974bccb753274c7802ce7c",
+            "nameRu": "Масаёси Охира",
+            "descFr": "personnalité politique japonaise",
+            "modified": "2025-11-17T06:46:50.968Z",
+            "descRu": "политический и государственный деятель, премьер-министр Японии с 1978 по 1980 года",
+            "nameJa": "大平正芳",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/f2d1879e1b974bccb753274c7802ce7c.webp",
+            "nameAr": "ماسايوشي أوهيرا",
+            "nameZh": "大平正芳",
+            "nameZhhans": "大平正芳",
+            "nameEn": "Masayoshi Ōhira",
+            "protectedLevel": 99,
+            "nameKo": "오히라 마사요시",
+            "descEn": "Japanese politician (1910-1980)",
+            "nationality": "Japan",
+            "descZh": "日本政治人物，前首相",
+            "relationCount": 1,
+            "descKo": "일본의 제68•69대 내각총리대신 (1910–1980)"
+        },
+        {
+            "birthday": "+1916-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4007c00ed2bb42a8869af9d9cfbbf6b5.webp",
+            "descJa": "元内閣総理大臣夫人",
+            "nativeName": "大平志げ子",
+            "descZhhans": "1916年 - 某年 1990年",
+            "gender": "female",
+            "nameZh": "大平志下子",
+            "nameZhhans": "大平志下子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Shigeko Ōhira",
+            "oid": "Q108110876",
+            "source": "https://www.wikidata.org/wiki/Q108110876",
+            "protectedLevel": 99,
+            "uid": "4007c00ed2bb42a8869af9d9cfbbf6b5",
+            "descEn": "1916 - certain 1990",
+            "nationality": "Japan",
+            "modified": "2025-11-17T06:46:51.873Z",
+            "relationCount": 1,
+            "nameJa": "大平志げ子"
+        }
+    ],
+    "edges": [
+        {
+            "source": "f2d1879e1b974bccb753274c7802ce7c",
+            "target": "4007c00ed2bb42a8869af9d9cfbbf6b5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4007c00ed2bb42a8869af9d9cfbbf6b5",
+            "target": "f2d1879e1b974bccb753274c7802ce7c",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

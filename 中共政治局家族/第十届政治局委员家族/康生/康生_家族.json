@@ -1,0 +1,126 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1898-01-01T00:00:00Z",
+            "nativeName": "康生",
+            "descZhhans": "中国共产党和中华人民共和国早期领导人之一",
+            "gender": "male",
+            "nameFr": "Kang Sheng",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q544432",
+            "source": "https://www.wikidata.org/wiki/Q544432",
+            "uid": "29715e96e92f4931b22cef1e3569271d",
+            "nameRu": "Кан Шэн",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:44:07.881Z",
+            "nameJa": "康生",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/29715e96e92f4931b22cef1e3569271d.jpg",
+            "nameZh": "康生",
+            "nameZhhans": "康生",
+            "nameEn": "Kang Sheng",
+            "protectedLevel": "1",
+            "nameKo": "캉성",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descZh": "中國共產黨和中華人民共和國早期領導人之一",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1915",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈宜",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "康生的首任妻子",
+            "gender": "female",
+            "nameZhhans": "陈宜",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://zh.wikipedia.org/zh-hans/%E5%BA%B7%E7%94%9F#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Chen Yi",
+            "protectedLevel": 1,
+            "uid": "7966a2b4539649899ef2e1a83c099c9c",
+            "descEn": "Kang Sheng's first wife",
+            "createDateUTC": "2025-10-03T12:00:17.701Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:51.492Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1903-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759492423413_1153.jpg",
+            "nativeName": "曹轶欧",
+            "descZhhans": "康生夫人",
+            "gender": "female",
+            "nameZh": "曹轶欧",
+            "nameZhhans": "曹轶欧",
+            "nameFr": "Cao Yi'ou",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Cao Yi'ou",
+            "descAr": "سياسية صينية",
+            "oid": "Q6787426",
+            "source": "https://www.wikidata.org/wiki/Q6787426",
+            "protectedLevel": "1",
+            "uid": "464c9401f0bd43b093e276191d909b68",
+            "descEn": "Chinese politician",
+            "descFr": "femme politique chinoise",
+            "nationality": "People's Republic of China",
+            "descZh": "康生夫人",
+            "modified": "2025-10-03T11:53:44.390Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1916-01-01T00:00:00Z",
+            "nativeName": "张子石",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "descZhhans": "康生之子，杭州市长、市委第一书记",
+            "gender": "male",
+            "nameZh": "张子石",
+            "nameZhhans": "张子石",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Zishi",
+            "descAr": "سياسي صيني",
+            "oid": "Q21040397",
+            "source": "https://www.wikidata.org/wiki/Q21040397",
+            "protectedLevel": "1",
+            "uid": "abd850a449c9430798306ce66ec5aeab",
+            "descEn": "Chinese politician",
+            "descFr": "personnalité politique chinoise",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-03T12:01:27.450Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "29715e96e92f4931b22cef1e3569271d",
+            "target": "7966a2b4539649899ef2e1a83c099c9c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "29715e96e92f4931b22cef1e3569271d",
+            "target": "464c9401f0bd43b093e276191d909b68",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "29715e96e92f4931b22cef1e3569271d",
+            "target": "abd850a449c9430798306ce66ec5aeab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "464c9401f0bd43b093e276191d909b68",
+            "target": "29715e96e92f4931b22cef1e3569271d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7966a2b4539649899ef2e1a83c099c9c",
+            "target": "abd850a449c9430798306ce66ec5aeab",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7966a2b4539649899ef2e1a83c099c9c",
+            "target": "29715e96e92f4931b22cef1e3569271d",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

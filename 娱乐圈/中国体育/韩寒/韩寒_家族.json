@@ -1,0 +1,144 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256452526_2301.jpg",
+            "nativeName": "Lily",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地女制片人",
+            "gender": "female",
+            "nameZhhans": "金丽华",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%87%91%E4%B8%BD%E5%8D%8E/7397738",
+            "nameEn": "Jin Lihua",
+            "protectedLevel": 99,
+            "uid": "8d4361781ea64f07896cc9b1618eeecf",
+            "descEn": "Mainland Chinese female producer",
+            "createDateUTC": "2025-10-12T08:07:33.594Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:22.971Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1982-09-23",
+            "descJa": "中国の作家",
+            "nativeName": "韩寒",
+            "descZhhans": "中国作家、赛车手",
+            "gender": "male",
+            "nameFr": "Han Han",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q470841",
+            "source": "https://www.wikidata.org/wiki/Q470841",
+            "uid": "b84b7f9d21c744f9a53fa973d1320315",
+            "nameRu": "Хань Хань",
+            "modified": "2025-10-12T08:07:19.550Z",
+            "nameJa": "韓寒",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256438186_9939.jpg",
+            "nameAr": "هان هان",
+            "nameZh": "韓寒",
+            "nameZhhans": "韩寒",
+            "nameEn": "Han Han",
+            "protectedLevel": 99,
+            "nameKo": "한한",
+            "descEn": "Chinese writer and racing driver",
+            "nationality": "People's Republic of China",
+            "descZh": "中国作家、赛车手、导演",
+            "relationCount": 4
+        },
+        {
+            "birthday": "2011-11-17",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256456964_2056.jpg",
+            "nativeName": "韩小野",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "韩寒之女",
+            "gender": "female",
+            "nameZhhans": "韩小野",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Han Xiaoye",
+            "source": "https://baike.baidu.com/item/%E9%9F%A9%E5%B0%8F%E9%87%8E/8796437",
+            "protectedLevel": 99,
+            "uid": "0865e66ff05141dfb4749169bfb275df",
+            "descEn": "Han Han's daughter",
+            "createDateUTC": "2025-10-12T08:07:37.796Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:23.740Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2013-12",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "韩小百",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "韩寒与金丽华的二胎儿子，出生于2013年12月。",
+            "gender": "male",
+            "nameZhhans": "韩小百",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Han Xiaobai",
+            "source": "https://baike.baidu.com/item/%E9%9F%A9%E5%B0%8F%E7%99%BE/19899218",
+            "protectedLevel": 99,
+            "uid": "68c4aaca52a74def8817fc326ffa62c8",
+            "descEn": "Hank Han and Jin Lihua's second son was born in December 2013.",
+            "createDateUTC": "2025-10-12T08:07:34.826Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:24.520Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251012/1760256460144_2480.jpg",
+            "nativeName": "韩仁均",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "赛车手韩寒父亲",
+            "gender": "male",
+            "nameZhhans": "韩仁均",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Han Renjun",
+            "source": "https://baike.baidu.com/item/%E9%9F%A9%E4%BB%81%E5%9D%87/4614053",
+            "protectedLevel": 99,
+            "uid": "80968edea6044caab6ae84eaaaaae930",
+            "descEn": "Racer Han Han's father",
+            "createDateUTC": "2025-10-12T08:07:41.009Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:27:25.287Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "8d4361781ea64f07896cc9b1618eeecf",
+            "target": "b84b7f9d21c744f9a53fa973d1320315",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8d4361781ea64f07896cc9b1618eeecf",
+            "target": "0865e66ff05141dfb4749169bfb275df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8d4361781ea64f07896cc9b1618eeecf",
+            "target": "68c4aaca52a74def8817fc326ffa62c8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b84b7f9d21c744f9a53fa973d1320315",
+            "target": "0865e66ff05141dfb4749169bfb275df",
+            "relation": "CHILD"
+        },
+        {
+            "source": "80968edea6044caab6ae84eaaaaae930",
+            "target": "b84b7f9d21c744f9a53fa973d1320315",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b84b7f9d21c744f9a53fa973d1320315",
+            "target": "68c4aaca52a74def8817fc326ffa62c8",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b84b7f9d21c744f9a53fa973d1320315",
+            "target": "8d4361781ea64f07896cc9b1618eeecf",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,207 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1950-07-01T00:00:00Z",
+            "nativeName": "张又侠",
+            "descZhhans": "中国人民解放军上将",
+            "gender": "male",
+            "nameFr": "Zhang Youxia",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q705140",
+            "source": "https://www.wikidata.org/wiki/Q705140",
+            "uid": "e66e5b90468c4d62b061a361c0387dae",
+            "nameRu": "Чжан Юся",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:47:20.241Z",
+            "nameJa": "張又侠",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/e66e5b90468c4d62b061a361c0387dae.jpg",
+            "nameAr": "تشانغ يوشيا",
+            "nameZh": "张又侠",
+            "nameZhhans": "张又侠",
+            "nameEn": "Zhang Youxia",
+            "protectedLevel": "1",
+            "nameKo": "장유샤",
+            "descEn": "General of the Chinese People's Liberation Army",
+            "nationality": "People's Republic of China",
+            "descZh": "中央军委副主席，陆军上将",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张桂芳",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张宗逊的夫人",
+            "gender": "female",
+            "nameZhhans": "杜芳",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AE%97%E9%80%8A#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Du Fang",
+            "protectedLevel": 1,
+            "uid": "c33ba819a21543f69f4da9b19519e3a1",
+            "descEn": "Zhang Zongxun's wife",
+            "createDateUTC": "2025-06-26T11:49:14.997Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:29.012Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1908-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/d4ba55ab8fa64511b3c8cc633ee73022.jpg",
+            "nativeName": "张宗逊",
+            "descZhhans": "中国将领",
+            "gender": "male",
+            "nameZh": "张宗逊",
+            "nameZhhans": "张宗逊",
+            "nameFr": "Zhang Zongxun",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Zongxun",
+            "oid": "Q8070454",
+            "source": "https://www.wikidata.org/wiki/Q8070454",
+            "protectedLevel": "1",
+            "uid": "d4ba55ab8fa64511b3c8cc633ee73022",
+            "descEn": "Chinese general",
+            "nationality": "People's Republic of China",
+            "descFr": "homme politique chinois",
+            "descZh": "中国人民解放军开国上将",
+            "modified": "2025-09-04T12:47:21.120Z",
+            "relationCount": 4,
+            "nameJa": "張宗遜(zh)"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张晓楠",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "张宗逊的女儿",
+            "gender": "female",
+            "nameZhhans": "张晓楠",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Xiaonan",
+            "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AE%97%E9%80%8A#%E5%AE%B6%E5%BA%AD",
+            "protectedLevel": 1,
+            "uid": "9fe627362b6a42ac9d3c9a13c45eae61",
+            "descEn": "Zhang Zongsun's daughter",
+            "createDateUTC": "2025-06-26T11:52:47.819Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:29.871Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "张新侠",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "中国长城工业总公司前总裁",
+            "gender": "male",
+            "nameZhhans": "张新侠",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhang Xinxia",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E6%96%B0%E4%BE%A0/56293644",
+            "protectedLevel": 1,
+            "uid": "353087e65fd04b149d3981fc6e7c4333",
+            "descEn": "Former President of China Great Wall Industry Corporation",
+            "createDateUTC": "2025-06-26T11:50:13.937Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:30.676Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20250626/1750938847398_4270.jpg",
+            "nativeName": "颜晓宁",
+            "creator": "kim@pptrace.com",
+            "descZhhans": "颜金生少将之子，张宗逊上将女婿",
+            "gender": "male",
+            "nameZhhans": "颜晓宁",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Yan Xiaoning",
+            "source": "https://baike.baidu.com/item/%E9%A2%9C%E6%99%93%E5%AE%81/9938066",
+            "protectedLevel": 1,
+            "uid": "63abe6c513cc495d8e7abff99d9b5548",
+            "descEn": "Son of Major General Yan Jinsheng, son-in-law of Admiral Zhang Zongxun.",
+            "createDateUTC": "2025-06-26T11:54:08.070Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:18:31.472Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/393b77d7a5f14626bf7fd97887d0950f.jpg",
+            "nativeName": "颜金生",
+            "descZhhans": "中国人民解放军少将、总政治部原副主任",
+            "gender": "male",
+            "nameZh": "颜金生",
+            "nameZhhans": "颜金生",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yan Jinsheng",
+            "source": "https://www.wikidata.org/wiki/Q8330490",
+            "oid": "Q8330490",
+            "protectedLevel": "1",
+            "uid": "393b77d7a5f14626bf7fd97887d0950f",
+            "descEn": "Major General of the People's Liberation Army of China, former Deputy Director of the General Political Department",
+            "nationality": "People's Republic of China",
+            "modified": "2025-09-04T12:47:21.922Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "c33ba819a21543f69f4da9b19519e3a1",
+            "target": "e66e5b90468c4d62b061a361c0387dae",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4ba55ab8fa64511b3c8cc633ee73022",
+            "target": "e66e5b90468c4d62b061a361c0387dae",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4ba55ab8fa64511b3c8cc633ee73022",
+            "target": "9fe627362b6a42ac9d3c9a13c45eae61",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4ba55ab8fa64511b3c8cc633ee73022",
+            "target": "353087e65fd04b149d3981fc6e7c4333",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d4ba55ab8fa64511b3c8cc633ee73022",
+            "target": "c33ba819a21543f69f4da9b19519e3a1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c33ba819a21543f69f4da9b19519e3a1",
+            "target": "353087e65fd04b149d3981fc6e7c4333",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c33ba819a21543f69f4da9b19519e3a1",
+            "target": "9fe627362b6a42ac9d3c9a13c45eae61",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c33ba819a21543f69f4da9b19519e3a1",
+            "target": "d4ba55ab8fa64511b3c8cc633ee73022",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9fe627362b6a42ac9d3c9a13c45eae61",
+            "target": "63abe6c513cc495d8e7abff99d9b5548",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "393b77d7a5f14626bf7fd97887d0950f",
+            "target": "63abe6c513cc495d8e7abff99d9b5548",
+            "relation": "CHILD"
+        },
+        {
+            "source": "63abe6c513cc495d8e7abff99d9b5548",
+            "target": "9fe627362b6a42ac9d3c9a13c45eae61",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

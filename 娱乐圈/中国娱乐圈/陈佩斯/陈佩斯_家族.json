@@ -1,0 +1,188 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1954-02-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363708008_8538.jpg",
+            "nativeName": "陈佩斯",
+            "descZhhans": "中国演员",
+            "gender": "male",
+            "nameZh": "陈佩斯",
+            "nameZhhans": "陈佩斯",
+            "nameFr": "Chen Peisi",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chen Peisi",
+            "descAr": "ممثل صيني",
+            "oid": "Q8940173",
+            "source": "https://www.wikidata.org/wiki/Q8940173",
+            "protectedLevel": "1",
+            "uid": "371f8dc5552643e58a25a5748e8cbaa7",
+            "descEn": "Chinese actor and director",
+            "nationality": "People's Republic of China",
+            "descFr": "acteur chinois",
+            "descZh": "中国喜剧演员",
+            "modified": "2025-10-02T00:08:28.923Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1989-01-29",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363706276_1964.jpg",
+            "nativeName": "陈大愚",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地男演员",
+            "gender": "male",
+            "nameZhhans": "陈大愚",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Dayu",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E5%A4%A7%E6%84%9A/2891926",
+            "protectedLevel": 1,
+            "uid": "87ebf5e0b6184262b7db836141e71d42",
+            "descEn": "Mainland Chinese male actor",
+            "createDateUTC": "2025-10-02T00:08:27.086Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:58.321Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1918-11-11",
+            "nativeName": "陈强",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363714323_8382.jpg",
+            "descZhhans": "中国企业家",
+            "gender": "male",
+            "nameZh": "陳強",
+            "nameZhhans": "陈强",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chen Qiang",
+            "source": "https://www.wikidata.org/wiki/Q15932985",
+            "oid": "Q15932985",
+            "descAr": "رائد أعمال صيني",
+            "protectedLevel": "1",
+            "uid": "95f53717a3764fa585c41829f39a29be",
+            "nameRu": "Чэнь Цян",
+            "descEn": "Chinese businessman",
+            "descZh": "中国企业家",
+            "modified": "2025-10-02T00:08:35.273Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1950",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363703021_6521.jpg",
+            "nativeName": "陈布达",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "草原恋合唱团团员，表演艺术家陈强的长子",
+            "gender": "male",
+            "nameZhhans": "陈布达",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Buda",
+            "source": "https://baike.baidu.com/item/%E9%99%88%E5%B8%83%E8%BE%BE/5937207",
+            "protectedLevel": 1,
+            "uid": "7e05e529508d429084927adcbacc6a44",
+            "descEn": "Member of the Prairie Love Choir and eldest son of performing artist Chen Qiang",
+            "createDateUTC": "2025-10-02T00:08:23.861Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:24:59.145Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1964-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363721386_4188.jpg",
+            "nativeName": "Lyda Chen-Argerich",
+            "descZhhans": "中国电影剪辑师",
+            "gender": "female",
+            "nameZh": "陈丽达",
+            "nameZhhans": "陈丽达",
+            "nameFr": "Lyda Chen-Argerich",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lyda Chen-Argerich",
+            "oid": "Q48791100",
+            "source": "https://www.wikidata.org/wiki/Q48791100",
+            "protectedLevel": "1",
+            "uid": "e18d61c4e4cd485abfb688946460d819",
+            "descEn": "Chinese film editor",
+            "nationality": "Switzerland",
+            "modified": "2025-10-02T00:24:59.895Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "+1960-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363729345_2524.jpg",
+            "nativeName": "張山",
+            "descZhhans": "台湾艺术家",
+            "gender": "male",
+            "nameZh": "張山",
+            "nameZhhans": "张山",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "CHANG shan",
+            "oid": "Q113463924",
+            "source": "https://www.wikidata.org/wiki/Q113463924",
+            "protectedLevel": "1",
+            "uid": "82c94a74d34b4e8d9d43503861d19ca3",
+            "descEn": "Taiwanese artist",
+            "nationality": "Taiwan",
+            "descZh": "臺灣藝術家",
+            "modified": "2025-10-02T00:25:00.747Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251002/1759363699283_2654.jpg",
+            "nativeName": "张嘉芸",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "国际数据科学比赛金牌得主",
+            "gender": "",
+            "nameZhhans": "张嘉芸",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Jiayun",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E5%98%89%E8%8A%B8/50343548",
+            "protectedLevel": 1,
+            "uid": "f975fe1bd22c4f7ea517650692249d26",
+            "descEn": "Gold medalist in the International Data Science Competition",
+            "createDateUTC": "2025-10-02T00:08:20.280Z",
+            "nationality": "",
+            "modified": "2025-10-02T00:25:01.516Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "371f8dc5552643e58a25a5748e8cbaa7",
+            "target": "87ebf5e0b6184262b7db836141e71d42",
+            "relation": "CHILD"
+        },
+        {
+            "source": "95f53717a3764fa585c41829f39a29be",
+            "target": "371f8dc5552643e58a25a5748e8cbaa7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "95f53717a3764fa585c41829f39a29be",
+            "target": "7e05e529508d429084927adcbacc6a44",
+            "relation": "CHILD"
+        },
+        {
+            "source": "95f53717a3764fa585c41829f39a29be",
+            "target": "e18d61c4e4cd485abfb688946460d819",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e18d61c4e4cd485abfb688946460d819",
+            "target": "82c94a74d34b4e8d9d43503861d19ca3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e18d61c4e4cd485abfb688946460d819",
+            "target": "f975fe1bd22c4f7ea517650692249d26",
+            "relation": "CHILD"
+        },
+        {
+            "source": "82c94a74d34b4e8d9d43503861d19ca3",
+            "target": "f975fe1bd22c4f7ea517650692249d26",
+            "relation": "CHILD"
+        },
+        {
+            "source": "82c94a74d34b4e8d9d43503861d19ca3",
+            "target": "e18d61c4e4cd485abfb688946460d819",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

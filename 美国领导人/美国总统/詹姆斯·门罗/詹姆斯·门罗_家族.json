@@ -1,0 +1,2501 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1758-04-28T00:00:00Z",
+            "nativeName": "James Monroe",
+            "descJa": "アメリカ合衆国の大統領",
+            "descZhhans": "美国第5任总统",
+            "gender": "male",
+            "nameFr": "James Monroe",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q11815",
+            "source": "https://www.wikidata.org/wiki/Q11815",
+            "uid": "970535ec8bbf4104bc7c7469e66f06a5",
+            "nameRu": "Джеймс Монро",
+            "descFr": "président des États-Unis de 1817 à 1825 (1758-1831)",
+            "modified": "2025-11-17T06:37:55.204Z",
+            "descRu": "американский политический и государственный деятель, пятый президент США",
+            "nameJa": "ジェームズ・モンロー",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/970535ec8bbf4104bc7c7469e66f06a5.webp",
+            "nameAr": "جيمس مونرو",
+            "nameZh": "詹姆斯·门罗",
+            "nameZhhans": "詹姆斯·门罗",
+            "nameEn": "James Monroe",
+            "protectedLevel": 99,
+            "nameKo": "제임스 먼로",
+            "descEn": "president of the United States from 1817 to 1825",
+            "nationality": "United States of America",
+            "descZh": "美国第5任总统",
+            "relationCount": 6,
+            "descKo": "미국의 제5대 대통령 (1758–1831)"
+        },
+        {
+            "birthday": "+1727-03-28T00:00:00Z",
+            "descZhhans": "(1727-1774)",
+            "gender": "male",
+            "nameZhhans": "斯宾塞·门罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Spence Monroe",
+            "source": "https://www.wikidata.org/wiki/Q20760318",
+            "oid": "Q20760318",
+            "protectedLevel": 99,
+            "uid": "6aca429de1fb428fadac45109139304f",
+            "descEn": "(1727-1774)",
+            "modified": "2025-11-16T10:04:07.756Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1802-04-08T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/8668c9c6b2864723a3dd734e711ec7b6.webp",
+            "nativeName": "Maria Hester Monroe Gouverneur",
+            "descZhhans": "美国总统詹姆斯·门罗（1803-1850）的女儿",
+            "gender": "female",
+            "nameZhhans": "玛丽亚·赫斯特·摩纳告·古韦纽尔",
+            "nameFr": "Maria Hester Monroe Gouverneur",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Maria Hester Monroe Gouverneur",
+            "oid": "Q21009917",
+            "source": "https://www.wikidata.org/wiki/Q21009917",
+            "protectedLevel": 99,
+            "uid": "8668c9c6b2864723a3dd734e711ec7b6",
+            "nameRu": "Мария Эстер Монро Гувернер",
+            "descEn": "daughter of U.S. president James Monroe (1803-1850)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:56.006Z",
+            "relationCount": 7,
+            "nameJa": "マリア・ヘスター・モンロ・ガバヌーア"
+        },
+        {
+            "birthday": "+1799-05-00T00:00:00Z",
+            "descZhhans": "1799-1800",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·斯宾塞·门罗",
+            "nameFr": "James Spence Monroe",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Spence Monroe",
+            "oid": "Q75766944",
+            "source": "https://www.wikidata.org/wiki/Q75766944",
+            "protectedLevel": 99,
+            "uid": "9553a0a2439a4e09a5bf5bdc3abcfab1",
+            "nameRu": "Джеймс Спенсер Монро",
+            "descEn": "(1799-1800)",
+            "modified": "2025-11-16T10:04:09.268Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1730-00-00T00:00:00Z",
+            "nameAr": "إليزابيث جونز",
+            "descZhhans": "美国总统詹姆斯·门罗（1730-1772）之母",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·琼斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Jones",
+            "source": "https://www.wikidata.org/wiki/Q75766947",
+            "oid": "Q75766947",
+            "protectedLevel": 99,
+            "uid": "df501f1c44b043bd957f8b79f8287f12",
+            "descEn": "mother of US President James Monroe (1730-1772)",
+            "modified": "2025-11-16T10:04:10.038Z",
+            "relationCount": 8,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1786-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0bfda303c132413fbdbbe6f3f849141f.webp",
+            "nativeName": "Eliza Kortright Monroe Hay",
+            "descZhhans": "在父亲詹姆斯·门罗担任总统期间担任非官方第一夫人的美国社交名媛",
+            "gender": "female",
+            "nameZh": "伊丽莎·门罗·海伊",
+            "nameZhhans": "伊丽莎·门罗·海伊",
+            "nameFr": "Eliza Kortright Monroe Hay",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eliza Kortright Monroe Hay",
+            "oid": "Q21009915",
+            "source": "https://www.wikidata.org/wiki/Q21009915",
+            "protectedLevel": 99,
+            "uid": "0bfda303c132413fbdbbe6f3f849141f",
+            "nameRu": "Элиза Кортрайт Монро Хэй",
+            "descEn": "American socialite who acted as unofficial First Lady during her father James Monroe's presidency",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:56.778Z",
+            "relationCount": 4,
+            "nameJa": "エライザ・モンロー・ヘイ"
+        },
+        {
+            "birthday": "+1768-06-30T00:00:00Z",
+            "nativeName": "Elizabeth Kortright Monroe",
+            "descZhhans": "美国第一夫人（1817年至1825年）",
+            "gender": "female",
+            "nameFr": "Elizabeth Monroe",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسية أمريكية",
+            "oid": "Q233628",
+            "source": "https://www.wikidata.org/wiki/Q233628",
+            "uid": "ed25560b4f2e4995800eef33b94640ea",
+            "nameRu": "Элизабет Монро",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-17T06:37:57.543Z",
+            "nameJa": "エリザベス・モンロー",
+            "descRu": "супруга президента США Джеймса Монро",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ed25560b4f2e4995800eef33b94640ea.webp",
+            "nameAr": "إليزابيث مونرو",
+            "nameZh": "伊丽莎白·门罗",
+            "nameZhhans": "伊丽莎白·门罗",
+            "nameEn": "Elizabeth Monroe",
+            "protectedLevel": 99,
+            "nameKo": "엘리자베스 먼로",
+            "descEn": "First Lady of the United States from 1817 to 1825",
+            "nationality": "United States of America",
+            "relationCount": 6
+        },
+        {
+            "birthday": "+1754-01-01T00:00:00Z",
+            "descZhhans": "（生于1754年）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·门罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Monroe",
+            "oid": "Q75766949",
+            "source": "https://www.wikidata.org/wiki/Q75766949",
+            "protectedLevel": 99,
+            "uid": "8e57f36d36a54452929dc616be6c1341",
+            "descEn": "(born 1754)",
+            "modified": "2025-11-16T10:04:12.411Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1759-01-01T00:00:00Z",
+            "descZhhans": "出生于1759年",
+            "gender": "male",
+            "nameZhhans": "斯宾塞·门罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Spence Monroe",
+            "source": "https://www.wikidata.org/wiki/Q75766951",
+            "oid": "Q75766951",
+            "protectedLevel": 99,
+            "uid": "6f14ee36888f425c84fb1752bcf6d421",
+            "descEn": "(born 1759)",
+            "modified": "2025-11-16T10:04:13.251Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1760-00-00T00:00:00Z",
+            "descZhhans": "（1826年去世）",
+            "gender": "male",
+            "nameZhhans": "安德鲁·门罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew Monroe",
+            "source": "https://www.wikidata.org/wiki/Q75766953",
+            "oid": "Q75766953",
+            "protectedLevel": 99,
+            "uid": "e6f8f42b58ae4493abfdf039a8d0a097",
+            "descEn": "(died 1836)",
+            "modified": "2025-11-16T10:04:14.071Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1699-00-00T00:00:00Z",
+            "descZhhans": "(1699 - 1754)",
+            "gender": "female",
+            "nameZhhans": "克里斯蒂安·泰勒",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Christian Tyler",
+            "oid": "Q96199909",
+            "source": "https://www.wikidata.org/wiki/Q96199909",
+            "protectedLevel": 99,
+            "uid": "a67737d317a740fc8d2aabd3fa42ec83",
+            "descEn": "(1699 - 1754)",
+            "modified": "2025-11-16T10:04:14.884Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "- 1735",
+            "gender": "male",
+            "nameZhhans": "安德鲁·门罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew Monroe",
+            "source": "https://www.wikidata.org/wiki/Q96199902",
+            "oid": "Q96199902",
+            "protectedLevel": 99,
+            "uid": "fbeee11deef045f7912d7b67813a0ccf",
+            "descEn": "- 1735",
+            "modified": "2025-11-16T10:36:49.241Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1764-01-01T00:00:00Z",
+            "descZhhans": "(1764-1824)",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·琼斯·门罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Jones Monroe",
+            "oid": "Q75766955",
+            "source": "https://www.wikidata.org/wiki/Q75766955",
+            "protectedLevel": 99,
+            "uid": "8c6abb6630644d598912521dde09c99f",
+            "descEn": "(1764-1824)",
+            "modified": "2025-11-16T10:04:15.658Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1824-00-00T00:00:00Z",
+            "nativeName": "Elizabeth Kortright Gouverneur Heiskell",
+            "descZhhans": "美国总统詹姆斯·门罗（1828-1868）的孙女",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·柯特雷·古韦诺尔·海斯克",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q105148559",
+            "nameEn": "Elizabeth Kortright Gouverneur Heiskell",
+            "source": "https://www.wikidata.org/wiki/Q105148559",
+            "protectedLevel": 99,
+            "uid": "622fd296dd74405f8cfb671814daba91",
+            "descEn": "granddaughter of U.S. president James Monroe (182_-1868)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:04:16.438Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1822-00-00T00:00:00Z",
+            "nativeName": "James Monroe Gouverneur",
+            "descZhhans": "美国第五任总统詹姆斯·门罗（1822-1885）的孙子",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·门罗·古韦尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Monroe Gouverneur",
+            "oid": "Q105148368",
+            "source": "https://www.wikidata.org/wiki/Q105148368",
+            "protectedLevel": 99,
+            "uid": "b9589b984ac248cbbc558b24993fd585",
+            "descEn": "grandson of U.S. president James Monroe (1822-1885)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:04:17.291Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1826-06-26T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/af6fbbee1a294beaa32b10f41ccb1652.webp",
+            "descZhhans": "美国外交官和陆军军官（1826-1880）",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·L·古维纽尔 Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel L. Gouverneur Jr.",
+            "source": "https://www.wikidata.org/wiki/Q99337252",
+            "oid": "Q99337252",
+            "protectedLevel": 99,
+            "uid": "af6fbbee1a294beaa32b10f41ccb1652",
+            "descEn": "American diplomat and army officer (1826-1880)",
+            "modified": "2025-11-17T06:37:58.378Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1821-00-00T00:00:00Z",
+            "nativeName": "Hester Gouverneur",
+            "descZhhans": "美国总统詹姆斯·门罗（1821-1825）的孙女",
+            "gender": "female",
+            "nameZhhans": "赫斯特·古弗纳尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hester Gouverneur",
+            "oid": "Q105148889",
+            "source": "https://www.wikidata.org/wiki/Q105148889",
+            "protectedLevel": 99,
+            "uid": "808cd253d4f3409484b338575f56d6b4",
+            "descEn": "granddaughter of U.S. president James Monroe (1821-1821)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:04:18.811Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1799-01-01T00:00:00Z",
+            "nativeName": "Samuel L. Gouverneur",
+            "descZhhans": "美国政治人物",
+            "gender": "male",
+            "nameZhhans": "塞缪尔·L·古弗内尔",
+            "nameFr": "Samuel L. Gouverneur",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel L. Gouverneur",
+            "oid": "Q7411943",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "source": "https://www.wikidata.org/wiki/Q7411943",
+            "protectedLevel": 99,
+            "uid": "1fc406352c094b50ad018c5353b23f57",
+            "descEn": "American politician",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain",
+            "descZh": "美國政治人物",
+            "modified": "2025-11-16T08:37:17.496Z",
+            "relationCount": 7,
+            "nameJa": "サミュエル・ローレンス・ガバナー",
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1700-01-01T00:00:00Z",
+            "descZhhans": "1687-1762",
+            "gender": "female",
+            "nameZhhans": "海丝特·戴维斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96083616",
+            "nameEn": "Hester Davis",
+            "source": "https://www.wikidata.org/wiki/Q96083616",
+            "protectedLevel": 99,
+            "uid": "61362c2d7c0f4bdaaf518e572ac9a714",
+            "descEn": "(1687-1762)",
+            "modified": "2025-11-16T10:04:19.579Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1695-01-01T00:00:00Z",
+            "nameAr": "جيمس جونز",
+            "descZhhans": "1695-",
+            "gender": "male",
+            "nameZhhans": "詹姆斯 乔恩斯",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q77215517",
+            "nameEn": "James Jones",
+            "source": "https://www.wikidata.org/wiki/Q77215517",
+            "protectedLevel": 99,
+            "uid": "d9bfc2b66645415dbae6818808baf57a",
+            "descEn": "1695-",
+            "modified": "2025-11-16T10:04:20.391Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1809-09-00T00:00:00Z",
+            "descZhhans": "贵族身份编号=322130",
+            "gender": "female",
+            "nameZhhans": "霍尔滕西亚·海",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hortensia Hay",
+            "source": "https://www.wikidata.org/wiki/Q75764485",
+            "oid": "Q75764485",
+            "protectedLevel": 99,
+            "uid": "8103cfbf470246d4b95ec152ef56b428",
+            "descEn": "Peerage person ID=322130",
+            "modified": "2025-11-16T10:04:21.297Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1765-12-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a3a72f39f54f4972b070413733122033.webp",
+            "nativeName": "George Hay",
+            "descZhhans": "美国联邦法官",
+            "nameAr": "جورج هاي",
+            "gender": "male",
+            "nameZhhans": "乔治·海",
+            "nameFr": "George Hay",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "George Hay",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q5540334",
+            "source": "https://www.wikidata.org/wiki/Q5540334",
+            "protectedLevel": 99,
+            "uid": "a3a72f39f54f4972b070413733122033",
+            "descEn": "United States federal judge",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:59.138Z",
+            "relationCount": 2,
+            "nameJa": "ジョージ・ヘイ (裁判官)"
+        },
+        {
+            "birthday": "+1728-11-27T00:00:00Z",
+            "descZhhans": "估计1728年至1794年前（约66年）",
+            "gender": "male",
+            "nameZhhans": "劳伦斯·科尔特莱特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lawrence Kortright",
+            "oid": "Q21549611",
+            "source": "https://www.wikidata.org/wiki/Q21549611",
+            "protectedLevel": 99,
+            "uid": "0ef44675311547388061def76abdb62b",
+            "nameRu": "Лоуренс Кортрайт",
+            "descEn": "Est 1728 - Bef 1794  (~ 66 years)",
+            "modified": "2025-11-16T10:04:22.971Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1735-01-01T00:00:00Z",
+            "descZhhans": "第一夫人伊丽莎白·门罗的母亲",
+            "gender": "female",
+            "nameZhhans": "汉娜·阿斯平华",
+            "nameFr": "Hannah Aspinwall",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hannah Aspinwall",
+            "oid": "Q89498873",
+            "source": "https://www.wikidata.org/wiki/Q89498873",
+            "protectedLevel": 99,
+            "uid": "775ae424e3174107a7f5ce305cb1ec2f",
+            "nameRu": "Ханна Аспинуолл",
+            "descEn": "Mother of first lady Elizabeth Monroe",
+            "modified": "2025-11-16T10:04:23.920Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1844-06-05T00:00:00Z",
+            "nativeName": "James Monroe Heiskell",
+            "descZhhans": "(1844-1899)",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·门罗·希斯克尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Monroe Heiskell",
+            "oid": "Q111765778",
+            "source": "https://www.wikidata.org/wiki/Q111765778",
+            "protectedLevel": 99,
+            "uid": "e55bba1f72804dba98442bf5a28451c2",
+            "descEn": "(1844-1899)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:04:24.715Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1860-07-23T00:00:00Z",
+            "descZhhans": "博物馆创始人及詹姆斯·门罗的后裔",
+            "gender": "female",
+            "nameZhhans": "罗斯·古弗纳尔·霍斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Rose Gouverneur Hoes",
+            "oid": "Q129191702",
+            "source": "https://www.wikidata.org/wiki/Q129191702",
+            "protectedLevel": 99,
+            "uid": "35eb345f182845f9907c7fffbdcd1026",
+            "descEn": "museum founder and descendent of James Monroe",
+            "modified": "2025-11-16T10:04:25.468Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1821-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/af64b8d866594a338cc27ba0ad658e36.webp",
+            "nativeName": "Marian Gouverneur",
+            "descZhhans": "回忆录作家",
+            "gender": "female",
+            "nameZhhans": "玛丽安·古韦诺尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Marian Gouverneur",
+            "oid": "Q99337271",
+            "source": "https://www.wikidata.org/wiki/Q99337271",
+            "protectedLevel": 99,
+            "uid": "af64b8d866594a338cc27ba0ad658e36",
+            "descEn": "memoirist",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:37:59.938Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1770-01-01T00:00:00Z",
+            "descZhhans": "1775-1842",
+            "gender": "female",
+            "nameZhhans": "赫斯特·科特赖特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hester Kortright",
+            "oid": "Q21549443",
+            "source": "https://www.wikidata.org/wiki/Q21549443",
+            "protectedLevel": 99,
+            "uid": "bc49651ff9b84b8c8f88cec75ab71ae6",
+            "descEn": "(1775-1842)",
+            "modified": "2025-11-16T10:04:27.019Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1753-01-01T00:00:00Z",
+            "descZhhans": "(1753 - 1802)",
+            "gender": "male",
+            "nameZhhans": "尼古拉斯·古韦纳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Nicholas Gouverneur",
+            "oid": "Q96083609",
+            "source": "https://www.wikidata.org/wiki/Q96083609",
+            "protectedLevel": 99,
+            "uid": "4a1532a6f5ce42288524264fa42aecbf",
+            "descEn": "(1753 - 1802)",
+            "modified": "2025-11-16T10:04:27.778Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1727-01-01T00:00:00Z",
+            "nativeName": "Joseph Jones",
+            "nameAr": "جوزيف جونز",
+            "descZhhans": "美国政治家（1727-1805）",
+            "gender": "male",
+            "nameZh": "约瑟夫·琼斯",
+            "nameZhhans": "约瑟夫·琼斯",
+            "nameFr": "Joseph Jones",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Jones",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1707352",
+            "source": "https://www.wikidata.org/wiki/Q1707352",
+            "protectedLevel": 99,
+            "uid": "2e5cff02502740b3b3f2b9abf1329b34",
+            "nameRu": "Джозеф Джонс",
+            "descEn": "American politician (1727-1805)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-16T10:04:28.564Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1799-09-10T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/aa442cb2c1754443b32696978d4651f1.webp",
+            "nativeName": "James Monroe",
+            "nameAr": "جيمس مونرو",
+            "descZhhans": "纽约的美国国会议员（1799-1870）",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·门罗",
+            "nameFr": "James Monroe",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Monroe",
+            "descAr": "سياسي من الولايات المتحدة الأمريكية",
+            "oid": "Q336615",
+            "source": "https://www.wikidata.org/wiki/Q336615",
+            "protectedLevel": 99,
+            "uid": "aa442cb2c1754443b32696978d4651f1",
+            "descEn": "American congressman for New York (1799-1870)",
+            "nationality": "United States of America",
+            "descFr": "homme politique américain (1799-1870)",
+            "modified": "2025-11-17T06:38:00.759Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1791-10-07T00:00:00Z",
+            "nativeName": "Thomas Bell Monroe",
+            "nameAr": "توماس بيل مونرو",
+            "descZhhans": "美国联邦法官（1791-1865）",
+            "gender": "male",
+            "nameZh": "托馬斯·貝蒙門羅",
+            "nameZhhans": "托马斯·贝蒙门罗",
+            "nameFr": "Thomas Bell Monroe",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Bell Monroe",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q1754628",
+            "source": "https://www.wikidata.org/wiki/Q1754628",
+            "protectedLevel": 99,
+            "uid": "2c1bb938cb294512ad220bd2ef00fbdc",
+            "descEn": "United States federal judge (1791-1865)",
+            "nationality": "United States of America",
+            "descFr": "politicien américain",
+            "modified": "2025-11-16T10:04:30.214Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1770-00-00T00:00:00Z",
+            "descZhhans": "1770-1819",
+            "gender": "female",
+            "nameZhhans": "安贝尔",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96083607",
+            "nameEn": "Ann Bell",
+            "source": "https://www.wikidata.org/wiki/Q96083607",
+            "protectedLevel": 99,
+            "uid": "4af9a30b663f4977adaccae190fbee6b",
+            "descEn": "(1770-1819)",
+            "modified": "2025-11-16T10:04:31.058Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1788-09-20T00:00:00Z",
+            "descZhhans": "巴尔的摩律师 1788-1860",
+            "gender": "male",
+            "nameZhhans": "劳埃德·尼古拉斯·罗杰斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lloyd Nicholas Rogers",
+            "source": "https://www.wikidata.org/wiki/Q75764487",
+            "oid": "Q75764487",
+            "protectedLevel": 99,
+            "uid": "9197fb5390b74434bd5209e631fa09ce",
+            "descEn": "Baltimore attorney 1788-1860",
+            "modified": "2025-11-16T10:04:31.911Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "建于1706年",
+            "gender": "female",
+            "nameZhhans": "赫斯特·康纳",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96311166",
+            "nameEn": "Hester Canon",
+            "source": "https://www.wikidata.org/wiki/Q96311166",
+            "protectedLevel": 99,
+            "uid": "d70c10dbdcb44fdba91936421f5a8a15",
+            "descEn": "Est 1706 -",
+            "modified": "2025-11-16T10:36:49.986Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "纽约商人，约1704-1745",
+            "gender": "male",
+            "nameZhhans": "康纳利斯·科特赖特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cornelius Kortright",
+            "source": "https://www.wikidata.org/wiki/Q21549163",
+            "oid": "Q21549163",
+            "protectedLevel": 99,
+            "uid": "75bbd60afd354deb8870605e84cbf8bd",
+            "descEn": "New York merchant, c.1704-1745",
+            "modified": "2025-11-16T10:36:50.776Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "- 1810",
+            "gender": "male",
+            "nameZhhans": "约翰·科特赖特船长",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Capt. John Kortright",
+            "source": "https://www.wikidata.org/wiki/Q21549024",
+            "oid": "Q21549024",
+            "protectedLevel": 99,
+            "uid": "b059b76233144d89970305c02c980eef",
+            "descEn": "- 1810",
+            "modified": "2025-11-16T10:36:51.600Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1706-00-00T00:00:00Z",
+            "descZhhans": "贵族身份编号=322512",
+            "gender": "male",
+            "nameZhhans": "约翰·阿斯平沃尔",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q75765259",
+            "nameEn": "John Aspinwall",
+            "source": "https://www.wikidata.org/wiki/Q75765259",
+            "protectedLevel": 99,
+            "uid": "9954673bf01f4decae94a5b281f72ceb",
+            "descEn": "Peerage person ID=322512",
+            "modified": "2025-11-16T10:04:32.725Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1705-00-00T00:00:00Z",
+            "descZhhans": "大约1708年 - 1765年12月4日",
+            "gender": "female",
+            "nameZhhans": "莎拉·桑兹",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96311178",
+            "nameEn": "Sarah Sands",
+            "source": "https://www.wikidata.org/wiki/Q96311178",
+            "protectedLevel": 99,
+            "uid": "57c471aa50474b8194796413613ca65f",
+            "nameRu": "Сара Сэндс",
+            "descEn": "Abt 1708 - 4 Dec 1765",
+            "modified": "2025-11-16T10:04:33.515Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1666-01-01T00:00:00Z",
+            "descZhhans": "1666 - 1737年3月13日之后 (日期将会)",
+            "gender": "male",
+            "nameZhhans": "威廉·门罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Monroe",
+            "source": "https://www.wikidata.org/wiki/Q96199904",
+            "oid": "Q96199904",
+            "protectedLevel": 99,
+            "uid": "9939e03939614d07b73238415c66cf7f",
+            "descEn": "1666 - Aft 13 Mar 1737 (date will)",
+            "modified": "2025-11-16T10:04:34.371Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1670-00-00T00:00:00Z",
+            "descZhhans": "(1670-1737)",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·鲍科克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Bowcock",
+            "oid": "Q96199907",
+            "source": "https://www.wikidata.org/wiki/Q96199907",
+            "protectedLevel": 99,
+            "uid": "e1de728e3e654f9788b45b2f067154a1",
+            "descEn": "(1670-1737)",
+            "modified": "2025-11-16T10:04:35.151Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1722-00-00T00:00:00Z",
+            "descZhhans": "1722年至1771年",
+            "gender": "female",
+            "nameZhhans": "玛丽·塔利亚费洛",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Taliaferro",
+            "oid": "Q96083617",
+            "source": "https://www.wikidata.org/wiki/Q96083617",
+            "protectedLevel": 99,
+            "uid": "c6a055c4aae34527919b31748adc662d",
+            "descEn": "(1722-1771)",
+            "modified": "2025-11-16T10:04:35.952Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1741-01-01T00:00:00Z",
+            "descZhhans": "与一位著名的美国政治家结婚，家族与一位美国总统以及具有影响力的历史人物有血缘关系。",
+            "gender": "female",
+            "nameZhhans": "玛丽·沃\n",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Waugh",
+            "source": "https://www.wikidata.org/wiki/Q96083618",
+            "oid": "Q96083618",
+            "protectedLevel": 99,
+            "uid": "7db0c592d2e14edeafbea228f3d12793",
+            "descEn": "Married to a prominent American politician, with familial ties to a U.S. President and influential historical figures.",
+            "modified": "2025-11-27T11:14:43.072Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1886-06-27T00:00:00Z",
+            "nativeName": "Marian Gouverneur Heiskell",
+            "descZhhans": "（1886-1931）",
+            "gender": "female",
+            "nameZhhans": "玛丽安·古维尼尔·海斯凯尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Marian Gouverneur Heiskell",
+            "oid": "Q111765974",
+            "source": "https://www.wikidata.org/wiki/Q111765974",
+            "protectedLevel": 99,
+            "uid": "a9ae3d71b16244f8b30519e025dcbc46",
+            "descEn": "(1886-1931)",
+            "nationality": "United States of America",
+            "modified": "2025-11-16T10:04:36.872Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1801-00-00T00:00:00Z",
+            "descZhhans": "（1801年－1867年1月18日）",
+            "gender": "female",
+            "nameZhhans": "玛丽亚·夏洛特·卡德沃拉德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Maria Charlotte Cadwalader",
+            "oid": "Q117246779",
+            "source": "https://www.wikidata.org/wiki/Q117246779",
+            "protectedLevel": 99,
+            "uid": "e03c69efcc0e422698318280ba7a74a2",
+            "descEn": "(1801 - 18 Jan 1867)",
+            "modified": "2025-11-16T10:04:37.678Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1720-02-21T00:00:00Z",
+            "descZhhans": "1720-1778",
+            "gender": "male",
+            "nameZhhans": "塞缪尔  古耶纳尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Samuel Gouverneur",
+            "source": "https://www.wikidata.org/wiki/Q96083611",
+            "oid": "Q96083611",
+            "protectedLevel": 99,
+            "uid": "da0bf2ab349a49c099424a367cfcf195",
+            "descEn": "(1720-1778)",
+            "modified": "2025-11-16T10:04:38.478Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1720-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7f068eb8f74247d0bd06fe90ebef2c18.webp",
+            "descZhhans": "历史人物，也是尼古拉斯·古韦尼尔的父母，通过与著名政治和总统世系的家族关系，为美国遗产做出了贡献。",
+            "gender": "female",
+            "nameZhhans": "约翰逊经验",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Experience Johnson",
+            "oid": "Q96083612",
+            "source": "https://www.wikidata.org/wiki/Q96083612",
+            "protectedLevel": 99,
+            "uid": "7f068eb8f74247d0bd06fe90ebef2c18",
+            "descEn": "Historical figure and parent of Nicholas Gouverneur, contributing to American heritage through familial ties to prominent political and presidential lineage.",
+            "modified": "2025-11-27T11:14:43.869Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1818-01-22T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/2bdbe305107b4a42906596b81145fe20.webp",
+            "descZhhans": "1818年－1896年",
+            "gender": "male",
+            "nameZhhans": "艾德蒙·洛法·罗杰斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edmund Law Rogers",
+            "source": "https://www.wikidata.org/wiki/Q108687804",
+            "oid": "Q108687804",
+            "protectedLevel": 99,
+            "uid": "2bdbe305107b4a42906596b81145fe20",
+            "descEn": "(1818-1896)",
+            "modified": "2025-11-17T06:38:02.478Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1753-04-07T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/ae748b25aa5d43229aa46e583e46fd6c.webp",
+            "descZhhans": "巴尔的摩商人 1753-1822",
+            "gender": "male",
+            "nameZhhans": "尼古拉斯·罗杰斯",
+            "nameFr": "Nicholas Rogers",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Nicholas Rogers",
+            "oid": "Q98443483",
+            "source": "https://www.wikidata.org/wiki/Q98443483",
+            "protectedLevel": 99,
+            "uid": "ae748b25aa5d43229aa46e583e46fd6c",
+            "descEn": "Baltimore merchant 1753-1822",
+            "modified": "2025-11-17T06:38:03.340Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1797-01-19T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/4b12dea94db343d09ee9a17ec2ea843f.webp",
+            "descZhhans": "玛莎·华盛顿的曾孙女",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·帕克·劳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Parke Law",
+            "oid": "Q75490547",
+            "source": "https://www.wikidata.org/wiki/Q75490547",
+            "protectedLevel": 99,
+            "uid": "4b12dea94db343d09ee9a17ec2ea843f",
+            "descEn": "great granddaughter of Martha Washington",
+            "modified": "2025-11-17T06:36:52.140Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "+1824-04-14T00:00:00Z",
+            "descZhhans": "F；出生于1824年4月14日；卒于1906年8月22日",
+            "gender": "female",
+            "nameZhhans": "弗朗西斯·门罗",
+            "nameFr": "Frances Monroe",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q95511221",
+            "nameEn": "Frances Monroe",
+            "source": "https://www.wikidata.org/wiki/Q95511221",
+            "protectedLevel": 99,
+            "uid": "6227cbd02e35465c864d9c68e107afc5",
+            "descEn": "F; born 1824 April 14; died 1906 August 22",
+            "modified": "2025-11-16T10:04:40.939Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1799-01-01T00:00:00Z",
+            "descZhhans": "1799-1852",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·玛丽·达洛克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Mary Douglas",
+            "oid": "Q96083606",
+            "source": "https://www.wikidata.org/wiki/Q96083606",
+            "protectedLevel": 99,
+            "uid": "5c348920ded64957a45a4963157c7b46",
+            "descEn": "(1799-1852)",
+            "modified": "2025-11-16T10:04:41.758Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "法官",
+            "gender": "male",
+            "nameZhhans": "维克多·蒙罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Victor Monroe",
+            "source": "https://www.wikidata.org/wiki/Q122411367",
+            "oid": "Q122411367",
+            "protectedLevel": 99,
+            "uid": "302ce922d2654f57bd0f645f7e46c37d",
+            "descEn": "judge",
+            "modified": "2025-11-16T10:36:52.464Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "美国联邦法官的妻子和独立宣言签署人的孙女。",
+            "gender": "female",
+            "nameZhhans": "埃丽莎·帕尔默·门罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Eliza Palmer Monroe",
+            "source": "https://www.wikidata.org/wiki/Q122411319",
+            "oid": "Q122411319",
+            "protectedLevel": 99,
+            "uid": "7ff4d777fe5d483fa54b4a9589612318",
+            "descEn": "Wife of a U.S. federal judge and granddaughter of a signer of the Declaration of Independence.",
+            "modified": "2025-11-27T11:16:32.737Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "她是约翰·科尔特赖特船长的女儿，也是詹姆斯·门罗总统的后裔，与美国著名的历史人物和族谱有联系。",
+            "gender": "female",
+            "nameZhhans": "赫斯特·玛丽·考特赖特",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hester Mary Kortright",
+            "source": "https://www.wikidata.org/wiki/Q21549446",
+            "oid": "Q21549446",
+            "protectedLevel": 99,
+            "uid": "bbb235c445d640528a4b84232947d7ef",
+            "descEn": "Daughter of Capt. John Kortright and descendant of President James Monroe, she is connected to notable American historical figures and lineage.",
+            "modified": "2025-11-27T11:16:33.627Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1767-01-01T00:00:00Z",
+            "descZhhans": "伦敦，1767年1月28日至1796年",
+            "gender": "male",
+            "nameZhhans": "威廉·史密斯·阿斯平瓦尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Smith Aspinwall",
+            "source": "https://www.wikidata.org/wiki/Q97137070",
+            "oid": "Q97137070",
+            "protectedLevel": 99,
+            "uid": "c6230c522578408aa1bd7b284db1d5eb",
+            "descEn": "1767 - 28 Jan 1796 London",
+            "modified": "2025-11-16T10:04:42.634Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1685-00-00T00:00:00Z",
+            "descZhhans": "不确定的1685年至1712年",
+            "gender": "female",
+            "nameZhhans": "汉娜·迪恩",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96198472",
+            "nameEn": "Hannah Deane",
+            "source": "https://www.wikidata.org/wiki/Q96198472",
+            "protectedLevel": 99,
+            "uid": "3489e2966bc741f28a90d5588489d291",
+            "descEn": "1685 - uncertain 1712",
+            "modified": "2025-11-16T10:04:43.431Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "第一夫人伊丽莎白·门罗的亲属与美国总统历史有关的家族遗产。",
+            "gender": "male",
+            "nameZhhans": "吉尔伯特·阿斯平威尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Gilbert Aspinwall",
+            "source": "https://www.wikidata.org/wiki/Q126275672",
+            "oid": "Q126275672",
+            "protectedLevel": 99,
+            "uid": "e6ef77ae30ab4cf68f41870581008139",
+            "descEn": "Relatives of First Lady Elizabeth Monroe, with a family legacy connected to U.S. presidential history.",
+            "modified": "2025-11-27T11:16:34.427Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1774-02-10T00:00:00Z",
+            "descZhhans": "(1774-1847)",
+            "gender": "male",
+            "nameZhhans": "约翰·阿斯平韦",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Aspinwall",
+            "source": "https://www.wikidata.org/wiki/Q75765206",
+            "oid": "Q75765206",
+            "protectedLevel": 99,
+            "uid": "2f9cc1293d46445291b69eae9acd9c33",
+            "descEn": "(1774-1847)",
+            "modified": "2025-11-16T10:04:44.179Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1673-01-01T00:00:00Z",
+            "descZhhans": "1673年10月9日，泥泞河（布鲁克莱恩），马萨诸塞州。",
+            "gender": "male",
+            "nameZhhans": "约瑟夫·阿斯平沃尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Joseph Aspinwall",
+            "source": "https://www.wikidata.org/wiki/Q96198466",
+            "oid": "Q96198466",
+            "protectedLevel": 99,
+            "uid": "ddcbb0f479a24df985ccac8ade5bea8b",
+            "descEn": "9 Oct 1673 Muddy River (Brookline), MA -",
+            "modified": "2025-11-16T10:04:44.954Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1735-00-00T00:00:00Z",
+            "descZhhans": "贵族人士编号=322511",
+            "gender": "female",
+            "nameZhhans": "丽贝卡·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Rebecca Smith",
+            "source": "https://www.wikidata.org/wiki/Q75765258",
+            "oid": "Q75765258",
+            "protectedLevel": 99,
+            "uid": "e8f48d09a37341a5b03d079fde763d89",
+            "descEn": "Peerage person ID=322511",
+            "modified": "2025-11-16T10:04:45.701Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1662-01-01T00:00:00Z",
+            "descZhhans": "1662 - 1731或1733",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·桑兹",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "James Sands",
+            "source": "https://www.wikidata.org/wiki/Q96311179",
+            "oid": "Q96311179",
+            "protectedLevel": 99,
+            "uid": "5c0b8d5ce3e94b4ba061319bc88caafe",
+            "nameRu": "Джеймс Сэндс",
+            "descEn": "1662 - 1731 or 1733",
+            "modified": "2025-11-16T10:04:46.491Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1679-00-00T00:00:00Z",
+            "descZhhans": "1679 年 至 1730 年 9 月 21 日之前",
+            "gender": "female",
+            "nameZhhans": "玛丽·康奈尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Cornell",
+            "source": "https://www.wikidata.org/wiki/Q96311180",
+            "oid": "Q96311180",
+            "protectedLevel": 99,
+            "uid": "2a8f6af86adf476e9330cae9a241338f",
+            "descEn": "1679 - bef. 21 Sep 1730",
+            "modified": "2025-11-16T10:04:47.291Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1677-01-01T00:00:00Z",
+            "descZhhans": "1677年－约1746年10月7日/1748年10月5日",
+            "gender": "male",
+            "nameZhhans": "让·卡农",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jean Canon, of Staten Island",
+            "oid": "Q96311168",
+            "source": "https://www.wikidata.org/wiki/Q96311168",
+            "protectedLevel": 99,
+            "uid": "bb8cb859a8ea4aca8d4115d46997fc05",
+            "descEn": "1677 - Abt 7 Oct 1746/5 Oct 1748",
+            "modified": "2025-11-16T10:04:48.112Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1680-01-01T00:00:00Z",
+            "descZhhans": "1680年 - 1758年3月8日",
+            "gender": "female",
+            "nameZhhans": "玛丽·勒格兰",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96311171",
+            "nameEn": "Marie Le Grand",
+            "source": "https://www.wikidata.org/wiki/Q96311171",
+            "protectedLevel": 99,
+            "uid": "6fb6f9941716473c90e4233e1a864d38",
+            "descEn": "1680 - 8 Mar 1758",
+            "modified": "2025-11-16T10:04:49.031Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1682-01-01T00:00:00Z",
+            "descZhhans": "1682年10月8日 - 约1708年",
+            "gender": "female",
+            "nameZhhans": "海伦娜·本森",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96311163",
+            "nameEn": "Helena Benson",
+            "source": "https://www.wikidata.org/wiki/Q96311163",
+            "protectedLevel": 99,
+            "uid": "bfdf7604e8624a06831af75b643def89",
+            "descEn": "8 Oct 1682 - Abt 1708",
+            "modified": "2025-11-16T10:04:49.844Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "约1681年至1726年（约45年）",
+            "gender": "male",
+            "nameZhhans": "劳伦斯·科内利森·科特雷赫",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Laurens Cornelissen Kortright",
+            "source": "https://www.wikidata.org/wiki/Q21549608",
+            "oid": "Q21549608",
+            "protectedLevel": 99,
+            "uid": "90c27c0b417a4ba182fc6831ac10b9e2",
+            "descEn": "Est 1681 - 1726  (~ 45 years)",
+            "modified": "2025-11-16T10:36:53.444Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "美国总统詹姆斯·门罗的祖先，跨越17世纪至19世纪的多代家族血统。",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·亚历山大",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Alexander",
+            "source": "https://www.wikidata.org/wiki/Q96199906",
+            "oid": "Q96199906",
+            "protectedLevel": 99,
+            "uid": "65c0220c2f6944039ef283747e5a8a9a",
+            "descEn": "Genealogical ancestor of U.S. President James Monroe, spanning multiple generations from the 17th to 19th centuries.",
+            "modified": "2025-11-27T11:16:35.327Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1625-01-01T00:00:00Z",
+            "descZhhans": "- 1668",
+            "gender": "male",
+            "nameZhhans": "安德鲁·门罗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Andrew Monroe",
+            "source": "https://www.wikidata.org/wiki/Q96199905",
+            "oid": "Q96199905",
+            "protectedLevel": 99,
+            "uid": "671d2b462ad147a596cbe45c2af333f7",
+            "descEn": "- 1668",
+            "modified": "2025-11-16T10:04:50.671Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1625-00-00T00:00:00Z",
+            "descZhhans": "（1625-1687）",
+            "gender": "male",
+            "nameZhhans": "托马斯·鲍考克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas Bowcock",
+            "source": "https://www.wikidata.org/wiki/Q96199908",
+            "oid": "Q96199908",
+            "protectedLevel": 99,
+            "uid": "bbafee8e05f94a0a8f4e8aacae908c1a",
+            "descEn": "(1625-1687)",
+            "modified": "2025-11-16T10:04:51.500Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1658-00-00T00:00:00Z",
+            "descZhhans": "大约1658年至1746年",
+            "gender": "female",
+            "nameZhhans": "莉丝贝丝·范德森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Lysbeth Van Deusen",
+            "oid": "Q96311165",
+            "source": "https://www.wikidata.org/wiki/Q96311165",
+            "protectedLevel": 99,
+            "uid": "6b361111da814158b048452682c781e4",
+            "descEn": "Abt 1658 - 1746",
+            "modified": "2025-11-16T10:04:52.264Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1655-01-01T00:00:00Z",
+            "descZhhans": "纽约州奥尔巴尼，1655年2月8日——1715年",
+            "gender": "male",
+            "nameZhhans": "约翰内斯·本森",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Johannes Benson",
+            "source": "https://www.wikidata.org/wiki/Q96311164",
+            "oid": "Q96311164",
+            "protectedLevel": 99,
+            "uid": "0a2e2d21a9544ffbafb766694d91916b",
+            "descEn": "8 Feb 1655 Albany, New York - 1715",
+            "modified": "2025-11-16T10:04:53.031Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1855-01-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c854b260a25a41c2872a911b83351e0c.webp",
+            "descZhhans": "美国商人",
+            "gender": "male",
+            "nameZhhans": "道格拉斯·鲁宾逊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Douglas Robinson",
+            "oid": "Q27927426",
+            "source": "https://www.wikidata.org/wiki/Q27927426",
+            "protectedLevel": 99,
+            "uid": "c854b260a25a41c2872a911b83351e0c",
+            "descEn": "American businessman",
+            "modified": "2025-11-17T06:38:04.147Z",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1824-03-24T00:00:00Z",
+            "descZhhans": "苏格兰裔美国银行家和商人",
+            "gender": "male",
+            "nameZhhans": "道格拉斯·罗宾逊  Sr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Douglas Robinson Sr.",
+            "source": "https://www.wikidata.org/wiki/Q55418426",
+            "oid": "Q55418426",
+            "protectedLevel": 99,
+            "uid": "6bb258bf7ad546e3987ad2015506a710",
+            "descEn": "Scottish-American banker and businessman",
+            "modified": "2025-11-28T20:11:23.807Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1775-01-01T00:00:00Z",
+            "descZhhans": "1775年 纽约市，纽约 - 大约 1859年 纽约市，纽约",
+            "gender": "female",
+            "nameZhhans": "凯瑟琳·西曼",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Katherine Seaman",
+            "oid": "Q96200213",
+            "source": "https://www.wikidata.org/wiki/Q96200213",
+            "protectedLevel": 99,
+            "uid": "ffc741c93b75444c8da1ef41e34b4dc5",
+            "descEn": "1775 New York, New York - Abt 1859 New York, New York",
+            "modified": "2025-11-28T20:11:24.627Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1907-02-11T00:00:00Z",
+            "nativeName": "Elizabeth Kortright Monroe Emory",
+            "descZhhans": "（1907年—1996年）",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·考特赖特·门罗·埃默里",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Kortright Monroe Emory",
+            "oid": "Q111767972",
+            "source": "https://www.wikidata.org/wiki/Q111767972",
+            "protectedLevel": 99,
+            "uid": "a4619a96a95e4f2ca45828bec24d35f2",
+            "descEn": "(1907-1996)",
+            "nationality": "United States of America",
+            "modified": "2025-11-28T20:11:25.434Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1786-01-01T00:00:00Z",
+            "descZhhans": "1786年5月23日-1845年9月3日 20 Lafayette Place",
+            "gender": "female",
+            "nameZhhans": "安娜·阿斯平沃尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Ann Aspinwall",
+            "oid": "Q97137068",
+            "source": "https://www.wikidata.org/wiki/Q97137068",
+            "protectedLevel": 99,
+            "uid": "098e06e2f3d744d1b3edd11b97b3fccb",
+            "descEn": "23 May 1786 - 3 Sep 1845 20 Lafayette Place",
+            "modified": "2025-11-16T10:04:55.291Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "吉尔伯特·阿斯平沃尔的女儿，与美国第一夫人伊丽莎白·门罗有家庭关系，将她与美国早期总统历史联系起来。",
+            "gender": "female",
+            "nameZhhans": "丽贝卡·伯杰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Rebecca Berger",
+            "source": "https://www.wikidata.org/wiki/Q126275659",
+            "oid": "Q126275659",
+            "protectedLevel": 99,
+            "uid": "2fb875a922744b9ea85ea98262d72866",
+            "descEn": "Daughter of Gilbert Aspinwall, with familial ties to U.S. First Lady Elizabeth Monroe, linking her to early American presidential history.",
+            "modified": "2025-11-27T11:16:36.184Z",
+            "relationCount": 2,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1612-00-00T00:00:00Z",
+            "descZhhans": "- 1687年11月29日之后 (日期将)",
+            "gender": "male",
+            "nameZhhans": "彼得·阿斯品沃尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Peter Aspinwall",
+            "source": "https://www.wikidata.org/wiki/Q96198467",
+            "oid": "Q96198467",
+            "protectedLevel": 99,
+            "uid": "f0ec6d40167f43e79b0a1fe6fa954ee1",
+            "descEn": "- Aft 29 Nov 1687 (date will)",
+            "modified": "2025-11-16T10:04:58.417Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1708-10-29T00:00:00Z",
+            "descZhhans": "贵族成员ID=322510",
+            "gender": "male",
+            "nameZhhans": "威廉·亨利·史密斯",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "William Henry Smith",
+            "source": "https://www.wikidata.org/wiki/Q75765257",
+            "oid": "Q75765257",
+            "protectedLevel": 99,
+            "uid": "18c2bbce826c4e889b0dd51b0e671183",
+            "descEn": "Peerage person ID=322510",
+            "modified": "2025-11-28T20:11:26.283Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1713-06-01T00:00:00Z",
+            "descZhhans": "贵族身份编号=322509",
+            "gender": "female",
+            "nameZhhans": "玛格丽特·劳伊德",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Margaret Lloyd",
+            "source": "https://www.wikidata.org/wiki/Q75765254",
+            "oid": "Q75765254",
+            "protectedLevel": 99,
+            "uid": "21a5daba3fbb4719a6fd587ce60355f4",
+            "descEn": "Peerage person ID=322509",
+            "modified": "2025-11-16T10:04:59.252Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1850-07-01T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/e5e1d2d3d1c44ab9b6251ff92878903d.webp",
+            "nativeName": "Edmund Law Rogers Jr.",
+            "descZhhans": "美国演员（1850-1893）",
+            "gender": "male",
+            "nameZhhans": "埃德蒙·洛威·罗杰斯 Jr.",
+            "nameFr": "Edmund Law Rogers Jr.",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Edmund Law Rogers Jr.",
+            "descAr": "ممثل أمريكي",
+            "oid": "Q5339631",
+            "source": "https://www.wikidata.org/wiki/Q5339631",
+            "protectedLevel": 99,
+            "uid": "e5e1d2d3d1c44ab9b6251ff92878903d",
+            "descEn": "American actor (1850-1893)",
+            "descFr": "acteur américain",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:07.280Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1776-08-21T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/9ebd32a4b3b64c41af943f324981d819.webp",
+            "nativeName": "Elizabeth Parke Custis Law",
+            "descZhhans": "美国社会领袖（1776-1831）",
+            "nameAr": "إليزابيث بارك كاستيس لو",
+            "gender": "female",
+            "nameZhhans": "伊丽莎白·派克·卡斯蒂斯·罗",
+            "nameFr": "Elizabeth Parke Custis Law",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Elizabeth Parke Custis Law",
+            "oid": "Q1331290",
+            "source": "https://www.wikidata.org/wiki/Q1331290",
+            "protectedLevel": 99,
+            "uid": "9ebd32a4b3b64c41af943f324981d819",
+            "descEn": "American social leader (1776-1831)",
+            "nationality": "United States of America",
+            "modified": "2025-11-17T06:38:06.778Z",
+            "relationCount": 4,
+            "nameJa": "エリザベス・パーク・カスティス・ロー"
+        },
+        {
+            "birthday": "+1650-00-00T00:00:00Z",
+            "descZhhans": "1650年 - 1714年5月26日",
+            "gender": "male",
+            "nameZhhans": "安德鲁·穆诺二世船长",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Capt. Andrew Monroe, II",
+            "oid": "Q118868734",
+            "source": "https://www.wikidata.org/wiki/Q118868734",
+            "protectedLevel": 99,
+            "uid": "ad497e5b881447139bc94422611ae232",
+            "descEn": "1650 - 26 May 1714",
+            "modified": "2025-11-28T20:11:27.897Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1836-11-17T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/bc2e3b5570b442cda59a7da19dfcb0e4.webp",
+            "descZhhans": "美国政治家",
+            "gender": "male",
+            "nameZhhans": "约翰·兰伯特·卡德沃莱德",
+            "nameFr": "John Lambert Cadwalader",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Lambert Cadwalader",
+            "descAr": "سياسي أمريكي",
+            "oid": "Q6243876",
+            "source": "https://www.wikidata.org/wiki/Q6243876",
+            "protectedLevel": 99,
+            "uid": "bc2e3b5570b442cda59a7da19dfcb0e4",
+            "descEn": "American politician",
+            "descFr": "personnalité politique américaine",
+            "modified": "2025-11-29T01:00:08.120Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1795-09-11T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/0c107199ce314d51b136c2a42f19155c.webp",
+            "nativeName": "Thomas McCall Cadwalader",
+            "descZhhans": "美国军事领导人（1795-1873）",
+            "gender": "male",
+            "nameZhhans": "托马斯·麦考尔·卡德沃勒德",
+            "nameFr": "Thomas McCall Cadwalader",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Thomas McCall Cadwalader",
+            "oid": "Q7792263",
+            "source": "https://www.wikidata.org/wiki/Q7792263",
+            "protectedLevel": 99,
+            "uid": "0c107199ce314d51b136c2a42f19155c",
+            "descEn": "American military leader (1795-1873)",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:09.063Z",
+            "relationCount": 7
+        },
+        {
+            "birthday": "+1622-00-00T00:00:00Z",
+            "descZhhans": "1695年3月13日，布洛克岛",
+            "gender": "male",
+            "nameZhhans": "詹姆斯·桑兹",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q96216649",
+            "nameEn": "James Sands",
+            "source": "https://www.wikidata.org/wiki/Q96216649",
+            "protectedLevel": 99,
+            "uid": "2ac656146a3343258a8948d6a1459821",
+            "descEn": "- 13 Mar 1695 Block Island",
+            "modified": "2025-11-16T10:05:02.802Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "贵族成员编号=338346",
+            "gender": "female",
+            "nameZhhans": "莎拉·哈钦森·沃克",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Hutchinson Walker",
+            "oid": "Q75796137",
+            "source": "https://www.wikidata.org/wiki/Q75796137",
+            "protectedLevel": 99,
+            "uid": "5cdda0d1f3c241419cfdf3841f8c871e",
+            "nameRu": "Сара Хатчинсон Уокер",
+            "descEn": "Peerage person ID=338346",
+            "modified": "2025-11-16T10:36:54.279Z",
+            "relationCount": 7,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1634-06-06T00:00:00Z",
+            "descZhhans": "(1634-1704)",
+            "gender": "male",
+            "nameZhhans": "约翰·康奈尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Cornell",
+            "source": "https://www.wikidata.org/wiki/Q106840898",
+            "oid": "Q106840898",
+            "protectedLevel": 99,
+            "uid": "af3c3ac54aa44087b765e09eebe91ffd",
+            "descEn": "(1634-1704)",
+            "modified": "2025-11-16T10:05:03.625Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1730-01-01T00:00:00Z",
+            "uid": "d2056e8a218b4e6c87b527363d012c20",
+            "gender": "male",
+            "nameZhhans": "穆斯格罗夫·道森",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T19:58:07.459Z",
+            "relationCount": 2,
+            "nameEn": "Musgrove Dawson",
+            "oid": "Q96083620",
+            "source": "https://www.wikidata.org/wiki/Q96083620",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1844-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/a6d29d7596f24b8abb998210cbe0d4c5.webp",
+            "nativeName": "Frank A. Monroe",
+            "descZhhans": "美国法官",
+            "gender": "male",
+            "nameZhhans": "弗兰克·A·门罗",
+            "nameFr": "Frank A. Monroe",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Frank A. Monroe",
+            "oid": "Q94661442",
+            "source": "https://www.wikidata.org/wiki/Q94661442",
+            "protectedLevel": 99,
+            "uid": "a6d29d7596f24b8abb998210cbe0d4c5",
+            "descEn": "American judge",
+            "nationality": "United States of America",
+            "modified": "2025-11-29T01:00:09.925Z",
+            "relationCount": 1
+        },
+        {
+            "descZhhans": "第一夫人伊丽莎白·门罗的母系祖先，与早期美国家族和总统历史有关联。",
+            "gender": "female",
+            "nameZhhans": "杰恩·皮谢",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jeanne Pichet",
+            "source": "https://www.wikidata.org/wiki/Q96311170",
+            "oid": "Q96311170",
+            "protectedLevel": 99,
+            "uid": "0b7f234e5f3447c0bc66d70d1b367ec2",
+            "descEn": "Maternal ancestor of First Lady Elizabeth Monroe, with lineage connecting to early American families and presidential history.",
+            "modified": "2025-11-27T11:16:37.796Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "uid": "e3d99bae905344b6b90092a804ad7896",
+            "gender": "male",
+            "nameZhhans": "安德烈·卡农",
+            "lastModifier": "kim@pptrace.com",
+            "modified": "2025-11-28T20:03:34.188Z",
+            "relationCount": 1,
+            "nameEn": "André Canon",
+            "source": "https://www.wikidata.org/wiki/Q96311169",
+            "oid": "Q96311169",
+            "protectedLevel": 99,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "成立于1714年 - 1795年12月27日 纽约市，纽约",
+            "gender": "female",
+            "nameZhhans": "康妮莉亚（凯瑟琳）卡农",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Cornelia (Catherine) Canon",
+            "oid": "Q96311189",
+            "source": "https://www.wikidata.org/wiki/Q96311189",
+            "protectedLevel": 99,
+            "uid": "99951589d5694f5b8ade77d56e6ebe79",
+            "descEn": "Est 1714 - 27 Dec 1795 New York, New York",
+            "modified": "2025-11-16T10:36:55.438Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1703-01-01T00:00:00Z",
+            "descZhhans": "1703年11月28日 纽约市 - 1762年 纽约",
+            "gender": "male",
+            "nameZhhans": "约翰·坎农",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "John Cannon",
+            "source": "https://www.wikidata.org/wiki/Q98017067",
+            "oid": "Q98017067",
+            "protectedLevel": 99,
+            "uid": "09cd078c44374283948354e7000f1f27",
+            "descEn": "28 Nov 1703 New York City - 1762 New York",
+            "modified": "2025-11-16T10:05:06.862Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "美国第一夫人伊丽莎白·门罗的祖先，以其与早期美国历史的家庭关系而闻名。",
+            "gender": "male",
+            "nameZhhans": "皮耶尔 · 勒格朗",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Pierre LeGrand",
+            "source": "https://www.wikidata.org/wiki/Q96311172",
+            "oid": "Q96311172",
+            "protectedLevel": 99,
+            "uid": "30e26abd96f04068b1e34cfa2c3f87da",
+            "descEn": "Ancestor of U.S. First Lady Elizabeth Monroe, notable for his familial connections to early American history.",
+            "modified": "2025-11-27T11:16:38.647Z",
+            "relationCount": 3,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "族长，出自著名血统，世系中包括第一夫人伊丽莎白·门罗。",
+            "gender": "female",
+            "nameZhhans": "简妮肯·德·温德尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Janneken de Windel",
+            "source": "https://www.wikidata.org/wiki/Q96311173",
+            "oid": "Q96311173",
+            "protectedLevel": 99,
+            "uid": "d6bf56acad29472b9b7671400faf176f",
+            "descEn": "Matriarch in a notable lineage leading to First Lady Elizabeth Monroe.",
+            "modified": "2025-11-27T11:16:39.424Z",
+            "relationCount": 1,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1755-01-01T00:00:00Z",
+            "descZhhans": "(1755-1814)",
+            "gender": "female",
+            "nameZhhans": "玛丽·古弗纳尔·奥格登",
+            "nameFr": "Mary Gouverneur Ogden",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mary Gouverneur Ogden",
+            "oid": "Q108569119",
+            "source": "https://www.wikidata.org/wiki/Q108569119",
+            "protectedLevel": 99,
+            "uid": "fb67f4ef730c4ec5a94b258fd3e6d7bf",
+            "descEn": "(1755-1814)",
+            "modified": "2025-11-16T10:05:07.636Z",
+            "relationCount": 5,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "birthday": "+1679-09-09T00:00:00Z",
+            "descZhhans": "一千六百八十七",
+            "gender": "female",
+            "nameZhhans": "莎拉·斯塔茨",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sarah Staats",
+            "oid": "Q96083614",
+            "source": "https://www.wikidata.org/wiki/Q96083614",
+            "protectedLevel": 99,
+            "uid": "268bd5d8711142959dd1001e60bb279e",
+            "descEn": "1687",
+            "modified": "2025-11-16T10:05:08.389Z",
+            "relationCount": 6,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        },
+        {
+            "descZhhans": "（1677年前 - 1728年）",
+            "gender": "male",
+            "nameZhhans": "以撒·古韦诺尔",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Isaac Gouverneur",
+            "oid": "Q96083613",
+            "source": "https://www.wikidata.org/wiki/Q96083613",
+            "protectedLevel": 99,
+            "uid": "0f548a0de04c4f48999f34091c56d570",
+            "descEn": "(bef. 1677 - 1728)",
+            "modified": "2025-11-28T20:17:23.323Z",
+            "relationCount": 4,
+            "image": "https://blog.pptrace.com/img/No_image.svg"
+        }
+    ],
+    "edges": [
+        {
+            "source": "6aca429de1fb428fadac45109139304f",
+            "target": "970535ec8bbf4104bc7c7469e66f06a5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "970535ec8bbf4104bc7c7469e66f06a5",
+            "target": "8668c9c6b2864723a3dd734e711ec7b6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "970535ec8bbf4104bc7c7469e66f06a5",
+            "target": "9553a0a2439a4e09a5bf5bdc3abcfab1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "df501f1c44b043bd957f8b79f8287f12",
+            "target": "970535ec8bbf4104bc7c7469e66f06a5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "970535ec8bbf4104bc7c7469e66f06a5",
+            "target": "0bfda303c132413fbdbbe6f3f849141f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "970535ec8bbf4104bc7c7469e66f06a5",
+            "target": "ed25560b4f2e4995800eef33b94640ea",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6aca429de1fb428fadac45109139304f",
+            "target": "8e57f36d36a54452929dc616be6c1341",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6aca429de1fb428fadac45109139304f",
+            "target": "6f14ee36888f425c84fb1752bcf6d421",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6aca429de1fb428fadac45109139304f",
+            "target": "e6f8f42b58ae4493abfdf039a8d0a097",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a67737d317a740fc8d2aabd3fa42ec83",
+            "target": "6aca429de1fb428fadac45109139304f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "fbeee11deef045f7912d7b67813a0ccf",
+            "target": "6aca429de1fb428fadac45109139304f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6aca429de1fb428fadac45109139304f",
+            "target": "8c6abb6630644d598912521dde09c99f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6aca429de1fb428fadac45109139304f",
+            "target": "df501f1c44b043bd957f8b79f8287f12",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "8668c9c6b2864723a3dd734e711ec7b6",
+            "target": "622fd296dd74405f8cfb671814daba91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8668c9c6b2864723a3dd734e711ec7b6",
+            "target": "b9589b984ac248cbbc558b24993fd585",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ed25560b4f2e4995800eef33b94640ea",
+            "target": "8668c9c6b2864723a3dd734e711ec7b6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8668c9c6b2864723a3dd734e711ec7b6",
+            "target": "af6fbbee1a294beaa32b10f41ccb1652",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8668c9c6b2864723a3dd734e711ec7b6",
+            "target": "808cd253d4f3409484b338575f56d6b4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8668c9c6b2864723a3dd734e711ec7b6",
+            "target": "1fc406352c094b50ad018c5353b23f57",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ed25560b4f2e4995800eef33b94640ea",
+            "target": "9553a0a2439a4e09a5bf5bdc3abcfab1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "df501f1c44b043bd957f8b79f8287f12",
+            "target": "8c6abb6630644d598912521dde09c99f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61362c2d7c0f4bdaaf518e572ac9a714",
+            "target": "df501f1c44b043bd957f8b79f8287f12",
+            "relation": "CHILD"
+        },
+        {
+            "source": "df501f1c44b043bd957f8b79f8287f12",
+            "target": "8e57f36d36a54452929dc616be6c1341",
+            "relation": "CHILD"
+        },
+        {
+            "source": "df501f1c44b043bd957f8b79f8287f12",
+            "target": "6f14ee36888f425c84fb1752bcf6d421",
+            "relation": "CHILD"
+        },
+        {
+            "source": "df501f1c44b043bd957f8b79f8287f12",
+            "target": "e6f8f42b58ae4493abfdf039a8d0a097",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d9bfc2b66645415dbae6818808baf57a",
+            "target": "df501f1c44b043bd957f8b79f8287f12",
+            "relation": "CHILD"
+        },
+        {
+            "source": "df501f1c44b043bd957f8b79f8287f12",
+            "target": "6aca429de1fb428fadac45109139304f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ed25560b4f2e4995800eef33b94640ea",
+            "target": "0bfda303c132413fbdbbe6f3f849141f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0bfda303c132413fbdbbe6f3f849141f",
+            "target": "8103cfbf470246d4b95ec152ef56b428",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0bfda303c132413fbdbbe6f3f849141f",
+            "target": "a3a72f39f54f4972b070413733122033",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0ef44675311547388061def76abdb62b",
+            "target": "ed25560b4f2e4995800eef33b94640ea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "775ae424e3174107a7f5ce305cb1ec2f",
+            "target": "ed25560b4f2e4995800eef33b94640ea",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ed25560b4f2e4995800eef33b94640ea",
+            "target": "970535ec8bbf4104bc7c7469e66f06a5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "622fd296dd74405f8cfb671814daba91",
+            "target": "e55bba1f72804dba98442bf5a28451c2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1fc406352c094b50ad018c5353b23f57",
+            "target": "622fd296dd74405f8cfb671814daba91",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1fc406352c094b50ad018c5353b23f57",
+            "target": "b9589b984ac248cbbc558b24993fd585",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af6fbbee1a294beaa32b10f41ccb1652",
+            "target": "35eb345f182845f9907c7fffbdcd1026",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1fc406352c094b50ad018c5353b23f57",
+            "target": "af6fbbee1a294beaa32b10f41ccb1652",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af6fbbee1a294beaa32b10f41ccb1652",
+            "target": "af64b8d866594a338cc27ba0ad658e36",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "1fc406352c094b50ad018c5353b23f57",
+            "target": "808cd253d4f3409484b338575f56d6b4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bc49651ff9b84b8c8f88cec75ab71ae6",
+            "target": "1fc406352c094b50ad018c5353b23f57",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a1532a6f5ce42288524264fa42aecbf",
+            "target": "1fc406352c094b50ad018c5353b23f57",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1fc406352c094b50ad018c5353b23f57",
+            "target": "8668c9c6b2864723a3dd734e711ec7b6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "61362c2d7c0f4bdaaf518e572ac9a714",
+            "target": "2e5cff02502740b3b3f2b9abf1329b34",
+            "relation": "CHILD"
+        },
+        {
+            "source": "61362c2d7c0f4bdaaf518e572ac9a714",
+            "target": "d9bfc2b66645415dbae6818808baf57a",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e6f8f42b58ae4493abfdf039a8d0a097",
+            "target": "aa442cb2c1754443b32696978d4651f1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e6f8f42b58ae4493abfdf039a8d0a097",
+            "target": "2c1bb938cb294512ad220bd2ef00fbdc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e6f8f42b58ae4493abfdf039a8d0a097",
+            "target": "4af9a30b663f4977adaccae190fbee6b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d9bfc2b66645415dbae6818808baf57a",
+            "target": "2e5cff02502740b3b3f2b9abf1329b34",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d9bfc2b66645415dbae6818808baf57a",
+            "target": "61362c2d7c0f4bdaaf518e572ac9a714",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a3a72f39f54f4972b070413733122033",
+            "target": "8103cfbf470246d4b95ec152ef56b428",
+            "relation": "CHILD"
+        },
+        {
+            "source": "8103cfbf470246d4b95ec152ef56b428",
+            "target": "9197fb5390b74434bd5209e631fa09ce",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "a3a72f39f54f4972b070413733122033",
+            "target": "0bfda303c132413fbdbbe6f3f849141f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0ef44675311547388061def76abdb62b",
+            "target": "bc49651ff9b84b8c8f88cec75ab71ae6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d70c10dbdcb44fdba91936421f5a8a15",
+            "target": "0ef44675311547388061def76abdb62b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "75bbd60afd354deb8870605e84cbf8bd",
+            "target": "0ef44675311547388061def76abdb62b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0ef44675311547388061def76abdb62b",
+            "target": "b059b76233144d89970305c02c980eef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0ef44675311547388061def76abdb62b",
+            "target": "775ae424e3174107a7f5ce305cb1ec2f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "775ae424e3174107a7f5ce305cb1ec2f",
+            "target": "b059b76233144d89970305c02c980eef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9954673bf01f4decae94a5b281f72ceb",
+            "target": "775ae424e3174107a7f5ce305cb1ec2f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "57c471aa50474b8194796413613ca65f",
+            "target": "775ae424e3174107a7f5ce305cb1ec2f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "775ae424e3174107a7f5ce305cb1ec2f",
+            "target": "bc49651ff9b84b8c8f88cec75ab71ae6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "775ae424e3174107a7f5ce305cb1ec2f",
+            "target": "0ef44675311547388061def76abdb62b",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9939e03939614d07b73238415c66cf7f",
+            "target": "fbeee11deef045f7912d7b67813a0ccf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e1de728e3e654f9788b45b2f067154a1",
+            "target": "fbeee11deef045f7912d7b67813a0ccf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2e5cff02502740b3b3f2b9abf1329b34",
+            "target": "c6a055c4aae34527919b31748adc662d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2e5cff02502740b3b3f2b9abf1329b34",
+            "target": "7db0c592d2e14edeafbea228f3d12793",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "af64b8d866594a338cc27ba0ad658e36",
+            "target": "35eb345f182845f9907c7fffbdcd1026",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af64b8d866594a338cc27ba0ad658e36",
+            "target": "af6fbbee1a294beaa32b10f41ccb1652",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e55bba1f72804dba98442bf5a28451c2",
+            "target": "a9ae3d71b16244f8b30519e025dcbc46",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bc49651ff9b84b8c8f88cec75ab71ae6",
+            "target": "e03c69efcc0e422698318280ba7a74a2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bc49651ff9b84b8c8f88cec75ab71ae6",
+            "target": "4a1532a6f5ce42288524264fa42aecbf",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4a1532a6f5ce42288524264fa42aecbf",
+            "target": "e03c69efcc0e422698318280ba7a74a2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da0bf2ab349a49c099424a367cfcf195",
+            "target": "4a1532a6f5ce42288524264fa42aecbf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f068eb8f74247d0bd06fe90ebef2c18",
+            "target": "4a1532a6f5ce42288524264fa42aecbf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4a1532a6f5ce42288524264fa42aecbf",
+            "target": "bc49651ff9b84b8c8f88cec75ab71ae6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9197fb5390b74434bd5209e631fa09ce",
+            "target": "2bdbe305107b4a42906596b81145fe20",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ae748b25aa5d43229aa46e583e46fd6c",
+            "target": "9197fb5390b74434bd5209e631fa09ce",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9197fb5390b74434bd5209e631fa09ce",
+            "target": "4b12dea94db343d09ee9a17ec2ea843f",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9197fb5390b74434bd5209e631fa09ce",
+            "target": "8103cfbf470246d4b95ec152ef56b428",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "aa442cb2c1754443b32696978d4651f1",
+            "target": "6227cbd02e35465c864d9c68e107afc5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4af9a30b663f4977adaccae190fbee6b",
+            "target": "aa442cb2c1754443b32696978d4651f1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aa442cb2c1754443b32696978d4651f1",
+            "target": "5c348920ded64957a45a4963157c7b46",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4af9a30b663f4977adaccae190fbee6b",
+            "target": "2c1bb938cb294512ad220bd2ef00fbdc",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c1bb938cb294512ad220bd2ef00fbdc",
+            "target": "302ce922d2654f57bd0f645f7e46c37d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2c1bb938cb294512ad220bd2ef00fbdc",
+            "target": "7ff4d777fe5d483fa54b4a9589612318",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4af9a30b663f4977adaccae190fbee6b",
+            "target": "e6f8f42b58ae4493abfdf039a8d0a097",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b059b76233144d89970305c02c980eef",
+            "target": "bbb235c445d640528a4b84232947d7ef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9954673bf01f4decae94a5b281f72ceb",
+            "target": "c6230c522578408aa1bd7b284db1d5eb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3489e2966bc741f28a90d5588489d291",
+            "target": "9954673bf01f4decae94a5b281f72ceb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9954673bf01f4decae94a5b281f72ceb",
+            "target": "e6ef77ae30ab4cf68f41870581008139",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9954673bf01f4decae94a5b281f72ceb",
+            "target": "2f9cc1293d46445291b69eae9acd9c33",
+            "relation": "CHILD"
+        },
+        {
+            "source": "ddcbb0f479a24df985ccac8ade5bea8b",
+            "target": "9954673bf01f4decae94a5b281f72ceb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9954673bf01f4decae94a5b281f72ceb",
+            "target": "e8f48d09a37341a5b03d079fde763d89",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5c0b8d5ce3e94b4ba061319bc88caafe",
+            "target": "57c471aa50474b8194796413613ca65f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2a8f6af86adf476e9330cae9a241338f",
+            "target": "57c471aa50474b8194796413613ca65f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bb8cb859a8ea4aca8d4115d46997fc05",
+            "target": "d70c10dbdcb44fdba91936421f5a8a15",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6fb6f9941716473c90e4233e1a864d38",
+            "target": "d70c10dbdcb44fdba91936421f5a8a15",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bfdf7604e8624a06831af75b643def89",
+            "target": "75bbd60afd354deb8870605e84cbf8bd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "90c27c0b417a4ba182fc6831ac10b9e2",
+            "target": "75bbd60afd354deb8870605e84cbf8bd",
+            "relation": "CHILD"
+        },
+        {
+            "source": "65c0220c2f6944039ef283747e5a8a9a",
+            "target": "9939e03939614d07b73238415c66cf7f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "671d2b462ad147a596cbe45c2af333f7",
+            "target": "9939e03939614d07b73238415c66cf7f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bbafee8e05f94a0a8f4e8aacae908c1a",
+            "target": "e1de728e3e654f9788b45b2f067154a1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6b361111da814158b048452682c781e4",
+            "target": "bfdf7604e8624a06831af75b643def89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0a2e2d21a9544ffbafb766694d91916b",
+            "target": "bfdf7604e8624a06831af75b643def89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5c348920ded64957a45a4963157c7b46",
+            "target": "6227cbd02e35465c864d9c68e107afc5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6227cbd02e35465c864d9c68e107afc5",
+            "target": "c854b260a25a41c2872a911b83351e0c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6227cbd02e35465c864d9c68e107afc5",
+            "target": "6bb258bf7ad546e3987ad2015506a710",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5c348920ded64957a45a4963157c7b46",
+            "target": "aa442cb2c1754443b32696978d4651f1",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ffc741c93b75444c8da1ef41e34b4dc5",
+            "target": "bbb235c445d640528a4b84232947d7ef",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a9ae3d71b16244f8b30519e025dcbc46",
+            "target": "a4619a96a95e4f2ca45828bec24d35f2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c6230c522578408aa1bd7b284db1d5eb",
+            "target": "098e06e2f3d744d1b3edd11b97b3fccb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e8f48d09a37341a5b03d079fde763d89",
+            "target": "c6230c522578408aa1bd7b284db1d5eb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e6ef77ae30ab4cf68f41870581008139",
+            "target": "2fb875a922744b9ea85ea98262d72866",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e8f48d09a37341a5b03d079fde763d89",
+            "target": "e6ef77ae30ab4cf68f41870581008139",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e8f48d09a37341a5b03d079fde763d89",
+            "target": "2f9cc1293d46445291b69eae9acd9c33",
+            "relation": "CHILD"
+        },
+        {
+            "source": "f0ec6d40167f43e79b0a1fe6fa954ee1",
+            "target": "ddcbb0f479a24df985ccac8ade5bea8b",
+            "relation": "CHILD"
+        },
+        {
+            "source": "18c2bbce826c4e889b0dd51b0e671183",
+            "target": "e8f48d09a37341a5b03d079fde763d89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "21a5daba3fbb4719a6fd587ce60355f4",
+            "target": "e8f48d09a37341a5b03d079fde763d89",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e8f48d09a37341a5b03d079fde763d89",
+            "target": "9954673bf01f4decae94a5b281f72ceb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4b12dea94db343d09ee9a17ec2ea843f",
+            "target": "2bdbe305107b4a42906596b81145fe20",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2bdbe305107b4a42906596b81145fe20",
+            "target": "e5e1d2d3d1c44ab9b6251ff92878903d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9ebd32a4b3b64c41af943f324981d819",
+            "target": "4b12dea94db343d09ee9a17ec2ea843f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4b12dea94db343d09ee9a17ec2ea843f",
+            "target": "9197fb5390b74434bd5209e631fa09ce",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "65c0220c2f6944039ef283747e5a8a9a",
+            "target": "ad497e5b881447139bc94422611ae232",
+            "relation": "CHILD"
+        },
+        {
+            "source": "671d2b462ad147a596cbe45c2af333f7",
+            "target": "ad497e5b881447139bc94422611ae232",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e03c69efcc0e422698318280ba7a74a2",
+            "target": "bc2e3b5570b442cda59a7da19dfcb0e4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e03c69efcc0e422698318280ba7a74a2",
+            "target": "0c107199ce314d51b136c2a42f19155c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "2ac656146a3343258a8948d6a1459821",
+            "target": "5c0b8d5ce3e94b4ba061319bc88caafe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5cdda0d1f3c241419cfdf3841f8c871e",
+            "target": "5c0b8d5ce3e94b4ba061319bc88caafe",
+            "relation": "CHILD"
+        },
+        {
+            "source": "af3c3ac54aa44087b765e09eebe91ffd",
+            "target": "2a8f6af86adf476e9330cae9a241338f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c6a055c4aae34527919b31748adc662d",
+            "target": "2e5cff02502740b3b3f2b9abf1329b34",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7db0c592d2e14edeafbea228f3d12793",
+            "target": "d2056e8a218b4e6c87b527363d012c20",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7db0c592d2e14edeafbea228f3d12793",
+            "target": "2e5cff02502740b3b3f2b9abf1329b34",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "302ce922d2654f57bd0f645f7e46c37d",
+            "target": "a6d29d7596f24b8abb998210cbe0d4c5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7ff4d777fe5d483fa54b4a9589612318",
+            "target": "302ce922d2654f57bd0f645f7e46c37d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7ff4d777fe5d483fa54b4a9589612318",
+            "target": "2c1bb938cb294512ad220bd2ef00fbdc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0b7f234e5f3447c0bc66d70d1b367ec2",
+            "target": "bb8cb859a8ea4aca8d4115d46997fc05",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e3d99bae905344b6b90092a804ad7896",
+            "target": "bb8cb859a8ea4aca8d4115d46997fc05",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bb8cb859a8ea4aca8d4115d46997fc05",
+            "target": "99951589d5694f5b8ade77d56e6ebe79",
+            "relation": "CHILD"
+        },
+        {
+            "source": "bb8cb859a8ea4aca8d4115d46997fc05",
+            "target": "09cd078c44374283948354e7000f1f27",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6fb6f9941716473c90e4233e1a864d38",
+            "target": "99951589d5694f5b8ade77d56e6ebe79",
+            "relation": "CHILD"
+        },
+        {
+            "source": "30e26abd96f04068b1e34cfa2c3f87da",
+            "target": "6fb6f9941716473c90e4233e1a864d38",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6fb6f9941716473c90e4233e1a864d38",
+            "target": "09cd078c44374283948354e7000f1f27",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d6bf56acad29472b9b7671400faf176f",
+            "target": "6fb6f9941716473c90e4233e1a864d38",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da0bf2ab349a49c099424a367cfcf195",
+            "target": "fb67f4ef730c4ec5a94b258fd3e6d7bf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "268bd5d8711142959dd1001e60bb279e",
+            "target": "da0bf2ab349a49c099424a367cfcf195",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0f548a0de04c4f48999f34091c56d570",
+            "target": "da0bf2ab349a49c099424a367cfcf195",
+            "relation": "CHILD"
+        },
+        {
+            "source": "da0bf2ab349a49c099424a367cfcf195",
+            "target": "7f068eb8f74247d0bd06fe90ebef2c18",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7f068eb8f74247d0bd06fe90ebef2c18",
+            "target": "fb67f4ef730c4ec5a94b258fd3e6d7bf",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7f068eb8f74247d0bd06fe90ebef2c18",
+            "target": "da0bf2ab349a49c099424a367cfcf195",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "268bd5d8711142959dd1001e60bb279e",
+            "target": "0f548a0de04c4f48999f34091c56d570",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0c107199ce314d51b136c2a42f19155c",
+            "target": "bc2e3b5570b442cda59a7da19dfcb0e4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0c107199ce314d51b136c2a42f19155c",
+            "target": "e03c69efcc0e422698318280ba7a74a2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d2056e8a218b4e6c87b527363d012c20",
+            "target": "7db0c592d2e14edeafbea228f3d12793",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0f548a0de04c4f48999f34091c56d570",
+            "target": "268bd5d8711142959dd1001e60bb279e",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6bb258bf7ad546e3987ad2015506a710",
+            "target": "c854b260a25a41c2872a911b83351e0c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6bb258bf7ad546e3987ad2015506a710",
+            "target": "6227cbd02e35465c864d9c68e107afc5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "21a5daba3fbb4719a6fd587ce60355f4",
+            "target": "18c2bbce826c4e889b0dd51b0e671183",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "18c2bbce826c4e889b0dd51b0e671183",
+            "target": "21a5daba3fbb4719a6fd587ce60355f4",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

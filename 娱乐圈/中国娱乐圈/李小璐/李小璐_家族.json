@@ -1,0 +1,159 @@
+{
+    "nodes": [
+        {
+            "birthday": "1984-04-12",
+            "nativeName": "贾乃亮",
+            "descZhhans": "中国内地影视男演员、流行乐歌手",
+            "gender": "male",
+            "nameFr": "Jia Nailiang",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثل صيني",
+            "oid": "Q6191388",
+            "source": "https://www.wikidata.org/wiki/Q6191388",
+            "uid": "22360f080df64e0cb4f239bd46235116",
+            "descFr": "acteur chinois",
+            "modified": "2025-10-15T10:48:58.656Z",
+            "nameJa": "賈乃亮",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760525337575_6008.jpg",
+            "nameZh": "贾乃亮",
+            "nameZhhans": "贾乃亮",
+            "nameEn": "Jia Nailiang",
+            "protectedLevel": 99,
+            "nameKo": "자나이량",
+            "descEn": "Chinese actor",
+            "nationality": "People's Republic of China",
+            "descZh": "中国演员",
+            "relationCount": 2,
+            "descKo": "중국 배우"
+        },
+        {
+            "birthday": "2012-01-01",
+            "nativeName": "贾云馨",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760525361244_4214.jpg",
+            "descZhhans": "演员贾乃亮与李小璐之女",
+            "gender": "female",
+            "nameZh": "贾云馨",
+            "nameZhhans": "贾云馨",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Jia Yunxin",
+            "source": "https://www.wikidata.org/wiki/Q78123069",
+            "oid": "Q78123069",
+            "protectedLevel": 99,
+            "uid": "b34310d5177e4b23ad013b5383f05ac1",
+            "descEn": "the daughter of actor Jia Nailiang and Li Xiaolu",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-15T11:37:52.505Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1981-09-30",
+            "nativeName": "李小璐",
+            "descZhhans": "中国内地女演员、歌手",
+            "gender": "female",
+            "nameFr": "Li Xiaolu",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "ممثلة صينية",
+            "oid": "Q715783",
+            "source": "https://www.wikidata.org/wiki/Q715783",
+            "uid": "4eaa7167843f4459aa8e002ad9db58ac",
+            "nameRu": "Ли Сяолу",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-15T10:48:49.497Z",
+            "nameJa": "リー・シャオルー",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760525325614_9721.jpg",
+            "nameAr": "لي كسيالو",
+            "nameZh": "李小璐",
+            "nameZhhans": "李小璐",
+            "nameEn": "Li Xiaolu",
+            "protectedLevel": 99,
+            "nameKo": "리샤오루 (배우)",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descZh": "中國女演員",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1953-08-13",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760525366733_9549.jpg",
+            "nativeName": "李丹宁",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地男导演、原八一电影制片厂导演、演员",
+            "gender": "male",
+            "nameZhhans": "李丹宁",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E4%B8%B9%E5%AE%81/4310684",
+            "nameEn": "Li Danning",
+            "protectedLevel": 99,
+            "uid": "6962e4e49b714f5fae44f7927a40cf6d",
+            "descEn": "Mainland Chinese male director and actor; formerly a director at the Bayi (August 1) Film Studio.",
+            "createDateUTC": "2025-10-15T10:49:29.783Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:37:53.265Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1956-06-14",
+            "image": "https://blog.pptrace.com/blogs/images/20251015/1760525350952_1997.jpg",
+            "nativeName": "张伟欣",
+            "descZhhans": "中国内地影视女演员",
+            "gender": "female",
+            "nameZh": "张伟欣",
+            "nameZhhans": "张伟欣",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhang Weixin",
+            "descAr": "ممثلة صينية",
+            "oid": "Q121299340",
+            "source": "https://www.wikidata.org/wiki/Q121299340",
+            "protectedLevel": 99,
+            "uid": "7b0bf30bad4b4d948f5fc3e78f258dd7",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice chinoise",
+            "modified": "2025-10-15T10:49:12.095Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "22360f080df64e0cb4f239bd46235116",
+            "target": "b34310d5177e4b23ad013b5383f05ac1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "22360f080df64e0cb4f239bd46235116",
+            "target": "4eaa7167843f4459aa8e002ad9db58ac",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4eaa7167843f4459aa8e002ad9db58ac",
+            "target": "b34310d5177e4b23ad013b5383f05ac1",
+            "relation": "CHILD"
+        },
+        {
+            "source": "6962e4e49b714f5fae44f7927a40cf6d",
+            "target": "4eaa7167843f4459aa8e002ad9db58ac",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7b0bf30bad4b4d948f5fc3e78f258dd7",
+            "target": "4eaa7167843f4459aa8e002ad9db58ac",
+            "relation": "CHILD"
+        },
+        {
+            "source": "4eaa7167843f4459aa8e002ad9db58ac",
+            "target": "22360f080df64e0cb4f239bd46235116",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7b0bf30bad4b4d948f5fc3e78f258dd7",
+            "target": "6962e4e49b714f5fae44f7927a40cf6d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "6962e4e49b714f5fae44f7927a40cf6d",
+            "target": "7b0bf30bad4b4d948f5fc3e78f258dd7",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

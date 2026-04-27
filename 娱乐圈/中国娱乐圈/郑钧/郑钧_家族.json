@@ -1,0 +1,155 @@
+{
+    "nodes": [
+        {
+            "birthday": "1999",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318644764_9276.jpg",
+            "nativeName": "郑楚怡",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "郑钧与前妻孙锋之女",
+            "gender": "female",
+            "nameZhhans": "郑楚怡",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zheng Chuyi",
+            "source": "https://baike.baidu.com/item/%E9%83%91%E6%A5%9A%E6%80%A1/17664259",
+            "protectedLevel": 99,
+            "uid": "a8bc1187b347406ca1b467003a6b5198",
+            "descEn": "Zheng Jun and his ex-wife Sun Feng's daughter",
+            "createDateUTC": "2025-10-13T01:24:05.750Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:51.426Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1967-11-06",
+            "nativeName": "郑钧",
+            "descZhhans": "中国内地摇滚乐男歌手",
+            "gender": "male",
+            "nameFr": "Zheng Jun",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "مغني صيني",
+            "oid": "Q8070720",
+            "source": "https://www.wikidata.org/wiki/Q8070720",
+            "uid": "c3d4977fc4294ef0817212232adcb15c",
+            "nameRu": "Джун Чжон",
+            "descFr": "chanteur chinois",
+            "modified": "2025-10-13T01:23:56.709Z",
+            "nameJa": "鄭鈞",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318635755_4810.jpg",
+            "nameAr": "تشنغ جون",
+            "nameZh": "郑钧",
+            "nameZhhans": "郑钧",
+            "nameEn": "Zheng Jun",
+            "protectedLevel": 99,
+            "descEn": "Chinese singer",
+            "nationality": "People's Republic of China",
+            "descZh": "中国摇滚歌手",
+            "relationCount": 4
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318648003_3094.jpg",
+            "nativeName": "孙锋",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "郑钧前妻，两人于2007年离婚",
+            "gender": "female",
+            "nameZhhans": "孙锋",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%AD%99%E9%94%8B/17664089",
+            "nameEn": "Sun Feng",
+            "protectedLevel": 99,
+            "uid": "2cde71178f31404cb4f50df23f799990",
+            "descEn": "Zheng Jun's ex-wife; they divorced in 2007.",
+            "createDateUTC": "2025-10-13T01:24:08.818Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:52.168Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2010-10-23",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318650893_3397.jpg",
+            "nativeName": "Jagger",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "郑钧与刘芸之子",
+            "gender": "male",
+            "nameZhhans": "郑熙岳",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zheng Xiyue",
+            "source": "https://baike.baidu.com/item/%E9%83%91%E7%86%99%E5%B2%B3/17556778",
+            "protectedLevel": 99,
+            "uid": "142970711b5f4547b017dc17fa30d896",
+            "descEn": "Zheng Jun and Liu Yun's son",
+            "createDateUTC": "2025-10-13T01:24:11.700Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:52.906Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1983-12-26",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760318619139_7887.jpg",
+            "nativeName": "劉芸",
+            "descZhhans": "中国内地女演员",
+            "nameAr": "ليو يون",
+            "gender": "female",
+            "nameZh": "劉芸",
+            "nameZhhans": "刘芸",
+            "nameFr": "Liu Yun",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Liu Yun",
+            "descAr": "ممثلة صينية",
+            "oid": "Q8992158",
+            "source": "https://www.wikidata.org/wiki/Q8992158",
+            "protectedLevel": 99,
+            "nameKo": "류윈",
+            "uid": "b843109d3d9148ac9607496a7c02bd71",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice chinoise",
+            "descZh": "中国女演员",
+            "modified": "2025-10-13T01:23:40.161Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "c3d4977fc4294ef0817212232adcb15c",
+            "target": "a8bc1187b347406ca1b467003a6b5198",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2cde71178f31404cb4f50df23f799990",
+            "target": "a8bc1187b347406ca1b467003a6b5198",
+            "relation": "CHILD"
+        },
+        {
+            "source": "2cde71178f31404cb4f50df23f799990",
+            "target": "c3d4977fc4294ef0817212232adcb15c",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c3d4977fc4294ef0817212232adcb15c",
+            "target": "2cde71178f31404cb4f50df23f799990",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "c3d4977fc4294ef0817212232adcb15c",
+            "target": "142970711b5f4547b017dc17fa30d896",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c3d4977fc4294ef0817212232adcb15c",
+            "target": "b843109d3d9148ac9607496a7c02bd71",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b843109d3d9148ac9607496a7c02bd71",
+            "target": "142970711b5f4547b017dc17fa30d896",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b843109d3d9148ac9607496a7c02bd71",
+            "target": "c3d4977fc4294ef0817212232adcb15c",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

@@ -1,0 +1,559 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1917-09-06T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/7eb3d0e9f2fc4ec4b275138bf52bdaa2.jpg",
+            "nativeName": "姚依林",
+            "descZhhans": "中国共产党及中华人民共和国政府官员",
+            "gender": "male",
+            "nameZh": "姚依林",
+            "nameZhhans": "姚依林",
+            "nameFr": "Yao Yilin",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yao Yilin",
+            "descAr": "سياسي صيني",
+            "oid": "Q622826",
+            "source": "https://www.wikidata.org/wiki/Q622826",
+            "protectedLevel": "9",
+            "nameKo": "야오이린",
+            "uid": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "nameRu": "Яо Илинь",
+            "descEn": "Chinese politician (1917-1994)",
+            "nationality": "People's Republic of China",
+            "descFr": "homme politique chinois",
+            "modified": "2025-09-04T12:43:31.850Z",
+            "relationCount": 7,
+            "nameJa": "姚依林"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "周彬",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "姚依林的第一任妻子",
+            "gender": "female",
+            "nameZhhans": "周彬",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E5%A7%9A%E4%BE%9D%E6%9E%97#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Zhou Bin",
+            "protectedLevel": "99",
+            "uid": "c11c7b74eb6047f88a2ab275e9720edc",
+            "descEn": "Yao Yilin's first wife",
+            "createDateUTC": "2025-04-10T11:49:19.773Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:27.128Z",
+            "relationCount": 5
+        },
+        {
+            "birthday": "1950",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "姚明端",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "姚依林的三女",
+            "gender": "female",
+            "nameZhhans": "姚明端",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yao Mingduan",
+            "source": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%B2%90%E5%B1%B1#%E5%AE%B6%E6%97%8F",
+            "protectedLevel": "99",
+            "uid": "50b234ffe19b4df9bbf82d93446d7137",
+            "descEn": "Yao yilin's third daughter",
+            "createDateUTC": "2025-04-10T11:17:29.217Z",
+            "nationality": "",
+            "modified": "2025-08-14T12:07:57.573Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1945",
+            "image": "https://blog.pptrace.com/blogs/images/20250410/1744284759372_8656.jpg",
+            "nativeName": "姚明瑞",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "中华人民共和国对外贸易经济合作部发展司调研员",
+            "gender": "female",
+            "nameZhhans": "姚明瑞",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Yao Mingrui",
+            "source": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%B2%90%E5%B1%B1#%E5%AE%B6%E6%97%8F",
+            "protectedLevel": "99",
+            "uid": "9fa81df31ce74875a36d387b9bad35a0",
+            "descEn": "Research Officer at the Development Department of the Ministry of Foreign Trade and Economic Cooperation of the People's Republic of China",
+            "createDateUTC": "2025-04-10T11:14:27.031Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:28.894Z",
+            "relationCount": 4
+        },
+        {
+            "birthday": "1918",
+            "image": "https://blog.pptrace.com/blogs/images/20250410/1744284163770_9200.jpg",
+            "nativeName": "洪寿子",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "姚依林的第二任妻子",
+            "gender": "female",
+            "nameZhhans": "洪寿子",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Hong Shouzi",
+            "source": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%B2%90%E5%B1%B1#%E5%AE%B6%E6%97%8F",
+            "protectedLevel": "99",
+            "uid": "5bb8b3c5277e4a47a4a44774391a7df9",
+            "descEn": "Yao Yilin's second wife",
+            "createDateUTC": "2025-04-10T11:13:33.072Z",
+            "nationality": "",
+            "modified": "2025-08-14T12:09:27.593Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1947-02-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "姚明伟",
+            "descZhhans": "中国政治家（1947年－2001年）",
+            "gender": "male",
+            "nameZh": "姚明伟",
+            "nameZhhans": "姚明伟",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yao Mingwei",
+            "descAr": "سياسي صيني",
+            "source": "https://www.wikidata.org/wiki/Q30606901",
+            "oid": "Q30606901",
+            "protectedLevel": "1",
+            "uid": "4ed74a69d7734b798ff165c9b24265c6",
+            "descEn": "Chinese politician (1947-2001)",
+            "descFr": "homme politique chinois",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-02T00:45:30.864Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1881-01-01T00:00:00Z",
+            "nativeName": "姚捷勋",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "descZhhans": "中华民国陆军中将",
+            "gender": "male",
+            "nameZh": "姚捷勋",
+            "nameZhhans": "姚捷勋",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yao Jiexun",
+            "source": "https://www.wikidata.org/wiki/Q30611012",
+            "oid": "Q30611012",
+            "protectedLevel": 99,
+            "uid": "80a908b423b946d1b3ebc5cdd9f620fb",
+            "descEn": "Lieutenant General of the Army of the Republic of China",
+            "nationality": "",
+            "modified": "2025-10-27T06:00:12.648Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1949-01-01T00:00:00Z",
+            "nativeName": "姚明珊",
+            "image": "https://blog.pptrace.com/blogs/images/20250410/1744285196934_8220.jpg",
+            "descZhhans": "王岐山的配偶",
+            "gender": "female",
+            "nameZh": "姚明珊",
+            "nameZhhans": "姚明珊",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yao Mingshan",
+            "oid": "Q38888847",
+            "source": "https://www.wikidata.org/wiki/Q38888847",
+            "protectedLevel": "99",
+            "uid": "3c8fd56fed8a466c89e164d40c193de7",
+            "descEn": "spouse of Wang Qishan",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-02T00:45:31.984Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1949-08-08T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250410/1744284820947_7620.jpg",
+            "nativeName": "孟学农",
+            "descZhhans": "中国政治家",
+            "gender": "male",
+            "nameZh": "孟学农",
+            "nameZhhans": "孟学农",
+            "nameFr": "Meng Xuenong",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Meng Xuenong",
+            "descAr": "سياسي صيني",
+            "oid": "Q1138806",
+            "source": "https://www.wikidata.org/wiki/Q1138806",
+            "protectedLevel": "99",
+            "nameKo": "멍쉐눙",
+            "uid": "ddfbc691244243b5940e4137e7cb39ff",
+            "descEn": "Chinese politician",
+            "nationality": "People's Republic of China",
+            "descFr": "homme politique chinois",
+            "modified": "2025-10-02T00:45:32.983Z",
+            "relationCount": 1,
+            "nameJa": "孟学農"
+        },
+        {
+            "birthday": "1980",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "孙瑶",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "孙凤山、姚明端夫妇的女儿",
+            "gender": "female",
+            "nameZhhans": "孙瑶",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://zh.wikipedia.org/wiki/%E5%A7%9A%E4%BE%9D%E6%9E%97#%E5%AE%B6%E5%BA%AD",
+            "nameEn": "Sun Yao",
+            "protectedLevel": 99,
+            "uid": "2980ca995d5545ffbc0a9b503ca2d8d4",
+            "descEn": "The daughter of Sun Fengshan and Yao Ming Duanfu.",
+            "createDateUTC": "2025-04-10T11:57:15.029Z",
+            "nationality": "",
+            "modified": "2025-10-27T06:00:13.488Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1948",
+            "image": "https://blog.pptrace.com/blogs/images/20250410/1744284664432_9532.jpg",
+            "nativeName": "孙凤山",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "原沈阳军区工程兵司令部参谋长",
+            "gender": "male",
+            "nameZhhans": "孙凤山",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Sun Fengshan",
+            "source": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%B2%90%E5%B1%B1#%E5%AE%B6%E6%97%8F",
+            "protectedLevel": 99,
+            "uid": "522eb7a9751b442abe6cfad2352cbf08",
+            "descEn": "Chief of Staff of the Engineering Corps Command of the Original Shenyang Military Region",
+            "createDateUTC": "2025-04-10T11:15:10.411Z",
+            "nationality": "",
+            "modified": "2025-10-27T06:00:14.256Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1976-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250410/1744284570828_2978.jpg",
+            "nativeName": "姚庆",
+            "descZhhans": "姚依林的孙子",
+            "gender": "male",
+            "nameZh": "姚庆",
+            "nameZhhans": "姚庆",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Yao Qing",
+            "oid": "Q38889244",
+            "source": "https://www.wikidata.org/wiki/Q38889244",
+            "protectedLevel": "99",
+            "uid": "793f4825ccab46ac81c331b366867ef3",
+            "descEn": "Yao Yilin's grandson",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-02T00:45:33.927Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "+1911-10-25T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250410/1744284291431_8687.jpg",
+            "nativeName": "姚锦新",
+            "descZhhans": "中国女音乐理论家、音乐教育家",
+            "gender": "female",
+            "nameZh": "姚锦新",
+            "nameZhhans": "姚锦新",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Yao Jinxin",
+            "oid": "Q30611011",
+            "source": "https://www.wikidata.org/wiki/Q30611011",
+            "protectedLevel": "99",
+            "uid": "9466981e636b4f8fa78c67abc2e2af27",
+            "descEn": "Chinese female music theorist and music educator",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:32.804Z",
+            "relationCount": 2,
+            "nameJa": "姚錦新"
+        },
+        {
+            "birthday": "+1948-07-19T00:00:00Z",
+            "nativeName": "王岐山",
+            "descJa": "中華人民共和国の政治家。同国第11代国家副主席",
+            "descZhhans": "中国国家副主席，前中共中央纪委书记",
+            "gender": "male",
+            "nameFr": "Wang Qishan",
+            "lastModifier": "kim@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q18113",
+            "source": "https://www.wikidata.org/wiki/Q18113",
+            "uid": "c7a624a7b16141f08ec69482cd5534f4",
+            "nameRu": "Ван Цишань",
+            "descFr": "personnalité politique chinoise, vice-président de la république populaire de Chine",
+            "modified": "2025-09-04T12:43:32.629Z",
+            "nameJa": "王岐山",
+            "descRu": "Заместитель председателя КНР",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/c7a624a7b16141f08ec69482cd5534f4.jpg",
+            "nameZh": "王岐山",
+            "nameZhhans": "王岐山",
+            "nameEn": "Wang Qishan",
+            "protectedLevel": "1",
+            "nameKo": "왕치산",
+            "descEn": "10th Vice President of the People's Republic of China",
+            "nationality": "People's Republic of China",
+            "descZh": "中华人民共和国原副主席，中央纪委原书记，国务院原副总理",
+            "relationCount": 3,
+            "descKo": "중화인민공화국의 정치인"
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "姚蓉",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王岐山侄孙女",
+            "gender": "female",
+            "nameZhhans": "姚蓉",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%B2%90%E5%B1%B1#%E5%AE%B6%E6%97%8F",
+            "nameEn": "Yao Rong",
+            "protectedLevel": 99,
+            "uid": "a5c232e992d54f3997dac7048a2abeb3",
+            "descEn": "Wang Qishan's great-niece",
+            "createDateUTC": "2025-04-10T11:16:40.808Z",
+            "nationality": "",
+            "modified": "2025-10-27T06:00:15.020Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1981-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20250410/1744284607746_9554.jpg",
+            "nativeName": "赵俊",
+            "descZhhans": "模特",
+            "gender": "female",
+            "nameZh": "赵俊",
+            "nameZhhans": "赵俊",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Zhao Jun",
+            "oid": "Q47673777",
+            "source": "https://www.wikidata.org/wiki/Q47673777",
+            "protectedLevel": "99",
+            "uid": "556727f2c29840228db31c787cfddb0d",
+            "descEn": "Model",
+            "nationality": "People's Republic of China",
+            "descZh": "模特",
+            "modified": "2025-07-11T09:11:34.521Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1915",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "崔氏",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王岐山的母亲",
+            "gender": "female",
+            "nameZhhans": "崔氏",
+            "lastModifier": "rose@pptrace.com",
+            "source": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%B2%90%E5%B1%B1#%E5%AE%B6%E6%97%8F",
+            "nameEn": "Cui Shi",
+            "protectedLevel": "99",
+            "uid": "0566baf893264f0e91aebaeede818b58",
+            "descEn": "Wang Qishan's mother",
+            "createDateUTC": "2025-04-10T11:12:37.432Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:35.428Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1907",
+            "image": "https://blog.pptrace.com/blogs/images/20250410/1744283994353_8464.jpg",
+            "nativeName": "王德政",
+            "creator": "admin@pptrace.com",
+            "descZhhans": "王岐山的父亲",
+            "gender": "male",
+            "nameZhhans": "王德政",
+            "lastModifier": "rose@pptrace.com",
+            "nameEn": "Wang Dezheng",
+            "source": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%B2%90%E5%B1%B1#%E5%AE%B6%E6%97%8F",
+            "protectedLevel": "99",
+            "uid": "13c8a00330e04759b92cc57140c9d361",
+            "descEn": "Wang Qishan's father",
+            "createDateUTC": "2025-04-10T11:12:06.432Z",
+            "nationality": "",
+            "modified": "2025-07-11T09:11:36.294Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1912-00-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "陈世骧 (文学家)",
+            "descZhhans": "华裔美国汉学家，1912-1971",
+            "gender": "male",
+            "nameZh": "陈世骧 (文学家)",
+            "nameZhhans": "陈世骧 (文学家)",
+            "nameFr": "Shixiang Chen",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Chen Shih-hsiang",
+            "oid": "Q8459401",
+            "source": "https://www.wikidata.org/wiki/Q8459401",
+            "protectedLevel": "1",
+            "uid": "7d53419998dd4c1a95e9dfc9a31d814d",
+            "descEn": "Chinese-American sinologist, 1912-1971",
+            "nationality": "People's Republic of China",
+            "modified": "2025-10-02T00:45:34.764Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "target": "c11c7b74eb6047f88a2ab275e9720edc",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "target": "50b234ffe19b4df9bbf82d93446d7137",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "target": "9fa81df31ce74875a36d387b9bad35a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "target": "5bb8b3c5277e4a47a4a44774391a7df9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "target": "4ed74a69d7734b798ff165c9b24265c6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "80a908b423b946d1b3ebc5cdd9f620fb",
+            "target": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "relation": "CHILD"
+        },
+        {
+            "source": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "target": "3c8fd56fed8a466c89e164d40c193de7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c11c7b74eb6047f88a2ab275e9720edc",
+            "target": "50b234ffe19b4df9bbf82d93446d7137",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c11c7b74eb6047f88a2ab275e9720edc",
+            "target": "9fa81df31ce74875a36d387b9bad35a0",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c11c7b74eb6047f88a2ab275e9720edc",
+            "target": "4ed74a69d7734b798ff165c9b24265c6",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c11c7b74eb6047f88a2ab275e9720edc",
+            "target": "3c8fd56fed8a466c89e164d40c193de7",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c11c7b74eb6047f88a2ab275e9720edc",
+            "target": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "50b234ffe19b4df9bbf82d93446d7137",
+            "target": "ddfbc691244243b5940e4137e7cb39ff",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9fa81df31ce74875a36d387b9bad35a0",
+            "target": "2980ca995d5545ffbc0a9b503ca2d8d4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9fa81df31ce74875a36d387b9bad35a0",
+            "target": "522eb7a9751b442abe6cfad2352cbf08",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "5bb8b3c5277e4a47a4a44774391a7df9",
+            "target": "7eb3d0e9f2fc4ec4b275138bf52bdaa2",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "4ed74a69d7734b798ff165c9b24265c6",
+            "target": "793f4825ccab46ac81c331b366867ef3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "80a908b423b946d1b3ebc5cdd9f620fb",
+            "target": "9466981e636b4f8fa78c67abc2e2af27",
+            "relation": "CHILD"
+        },
+        {
+            "source": "3c8fd56fed8a466c89e164d40c193de7",
+            "target": "c7a624a7b16141f08ec69482cd5534f4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "793f4825ccab46ac81c331b366867ef3",
+            "target": "a5c232e992d54f3997dac7048a2abeb3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "793f4825ccab46ac81c331b366867ef3",
+            "target": "556727f2c29840228db31c787cfddb0d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "ddfbc691244243b5940e4137e7cb39ff",
+            "target": "50b234ffe19b4df9bbf82d93446d7137",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0566baf893264f0e91aebaeede818b58",
+            "target": "c7a624a7b16141f08ec69482cd5534f4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "13c8a00330e04759b92cc57140c9d361",
+            "target": "c7a624a7b16141f08ec69482cd5534f4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "c7a624a7b16141f08ec69482cd5534f4",
+            "target": "3c8fd56fed8a466c89e164d40c193de7",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "0566baf893264f0e91aebaeede818b58",
+            "target": "13c8a00330e04759b92cc57140c9d361",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "13c8a00330e04759b92cc57140c9d361",
+            "target": "0566baf893264f0e91aebaeede818b58",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "556727f2c29840228db31c787cfddb0d",
+            "target": "a5c232e992d54f3997dac7048a2abeb3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "556727f2c29840228db31c787cfddb0d",
+            "target": "793f4825ccab46ac81c331b366867ef3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "522eb7a9751b442abe6cfad2352cbf08",
+            "target": "2980ca995d5545ffbc0a9b503ca2d8d4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "522eb7a9751b442abe6cfad2352cbf08",
+            "target": "9fa81df31ce74875a36d387b9bad35a0",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "9466981e636b4f8fa78c67abc2e2af27",
+            "target": "7d53419998dd4c1a95e9dfc9a31d814d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7d53419998dd4c1a95e9dfc9a31d814d",
+            "target": "9466981e636b4f8fa78c67abc2e2af27",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

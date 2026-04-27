@@ -1,0 +1,145 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418549313_9893.jpg",
+            "nativeName": "刘占胜",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "刘国栋及刘国梁之父、已故中国乒乓球教练员",
+            "gender": "male",
+            "nameZhhans": "刘占胜",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E5%8D%A0%E8%83%9C/12716701",
+            "nameEn": "Liu Zhansheng",
+            "protectedLevel": 99,
+            "uid": "1b7208edbcd948069fee04b8a2df2e10",
+            "descEn": "the late Chinese table tennis coach who was the father of Liu Guodong and Liu Guoliang",
+            "createDateUTC": "2025-10-14T05:09:10.378Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:35:56.359Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1976-01-10",
+            "nativeName": "刘国梁",
+            "descZhhans": "第十四届全国政协委员、乒乓球运动员、国际乒乓球联合会第一副主席",
+            "gender": "male",
+            "nameFr": "Liu Guoliang",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q555173",
+            "source": "https://www.wikidata.org/wiki/Q555173",
+            "descAr": "لاعب تنس طاولة صيني",
+            "uid": "e2d6704ad13446adbfdf885b1bcc0da5",
+            "nameRu": "Лю Голян",
+            "descFr": "joueur de tennis de table chinois",
+            "modified": "2025-10-14T05:08:26.971Z",
+            "nameJa": "劉国梁",
+            "descRu": "тренер и игрок в настольный теннис",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418505498_4842.jpg",
+            "nameZh": "刘国梁",
+            "nameZhhans": "刘国梁",
+            "nameEn": "Liu Guoliang",
+            "protectedLevel": 99,
+            "nameKo": "류궈량",
+            "descEn": "Chinese table tennis player",
+            "nationality": "People's Republic of China",
+            "descZh": "中国男子乒乓球运动员",
+            "relationCount": 3,
+            "descKo": "중국의 탁구선수"
+        },
+        {
+            "birthday": "1974-04-17",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418542822_5404.jpg",
+            "nativeName": "刘国栋",
+            "descZhhans": "中国男子乒乓球原运动员、中国香港男子乒乓球主教练",
+            "gender": "male",
+            "nameZh": "刘国栋",
+            "nameZhhans": "刘国栋",
+            "nameFr": "Liu Guodong",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Liu Guodong",
+            "oid": "Q6653517",
+            "source": "https://www.wikidata.org/wiki/Q6653517",
+            "descAr": "لاعب تنس طاولة صيني",
+            "protectedLevel": 99,
+            "uid": "5123c4bb117445649023138159fe4101",
+            "descEn": "Chinese table tennis player",
+            "nationality": "People's Republic of China",
+            "descFr": "joueur de tennis de table chinois",
+            "descZh": "中国男子乒乓球运动员",
+            "modified": "2025-10-14T05:09:04.191Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1976",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418556890_5551.jpg",
+            "nativeName": "王瑾",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国前女子乒乓球运动员",
+            "gender": "female",
+            "nameZhhans": "王瑾",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%8E%8B%E7%91%BE/3784754",
+            "nameEn": "Jin Wang",
+            "protectedLevel": 99,
+            "uid": "79659cb1924e41c495905874cd2484ed",
+            "descEn": "former Chinese female table tennis player",
+            "createDateUTC": "2025-10-14T05:09:17.784Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:35:57.165Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2010-05-06",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760418553801_9811.jpg",
+            "nativeName": "刘宇婕",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国高尔夫运动员",
+            "gender": "female",
+            "nameZhhans": "刘宇婕",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%88%98%E5%AE%87%E5%A9%95/22137670",
+            "nameEn": "Liu Yujie",
+            "protectedLevel": 99,
+            "uid": "30af9af292a9443aa8af368e22d18844",
+            "descEn": "Chinese golfers",
+            "createDateUTC": "2025-10-14T05:09:14.617Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:35:58.225Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "1b7208edbcd948069fee04b8a2df2e10",
+            "target": "e2d6704ad13446adbfdf885b1bcc0da5",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1b7208edbcd948069fee04b8a2df2e10",
+            "target": "5123c4bb117445649023138159fe4101",
+            "relation": "CHILD"
+        },
+        {
+            "source": "e2d6704ad13446adbfdf885b1bcc0da5",
+            "target": "79659cb1924e41c495905874cd2484ed",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "e2d6704ad13446adbfdf885b1bcc0da5",
+            "target": "30af9af292a9443aa8af368e22d18844",
+            "relation": "CHILD"
+        },
+        {
+            "source": "79659cb1924e41c495905874cd2484ed",
+            "target": "30af9af292a9443aa8af368e22d18844",
+            "relation": "CHILD"
+        },
+        {
+            "source": "79659cb1924e41c495905874cd2484ed",
+            "target": "e2d6704ad13446adbfdf885b1bcc0da5",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

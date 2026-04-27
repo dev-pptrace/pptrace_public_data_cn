@@ -1,0 +1,32 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1917-04-00T00:00:00Z",
+            "nativeName": "宋平",
+            "descJa": "中国の元共産主義革命家・政治家",
+            "descZhhans": "前中国共产党中央政治局常务委员会委员",
+            "gender": "male",
+            "nameFr": "Song Ping",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q618323",
+            "source": "https://www.wikidata.org/wiki/Q618323",
+            "uid": "87b65341ec514ffb88135b2e71912485",
+            "nameRu": "Сун Пин",
+            "modified": "2025-09-04T12:43:56.270Z",
+            "nameJa": "宋平",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/87b65341ec514ffb88135b2e71912485.jpg",
+            "nameZh": "宋平",
+            "nameZhhans": "宋平",
+            "nameEn": "Song Ping",
+            "protectedLevel": "1",
+            "nameKo": "쑹핑",
+            "descEn": "former Politburo Standing Committee member of the Chinese Communist Party",
+            "nationality": "People's Republic of China",
+            "descZh": "前中共中央政治局常委委員（1917年—",
+            "relationCount": 1,
+            "descKo": "중화인민공화국의 정치인"
+        }
+    ],
+    "edges": [],
+    "highlight_edges": []
+}

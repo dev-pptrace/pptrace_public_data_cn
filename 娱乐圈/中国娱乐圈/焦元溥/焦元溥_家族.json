@@ -1,0 +1,162 @@
+{
+    "nodes": [
+        {
+            "birthday": "1948-11-11",
+            "nativeName": "焦仁和",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430962789_3665.jpg",
+            "descZhhans": "中国文化大学法研所教授",
+            "gender": "male",
+            "nameZh": "焦仁和",
+            "nameZhhans": "焦仁和",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chiao Jen-he",
+            "source": "https://www.wikidata.org/wiki/Q15904434",
+            "oid": "Q15904434",
+            "protectedLevel": 99,
+            "uid": "d86318c701f4476abc0ec477aca9e573",
+            "descEn": "Taiwanese politician",
+            "modified": "2025-10-14T08:36:03.798Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1981-05-30",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430988298_4419.jpg",
+            "nativeName": "anpu",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾女歌手、词曲创作人",
+            "gender": "female",
+            "nameZhhans": "安溥",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%AE%89%E6%BA%A5/64386001",
+            "nameEn": "An Pu",
+            "protectedLevel": 99,
+            "uid": "b863db39494342d2bed05cbc64dbf677",
+            "descEn": "Taiwanese female singer, lyricist and composer.",
+            "createDateUTC": "2025-10-14T08:36:29.209Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:14.525Z",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1978-04-28",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430979325_5147.jpg",
+            "nativeName": "焦元溥",
+            "descZhhans": "台中古典音乐台节目主持人",
+            "gender": "male",
+            "nameZh": "焦元溥",
+            "nameZhhans": "焦元溥",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Jiao Yuan-pu",
+            "source": "https://www.wikidata.org/wiki/Q9310410",
+            "oid": "Q9310410",
+            "protectedLevel": 99,
+            "uid": "8a8ddd4cd8324d75b76da4bdfad19807",
+            "descEn": "Taiwanese classical music critic",
+            "nationality": "Taiwan",
+            "modified": "2025-10-14T08:36:20.274Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "+1981-05-30T00:00:00Z",
+            "nativeName": "張懸",
+            "descZhhans": "台湾创作歌手与社会运动者",
+            "gender": "female",
+            "nameFr": "Deserts Chang",
+            "lastModifier": "kim@pptrace.com",
+            "oid": "Q699516",
+            "source": "https://www.wikidata.org/wiki/Q699516",
+            "descAr": "مغنية ومؤلفة تايوانية",
+            "uid": "532c794d9cd34019b31229fd61c859bb",
+            "nameRu": "Deserts Chang",
+            "descFr": "auteur-compositeur-interprète taïwanaise",
+            "modified": "2025-10-27T03:39:39.572Z",
+            "descRu": "тайваньская певица",
+            "nameJa": "張懸",
+            "image": "https://blog.pptrace.com/blogs/images/wiki_images/532c794d9cd34019b31229fd61c859bb.jpg",
+            "nameZh": "張懸",
+            "nameZhhans": "张悬",
+            "nameEn": "Deserts Chang",
+            "protectedLevel": 99,
+            "descEn": "Taiwanese singer-songwriter",
+            "nationality": "Taiwan",
+            "descZh": "臺灣創作歌手與社會運動者",
+            "relationCount": 1
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760430992864_3910.jpg",
+            "nativeName": "苏柏维",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾导演，歌手安溥前夫",
+            "gender": "male",
+            "nameZhhans": "苏柏维",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%8B%8F%E6%9F%8F%E7%BB%B4/59944819",
+            "nameEn": "Su Bowei",
+            "protectedLevel": 99,
+            "uid": "b667c7c0ea984f65b570e237f8a9fa38",
+            "descEn": "The ex-husband of An Pu, a Taiwanese director and singer.",
+            "createDateUTC": "2025-10-14T08:36:33.664Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:15.291Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2019-09",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "火柴棒",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "安溥与阿维的儿子",
+            "gender": "male",
+            "nameZhhans": "火柴棒",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E7%81%AB%E6%9F%B4%E6%A3%92/65332428",
+            "nameEn": "Matchstick",
+            "protectedLevel": 99,
+            "uid": "aa9f30c25c75483c9b0d008de67363bb",
+            "descEn": "Anpu and Awei's son.",
+            "createDateUTC": "2025-10-14T08:36:30.442Z",
+            "nationality": "",
+            "modified": "2025-10-16T06:09:18.847Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "d86318c701f4476abc0ec477aca9e573",
+            "target": "b863db39494342d2bed05cbc64dbf677",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d86318c701f4476abc0ec477aca9e573",
+            "target": "8a8ddd4cd8324d75b76da4bdfad19807",
+            "relation": "CHILD"
+        },
+        {
+            "source": "d86318c701f4476abc0ec477aca9e573",
+            "target": "532c794d9cd34019b31229fd61c859bb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b863db39494342d2bed05cbc64dbf677",
+            "target": "b667c7c0ea984f65b570e237f8a9fa38",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b863db39494342d2bed05cbc64dbf677",
+            "target": "aa9f30c25c75483c9b0d008de67363bb",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b667c7c0ea984f65b570e237f8a9fa38",
+            "target": "b863db39494342d2bed05cbc64dbf677",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b667c7c0ea984f65b570e237f8a9fa38",
+            "target": "aa9f30c25c75483c9b0d008de67363bb",
+            "relation": "CHILD"
+        }
+    ],
+    "highlight_edges": []
+}

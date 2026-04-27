@@ -1,0 +1,138 @@
+{
+    "nodes": [
+        {
+            "birthday": "1979-12-08",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676751993_3761.jpg",
+            "nativeName": "林峯",
+            "nameAr": "ريمون لين",
+            "descZhhans": "香港歌手、演员",
+            "gender": "male",
+            "nameZh": "林峯",
+            "nameZhhans": "林峰",
+            "nameFr": "Raymond Lam",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Raymond Lam",
+            "oid": "Q519834",
+            "source": "https://www.wikidata.org/wiki/Q519834",
+            "protectedLevel": 99,
+            "nameKo": "레이먼드 람",
+            "uid": "47a80f16ae514b2689932f4b554c398a",
+            "nameRu": "Рэймонд Линь",
+            "descEn": "Hong Kong actor and singer",
+            "nationality": "People's Republic of China",
+            "descZh": "香港男演員、歌手",
+            "modified": "2025-10-17T04:52:35.622Z",
+            "relationCount": 4,
+            "nameJa": "レイモンド・ラム"
+        },
+        {
+            "birthday": "1990-09-18",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676766551_2593.jpg",
+            "nativeName": "張馨月",
+            "descZhhans": "主持人",
+            "gender": "female",
+            "nameZh": "張馨月",
+            "nameZhhans": "张馨月",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Zhang Xin Yue",
+            "oid": "Q30950282",
+            "source": "https://www.wikidata.org/wiki/Q30950282",
+            "protectedLevel": 99,
+            "uid": "aace5dffcb1f4fa6a37c96a6c48168e4",
+            "descEn": "Host",
+            "nationality": "Taiwan",
+            "descZh": "主持人",
+            "modified": "2025-10-17T04:52:47.662Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676802959_3993.jpg",
+            "nativeName": "林华国",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "诺林（厦门）房地产开发有限公司董事长",
+            "gender": "male",
+            "nameZhhans": "林华国",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E6%9E%97%E5%8D%8E%E5%9B%BD/6864328",
+            "nameEn": "Lin Hua Guo",
+            "protectedLevel": 99,
+            "uid": "7ed474dfd6544db7a976ca9006ade971",
+            "descEn": "Chairman of Nolin (Xiamen) Real Estate Development Co., Ltd.",
+            "createDateUTC": "2025-10-17T04:53:23.955Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:47.834Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2020",
+            "image": "https://blog.pptrace.com/img/No_image.svg",
+            "nativeName": "Luna[2]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "林峯与张馨月的女儿",
+            "gender": "female",
+            "nameZhhans": "格格",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Gege",
+            "source": "https://baike.baidu.com/item/%E6%A0%BC%E6%A0%BC/61306130",
+            "protectedLevel": 99,
+            "uid": "5d4f5d03d92845f08df0ddce99abba3c",
+            "descEn": "Raymond Lam and Zhang Xinyue's daughter.",
+            "createDateUTC": "2025-10-17T04:53:19.454Z",
+            "nationality": "",
+            "modified": "2025-10-18T22:31:48.599Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1909-05-26",
+            "nativeName": "林梦飞",
+            "image": "https://blog.pptrace.com/blogs/images/20251017/1760676792957_2797.jpg",
+            "descZhhans": "国民党少将",
+            "gender": "male",
+            "nameZh": "林梦飞",
+            "nameZhhans": "林梦飞",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Mengfei Lin",
+            "source": "https://www.wikidata.org/wiki/Q99630162",
+            "oid": "Q99630162",
+            "protectedLevel": 99,
+            "uid": "113aa41ef418480e98d203ccf2043b50",
+            "descEn": "Kuomintang major general.",
+            "modified": "2025-10-18T22:31:49.374Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "47a80f16ae514b2689932f4b554c398a",
+            "target": "aace5dffcb1f4fa6a37c96a6c48168e4",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "7ed474dfd6544db7a976ca9006ade971",
+            "target": "47a80f16ae514b2689932f4b554c398a",
+            "relation": "CHILD"
+        },
+        {
+            "source": "47a80f16ae514b2689932f4b554c398a",
+            "target": "5d4f5d03d92845f08df0ddce99abba3c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aace5dffcb1f4fa6a37c96a6c48168e4",
+            "target": "5d4f5d03d92845f08df0ddce99abba3c",
+            "relation": "CHILD"
+        },
+        {
+            "source": "113aa41ef418480e98d203ccf2043b50",
+            "target": "7ed474dfd6544db7a976ca9006ade971",
+            "relation": "CHILD"
+        },
+        {
+            "source": "aace5dffcb1f4fa6a37c96a6c48168e4",
+            "target": "47a80f16ae514b2689932f4b554c398a",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

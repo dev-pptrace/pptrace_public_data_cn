@@ -1,0 +1,140 @@
+{
+    "nodes": [
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760334035209_2515.jpg",
+            "nativeName": "张琇雅",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "北区杰人会副会长",
+            "gender": "female",
+            "nameZhhans": "张琇雅",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Xiuyā",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E7%90%87%E9%9B%85/23305518",
+            "protectedLevel": 99,
+            "uid": "65c860a184e64b18af02edaaf1e7ee46",
+            "descEn": "Vice President of Beiqu Jieren Association",
+            "createDateUTC": "2025-10-13T05:40:36.130Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:40.406Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1975-03-19",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760334048833_6899.jpg",
+            "nativeName": "徐佩瑜",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国台湾女艺人",
+            "gender": "female",
+            "nameZhhans": "徐佩瑜",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Xu Peiyu",
+            "source": "https://baike.baidu.com/item/%E5%BE%90%E4%BD%A9%E7%91%9C/9354439",
+            "protectedLevel": 99,
+            "uid": "9cf601da406c431eabe71524083de76e",
+            "descEn": "Taiwanese female artist from China",
+            "createDateUTC": "2025-10-13T05:40:49.674Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:41.190Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1975-03-19",
+            "nativeName": "徐若瑄",
+            "descJa": "台湾の女性マルチタレント",
+            "descZhhans": "台湾女演员、歌手",
+            "gender": "female",
+            "nameFr": "Vivian Hsu",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q253420",
+            "source": "https://www.wikidata.org/wiki/Q253420",
+            "uid": "cacc7e0942ff42e780e9876b2a76b93f",
+            "nameRu": "Вивиан Су",
+            "modified": "2025-10-13T05:39:47.750Z",
+            "nameJa": "ビビアン・スー",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760333986695_9624.jpg",
+            "nameAr": "فيفيان هسو",
+            "nameZh": "徐若瑄",
+            "nameZhhans": "徐若瑄",
+            "nameEn": "Vivian Hsu",
+            "protectedLevel": 99,
+            "nameKo": "비비언 수",
+            "descEn": "Taiwanese actress and singer",
+            "nationality": "Taiwan",
+            "descZh": "臺灣女演員、歌手",
+            "relationCount": 3,
+            "descKo": "대만의 여성 멀티 탤런트"
+        },
+        {
+            "birthday": "1978",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760334043420_6268.jpg",
+            "nativeName": "李云峰",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "新加坡马可波罗海业集团主席",
+            "gender": "male",
+            "nameZhhans": "李云峰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Li Yunfeng",
+            "source": "https://baike.baidu.com/item/%E6%9D%8E%E4%BA%91%E5%B3%B0/13011276",
+            "protectedLevel": 99,
+            "uid": "9e3fa3bbf2c945ea995eb0939222cd51",
+            "descEn": "Chairman of Marco Polo Marine Group Singapore",
+            "createDateUTC": "2025-10-13T05:40:44.208Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:41.929Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2015-08-13",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760334039274_7528.jpg",
+            "nativeName": "Dalton Lee",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "徐若瑄与李云峰之子",
+            "gender": "male",
+            "nameZhhans": "Dalton Lee",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/Dalton%20Lee/18420955",
+            "nameEn": "Dalton Lee",
+            "protectedLevel": 99,
+            "uid": "f36f10e71cab4634bb850c86f2b4961d",
+            "descEn": "Julia Xu and Li Yunfeng's son",
+            "createDateUTC": "2025-10-13T05:40:40.085Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:29:42.666Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "65c860a184e64b18af02edaaf1e7ee46",
+            "target": "9cf601da406c431eabe71524083de76e",
+            "relation": "CHILD"
+        },
+        {
+            "source": "65c860a184e64b18af02edaaf1e7ee46",
+            "target": "cacc7e0942ff42e780e9876b2a76b93f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "cacc7e0942ff42e780e9876b2a76b93f",
+            "target": "9e3fa3bbf2c945ea995eb0939222cd51",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "cacc7e0942ff42e780e9876b2a76b93f",
+            "target": "f36f10e71cab4634bb850c86f2b4961d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9e3fa3bbf2c945ea995eb0939222cd51",
+            "target": "f36f10e71cab4634bb850c86f2b4961d",
+            "relation": "CHILD"
+        },
+        {
+            "source": "9e3fa3bbf2c945ea995eb0939222cd51",
+            "target": "cacc7e0942ff42e780e9876b2a76b93f",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

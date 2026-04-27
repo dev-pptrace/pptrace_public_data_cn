@@ -1,0 +1,142 @@
+{
+    "nodes": [
+        {
+            "birthday": "1969-11-06",
+            "descJa": "中国のサッカー選手",
+            "nativeName": "范志毅",
+            "descZhhans": "上海市足协副主席，中国前足球运动员",
+            "gender": "male",
+            "nameFr": "Fan Zhiyi",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "لاعب كرة قدم صيني",
+            "oid": "Q373572",
+            "source": "https://www.wikidata.org/wiki/Q373572",
+            "uid": "a792af9e66f04f8fa3191ac9c2c2641f",
+            "nameRu": "Фань Чжии",
+            "descFr": "joueur de football chinois",
+            "modified": "2025-10-14T09:45:27.478Z",
+            "nameJa": "范志毅",
+            "descRu": "китайский футболист",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435126018_2969.jpg",
+            "nameAr": "فان جيي",
+            "nameZh": "范志毅",
+            "nameZhhans": "范志毅",
+            "nameEn": "Fan Zhiyi",
+            "protectedLevel": 99,
+            "nameKo": "판즈이",
+            "descEn": "Chinese footballer",
+            "nationality": "People's Republic of China",
+            "descZh": "中國足球運動員",
+            "relationCount": 3
+        },
+        {
+            "birthday": "1986",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435149594_5690.jpg",
+            "nativeName": "张梦瑾",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国内地芭蕾舞女演员",
+            "gender": "female",
+            "nameZhhans": "张梦瑾",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E6%A2%A6%E7%91%BE/17353161",
+            "nameEn": "Zhang Mengjin",
+            "protectedLevel": 99,
+            "uid": "d224b1ee9a694d718c264a3528b771d3",
+            "descEn": "Mainland Chinese ballerina.",
+            "createDateUTC": "2025-10-14T09:45:50.405Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:38.865Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1947-08-02",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435146354_8388.jpg",
+            "nativeName": "范九林",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "前上海足球队队员、足球青训教练",
+            "gender": "male",
+            "nameZhhans": "范九林",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%8C%83%E4%B9%9D%E6%9E%97/24294814",
+            "nameEn": "Fan Jiulin",
+            "protectedLevel": 99,
+            "uid": "d54145822ec44a7fb46aadda1e4bd481",
+            "descEn": "Former Shanghai football team player and youth football coach.",
+            "createDateUTC": "2025-10-14T09:45:47.159Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:39.945Z",
+            "relationCount": 1
+        },
+        {
+            "birthday": "1998",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435139569_3856.jpg",
+            "nativeName": "范斯晶",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国前足球运动员范志毅的女儿",
+            "gender": "female",
+            "nameZhhans": "范斯晶",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E8%8C%83%E6%96%AF%E6%99%B6/18675208",
+            "nameEn": "Fan Si Jing",
+            "protectedLevel": 99,
+            "uid": "5599245574554148a92b59383f142f06",
+            "descEn": "The daughter of former Chinese footballer Fan Zhiyi.",
+            "createDateUTC": "2025-10-14T09:45:40.848Z",
+            "nationality": "",
+            "modified": "2025-10-16T06:29:07.840Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "1998-06-01",
+            "image": "https://blog.pptrace.com/blogs/images/20251014/1760435143313_8265.jpg",
+            "nativeName": "Ma Zhen[1]",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "中国足球运动员",
+            "gender": "male",
+            "nameZhhans": "马镇",
+            "lastModifier": "kim@pptrace.com",
+            "source": "https://baike.baidu.com/item/%E9%A9%AC%E9%95%87/20817511",
+            "nameEn": "Ma Zhen",
+            "protectedLevel": 99,
+            "uid": "b61e5c8fef234b3eaca0777305691bc6",
+            "descEn": "Chinese football player",
+            "createDateUTC": "2025-10-14T09:45:44.149Z",
+            "nationality": "",
+            "modified": "2025-10-15T11:36:41.685Z",
+            "relationCount": 1
+        }
+    ],
+    "edges": [
+        {
+            "source": "a792af9e66f04f8fa3191ac9c2c2641f",
+            "target": "d224b1ee9a694d718c264a3528b771d3",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d54145822ec44a7fb46aadda1e4bd481",
+            "target": "a792af9e66f04f8fa3191ac9c2c2641f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "a792af9e66f04f8fa3191ac9c2c2641f",
+            "target": "5599245574554148a92b59383f142f06",
+            "relation": "CHILD"
+        },
+        {
+            "source": "5599245574554148a92b59383f142f06",
+            "target": "b61e5c8fef234b3eaca0777305691bc6",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "b61e5c8fef234b3eaca0777305691bc6",
+            "target": "5599245574554148a92b59383f142f06",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "d224b1ee9a694d718c264a3528b771d3",
+            "target": "a792af9e66f04f8fa3191ac9c2c2641f",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

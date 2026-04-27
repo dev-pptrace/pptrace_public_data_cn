@@ -1,0 +1,230 @@
+{
+    "nodes": [
+        {
+            "birthday": "1960-11-12",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317749100_3283.jpg",
+            "nativeName": "歐陽龍",
+            "descZhhans": "中国台湾政治人物、演员",
+            "gender": "male",
+            "nameZh": "歐陽龍",
+            "nameZhhans": "欧阳龙",
+            "nameFr": "Long Ou-yang",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Ouyang Long",
+            "oid": "Q8275686",
+            "source": "https://www.wikidata.org/wiki/Q8275686",
+            "protectedLevel": 99,
+            "nameKo": "오우양룽",
+            "uid": "1f3f1ec851da4f5db04fc125742802e9",
+            "descEn": "Taiwanese politician",
+            "nationality": "Taiwan",
+            "descZh": "中華民國政治人物",
+            "modified": "2025-10-13T01:09:10.180Z",
+            "relationCount": 4,
+            "nameJa": "欧陽龍"
+        },
+        {
+            "birthday": "2004-07-30",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317806026_6012.jpg",
+            "descJa": "台湾のタレント",
+            "nativeName": "歐陽娣娣",
+            "descZhhans": "中国台湾女演员、歌手，女子演唱组合精灵少女Gen1es成员",
+            "gender": "female",
+            "nameZh": "歐陽娣娣",
+            "nameZhhans": "欧阳娣娣",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Ouyang Didi",
+            "oid": "Q60992960",
+            "source": "https://www.wikidata.org/wiki/Q60992960",
+            "protectedLevel": 99,
+            "nameKo": "어우양디디",
+            "uid": "ec3a87ab68314babb4e028b29b7d9888",
+            "descEn": "Taiwanese actress",
+            "nationality": "Taiwan",
+            "descFr": "actrice taïwanaise",
+            "descZh": "中華民國女演員、亞洲女團Gen1es成員",
+            "modified": "2025-10-13T01:10:06.948Z",
+            "relationCount": 2,
+            "descKo": "대만 배우",
+            "nameJa": "欧陽娣娣"
+        },
+        {
+            "birthday": "1996-03-09",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317819798_2913.jpg",
+            "nativeName": "歐陽妮妮",
+            "descZhhans": "台湾女演员",
+            "gender": "female",
+            "nameZh": "歐陽妮妮",
+            "nameZhhans": "欧阳妮妮",
+            "nameFr": "Nini Ou-yang",
+            "lastModifier": "ken@pptrace.com",
+            "oid": "Q15913194",
+            "nameEn": "Ouyang Nini",
+            "source": "https://www.wikidata.org/wiki/Q15913194",
+            "protectedLevel": 99,
+            "nameKo": "어우양니니",
+            "uid": "544c114f48ab4e62a676151ea40bfb5f",
+            "descEn": "Taiwanese actress",
+            "nationality": "Taiwan",
+            "descFr": "actrice taïwanaise",
+            "descZh": "臺灣女演員",
+            "modified": "2025-10-13T01:10:20.770Z",
+            "relationCount": 4,
+            "nameJa": "ニイニイ・オユヤン"
+        },
+        {
+            "birthday": "2000-06-15",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317789361_1636.jpg",
+            "nativeName": "歐陽娜娜",
+            "descZhhans": "中国台湾女演员、歌手、大提琴演奏者",
+            "gender": "female",
+            "nameZh": "歐陽娜娜",
+            "nameZhhans": "欧阳娜娜",
+            "nameFr": "Ouyang Nana",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Ouyang Nana",
+            "oid": "Q15920476",
+            "source": "https://www.wikidata.org/wiki/Q15920476",
+            "protectedLevel": 99,
+            "nameKo": "어우양나나",
+            "uid": "3177ba20fa24434987b706a53393c584",
+            "nameRu": "Нана Оуян",
+            "descEn": "Taiwanese actress and musician",
+            "nationality": "Taiwan",
+            "descFr": "actrice et musicienne taïwanaise",
+            "descZh": "中華民國臺灣音樂人、演員、歌手",
+            "modified": "2025-10-13T01:09:50.354Z",
+            "relationCount": 2,
+            "nameJa": "ナナ・オユヤン"
+        },
+        {
+            "birthday": "1962-07-19",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317763519_7678.jpg",
+            "nativeName": "傅娟",
+            "descZhhans": "台湾女演员",
+            "gender": "female",
+            "nameZh": "傅娟",
+            "nameZhhans": "傅娟",
+            "nameFr": "Sunny Fu",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Sunny Fu",
+            "descAr": "ممثلة تايوانية",
+            "oid": "Q16336431",
+            "source": "https://www.wikidata.org/wiki/Q16336431",
+            "protectedLevel": 99,
+            "nameKo": "푸쥐안",
+            "uid": "b62f732fd677449b9cbe54cd107855fb",
+            "descEn": "Chinese actress",
+            "nationality": "People's Republic of China",
+            "descFr": "actrice",
+            "descZh": "臺灣女演員",
+            "modified": "2025-10-13T01:09:24.418Z",
+            "relationCount": 4,
+            "descKo": "중국 배우"
+        },
+        {
+            "birthday": "1988-10-22",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317832078_1322.jpg",
+            "nativeName": "張書豪",
+            "descZhhans": "台湾男演员",
+            "nameAr": "بريان تشانغ",
+            "gender": "male",
+            "nameZh": "張書豪",
+            "nameZhhans": "张书豪",
+            "nameFr": "Chang Shu-hao",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Chang Shu-hao",
+            "oid": "Q5071662",
+            "source": "https://www.wikidata.org/wiki/Q5071662",
+            "protectedLevel": 99,
+            "uid": "64be3f93bbbd487abb1026f9bfc44c3d",
+            "descEn": "Taiwanese actor",
+            "nationality": "Taiwan",
+            "descZh": "臺灣男演員",
+            "modified": "2025-10-13T01:10:33.049Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "2025-01-01",
+            "image": "https://blog.pptrace.com/blogs/images/20251013/1760317842094_4427.jpg",
+            "nativeName": "张睦辰",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "欧阳妮妮与张书豪之子，2025年1月1日出生",
+            "gender": "male",
+            "nameZhhans": "张睦辰",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Zhang Muchen",
+            "source": "https://baike.baidu.com/item/%E5%BC%A0%E7%9D%A6%E8%BE%B0/65487969",
+            "protectedLevel": 99,
+            "uid": "cdb9d79ce02145aba980b9454524a0f3",
+            "descEn": "Ouyang Nini and Zhang Shuhao's son, born on January 1, 2025.",
+            "createDateUTC": "2025-10-13T01:10:43.247Z",
+            "nationality": "",
+            "modified": "2025-10-13T06:28:41.663Z",
+            "relationCount": 2
+        }
+    ],
+    "edges": [
+        {
+            "source": "1f3f1ec851da4f5db04fc125742802e9",
+            "target": "ec3a87ab68314babb4e028b29b7d9888",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1f3f1ec851da4f5db04fc125742802e9",
+            "target": "544c114f48ab4e62a676151ea40bfb5f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1f3f1ec851da4f5db04fc125742802e9",
+            "target": "3177ba20fa24434987b706a53393c584",
+            "relation": "CHILD"
+        },
+        {
+            "source": "1f3f1ec851da4f5db04fc125742802e9",
+            "target": "b62f732fd677449b9cbe54cd107855fb",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "544c114f48ab4e62a676151ea40bfb5f",
+            "target": "64be3f93bbbd487abb1026f9bfc44c3d",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "544c114f48ab4e62a676151ea40bfb5f",
+            "target": "cdb9d79ce02145aba980b9454524a0f3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b62f732fd677449b9cbe54cd107855fb",
+            "target": "544c114f48ab4e62a676151ea40bfb5f",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b62f732fd677449b9cbe54cd107855fb",
+            "target": "ec3a87ab68314babb4e028b29b7d9888",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b62f732fd677449b9cbe54cd107855fb",
+            "target": "3177ba20fa24434987b706a53393c584",
+            "relation": "CHILD"
+        },
+        {
+            "source": "b62f732fd677449b9cbe54cd107855fb",
+            "target": "1f3f1ec851da4f5db04fc125742802e9",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "64be3f93bbbd487abb1026f9bfc44c3d",
+            "target": "cdb9d79ce02145aba980b9454524a0f3",
+            "relation": "CHILD"
+        },
+        {
+            "source": "64be3f93bbbd487abb1026f9bfc44c3d",
+            "target": "544c114f48ab4e62a676151ea40bfb5f",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}

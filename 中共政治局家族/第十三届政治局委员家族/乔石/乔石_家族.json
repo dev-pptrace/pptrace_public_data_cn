@@ -1,0 +1,126 @@
+{
+    "nodes": [
+        {
+            "birthday": "+1924-12-24T00:00:00Z",
+            "nativeName": "乔石",
+            "descJa": "中華人民共和国の政治家。第6代全国人民代表大会常務委員長",
+            "descZhhans": "前中国共产党中央政治局常务委员会委员",
+            "gender": "male",
+            "nameFr": "Qiao Shi",
+            "lastModifier": "ken@pptrace.com",
+            "descAr": "سياسي صيني",
+            "oid": "Q1326536",
+            "source": "https://www.wikidata.org/wiki/Q1326536",
+            "uid": "0f48ae5e9a3e4e68a7f5cfe49c4edfca",
+            "nameRu": "Цяо Ши",
+            "descFr": "homme politique chinois",
+            "modified": "2025-10-03T12:08:49.553Z",
+            "nameJa": "喬石",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759493328209_7661.jpg",
+            "nameAr": "جيانغ شي",
+            "nameZh": "乔石",
+            "nameZhhans": "乔石",
+            "nameEn": "Qiao Shi",
+            "protectedLevel": "1",
+            "nameKo": "차오스",
+            "descEn": "former Politburo Standing Committee member of the Chinese Communist Party (1924-2015)",
+            "nationality": "People's Republic of China",
+            "descZh": "前中國共產黨中央政治局常務委員會委員",
+            "relationCount": 3,
+            "descKo": "중화인민공화국의 정치가 (1924–2015)"
+        },
+        {
+            "birthday": "+1953-01-01T00:00:00Z",
+            "nativeName": "蒋小明",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759493339890_6490.jpg",
+            "descZhhans": "中国石油天然气股份有限公司独立非执行董事",
+            "gender": "male",
+            "nameZh": "蔣小明",
+            "nameZhhans": "蒋小明",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Simon X. Jiang",
+            "source": "https://www.wikidata.org/wiki/Q9338163",
+            "oid": "Q9338163",
+            "protectedLevel": "1",
+            "uid": "7051e5611eae4ffe8c1fb64a5ba9b0c9",
+            "descEn": "Independent Non-Executive Director of China Petroleum & Chemical Corporation (Sinopec)",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:41.218Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759493340873_6905.jpg",
+            "nativeName": "乔晓溪",
+            "creator": "ken@pptrace.com",
+            "descZhhans": "原北京协和医院外科ICU住院医师",
+            "gender": "",
+            "nameZhhans": "乔晓溪",
+            "lastModifier": "kim@pptrace.com",
+            "nameEn": "Qiao Xiaoxi",
+            "source": "https://baike.baidu.com/item/%E4%B9%94%E6%99%93%E6%BA%AA/5327226",
+            "protectedLevel": 1,
+            "uid": "f08f53eacc5c4ce5958e787b8bde7dd4",
+            "descEn": "Former surgical ICU resident physician at Peking Union Medical College Hospital",
+            "createDateUTC": "2025-10-03T12:09:01.718Z",
+            "nationality": "",
+            "modified": "2025-10-05T07:38:42.017Z",
+            "relationCount": 2
+        },
+        {
+            "birthday": "+1926-10-00T00:00:00Z",
+            "image": "https://blog.pptrace.com/blogs/images/20251003/1759493331649_1067.jpg",
+            "nativeName": "郁文",
+            "descZhhans": "乔石夫人",
+            "gender": "female",
+            "nameZh": "郁文",
+            "nameZhhans": "郁文",
+            "nameFr": "Yu Wen",
+            "lastModifier": "ken@pptrace.com",
+            "nameEn": "Yu Wen",
+            "oid": "Q10556722",
+            "source": "https://www.wikidata.org/wiki/Q10556722",
+            "protectedLevel": "1",
+            "uid": "124f7f4afde048d3b99a5c0aa42239f5",
+            "descEn": "wife of Qiao Shi (1926-2013)",
+            "descFr": "femme politique chinoise",
+            "nationality": "People's Republic of China",
+            "descZh": "乔石夫人",
+            "modified": "2025-10-03T12:08:52.572Z",
+            "relationCount": 3
+        }
+    ],
+    "edges": [
+        {
+            "source": "0f48ae5e9a3e4e68a7f5cfe49c4edfca",
+            "target": "7051e5611eae4ffe8c1fb64a5ba9b0c9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0f48ae5e9a3e4e68a7f5cfe49c4edfca",
+            "target": "f08f53eacc5c4ce5958e787b8bde7dd4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "0f48ae5e9a3e4e68a7f5cfe49c4edfca",
+            "target": "124f7f4afde048d3b99a5c0aa42239f5",
+            "relation": "SPOUSE"
+        },
+        {
+            "source": "124f7f4afde048d3b99a5c0aa42239f5",
+            "target": "f08f53eacc5c4ce5958e787b8bde7dd4",
+            "relation": "CHILD"
+        },
+        {
+            "source": "124f7f4afde048d3b99a5c0aa42239f5",
+            "target": "7051e5611eae4ffe8c1fb64a5ba9b0c9",
+            "relation": "CHILD"
+        },
+        {
+            "source": "124f7f4afde048d3b99a5c0aa42239f5",
+            "target": "0f48ae5e9a3e4e68a7f5cfe49c4edfca",
+            "relation": "SPOUSE"
+        }
+    ],
+    "highlight_edges": []
+}
